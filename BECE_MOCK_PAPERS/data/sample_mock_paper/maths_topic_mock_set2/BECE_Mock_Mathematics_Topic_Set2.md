@@ -35,8 +35,10 @@
 
 ### Question 2
 
-**(a)** Using the order of operations (BODMAS), evaluate:
-$$\frac{2}{3} \times \frac{1}{4} + \frac{2}{5} \div \frac{14}{15}$$
+**(a)** Evaluate **each** of the following without using a calculator:
+**(i)** $-15 - (-20) + (-10)$;
+**(ii)** $8.4 \times 0.25 \div 0.6$;
+**(iii)** $\dfrac{2}{3} \times \dfrac{1}{4} + \dfrac{2}{5} \div \dfrac{14}{15}$.
 
 **(b)** Find the value of $x$ in the exponential equation:
 $$8^{x - 1} = 4^{x + 2}$$
@@ -100,13 +102,15 @@ $$T = 2\pi \sqrt{\frac{l}{g}}$$
 ### Question 6
 
 **(a)** Using a ruler and a pair of compasses only,
-**(i)** construct triangle $ABC$ such that $|BC| = 9\text{ cm}$, $|AC| = 8\text{ cm}$ and $|AB| = 6\text{ cm}$;
-**(ii)** construct the perpendicular bisector of $BC$;
-**(iii)** construct the bisector of $\angle ACB$ to meet the perpendicular bisector of $BC$ at $Y$.
+**(i)** construct an angle $\angle ABC = 60^\circ$ at point $B$;
+**(ii)** construct the bisector of $\angle ABC$ and state the size of each of the two equal angles formed;
+**(iii)** at a point $P$ on a straight line $QR$, construct an angle of $90^\circ$ and bisect it to obtain an angle of $45^\circ$.
 
-**(b)** Join $B$ to $Y$ and measure $|BY|$ and $|YC|$.
+**(b)** A ladder leans against a vertical wall. The foot of the ladder is $5\text{ m}$ from the base of the wall on horizontal ground, and the top of the ladder reaches a window $12\text{ m}$ above the ground.
+**(i)** Illustrate the information in a right-angled triangle diagram.
+**(ii)** Calculate the length of the ladder.
 
-**(c)** State the type of triangle $BYC$ is, giving a reason for your answer.
+**(c)** In a right-angled triangle $PQR$, right-angled at $R$, $|QR| = 6\text{ cm}$ and $|PR| = 8\text{ cm}$. Calculate the length of the hypotenuse $|PQ|$.
 
 ---
 
@@ -230,11 +234,11 @@ B. $\dfrac{5}{12}$
 C. $\dfrac{3}{4}$  
 D. $\dfrac{2}{3}$  
 
-**17.** Evaluate: $24 - 3(5 - 2) + 6 \div 2$.
-A. $12$  
-B. $18$  
-C. $21$  
-D. $66$  
+**17.** Evaluate: $3\dfrac{1}{4} + 1\dfrac{5}{6}$.
+A. $4\dfrac{11}{12}$  
+B. $5\dfrac{1}{12}$  
+C. $4\dfrac{1}{12}$  
+D. $2\dfrac{2}{5}$  
 
 **18.** Evaluate: $2\dfrac{1}{2} - \left(\dfrac{1}{3} \div \dfrac{2}{9}\right)$.
 A. $2\dfrac{1}{3}$  
@@ -242,11 +246,11 @@ B. $1\dfrac{1}{2}$
 C. $1$  
 D. $3\dfrac{1}{2}$  
 
-**19.** Find the value of $12x + 9q$ when $x = 11$ and $q = 3$.
-A. $159$  
-B. $141$  
-C. $123$  
-D. $169$  
+**19.** Evaluate: $(0.07 \times 0.02) \div 14$.
+A. $0.0001$  
+B. $0.001$  
+C. $0.01$  
+D. $0.0014$  
 
 **20.** Sam has $5xy$ toffees and Joe has $20xy$ toffees. Find the difference between their toffees.
 A. $4xy$  
@@ -361,26 +365,31 @@ B. $45^\circ$
 C. $90^\circ$  
 D. $30^\circ$  
 
-**36.** In the diagram below, the dashed line $PQ$ constructed across line segment $AB$ is the
+**36.** In the diagram below, the compass construction shown is for
 
-![Question 36: perpendicular bisector construction](diagrams/diagram_26_perpendicular_bisector.png)
+![Question 36: bisecting an angle](diagrams/diagram_05_angle_bisector_construction.png)
 
-A. perpendicular bisector of $AB$  
-B. bisector of angle $APB$  
-C. locus of points $4\text{ cm}$ from $A$  
-D. parallel line to $AB$  
+A. bisecting an angle  
+B. constructing an angle of $90^\circ$  
+C. bisecting a line segment  
+D. constructing an angle of $60^\circ$  
 
-**37.** A point $P$ moves in a plane such that it is always at an equal distance from two fixed points $A$ and $B$. The locus of $P$ is
-A. a circle with centre $A$  
-B. the perpendicular bisector of line $AB$  
-C. the bisector of angle $PAB$  
-D. two lines parallel to $AB$  
+**37.** In the diagram below, $MNO$ is a right-angled triangle, right-angled at $N$, with $|MN| = 9\text{ cm}$ and $|NO| = 12\text{ cm}$. Find the length $|MO|$.
 
-**38.** Find the sum of the interior angles of a regular pentagon ($5$ sides).
-A. $540^\circ$  
-B. $360^\circ$  
-C. $720^\circ$  
-D. $180^\circ$  
+![Question 37: right-angled triangle MNO](diagrams/diagram_mockset1_pythagoras_9_12_x.png)
+
+*Diagram **not** drawn to scale.*
+
+A. $13\text{ cm}$  
+B. $15\text{ cm}$  
+C. $16\text{ cm}$  
+D. $21\text{ cm}$  
+
+**38.** Adwoa walked $12\text{ km}$ due north from her home to the market, and then $5\text{ km}$ due east to the school. Calculate the shortest distance between her home and the school.
+A. $13\text{ km}$  
+B. $12\text{ km}$  
+C. $17\text{ km}$  
+D. $30\text{ km}$  
 
 **39.** In the diagram below, the interior angles of the pentagon are $X, 2X, 3X, 4X$ and $5X$. Find the value of $X$.
 
@@ -434,9 +443,11 @@ D. $12$
 - **(c)** $2P = 6.0 \times 10^5$ (**B1**); $Q = 4.2 \times 10^4 = 0.42 \times 10^5$ (**M1**); $2P - Q = (6.0 - 0.42) \times 10^5$ (**M1**) $= \mathbf{5.58 \times 10^5}$ (**A1**). *(4)*
 
 ### Question 2 — [15 marks]
-- **(a)** Multiplication first: $\frac{2}{3} \times \frac{1}{4} = \frac{1}{6}$ (**M1 A1**); division second: $\frac{2}{5} \div \frac{14}{15} = \frac{2}{5} \times \frac{15}{14} = \frac{3}{7}$ (**M1 A1**); addition last: $\frac{1}{6} + \frac{3}{7} = \frac{7 + 18}{42} = \mathbf{\frac{25}{42}}$ (**M1 A1**). *(6)*
-- **(b)** Converting to base $2$: $(2^3)^{x-1} = (2^2)^{x+2}$ (**M1**) $\Rightarrow 2^{3x-3} = 2^{2x+4}$ (**M1**); equating indices: $3x - 3 = 2x + 4$ (**M1**) $\Rightarrow \mathbf{x = 7}$ (**A1**). *(4)*
-- **(c)(i)** $\frac{16m^8n^{12}}{8m^5n^7}$ (**M1**) $= 2m^{8-5}n^{12-7}$ (**M1**) $= \mathbf{2m^3n^5}$ (**A1**). *(3)*
+- **(a)(i)** $-15 - (-20) + (-10) = -15 + 20 - 10 = \mathbf{-5}$ (**M1 A1**). *(2)*
+- **(a)(ii)** $8.4 \times 0.25 \div 0.6 = 2.1 \div 0.6 = \mathbf{3.5}$ (**M1 A1**). *(2)*
+- **(a)(iii)** Multiplication first: $\frac{2}{3} \times \frac{1}{4} = \frac{1}{6}$ (**M1**); division second: $\frac{2}{5} \div \frac{14}{15} = \frac{2}{5} \times \frac{15}{14} = \frac{3}{7}$ (**M1**); addition last: $\frac{1}{6} + \frac{3}{7} = \frac{7 + 18}{42} = \mathbf{\frac{25}{42}}$ (**M1 A1**). *(4)*
+- **(b)** Converting to base $2$: $(2^3)^{x-1} = (2^2)^{x+2}$ (**M1**) $\Rightarrow 2^{3x-3} = 2^{2x+4}$; equating indices: $3x - 3 = 2x + 4$ (**M1**) $\Rightarrow \mathbf{x = 7}$ (**A1**). *(3)*
+- **(c)(i)** $\frac{16m^8n^{12}}{8m^5n^7}$ (**M1**) $= \mathbf{2m^3n^5}$ (**A1**). *(2)*
 - **(c)(ii)** $\left(\frac{125}{64}\right)^{-2/3} = \left(\frac{64}{125}\right)^{2/3}$ (**M1**) $= \left(\frac{4}{5}\right)^2 = \mathbf{\frac{16}{25}}$ (**A1**). *(2)*
 
 ### Question 3 — [15 marks]
@@ -460,8 +471,9 @@ D. $12$
 - **(b)(ii)** Exterior angle $= 3(25)^\circ - 10^\circ = \mathbf{65^\circ}$ (**M1 A1**). *(2)*
 
 ### Question 6 — [15 marks]
-- **(a)(i)** Base $|BC| = 9\text{ cm}$ drawn; arcs of $8\text{ cm}$ from $C$ and $6\text{ cm}$ from $B$ intersecting at $A$; triangle $ABC$ completed with arcs shown — **M2 A2**. *(4)*
-- **(a)(ii)** Perpendicular bisector of $BC$ constructed with equal-radius arcs ($> 4.5\text{ cm}$) from $B$ and $C$ above and below $BC$ — **M2 A1**. *(3)*
-- **(a)(iii)** Bisector of $\angle ACB$ constructed with arcs and ruled to meet the perpendicular bisector of $BC$ at $Y$ — **M2 A1**. *(3)*
-- **(b)** $|BY| = \mathbf{4.8\text{ cm}}\ (\pm 0.1\text{ cm})$ and $|YC| = \mathbf{4.8\text{ cm}}\ (\pm 0.1\text{ cm})$ — **B1 B1**. *(2)*
-- **(c)** Triangle $BYC$ is an **isosceles triangle** (**B1**) because $Y$ lies on the perpendicular bisector of $BC$ and is equidistant from $B$ and $C$ ($|BY| = |YC|$) — **B2**. *(3)*
+- **(a)(i)** Ray $BC$ drawn; equal-radius arcs from $B$ and from the cut on $BC$ intersecting to form $\mathbf{\angle ABC = 60^\circ}$ with arcs shown — **M1 A1**. *(2)*
+- **(a)(ii)** Bisector of $\angle ABC$ constructed with equal-radius arcs from both arm cuts; each equal angle $= \mathbf{30^\circ}$ — **M1 A2**. *(3)*
+- **(a)(iii)** Perpendicular ($\mathbf{90^\circ}$) constructed at $P$ on line $QR$ and bisected with a second pair of arcs to obtain $\mathbf{45^\circ}$ — **M2 A1**. *(3)*
+- **(b)(i)** Right-angled triangle drawn with vertical wall $12\text{ m}$, horizontal ground $5\text{ m}$, right angle marked, and ladder as hypotenuse — **B1**. *(1)*
+- **(b)(ii)** By Pythagoras' theorem: $L^2 = 5^2 + 12^2 = 25 + 144 = 169$ (**M1 A1**) $\Rightarrow L = \sqrt{169} = \mathbf{13\text{ m}}$ (**M1 A1**). *(4)*
+- **(c)** By Pythagoras' theorem: $|PQ|^2 = 6^2 + 8^2 = 36 + 64 = 100$ (**M1**) $\Rightarrow |PQ| = \sqrt{100} = \mathbf{10\text{ cm}}$ (**A1**). *(2)*

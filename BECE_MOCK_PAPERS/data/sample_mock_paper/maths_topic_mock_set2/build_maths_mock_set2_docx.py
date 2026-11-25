@@ -188,7 +188,7 @@ essay_q(
         ),
         (
             "b",
-            "Evaluate (0.036 × 0.002) ÷ 0.0004, leaving your final answer in standard form.",
+            "Evaluate [[frac:0.036 × 0.002|0.0004]], leaving your final answer in standard form.",
             None,
         ),
         (
@@ -200,7 +200,7 @@ essay_q(
     ],
 )
 
-# Q2: BODMAS & Indices
+# Q2: Basic Arithmetic, BODMAS with Stacked Fractions & Indices
 essay_q(
     doc,
     2,
@@ -208,8 +208,12 @@ essay_q(
     [
         (
             "a",
-            "Using the order of operations (BODMAS), evaluate: (⅔ × ¼) + (⅖ ÷ 14/15).",
-            None,
+            "Evaluate **each** of the following without using a calculator:",
+            [
+                ("i", "−15 − (−20) + (−10);"),
+                ("ii", "8.4 × 0.25 ÷ 0.6;"),
+                ("iii", "[[frac:2|3]] × [[frac:1|4]] + [[frac:2|5]] ÷ [[frac:14|15]]."),
+            ],
         ),
         (
             "b",
@@ -220,8 +224,8 @@ essay_q(
             "c",
             None,
             [
-                ("i", "Simplify completely: (2m²n³)⁴ ÷ (8m⁵n⁷)."),
-                ("ii", "Evaluate (125/64)⁻²/³ without using a calculator."),
+                ("i", "Simplify completely: [[frac:(2m²n³)⁴|8m⁵n⁷]]."),
+                ("ii", "Evaluate [[pfrac:125|64|−2/3]] without using a calculator."),
             ],
         ),
     ],
@@ -235,7 +239,7 @@ essay_q(
     [
         (
             "a",
-            "Make x the subject of the relation: (2x + y)/3 = (z − x)/2.",
+            "Make x the subject of the relation: [[frac:2x + y|3]] = [[frac:z − x|2]].",
             None,
         ),
         (
@@ -245,7 +249,7 @@ essay_q(
         ),
         (
             "c",
-            "Make g the subject of the pendulum relation: T = 2π √(l/g).",
+            "Make g the subject of the pendulum relation: T = 2π [[sqrtfrac:l|g]].",
             None,
         ),
         (
@@ -318,7 +322,7 @@ essay_q(
     width_cm=8.4,
 )
 
-# Q6: Geometric Construction
+# Q6: Angle Constructions Only + Pythagoras' Theorem
 essay_q(
     doc,
     6,
@@ -328,22 +332,33 @@ essay_q(
             "a",
             "Using a ruler and a pair of compasses only,",
             [
-                ("i", "construct triangle ABC such that |BC| = 9 cm, |AC| = 8 cm and |AB| = 6 cm;"),
-                ("ii", "construct the perpendicular bisector of BC;"),
+                ("i", "construct an angle ∠ABC = 60° at point B;"),
+                (
+                    "ii",
+                    "construct the bisector of ∠ABC and state the size of each of the two equal "
+                    "angles formed;",
+                ),
                 (
                     "iii",
-                    "construct the bisector of ∠ACB to meet the perpendicular bisector of BC at Y.",
+                    "at a point P on a straight line QR, construct an angle of 90° and bisect it "
+                    "to obtain an angle of 45°.",
                 ),
             ],
         ),
         (
             "b",
-            "Join B to Y and measure |BY| and |YC|.",
-            None,
+            "A ladder leans against a vertical wall. The foot of the ladder is 5 m from the base "
+            "of the wall on horizontal ground, and the top of the ladder reaches a window 12 m "
+            "above the ground.",
+            [
+                ("i", "Illustrate the information in a right-angled triangle diagram."),
+                ("ii", "Calculate the length of the ladder."),
+            ],
         ),
         (
             "c",
-            "State the type of triangle BYC is, giving a reason for your answer.",
+            "In a right-angled triangle PQR, right-angled at R, |QR| = 6 cm and |PR| = 8 cm. "
+            "Calculate the length of the hypotenuse |PQ|.",
             None,
         ),
     ],
@@ -371,6 +386,7 @@ assert len(KEY) == 40, len(KEY)
 assert Counter(KEY) == {"A": 10, "B": 10, "C": 10, "D": 10}, Counter(KEY)
 
 # Each item: (stem, [option_A, option_B, option_C, option_D]) matching KEY[i]
+# All fractions use vertical stacked [[frac:num|den]] / [[sqrtfrac:num|den]] / [[pfrac:num|den|exp]]
 ITEMS: list[tuple[str, list[str]]] = [
     # 1 (B) - Standard Form
     (
@@ -382,9 +398,9 @@ ITEMS: list[tuple[str, list[str]]] = [
         "Express 648,000 in standard form.",
         ["6.48 × 10⁵", "6.48 × 10³", "64.8 × 10⁴", "6.48 × 10⁻⁵"],
     ),
-    # 3 (C) - Standard Form
+    # 3 (C) - Standard Form (vertical fraction)
     (
-        "Evaluate (4.8 × 10⁶) ÷ (1.2 × 10²), leaving your answer in standard form.",
+        "Evaluate [[frac:4.8 × 10⁶|1.2 × 10²]], leaving your answer in standard form.",
         ["4.0 × 10³", "4.0 × 10⁸", "4.0 × 10⁴", "0.4 × 10⁴"],
     ),
     # 4 (D) - Standard Form
@@ -407,9 +423,9 @@ ITEMS: list[tuple[str, list[str]]] = [
         "Evaluate (5x)⁰ + 5x⁰.",
         ["1", "5", "10", "6"],
     ),
-    # 8 (A) - Indices
+    # 8 (A) - Indices (base 27 with vertical fractional index 2/3)
     (
-        "Find the value of 27²/³.",
+        "Find the value of [[pow:27|2/3]].",
         ["9", "3", "18", "81"],
     ),
     # 9 (A) - Indices
@@ -417,55 +433,65 @@ ITEMS: list[tuple[str, list[str]]] = [
         "Solve for y if 3²ʸ⁻¹ = 27.",
         ["y = 2", "y = 3", "y = 1", "y = 4"],
     ),
-    # 10 (B) - Indices
+    # 10 (B) - Indices (vertical fraction)
     (
-        "Simplify (16a⁵b²) ÷ (4a²b⁻²).",
+        "Simplify [[frac:16a⁵b²|4a²b⁻²]].",
         ["4a³", "4a³b⁴", "4a⁷b⁰", "12a³b⁴"],
     ),
-    # 11 (C) - Change of Subject
+    # 11 (C) - Change of Subject (vertical fractions)
     (
         "Make x the subject of the relation y = 3x − 7.",
-        ["x = (y − 7)/3", "x = 3y + 7", "x = (y + 7)/3", "x = (7 − y)/3"],
+        ["x = [[frac:y − 7|3]]", "x = 3y + 7", "x = [[frac:y + 7|3]]", "x = [[frac:7 − y|3]]"],
     ),
-    # 12 (D) - Change of Subject
+    # 12 (D) - Change of Subject (vertical fractions)
     (
         "Make t the subject of the formula v = u − at.",
-        ["t = (v − u)/a", "t = (u + v)/a", "t = a(u − v)", "t = (u − v)/a"],
+        ["t = [[frac:v − u|a]]", "t = [[frac:u + v|a]]", "t = a(u − v)", "t = [[frac:u − v|a]]"],
     ),
-    # 13 (A) - Change of Subject
+    # 13 (A) - Change of Subject (vertical fraction under radical)
     (
         "Given that V = πr²h, express r in terms of V, π and h.",
-        ["r = √(V / (πh))", "r = V / (πh)", "r = √((πh) / V)", "r = (V / (πh))²"],
+        [
+            "r = [[sqrtfrac:V|πh]]",
+            "r = [[frac:V|πh]]",
+            "r = [[sqrtfrac:πh|V]]",
+            "r = [[pfrac:V|πh|2]]",
+        ],
     ),
-    # 14 (B) - Change of Subject
+    # 14 (B) - Change of Subject (vertical fractions)
     (
-        "Make m the subject of the formula P = (m + 1) / (m − 2).",
-        ["m = (2P − 1) / (P + 1)", "m = (2P + 1) / (P − 1)", "m = (P + 2) / (P − 1)", "m = (1 − 2P) / (P − 1)"],
+        "Make m the subject of the formula P = [[frac:m + 1|m − 2]].",
+        [
+            "m = [[frac:2P − 1|P + 1]]",
+            "m = [[frac:2P + 1|P − 1]]",
+            "m = [[frac:P + 2|P − 1]]",
+            "m = [[frac:1 − 2P|P − 1]]",
+        ],
     ),
-    # 15 (D) - BODMAS
+    # 15 (D) - Basic Arithmetic & BODMAS
     (
         "Using BODMAS, evaluate 48 ÷ 6 + 5 × 2.",
         ["26", "13", "8", "18"],
     ),
-    # 16 (C) - BODMAS
+    # 16 (C) - Basic Arithmetic & BODMAS (vertical fractions)
     (
-        "Evaluate: ½ + ⅓ × ¾.",
-        ["⅝", "5/12", "¾", "⅔"],
+        "Evaluate: [[frac:1|2]] + [[frac:1|3]] × [[frac:3|4]].",
+        ["[[frac:5|8]]", "[[frac:5|12]]", "[[frac:3|4]]", "[[frac:2|3]]"],
     ),
-    # 17 (B) - BODMAS
+    # 17 (B) - Basic Arithmetic (Mixed Fraction Addition, vertical fractions)
     (
-        "Evaluate: 24 − 3(5 − 2) + 6 ÷ 2.",
-        ["12", "18", "21", "66"],
+        "Evaluate: 3[[frac:1|4]] + 1[[frac:5|6]].",
+        ["4[[frac:11|12]]", "5[[frac:1|12]]", "4[[frac:1|12]]", "2[[frac:2|5]]"],
     ),
-    # 18 (C) - BODMAS
+    # 18 (C) - Basic Arithmetic & BODMAS (vertical fractions)
     (
-        "Evaluate: 2½ − (⅓ ÷ 2/9).",
-        ["2⅓", "1½", "1", "3½"],
+        "Evaluate: 2[[frac:1|2]] − ([[frac:1|3]] ÷ [[frac:2|9]]).",
+        ["2[[frac:1|3]]", "1[[frac:1|2]]", "1", "3[[frac:1|2]]"],
     ),
-    # 19 (A) - Algebraic Expression
+    # 19 (A) - Basic Arithmetic (Decimals)
     (
-        "Find the value of 12x + 9q when x = 11 and q = 3.",
-        ["159", "141", "123", "169"],
+        "Evaluate: (0.07 × 0.02) ÷ 14.",
+        ["0.0001", "0.001", "0.01", "0.0014"],
     ),
     # 20 (D) - Algebraic Expression
     (
@@ -542,36 +568,32 @@ ITEMS: list[tuple[str, list[str]]] = [
         "In an isosceles triangle XYZ, |XY| = |YZ| and ∠XYZ = 42°. Find the size of ∠YXZ.",
         ["42°", "69°", "59°", "138°"],
     ),
-    # 35 (D) - Construction (with 30 deg diagram)
+    # 35 (D) - Angle Construction (with 30 deg diagram)
     (
         "In the diagram below, the construction shown is for constructing an angle of",
         ["60°", "45°", "90°", "30°"],
     ),
-    # 36 (A) - Construction (with perpendicular bisector diagram)
+    # 36 (A) - Angle Construction (with angle bisector diagram)
     (
-        "In the diagram below, the dashed line PQ constructed across line segment AB is the",
+        "In the diagram below, the compass construction shown is for",
         [
-            "perpendicular bisector of AB",
-            "bisector of angle APB",
-            "locus of points 4 cm from A",
-            "parallel line to AB",
+            "bisecting an angle",
+            "constructing an angle of 90°",
+            "bisecting a line segment",
+            "constructing an angle of 60°",
         ],
     ),
-    # 37 (B) - Construction & Loci
+    # 37 (B) - Pythagoras' Theorem (with right-angled triangle diagram)
     (
-        "A point P moves in a plane such that it is always at an equal distance from two fixed "
-        "points A and B. The locus of P is",
-        [
-            "a circle with centre A",
-            "the perpendicular bisector of line AB",
-            "the bisector of angle PAB",
-            "two lines parallel to AB",
-        ],
+        "In the diagram below, MNO is a right-angled triangle, right-angled at N, with "
+        "|MN| = 9 cm and |NO| = 12 cm. Find the length |MO|.",
+        ["13 cm", "15 cm", "16 cm", "21 cm"],
     ),
-    # 38 (A) - Polygons
+    # 38 (A) - Pythagoras' Theorem (word problem)
     (
-        "Find the sum of the interior angles of a regular pentagon (5 sides).",
-        ["540°", "360°", "720°", "180°"],
+        "Adwoa walked 12 km due north from her home to the market, and then 5 km due east to the "
+        "school. Calculate the shortest distance between her home and the school.",
+        ["13 km", "12 km", "17 km", "30 km"],
     ),
     # 39 (C) - Polygons (with pentagon diagram)
     (
@@ -647,7 +669,9 @@ for i, (stem, opts) in enumerate(ITEMS, start=1):
     elif i == 35:
         objective(i, stem, opts, image_name="diagram_20_construction_30_degrees.png", width=6.6)
     elif i == 36:
-        objective(i, stem, opts, image_name="diagram_26_perpendicular_bisector.png", width=6.8)
+        objective(i, stem, opts, image_name="diagram_05_angle_bisector_construction.png", width=6.6)
+    elif i == 37:
+        objective(i, stem, opts, image_name="diagram_mockset1_pythagoras_9_12_x.png", ndts=True, width=6.8)
     elif i == 39:
         objective(i, stem, opts, image_name="diagram_11_polygon_interior_angles.png", ndts=True, width=6.6)
     else:
@@ -700,26 +724,28 @@ scheme = [
     (
         "Question 2 (15 marks)",
         [
-            "2(a) BODMAS multiplication first: ⅔ × ¼ = 2/12 = **⅙** (**M1 A1**); division second: "
-            "⅖ ÷ 14/15 = ⅖ × 15/14 = **3/7** (**M1 A1**); addition last: ⅙ + 3/7 = (7 + 18)/42 "
-            "= **25/42** (**M1 A1**)",
+            "2(a)(i) −15 − (−20) + (−10) = −15 + 20 − 10 = **−5** (**M1 A1**)",
+            "2(a)(ii) 8.4 × 0.25 ÷ 0.6 = 2.1 ÷ 0.6 = **3.5** (**M1 A1**)",
+            "2(a)(iii) BODMAS multiplication first: [[frac:2|3]] × [[frac:1|4]] = [[frac:1|6]] (**M1**); "
+            "division second: [[frac:2|5]] ÷ [[frac:14|15]] = [[frac:2|5]] × [[frac:15|14]] = [[frac:3|7]] (**M1**); "
+            "addition last: [[frac:1|6]] + [[frac:3|7]] = [[frac:7 + 18|42]] = **[[frac:25|42]]** (**M1 A1**)",
             "2(b) Expressing in base 2: 8 = 2³ and 4 = 2² (**M1**) → (2³)ˣ⁻¹ = (2²)ˣ⁺² → 2³ˣ⁻³ = 2²ˣ⁺⁴ "
             "(**M1**); equating powers: 3x − 3 = 2x + 4 (**M1**) → **x = 7** (**A1**)",
-            "2(c)(i) Numerator: 2⁴ m²ˣ⁴ n³ˣ⁴ = 16m⁸n¹² (**M1**) → (16 ÷ 8)m⁸⁻⁵n¹²⁻⁷ (**M1**) "
+            "2(c)(i) Numerator: 2⁴ m²ˣ⁴ n³ˣ⁴ = 16m⁸n¹² (**M1**) → (16 ÷ 8)m⁸⁻⁵n¹²⁻⁷ "
             "= **2m³n⁵** (**A1**)",
-            "2(c)(ii) Negative index flips fraction: (64/125)²/³ (**M1**) → cube root first: "
-            "(³√64 / ³√125)² = (4/5)² = **16/25** (**A1**)",
+            "2(c)(ii) Negative index flips fraction: [[pfrac:64|125|2/3]] → cube root first: "
+            "[[pfrac:4|5|2]] = **[[frac:16|25]]** (**A1**)",
         ],
     ),
     (
         "Question 3 (15 marks)",
         [
             "3(a) Cross-multiplying: 2(2x + y) = 3(z − x) (**M1**) → 4x + 2y = 3z − 3x (**A1**); "
-            "collecting x terms: 4x + 3x = 3z − 2y → 7x = 3z − 2y (**M1**) → **x = (3z − 2y)/7** (**A1**)",
-            "3(b) Substituting y = 4, z = 11: x = (3(11) − 2(4))/7 = (33 − 8)/7 (**M1**) "
-            "= **25/7** or **3⁴/₇** (**A1**)",
-            "3(c) Divide by 2π: T/(2π) = √(l/g) (**M1**); square both sides: T²/(4π²) = l/g (**M1**); "
-            "rearrange for g: **g = 4π²l / T²** (**M1 A1**)",
+            "collecting x terms: 4x + 3x = 3z − 2y → 7x = 3z − 2y (**M1**) → **x = [[frac:3z − 2y|7]]** (**A1**)",
+            "3(b) Substituting y = 4, z = 11: x = [[frac:3(11) − 2(4)|7]] = [[frac:33 − 8|7]] (**M1**) "
+            "= **[[frac:25|7]]** or **3[[frac:4|7]]** (**A1**)",
+            "3(c) Divide by 2π: [[frac:T|2π]] = [[sqrtfrac:l|g]] (**M1**); square both sides: "
+            "[[frac:T²|4π²]] = [[frac:l|g]] (**M1**); rearrange for g: **g = [[frac:4π²l|T²]]** (**M1 A1**)",
             "3(d) Perimeter formula: 2[(x + 2) + (2x + 1)] = 48 (**M1**) → 2(3x + 3) = 48 (**M1**) "
             "→ 6x + 6 = 48 → 6x = 42 (**M1**) → **x = 7 km** (**A1 B1**)",
         ],
@@ -753,16 +779,18 @@ scheme = [
     (
         "Question 6 (15 marks)",
         [
-            "6(a)(i) Base |BC| = 9 cm drawn; arcs of 8 cm from C and 6 cm from B intersecting at A; "
-            "triangle ABC completed with construction arcs visible — **M2 A2**",
-            "6(a)(ii) Perpendicular bisector of BC constructed with equal-radius arcs (> 4.5 cm) "
-            "above and below BC from B and C — **M2 A1**",
-            "6(a)(iii) Angle bisector of ∠ACB constructed with arcs cutting AC and BC and second "
-            "equal-radius arc pair meeting, ruled to intersect perpendicular bisector at Y — **M2 A1**",
-            "6(b) Line BY joined; measured lengths **|BY| = 4.8 cm (±0.1 cm)** and "
-            "**|YC| = 4.8 cm (±0.1 cm)** — **B1 B1**",
-            "6(c) Triangle BYC is an **isosceles triangle** (**B1**) because point Y lies on the "
-            "**perpendicular bisector of BC** and is therefore equidistant from B and C (|BY| = |YC|) — **B2**",
+            "6(a)(i) Ray BC drawn; equal-radius arcs from B and from the cut on BC intersecting to form "
+            "**∠ABC = 60°** with arcs clearly shown — **M1 A1**",
+            "6(a)(ii) Bisector of ∠ABC constructed with equal-radius arcs from the two arm cuts; each equal "
+            "part = **30°** — **M1 A2**",
+            "6(a)(iii) Perpendicular (**90°**) constructed at P on line QR using equal arcs on either side "
+            "of P; 90° bisected with a second pair of arcs to obtain **45°** — **M2 A1**",
+            "6(b)(i) Right-angled triangle drawn with vertical wall 12 m, horizontal ground 5 m, right angle "
+            "marked, and ladder as hypotenuse — **B1**",
+            "6(b)(ii) By Pythagoras' theorem: L² = 5² + 12² = 25 + 144 = 169 (**M1 A1**) → L = √169 "
+            "= **13 m** (**M1 A1**)",
+            "6(c) By Pythagoras' theorem: |PQ|² = 6² + 8² = 36 + 64 = 100 (**M1**) → |PQ| = √100 "
+            "= **10 cm** (**A1**)",
         ],
     ),
 ]
@@ -774,16 +802,18 @@ notes = [
     "1. Move decimal 5 places right after 4 → **4.07 × 10⁻⁵** (B).",
     "4. Match powers of 10: 5 × 10³ = 0.5 × 10⁴ → (2.3 + 0.5) × 10⁴ = **2.8 × 10⁴** (D).",
     "7. (5x)⁰ = 1 and 5x⁰ = 5(1) = 5 → 1 + 5 = **6** (D).",
-    "8. 27²/³ = (³√27)² = 3² = **9** (A).",
+    "8. (³√27)² = 3² = **9** (A).",
     "10. (16 ÷ 4) a⁵⁻² b²⁻⁽⁻²⁾ = **4a³b⁴** (B).",
-    "14. P(m − 2) = m + 1 → Pm − 2P = m + 1 → m(P − 1) = 2P + 1 → **m = (2P + 1)/(P − 1)** (B).",
-    "16. Multiply first (BODMAS): ⅓ × ¾ = ¼ → ½ + ¼ = **¾** (C).",
-    "18. Divide first: ⅓ ÷ 2/9 = ⅓ × 9/2 = 1½ → 2½ − 1½ = **1** (C).",
+    "14. P(m − 2) = m + 1 → Pm − 2P = m + 1 → m(P − 1) = 2P + 1 → **m = [[frac:2P + 1|P − 1]]** (B).",
+    "16. Multiply first (BODMAS): [[frac:1|3]] × [[frac:3|4]] = [[frac:1|4]] → [[frac:1|2]] + [[frac:1|4]] = **[[frac:3|4]]** (C).",
+    "17. 3[[frac:1|4]] + 1[[frac:5|6]] = [[frac:13|4]] + [[frac:11|6]] = [[frac:39 + 22|12]] = [[frac:61|12]] = **5[[frac:1|12]]** (B).",
+    "18. Divide first: [[frac:1|3]] ÷ [[frac:2|9]] = [[frac:1|3]] × [[frac:9|2]] = 1[[frac:1|2]] → 2[[frac:1|2]] − 1[[frac:1|2]] = **1** (C).",
+    "19. 0.07 × 0.02 = 0.0014 → 0.0014 ÷ 14 = **0.0001** (A).",
     "25. Left crescent of A excluding overlap with B = A only = **A ∩ B′** (D).",
-    "27. Learners who speak only one language = Ga only (11) + Twi only (7) = **18** (B).",
-    "29. 1 m = 100 cm → 1 m² = 10,000 cm² → 2.5 × 10,000 = **25,000 cm²** (D).",
     "33. Angles on a straight line: x + 102 + 2x = 180 → 3x = 78 → **x = 26** (C).",
     "35. Three arc sets (60° equilateral arc then bisected) = **30°** (D).",
+    "37. |MO|² = 9² + 12² = 81 + 144 = 225 → |MO| = √225 = **15 cm** (B).",
+    "38. Shortest distance = √(12² + 5²) = √(144 + 25) = √169 = **13 km** (A).",
     "39. Pentagon interior sum = (5 − 2) × 180° = 540° → 15X = 540° → **X = 36°** (C).",
 ]
 for pt_ in notes:
@@ -825,5 +855,5 @@ assert dict(counts) == {"A": 10, "B": 10, "C": 10, "D": 10}
 
 inline_shapes = sum(1 for r in doc.part.rels.values() if "image" in r.reltype)
 print("embedded images:", inline_shapes)
-assert inline_shapes == 9, f"expected 9 embedded images (2 essay + 6 objective diagrams + logo), got {inline_shapes}"
+assert inline_shapes == 10, f"expected 10 embedded images (2 essay + 7 objective diagrams + logo), got {inline_shapes}"
 print("build checks passed")

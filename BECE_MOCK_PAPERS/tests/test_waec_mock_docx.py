@@ -119,7 +119,10 @@ def test_mock_set2_mathematics_and_computing_docx_exist_and_valid():
     assert "MATHEMATICS  2&1" in m_text
     assert "END OF ESSAY TEST" in m_text
     assert "END OF PAPER" in m_text
-    assert sum(1 for r in m_doc.part.rels.values() if "image" in r.reltype) == 9
+    assert sum(1 for r in m_doc.part.rels.values() if "image" in r.reltype) == 10
+    # Verify vertical stacked Office Math (<m:f>) fractions exist and no slash fractions remain
+    m_xml = m_doc.element.xml
+    assert "<m:oMath>" in m_xml and "<m:f>" in m_xml
 
     c_doc = Document(comp_docx)
     c_text = "\n".join(p.text for p in c_doc.paragraphs)

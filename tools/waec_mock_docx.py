@@ -18,10 +18,15 @@ from docx.enum.section import WD_SECTION
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
 from docx.oxml import OxmlElement
-from docx.oxml.ns import qn
+from docx.oxml.ns import nsmap, qn
 from docx.shared import Cm, Pt
 
+M_NS = "http://schemas.openxmlformats.org/officeDocument/2006/math"
+if "m" not in nsmap:
+    nsmap["m"] = M_NS
+
 BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
+MATH_TOKEN_RE = re.compile(r"\[\[(frac|sqrtfrac|pfrac|pow):([^\]]+)\]\]")
 WML = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 
 DEFAULT_CANDIDATE_LABELS = (
@@ -50,23 +55,145 @@ def new_waec_doc(font_name: str = "Times New Roman", font_size_pt: float = 11.5)
     return doc
 
 
+def _make_m_run(text: str, bold: bool = False, italic: bool = False) -> OxmlElement:
+    """Create an Office Math <m:r> run with normal upright Times New Roman styling."""
+    mr = OxmlElement("m:r")
+    mrPr = OxmlElement("m:rPr")
+    nor = OxmlElement("m:nor")
+    mrPr.append(nor)
+    mr.append(mrPr)
+
+    wrPr = OxmlElement("w:rPr")
+    rFonts = OxmlElement("w:rFonts")
+    rFonts.set(qn("w:ascii"), "Times New Roman")
+    rFonts.set(qn("w:hAnsi"), "Times New Roman")
+    wrPr.append(rFonts)
+    if bold:
+        wrPr.append(OxmlElement("w:b"))
+    if italic:
+        wrPr.append(OxmlElement("w:i"))
+    mr.append(wrPr)
+
+    mt = OxmlElement("m:t")
+    mt.set(qn("xml:space"), "preserve")
+    mt.text = text
+    mr.append(mt)
+    return mr
+
+
+def _make_m_frac(num_text: str, den_text: str, bold: bool = False, italic: bool = False) -> OxmlElement:
+    """Create a vertical stacked Office Math fraction <m:f> element."""
+    mf = OxmlElement("m:f")
+    fPr = OxmlElement("m:fPr")
+    ftype = OxmlElement("m:type")
+    ftype.set(qn("m:val"), "bar")
+    fPr.append(ftype)
+    mf.append(fPr)
+
+    mnum = OxmlElement("m:num")
+    mnum.append(_make_m_run(num_text, bold=bold, italic=italic))
+    mden = OxmlElement("m:den")
+    mden.append(_make_m_run(den_text, bold=bold, italic=italic))
+    mf.append(mnum)
+    mf.append(mden)
+    return mf
+
+
+def _append_math_token(par, kind: str, payload: str, bold: bool = False, italic: bool = False) -> None:
+    """Append an inline <m:oMath> vertical fraction / radical / powered fraction to paragraph."""
+    parts = payload.split("|")
+    omath = OxmlElement("m:oMath")
+    if kind == "frac" and len(parts) == 2:
+        omath.append(_make_m_frac(parts[0], parts[1], bold=bold, italic=italic))
+    elif kind == "sqrtfrac" and len(parts) == 2:
+        rad = OxmlElement("m:rad")
+        radPr = OxmlElement("m:radPr")
+        degHide = OxmlElement("m:degHide")
+        degHide.set(qn("m:val"), "1")
+        radPr.append(degHide)
+        rad.append(radPr)
+        rad.append(OxmlElement("m:deg"))
+        me = OxmlElement("m:e")
+        me.append(_make_m_frac(parts[0], parts[1], bold=bold, italic=italic))
+        rad.append(me)
+        omath.append(rad)
+    elif kind == "pfrac" and len(parts) == 3:
+        ssup = OxmlElement("m:sSup")
+        me = OxmlElement("m:e")
+        md = OxmlElement("m:d")
+        d_e = OxmlElement("m:e")
+        d_e.append(_make_m_frac(parts[0], parts[1], bold=bold, italic=italic))
+        md.append(d_e)
+        me.append(md)
+        msup = OxmlElement("m:sup")
+        exp_str = parts[2]
+        if "/" in exp_str:
+            sign = ""
+            if exp_str.startswith(("−", "-")):
+                sign = "−"
+                exp_str = exp_str[1:]
+            en, ed = exp_str.split("/", 1)
+            if sign:
+                msup.append(_make_m_run(sign, bold=bold, italic=italic))
+            msup.append(_make_m_frac(en, ed, bold=bold, italic=italic))
+        else:
+            msup.append(_make_m_run(exp_str, bold=bold, italic=italic))
+        ssup.append(me)
+        ssup.append(msup)
+        omath.append(ssup)
+    elif kind == "pow" and len(parts) == 2:
+        ssup = OxmlElement("m:sSup")
+        me = OxmlElement("m:e")
+        me.append(_make_m_run(parts[0], bold=bold, italic=italic))
+        msup = OxmlElement("m:sup")
+        exp_str = parts[1]
+        if "/" in exp_str:
+            sign = ""
+            if exp_str.startswith(("−", "-")):
+                sign = "−"
+                exp_str = exp_str[1:]
+            en, ed = exp_str.split("/", 1)
+            if sign:
+                msup.append(_make_m_run(sign, bold=bold, italic=italic))
+            msup.append(_make_m_frac(en, ed, bold=bold, italic=italic))
+        else:
+            msup.append(_make_m_run(exp_str, bold=bold, italic=italic))
+        ssup.append(me)
+        ssup.append(msup)
+        omath.append(ssup)
+    par._p.append(omath)
+
+
+def _add_segment_with_math(par, segment: str, bold: bool = False, italic: bool = False) -> None:
+    """Render a text segment, converting any [[frac:num|den]] markers into vertical Office Math."""
+    pos = 0
+    for m in MATH_TOKEN_RE.finditer(segment):
+        if m.start() > pos:
+            r = par.add_run(segment[pos : m.start()])
+            if bold:
+                r.bold = True
+            if italic:
+                r.italic = True
+        _append_math_token(par, m.group(1), m.group(2), bold=bold, italic=italic)
+        pos = m.end()
+    if pos < len(segment):
+        r = par.add_run(segment[pos:])
+        if bold:
+            r.bold = True
+        if italic:
+            r.italic = True
+
+
 def add_runs(par, text: str, italic: bool = False) -> None:
-    """Render text with **bold** markers as alternating runs."""
+    """Render text with **bold** markers and vertical Office Math fraction tokens."""
     pos = 0
     for m in BOLD_RE.finditer(text):
         if m.start() > pos:
-            r = par.add_run(text[pos : m.start()])
-            if italic:
-                r.italic = True
-        rb = par.add_run(m.group(1))
-        rb.bold = True
-        if italic:
-            rb.italic = True
+            _add_segment_with_math(par, text[pos : m.start()], bold=False, italic=italic)
+        _add_segment_with_math(par, m.group(1), bold=True, italic=italic)
         pos = m.end()
     if pos < len(text):
-        r = par.add_run(text[pos:])
-        if italic:
-            r.italic = True
+        _add_segment_with_math(par, text[pos:], bold=False, italic=italic)
 
 
 def line(
@@ -90,10 +217,7 @@ def line(
         pf.left_indent = Cm(indent)
     if text:
         if bold:
-            r = p.add_run(text)
-            r.bold = True
-            if italic:
-                r.italic = True
+            _add_segment_with_math(p, text, bold=True, italic=italic)
         else:
             add_runs(p, text, italic=italic)
     if size:
