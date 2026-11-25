@@ -92,3 +92,48 @@ def test_render_balanced_objectives_and_docx_roundtrip(tmp_path: Path):
     assert "Question 40 stem?" in full_text
     assert "1(a) Correct working" in full_text
     assert reloaded.sections[0].footer.paragraphs[0].text == "26/TEST/bece"
+
+
+def test_mock_set2_mathematics_and_computing_docx_exist_and_valid():
+    maths_docx = (
+        REPO_ROOT
+        / "BECE_MOCK_PAPERS"
+        / "data"
+        / "sample_mock_paper"
+        / "maths_topic_mock_set2"
+        / "Staralex_Mathematics_Mock2_2027_Paper1_and_2.docx"
+    )
+    comp_docx = (
+        REPO_ROOT
+        / "BECE_MOCK_PAPERS"
+        / "data"
+        / "sample_mock_paper"
+        / "computing_mock_set2"
+        / "Staralex_Computing_Mock2_2027_Paper1_and_2.docx"
+    )
+    assert maths_docx.exists() and maths_docx.stat().st_size > 0
+    assert comp_docx.exists() and comp_docx.stat().st_size > 0
+
+    m_doc = Document(maths_docx)
+    m_text = "\n".join(p.text for p in m_doc.paragraphs)
+    assert "MATHEMATICS  2&1" in m_text
+    assert "END OF ESSAY TEST" in m_text
+    assert "END OF PAPER" in m_text
+    assert sum(1 for r in m_doc.part.rels.values() if "image" in r.reltype) == 9
+
+    c_doc = Document(comp_docx)
+    c_text = "\n".join(p.text for p in c_doc.paragraphs)
+    assert "What is a qubit?" in c_text
+    assert "Which part of the e-reader in Figure 1 supports a learner who cannot read small text" in c_text
+    assert "device driver" not in c_text.lower()
+    assert "plug-and-play" not in c_text.lower()
+    assert sum(1 for r in c_doc.part.rels.values() if "image" in r.reltype) == 1
+
+    # Verify Candidate-Only booklets omit the teacher marking scheme
+    m_cand = Document(maths_docx.with_name("Staralex_Mathematics_Mock2_2027_Candidates_Paper1_and_2.docx"))
+    c_cand = Document(comp_docx.with_name("Staralex_Computing_Mock2_2027_Candidates_Paper1_and_2.docx"))
+    assert "MARKING SCHEME" not in "\n".join(p.text for p in m_cand.paragraphs)
+    assert "MARKING SCHEME" not in "\n".join(p.text for p in c_cand.paragraphs)
+    assert maths_docx.with_name("Staralex_Mathematics_Mock2_2027_Marking_Scheme.docx").exists()
+    assert comp_docx.with_name("Staralex_Computing_Mock2_2027_Marking_Scheme.docx").exists()
+

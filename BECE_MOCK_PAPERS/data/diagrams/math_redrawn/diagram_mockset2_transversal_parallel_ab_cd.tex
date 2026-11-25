@@ -1,0 +1,43 @@
+\documentclass[tikz,border=12pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,calc}
+
+\begin{document}
+\begin{tikzpicture}[scale=1.2]
+    % Parallel lines AB (top) and CD (bottom) cut by transversal EF at P and Q
+    \pgfmathsetmacro{\ang}{105}
+    \pgfmathsetmacro{\ytop}{2.4}
+    \coordinate (Q) at (0, 0);
+    \coordinate (P) at ({-0.64}, \ytop);
+
+    % Top parallel line AB
+    \draw[line width=1.3pt] (-3.8, \ytop) node[left=3pt, font=\large\sffamily\bfseries] {A} -- (3.6, \ytop) node[right=3pt, font=\large\sffamily\bfseries] {B};
+    % Bottom parallel line CD
+    \draw[line width=1.3pt] (-3.8, 0) node[left=3pt, font=\large\sffamily\bfseries] {C} -- (3.6, 0) node[right=3pt, font=\large\sffamily\bfseries] {D};
+
+    % Parallel arrows
+    \draw[-{Latex[length=3.2mm, width=2.2mm]}, line width=1.1pt] (2.4, \ytop) -- (2.7, \ytop);
+    \draw[-{Latex[length=3.2mm, width=2.2mm]}, line width=1.1pt] (2.4, 0) -- (2.7, 0);
+
+    % Transversal line EF through P and Q
+    \coordinate (E) at ($(P) + (105:1.35)$);
+    \coordinate (F) at ($(Q) + (-75:1.35)$);
+    \draw[line width=1.3pt] (E) node[above=2pt, font=\large\sffamily\bfseries] {E} -- (F) node[below=2pt, font=\large\sffamily\bfseries] {F};
+
+    % Intersection labels P and Q
+    \node[above right=2pt, font=\large\sffamily\bfseries] at (P) {P};
+    \node[below left=2pt, font=\large\sffamily\bfseries] at (Q) {Q};
+
+    % Angle APQ = (3x + 15) deg (interior left at P, between 180 and 285 deg)
+    \draw[line width=0.95pt] ($(P) + (180:0.75)$) arc (180:285:0.75);
+    \node[font=\bfseries] at ($(P) + (225:1.35)$) {$(3x + 15)^\circ$};
+
+    % Angle PQD = (2x + 35) deg (interior right at Q, between 0 and 105 deg)
+    \draw[line width=0.95pt] ($(Q) + (0:0.75)$) arc (0:105:0.75);
+    \node[font=\bfseries] at ($(Q) + (48:1.35)$) {$(2x + 35)^\circ$};
+
+    % Angle CQP = y deg (interior left at Q, between 105 and 180 deg)
+    \draw[line width=0.95pt] ($(Q) + (105:0.65)$) arc (105:180:0.65);
+    \node[font=\large\bfseries] at ($(Q) + (145:1.05)$) {$y^\circ$};
+\end{tikzpicture}
+\end{document}

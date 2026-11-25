@@ -1,0 +1,25 @@
+\documentclass[tikz,border=12pt]{standalone}
+\usepackage{amsmath,amssymb}
+
+\begin{document}
+\begin{tikzpicture}[scale=1.15]
+    % Universal set rectangle
+    \draw[line width=1.5pt] (-3.4, -2.0) rectangle (3.4, 1.8);
+    \node[above=3pt, font=\Large\sffamily\bfseries] at (2.8, 1.8) {U};
+
+    % Shade A only (A \cap B') using even-odd or clipping
+    \begin{scope}
+        \clip (-1.05, -0.1) ellipse (1.95cm and 1.25cm);
+        \fill[gray!38] (-3.4, -2.0) rectangle (3.4, 1.8);
+        \fill[white] (1.05, -0.1) ellipse (1.95cm and 1.25cm);
+    \end{scope}
+
+    % Two overlapping ellipses
+    \draw[line width=1.4pt] (-1.05, -0.1) ellipse (1.95cm and 1.25cm);
+    \draw[line width=1.4pt] (1.05, -0.1) ellipse (1.95cm and 1.25cm);
+
+    % Set labels
+    \node[font=\Large\sffamily\bfseries] at (-2.4, 1.25) {$A$};
+    \node[font=\Large\sffamily\bfseries] at (2.4, 1.25) {$B$};
+\end{tikzpicture}
+\end{document}
