@@ -1,0 +1,189 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth
+]
+
+% Semibreve (whole note) macro
+\newcommand{\wholenote}[2]{%
+    \fill[white] (#1, #2) ellipse (0.18 and 0.115);
+    \draw[line width=1.25pt, black] (#1, #2) ellipse (0.18 and 0.115);
+    \draw[line width=0.55pt, black] (#1-0.075, #2+0.07) .. controls (#1-0.115, #2) .. (#1-0.075, #2-0.07);
+    \draw[line width=0.55pt, black] (#1+0.075, #2+0.07) .. controls (#1+0.115, #2) .. (#1+0.075, #2-0.07);
+}
+
+% Treble clef (G-clef) macro anchored on line 2 (G4)
+\newcommand{\trebleclef}[3]{% #1=x, #2=y of line 2, #3=scale
+    \begin{scope}[shift={(#1, #2)}, scale=#3]
+        \draw[line width=1.45pt, black, line cap=round, line join=round]
+            (0.05, -0.02)
+            .. controls (0.24, 0.02) and (0.28, 0.25) .. (0.04, 0.34)
+            .. controls (-0.24, 0.42) and (-0.36, 0.14) .. (-0.28, -0.10)
+            .. controls (-0.18, -0.34) and (0.24, -0.36) .. (0.34, -0.08)
+            .. controls (0.44, 0.24) and (0.14, 0.62) .. (-0.06, 0.92)
+            .. controls (-0.20, 1.14) and (-0.14, 1.42) .. (0.02, 1.46)
+            .. controls (0.16, 1.48) and (0.20, 1.18) .. (0.04, 0.88)
+            -- (-0.06, -0.64)
+            .. controls (-0.09, -0.78) and (-0.24, -0.82) .. (-0.28, -0.70);
+        \fill[black] (-0.27, -0.68) circle (0.075);
+    \end{scope}
+}
+
+% ================= PANEL A: ASCENDING C MAJOR SCALE =================
+\node[font=\sffamily\bfseries\large, anchor=west] at (0, 3.60)
+    {A. Ascending C Major Scale on the Treble Staff (G-Clef) --- Pattern: T--T--S--T--T--T--S};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 3.20)
+    {Seven distinct letter names (\textbf{A--G}) cycle to the octave (\textbf{C'}). Semitones (\textbf{S}, shaded) occur between degrees \textbf{3--4} (E--F) and \textbf{7--8} (B--C').};
+
+\def\staffL{0.0}
+\def\staffR{17.6}
+
+% Subtle highlight behind the two semitone pairs (E-F and B-C')
+\fill[red!7, rounded corners=3pt] (6.10, -2.55) rectangle (9.12, 2.55);
+\fill[red!7, rounded corners=3pt] (13.62, -2.55) rectangle (16.64, 2.55);
+
+% Draw 5 treble staff lines: y = 0, 0.36, 0.72, 1.08, 1.44 (step = 0.18)
+\foreach \k in {0,1,2,3,4} {
+    \draw[line width=0.65pt, black!85] (\staffL, \k*0.36) -- (\staffR, \k*0.36);
+}
+% Highlight G-line (line 2) softly at clef
+\draw[line width=1.1pt, blue!55!black, opacity=0.45] (0.05, 0.36) -- (1.45, 0.36);
+
+% Start barline and end double barline
+\draw[line width=0.9pt] (\staffL, 0) -- (\staffL, 1.44);
+\draw[line width=0.7pt] (\staffR-0.14, 0) -- (\staffR-0.14, 1.44);
+\draw[line width=2.2pt] (\staffR, 0) -- (\staffR, 1.44);
+
+% Treble Clef centred on Line 2 (y = 0.36)
+\trebleclef{0.78}{0.36}{1.0}
+\draw[<-, line width=0.85pt, blue!70!black] (1.18, 0.36) -- (1.62, 2.15);
+\node[font=\sffamily\scriptsize\bfseries, text=blue!70!black, fill=white, inner sep=1.5pt, anchor=south west, align=left]
+    at (0.04, 2.18) {G-clef curls on\\Line 2 (G)};
+
+% Ledger line for Middle C (C4 at x=2.92, y=-0.36)
+\draw[line width=0.85pt, black] (2.92-0.34, -0.36) -- (2.92+0.34, -0.36);
+\draw[<-, line width=0.75pt, teal!75!black] (2.52, -0.36) -- (1.55, -0.62);
+\node[font=\sffamily\tiny\bfseries, text=teal!75!black, anchor=east] at (1.50, -0.64) {Ledger line};
+
+% 8 ascending notes of C major scale: step dx = 1.88 (2.92 to 16.08)
+\wholenote{2.92}{-0.36}  % C4 (Ledger line below)
+\wholenote{4.80}{-0.18}  % D4 (Space below L1)
+\wholenote{6.68}{0.00}   % E4 (Line 1)
+\wholenote{8.56}{0.18}   % F4 (Space 1)
+\wholenote{10.44}{0.36}  % G4 (Line 2)
+\wholenote{12.32}{0.54}  % A4 (Space 2)
+\wholenote{14.20}{0.72}  % B4 (Line 3)
+\wholenote{16.08}{0.90}  % C5 (Space 3)
+
+% Tone (T) and Semitone (S) step arcs above the staff
+\foreach \xa/\xb/\lbl/\col/\h in {
+    2.92/4.80/T/blue!75!black/1.68,
+    4.80/6.68/T/blue!75!black/1.68,
+    6.68/8.56/S/red!75!black/1.68,
+    8.56/10.44/T/blue!75!black/1.68,
+    10.44/12.32/T/blue!75!black/1.68,
+    12.32/14.20/T/blue!75!black/1.68,
+    14.20/16.08/S/red!75!black/1.68%
+} {
+    \pgfmathsetmacro{\xm}{(\xa+\xb)/2}
+    \draw[line width=1.1pt, \col] (\xa+0.12, \h) .. controls (\xa+0.35, \h+0.44) and (\xb-0.35, \h+0.44) .. (\xb-0.12, \h);
+    \node[font=\sffamily\bfseries\footnotesize, text=\col, fill=white, inner sep=1.5pt] at (\xm, \h+0.46) {\lbl};
+}
+
+% Label rows beneath staff
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=black!65] at (2.10, -1.04) {Letter:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=black!65] at (2.10, -1.42) {Solf\`{e}ge:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=black!65] at (2.10, -1.80) {Degree:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=black!65] at (2.10, -2.18) {Staff Pos.:};
+
+\foreach \x/\letn/\sol/\deg/\pos/\col in {
+    2.92/C/{doh (d)}/{1st (Tonic)}/{Ledger line}/blue!75!black,
+    4.80/D/{ray (r)}/{2nd}/{Below L1}/black!85,
+    6.68/E/{me (m)}/{3rd}/{Line 1}/red!75!black,
+    8.56/F/{fah (f)}/{4th}/{Space 1}/red!75!black,
+    10.44/G/{soh (s)}/{5th}/{Line 2}/black!85,
+    12.32/A/{lah (l)}/{6th}/{Space 2}/black!85,
+    14.20/B/{te (t)}/{7th (Leading)}/{Line 3}/red!75!black,
+    16.08/{C'}/{doh' (d')}/{8th (Octave)}/{Space 3}/blue!75!black%
+} {
+    \node[font=\sffamily\bfseries\normalsize, text=\col] at (\x, -1.04) {\letn};
+    \node[font=\sffamily\scriptsize\bfseries, text=black!85] at (\x, -1.42) {\sol};
+    \node[font=\sffamily\scriptsize, text=black!75] at (\x, -1.80) {\deg};
+    \node[font=\sffamily\scriptsize, text=black!65] at (\x, -2.18) {\pos};
+}
+
+\draw[black!20, line width=0.45pt] (0.10, -0.80) -- (\staffR, -0.80);
+\draw[black!20, line width=0.45pt] (0.10, -2.44) -- (\staffR, -2.44);
+
+% ================= PANEL B: LINES vs SPACES MNEMONICS =================
+\node[font=\sffamily\bfseries\large, anchor=west] at (0, -3.12)
+    {B. Reading Treble Staff Letter Names (Counted Always from Bottom to Top)};
+
+% Left Box: 5 Lines (E-G-B-D-F)
+\draw[rounded corners=4pt, draw=blue!55!black, fill=blue!3, line width=0.8pt] (0, -6.95) rectangle (8.55, -3.45);
+\node[font=\sffamily\bfseries\small, text=blue!75!black, anchor=west] at (0.28, -3.82)
+    {1. Five Lines (Bottom $\to$ Top): \textbf{E -- G -- B -- D -- F}};
+
+\begin{scope}[shift={(0.45, -5.58)}]
+    \foreach \k in {0,1,2,3,4} {
+        \draw[line width=0.6pt, black!85] (0, \k*0.28) -- (7.65, \k*0.28);
+    }
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt] (7.53, 0) -- (7.53, 1.12);
+    \draw[line width=1.8pt] (7.65, 0) -- (7.65, 1.12);
+    \trebleclef{0.52}{0.28}{0.76}
+
+    % 5 Line notes: E4(0), G4(0.28), B4(0.56), D5(0.84), F5(1.12)
+    \foreach \x/\y/\letn/\num in {
+        1.80/0.00/E/L1,
+        3.05/0.28/G/L2,
+        4.30/0.56/B/L3,
+        5.55/0.84/D/L4,
+        6.80/1.12/F/L5%
+    } {
+        \fill[white] (\x, \y) ellipse (0.155 and 0.10);
+        \draw[line width=1.15pt, blue!75!black] (\x, \y) ellipse (0.155 and 0.10);
+        \node[font=\sffamily\bfseries\footnotesize, text=blue!75!black] at (\x, -0.44) {\letn};
+        \node[font=\sffamily\tiny, text=black!65] at (\x, -0.72) {\num};
+    }
+\end{scope}
+\node[font=\sffamily\scriptsize, text=black!80] at (4.28, -6.68)
+    {Mnemonic: \textbf{E}very \textbf{G}ood \textbf{B}oy \textbf{D}eserves \textbf{F}ruit};
+
+% Right Box: 4 Spaces (F-A-C-E)
+\draw[rounded corners=4pt, draw=teal!65!black, fill=teal!4, line width=0.8pt] (9.05, -6.95) rectangle (17.60, -3.45);
+\node[font=\sffamily\bfseries\small, text=teal!75!black, anchor=west] at (9.33, -3.82)
+    {2. Four Spaces (Bottom $\to$ Top): \textbf{F -- A -- C -- E}};
+
+\begin{scope}[shift={(9.50, -5.58)}]
+    \foreach \k in {0,1,2,3,4} {
+        \draw[line width=0.6pt, black!85] (0, \k*0.28) -- (7.65, \k*0.28);
+    }
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt] (7.53, 0) -- (7.53, 1.12);
+    \draw[line width=1.8pt] (7.65, 0) -- (7.65, 1.12);
+    \trebleclef{0.52}{0.28}{0.76}
+
+    % 4 Space notes: F4(0.14), A4(0.42), C5(0.70), E5(0.98)
+    \foreach \x/\y/\letn/\num in {
+        2.10/0.14/F/S1,
+        3.60/0.42/A/S2,
+        5.10/0.70/C/S3,
+        6.60/0.98/E/S4%
+    } {
+        \fill[white] (\x, \y) ellipse (0.155 and 0.10);
+        \draw[line width=1.15pt, teal!75!black] (\x, \y) ellipse (0.155 and 0.10);
+        \node[font=\sffamily\bfseries\footnotesize, text=teal!75!black] at (\x, -0.44) {\letn};
+        \node[font=\sffamily\tiny, text=black!65] at (\x, -0.72) {\num};
+    }
+\end{scope}
+\node[font=\sffamily\scriptsize, text=black!80] at (13.33, -6.68)
+    {Mnemonic: The four spaces simply spell \textbf{F -- A -- C -- E}};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,40 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+% figure_02_mapping_arrow_diagram — Domain x -> Codomain y mapping x -> 4x + 3 (BECE 2010)
+\begin{document}
+\begin{tikzpicture}[md]
+  % Left oval: Domain (x)
+  \draw[md accent fill, fill=mdFill, line width=1.1pt] (0, 0) ellipse (1.25cm and 2.75cm);
+  \node[md label bold] at (0, 3.18) {Domain ($x$)};
+
+  % Right oval: Codomain (y)
+  \draw[md accent fill, fill=mdFill, line width=1.1pt] (6.4, 0) ellipse (1.25cm and 2.75cm);
+  \node[md label bold] at (6.4, 3.18) {Codomain ($y$)};
+
+  % Mapping rule badge above bridge (use text=mdAccent so fill stays soft blue!)
+  \node[draw=mdAccent, fill=mdAccentSoft, line width=0.95pt, rounded corners=3pt, inner sep=5pt, font=\sffamily\normalsize\bfseries, text=mdAccent]
+      at (3.2, 2.75) {$x \longrightarrow 4x + 3$};
+
+  % Five domain-codomain pairs spaced cleanly vertically
+  \foreach \i/\xv/\yv/\yy in {1/1/7/1.80, 2/2/11/0.90, 3/3/15/0.00, 4/4/19/-0.90, 5/5/23/-1.80} {
+    \node[font=\sffamily\normalsize\bfseries, color=mdInk] (x\i) at (0, \yy) {$\xv$};
+    \node[font=\sffamily\normalsize\bfseries, color=mdInk] (y\i) at (6.4, \yy) {$\yv$};
+    \draw[md arrow, color=mdAccent, line width=1.05pt] (0.52, \yy) -- (5.80, \yy);
+  }
+
+  % Step difference "+1" arcs on left of Domain oval
+  \foreach \ya/\yb in {1.80/0.90, 0.90/0.00, 0.00/-0.90, -0.90/-1.80} {
+    \draw[md arrow, color=mdMuted, line width=0.8pt] (-1.45, \ya) to[bend right=35] node[midway, left=2pt, font=\sffamily\footnotesize\bfseries, color=mdMuted] {$+1$} (-1.45, \yb);
+  }
+
+  % Constant difference "+4" arcs on right of Codomain oval
+  \foreach \ya/\yb in {1.80/0.90, 0.90/0.00, 0.00/-0.90, -0.90/-1.80} {
+    \draw[md arrow, color=mdRed, line width=0.9pt] (7.85, \ya) to[bend left=35] node[midway, right=2pt, font=\sffamily\footnotesize\bfseries, color=mdRed] {$+4$} (7.85, \yb);
+  }
+
+  % Compact constant-difference formula badge below bridge
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed] at (3.2, -2.55) {$a = \dfrac{\Delta y}{\Delta x} = \dfrac{4}{1} = 4$};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent] at (3.2, -3.15) {$b = 7 - 4(1) = 3$};
+
+\end{tikzpicture}
+\end{document}

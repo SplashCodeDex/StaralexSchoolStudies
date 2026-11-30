@@ -1,0 +1,91 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+\tikzset{
+  panel/.style={draw=mdGrid, fill=mdFill!60, rounded corners=4pt, line width=0.8pt},
+  dbox/.style={draw=mdInk!60, fill=mdWhite, rounded corners=2pt, minimum width=0.82cm, minimum height=0.88cm, font=\sffamily\large\bfseries, text=mdInk},
+  dbox sig/.style={draw=mdAccent, fill=mdAccentSoft!65, rounded corners=2pt, minimum width=0.82cm, minimum height=0.88cm, font=\sffamily\large\bfseries, text=mdAccent},
+  eqbox/.style={draw=mdAccent, fill=mdWhite, rounded corners=3pt, line width=0.9pt, inner xsep=8pt, inner ysep=5pt, font=\sffamily\normalsize\bfseries, text=mdAccent}
+}
+
+% =============================================================================
+% TOP PANEL: LARGE NUMBER (n > 0) — 45,600,000 = 4.56 x 10^7
+% =============================================================================
+\draw[panel] (0, 3.85) rectangle (15.6, 7.35);
+\node[fill=mdAccent, text=mdWhite, rounded corners=2pt, font=\sffamily\scriptsize\bfseries, inner xsep=6pt, inner ysep=2.5pt, anchor=west]
+  at (0.28, 7.02) {CASE 1: LARGE NUMBER ($n > 0$) \quad Move decimal point LEFT};
+
+% Digit boxes: 4  5  6  0  0  0  0  0  at x = 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0
+\node[dbox sig] (a0) at (1.0, 5.55) {4};
+\node[dbox sig] (a1) at (2.0, 5.55) {5};
+\node[dbox sig] (a2) at (3.0, 5.55) {6};
+\foreach \i in {3,4,5,6,7} {
+  \node[dbox] (a\i) at ({1.0+\i*1.0}, 5.55) {0};
+}
+
+% Starting decimal point (right of final 0, at x = 8.50)
+\fill[mdRed] (8.50, 5.18) circle (2.6pt);
+\node[font=\sffamily\scriptsize\bfseries, text=mdRed] at (8.50, 4.82) {Start};
+
+% New decimal point (between 4 and 5, at x = 1.50)
+\fill[mdGreen] (1.50, 5.18) circle (2.8pt);
+\node[font=\sffamily\scriptsize\bfseries, text=mdGreen] at (1.50, 4.82) {New};
+
+% 7 curved jump arcs moving RIGHT-TO-LEFT (from 8.5 -> 7.5 -> ... -> 1.5)
+\foreach \k/\xfrom/\xto in {1/8.50/7.50, 2/7.50/6.50, 3/6.50/5.50, 4/5.50/4.50, 5/4.50/3.50, 6/3.50/2.50, 7/2.50/1.50} {
+  \draw[->, >={Stealth[length=3.5pt]}, mdAccent, line width=0.85pt]
+    (\xfrom, 6.05) to[out=120, in=60] (\xto, 6.05);
+  \node[font=\sffamily\tiny\bfseries, text=mdAccent] at ({0.5*(\xfrom+\xto)}, 6.55) {\k};
+}
+
+% Result callout on right side of Top Panel
+\draw[->, >={Stealth[length=5pt]}, mdGreen, line width=1.1pt] (9.15, 5.55) -- (10.05, 5.55);
+\node[eqbox, align=center] at (12.75, 5.55)
+  {$45{,}600{,}000 = 4.56 \times 10^{7}$\\[2pt]{\scriptsize\color{mdMuted}7 places LEFT $\Rightarrow n = +7$}};
+
+\node[font=\sffamily\scriptsize, text=mdMuted] at (4.75, 4.25)
+  {Check: $1 \le 4.56 < 10$ \quad and \quad $4.56 \times 10{,}000{,}000 = 45{,}600{,}000$};
+
+% =============================================================================
+% BOTTOM PANEL: SMALL DECIMAL (n < 0) — 0.00038 = 3.8 x 10^{-4}
+% =============================================================================
+\draw[panel] (0, 0.0) rectangle (15.6, 3.50);
+\node[fill=mdGreen, text=mdWhite, rounded corners=2pt, font=\sffamily\scriptsize\bfseries, inner xsep=6pt, inner ysep=2.5pt, anchor=west]
+  at (0.28, 3.17) {CASE 2: SMALL DECIMAL ($n < 0$) \quad Move decimal point RIGHT};
+
+% Digit boxes: 0  [dot]  0  0  0  3  8  at x = 1.6, 2.6, 3.6, 4.6, 5.6, 6.6
+\node[dbox] (b0) at (1.6, 1.70) {0};
+\node[dbox] (b1) at (2.6, 1.70) {0};
+\node[dbox] (b2) at (3.6, 1.70) {0};
+\node[dbox] (b3) at (4.6, 1.70) {0};
+\node[dbox sig, draw=mdGreen, fill=mdGreen!14, text=mdGreen] (b4) at (5.6, 1.70) {3};
+\node[dbox sig, draw=mdGreen, fill=mdGreen!14, text=mdGreen] (b5) at (6.6, 1.70) {8};
+
+% Starting decimal point (between b0 and b1, at x = 2.10)
+\fill[mdRed] (2.10, 1.33) circle (2.6pt);
+\node[font=\sffamily\scriptsize\bfseries, text=mdRed] at (2.10, 0.97) {Start};
+
+% New decimal point (between 3 and 8, at x = 6.10)
+\fill[mdGreen] (6.10, 1.33) circle (2.8pt);
+\node[font=\sffamily\scriptsize\bfseries, text=mdGreen] at (6.10, 0.97) {New};
+
+% 4 curved jump arcs moving LEFT-TO-RIGHT (from 2.10 -> 3.10 -> 4.10 -> 5.10 -> 6.10)
+\foreach \k/\xfrom/\xto in {1/2.10/3.10, 2/3.10/4.10, 3/4.10/5.10, 4/5.10/6.10} {
+  \draw[->, >={Stealth[length=3.5pt]}, mdGreen, line width=0.85pt]
+    (\xfrom, 2.20) to[out=60, in=120] (\xto, 2.20);
+  \node[font=\sffamily\tiny\bfseries, text=mdGreen] at ({0.5*(\xfrom+\xto)}, 2.70) {\k};
+}
+
+% Result callout on right side of Bottom Panel
+\draw[->, >={Stealth[length=5pt]}, mdGreen, line width=1.1pt] (7.60, 1.70) -- (9.80, 1.70);
+\node[eqbox, draw=mdGreen, text=mdGreen, align=center] at (12.65, 1.70)
+  {$0.00038 = 3.8 \times 10^{-4}$\\[2pt]{\scriptsize\color{mdMuted}4 places RIGHT $\Rightarrow n = -4$}};
+
+\node[font=\sffamily\scriptsize, text=mdMuted] at (4.40, 0.40)
+  {Check: $1 \le 3.8 < 10$ \quad and \quad $3.8 \div 10{,}000 = 0.00038$};
+
+\end{tikzpicture}
+\end{document}

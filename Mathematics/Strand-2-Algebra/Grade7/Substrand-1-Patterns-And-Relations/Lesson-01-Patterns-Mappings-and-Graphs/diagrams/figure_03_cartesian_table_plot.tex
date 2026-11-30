@@ -1,0 +1,54 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+% figure_03_cartesian_table_plot — Cartesian plot of y = 2x + 1 for x in [-3, 3] (BECE 2002)
+\begin{document}
+\begin{tikzpicture}[md, x=1.05cm, y=0.58cm]
+  % Grid: x from -4 to 4, y from -6 to 8
+  \draw[md grid, step=1] (-4, -6) grid (4, 8);
+
+  % Axes
+  \draw[md axis, line width=0.95pt] (-4.35, 0) -- (4.55, 0) node[right=2pt, font=\sffamily\normalsize\bfseries] {$x$};
+  \draw[md axis, line width=0.95pt] (0, -6.5) -- (0, 8.75) node[above=2pt, font=\sffamily\normalsize\bfseries] {$y$};
+
+  % x-axis ticks and labels
+  \foreach \x in {-3, -2, -1, 1, 2, 3} {
+    \draw[md tick] (\x, 0.16) -- (\x, -0.16);
+    \node[md label, font=\sffamily\footnotesize] at (\x, -0.62) {$\x$};
+  }
+  % y-axis ticks and labels (every 2 units for crisp readability, plus 1 and -1 ticks)
+  \foreach \y in {-5, -3, -1, 1, 3, 5, 7} {
+    \draw[md tick] (0.06, \y) -- (-0.06, \y);
+  }
+  \foreach \y in {-6, -4, -2, 2, 4, 6, 8} {
+    \draw[md tick] (0.11, \y) -- (-0.11, \y);
+    \node[md label, font=\sffamily\footnotesize] at (-0.42, \y) {$\y$};
+  }
+  \node[md label, font=\sffamily\footnotesize] at (-0.32, -0.52) {$O$};
+
+  % Straight line y = 2x + 1 across x in [-3.4, 3.4]
+  \draw[md accent, line width=1.45pt] (-3.4, -5.8) -- (3.4, 7.8);
+  \node[md label accent, anchor=east] at (2.42, 7.35) {$y = 2x + 1$};
+
+  % Dashed red read-off guide at y = 4 -> x = 1.5
+  \draw[md dashed, color=mdRed, line width=0.9pt] (0, 4) -- (1.5, 4) -- (1.5, 0);
+  \node[circle, draw=mdRed, fill=mdWhite, line width=1.0pt, inner sep=0pt, minimum size=4.2pt] at (1.5, 4) {};
+  \node[font=\sffamily\scriptsize\bfseries, text=mdRed, fill=white, fill opacity=0.92, text opacity=1, inner sep=1.5pt, anchor=west]
+      at (1.72, 3.85) {$(1.5,\, 4)$};
+
+  % Plotted table points (x, 2x+1) with strictly non-overlapping coordinate tags
+  \foreach \px/\py/\anc/\dx/\dy in {
+      -3/-5/west/0.16/-0.18,
+      -2/-3/west/0.16/-0.18,
+      -1/-1/west/0.16/-0.22,
+       0/1/west/0.18/-0.18,
+       1/3/east/-0.18/0.22,
+       2/5/east/-0.18/0.22,
+       3/7/west/0.16/-0.18
+  } {
+    \node[md accent point, minimum size=4.2pt] at (\px, \py) {};
+    \node[font=\sffamily\scriptsize, text=mdInk, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt, anchor=\anc]
+        at ({\px + \dx}, {\py + \dy}) {$(\px, \py)$};
+  }
+
+\end{tikzpicture}
+\end{document}

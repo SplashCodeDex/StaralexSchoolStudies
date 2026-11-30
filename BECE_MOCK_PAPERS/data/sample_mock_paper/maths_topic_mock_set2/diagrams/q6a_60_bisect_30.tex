@@ -1,0 +1,50 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{calc,arrows.meta}
+
+\begin{document}
+\begin{tikzpicture}[>=latex, line cap=round, line join=round, scale=1.0]
+  % Q6(a)(i) & (ii): Construct angle ABC = 60 deg at B and bisect to 30 deg
+  \coordinate (B) at (0,0);
+  \def\r{2.5}
+  \def\R{2.3}
+
+  % Base ray BC
+  \draw[very thick] (B) -- (5.5, 0) node[right=3pt, font=\large\bfseries] {$C$};
+  \filldraw[black] (B) circle (2pt) node[below left=3pt, font=\large\bfseries] {$B$};
+
+  % Arc 1: centre B, radius r (0 to 72 deg)
+  \draw[thick, blue!70!black] (\r, 0) arc (0:72:\r);
+  \coordinate (M1) at (\r, 0);
+  \coordinate (M2) at ({60:\r});
+
+  % Arc 2: same radius r from M1 cutting Arc 1 at M2 (60 deg)
+  \draw[thick, blue!70!black] ($(M1) + (108:\r)$) arc (108:132:\r);
+
+  % Ray BA at 60 deg
+  \draw[very thick] (B) -- ({60:5.0}) node[above right=2pt, font=\large\bfseries] {$A$};
+
+  % Bisector arcs from M1 and M2 with equal radius R
+  \pgfmathsetmacro{\dmid}{\r*cos(30)}
+  \pgfmathsetmacro{\h}{sqrt(\R*\R - (\r*sin(30))*(\r*sin(30)))}
+  \pgfmathsetmacro{\dtot}{\dmid + \h}
+  \coordinate (X) at ({30:\dtot});
+
+  \pgfmathsetmacro{\angOne}{atan2(\dtot*sin(30), \dtot*cos(30) - \r)}
+  \pgfmathsetmacro{\angTwo}{atan2(\dtot*sin(30) - \r*sin(60), \dtot*cos(30) - \r*cos(60))}
+  \draw[thick, red!75!black] ($(M1) + ({\angOne-14}:\R)$) arc ({\angOne-14}:{\angOne+14}:\R);
+  \draw[thick, red!75!black] ($(M2) + ({\angTwo-14}:\R)$) arc ({\angTwo-14}:{\angTwo+14}:\R);
+
+  % Bisector ray BD at 30 deg
+  \draw[very thick, red!75!black, dashed] (B) -- ({30:5.4}) node[right=3pt, font=\large\bfseries] {$D$ (bisector)};
+
+  % Angle labels
+  \draw[thick] (1.15, 0) arc (0:30:1.15);
+  \node[font=\bfseries] at ({15:1.65}) {$30^\circ$};
+  \draw[thick] ({30:1.35}) arc (30:60:1.35);
+  \node[font=\bfseries] at ({45:1.85}) {$30^\circ$};
+
+  % Title note
+  \node[font=\sffamily\bfseries] at (2.8, -0.85) {6(a)(i) \& (ii): $\angle ABC = 60^\circ$ bisected into two $30^\circ$ angles};
+\end{tikzpicture}
+\end{document}

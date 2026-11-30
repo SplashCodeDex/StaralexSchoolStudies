@@ -1,0 +1,314 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth
+]
+
+% Reusable crisp stylized Curwen hand-sign drawings centred at (#1,#2)
+% Skin/ivory tint fill with clean charcoal ink linework (no overlap, clear silhouettes)
+\definecolor{handfill}{RGB}{252,235,214}
+\definecolor{handline}{RGB}{35,35,40}
+
+% 1. DO / DOH: Closed horizontal fist, palm down, thumb tucked in front
+\newcommand{\signDO}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.82]
+        % Wrist & forearm stub from left
+        \draw[fill=handfill, draw=handline, line width=1.05pt, rounded corners=2pt]
+            (-0.78, -0.17) -- (-0.42, -0.17) -- (-0.42, 0.17) -- (-0.78, 0.17);
+        % Rounded fist block
+        \draw[fill=handfill, draw=handline, line width=1.15pt, rounded corners=5pt]
+            (-0.44, -0.26) rectangle (0.44, 0.28);
+        % Curled finger creases on front
+        \draw[draw=handline, line width=0.85pt] (-0.18, -0.26) -- (-0.18, 0.04);
+        \draw[draw=handline, line width=0.85pt] (0.04, -0.26) -- (0.04, 0.04);
+        \draw[draw=handline, line width=0.85pt] (0.24, -0.26) -- (0.24, 0.04);
+        % Thumb tucked horizontally across bottom
+        \draw[fill=handfill, draw=handline, line width=1.0pt, rounded corners=3pt]
+            (-0.34, -0.28) rectangle (0.16, -0.05);
+    \end{scope}
+}
+
+% 2. RE / RAY: Flat hand tilted upward ~40 deg, fingers straight together
+\newcommand{\signRE}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.82]
+        \begin{scope}[rotate=36]
+            % Wrist
+            \draw[fill=handfill, draw=handline, line width=1.05pt]
+                (-0.76, -0.14) -- (-0.36, -0.14) -- (-0.36, 0.14) -- (-0.76, 0.14);
+            % Straight angled flat hand & fingers
+            \draw[fill=handfill, draw=handline, line width=1.15pt, rounded corners=4pt]
+                (-0.38, -0.16) -- (0.64, -0.12) -- (0.72, 0.02) -- (0.62, 0.16) -- (-0.38, 0.18) -- cycle;
+            % Finger separation line
+            \draw[draw=handline, line width=0.75pt] (0.05, 0.01) -- (0.65, 0.01);
+            % Thumb tucked underneath
+            \draw[draw=handline, line width=0.85pt] (-0.24, -0.16) .. controls (-0.02, -0.24) .. (0.18, -0.14);
+        \end{scope}
+        % Subtle upward slope cue
+        \draw[->, line width=0.85pt, blue!70!black] (0.38, -0.22) -- (0.74, 0.08);
+    \end{scope}
+}
+
+% 3. MI / ME: Flat horizontal hand, palm facing straight down
+\newcommand{\signMI}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.82]
+        % Wrist
+        \draw[fill=handfill, draw=handline, line width=1.05pt]
+            (-0.78, -0.13) -- (-0.38, -0.13) -- (-0.38, 0.13) -- (-0.78, 0.13);
+        % Flat horizontal hand
+        \draw[fill=handfill, draw=handline, line width=1.15pt, rounded corners=4pt]
+            (-0.40, -0.14) -- (0.68, -0.12) -- (0.76, 0.00) -- (0.66, 0.14) -- (-0.40, 0.16) -- cycle;
+        % Knuckle/finger line
+        \draw[draw=handline, line width=0.75pt] (0.04, 0.00) -- (0.68, 0.00);
+        % Horizontal level guide
+        \draw[dashed, line width=0.75pt, black!45] (-0.42, -0.26) -- (0.76, -0.26);
+    \end{scope}
+}
+
+% 4. FA / FAH: Closed fist with thumb pointing straight DOWN
+\newcommand{\signFA}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.82]
+        % Wrist
+        \draw[fill=handfill, draw=handline, line width=1.05pt]
+            (-0.78, -0.10) -- (-0.40, -0.10) -- (-0.40, 0.22) -- (-0.78, 0.22);
+        % Fist body
+        \draw[fill=handfill, draw=handline, line width=1.15pt, rounded corners=5pt]
+            (-0.42, -0.18) rectangle (0.40, 0.28);
+        % Curled fingers
+        \draw[draw=handline, line width=0.8pt] (-0.16, -0.18) -- (-0.16, 0.10);
+        \draw[draw=handline, line width=0.8pt] (0.04, -0.18) -- (0.04, 0.10);
+        \draw[draw=handline, line width=0.8pt] (0.22, -0.18) -- (0.22, 0.10);
+        % Prominent thumb pointing DOWNWARD
+        \draw[fill=handfill, draw=handline, line width=1.15pt, rounded corners=3.5pt]
+            (-0.26, -0.14) -- (-0.28, -0.58) -- (-0.06, -0.60) -- (-0.02, -0.14) -- cycle;
+        % Red pull-down cue arrow
+        \draw[->, line width=1.0pt, red!75!black] (0.20, -0.26) -- (0.20, -0.64);
+    \end{scope}
+}
+
+% 5. SOL / SOH: Open flat hand held vertically (side profile, palm facing singer, thumb up)
+\newcommand{\signSOL}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.82]
+        % Wrist
+        \draw[fill=handfill, draw=handline, line width=1.05pt]
+            (-0.76, -0.22) -- (-0.36, -0.22) -- (-0.36, 0.08) -- (-0.76, 0.08);
+        % Open palm vertical block facing inward (open side shown cleanly)
+        \draw[fill=handfill, draw=handline, line width=1.15pt, rounded corners=4pt]
+            (-0.38, -0.28) -- (0.64, -0.26) -- (0.72, -0.10) -- (0.72, 0.18) -- (0.60, 0.28) -- (-0.38, 0.24) -- cycle;
+        % Horizontal finger grooves
+        \draw[draw=handline, line width=0.75pt] (0.04, 0.12) -- (0.70, 0.12);
+        \draw[draw=handline, line width=0.75pt] (0.04, -0.02) -- (0.70, -0.02);
+        \draw[draw=handline, line width=0.75pt] (0.04, -0.15) -- (0.68, -0.15);
+        % Thumb resting along top edge pointing upward/forward
+        \draw[fill=handfill, draw=handline, line width=1.05pt, rounded corners=3pt]
+            (-0.32, 0.18) -- (-0.12, 0.44) -- (0.14, 0.42) -- (0.12, 0.22) -- cycle;
+    \end{scope}
+}
+
+% 6. LA / LAH: Relaxed drooping hand, wrist arched high, fingers hanging softly down
+\newcommand{\signLA}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.82]
+        % Forearm rising slightly to arched wrist
+        \draw[fill=handfill, draw=handline, line width=1.05pt]
+            (-0.76, -0.06) -- (-0.36, 0.16) -- (-0.26, 0.36) -- (-0.76, 0.18);
+        % Drooping curved hand & fingers hanging downward
+        \draw[fill=handfill, draw=handline, line width=1.15pt, line join=round]
+            (-0.34, 0.26)
+            .. controls (0.04, 0.44) and (0.36, 0.34) .. (0.48, -0.04)
+            .. controls (0.54, -0.28) and (0.50, -0.46) .. (0.36, -0.48)
+            .. controls (0.24, -0.48) and (0.20, -0.30) .. (0.16, -0.10)
+            .. controls (0.08, 0.08) and (-0.14, 0.12) .. (-0.38, 0.04)
+            -- cycle;
+        % Soft finger crease lines
+        \draw[draw=handline, line width=0.75pt] (0.30, 0.04) .. controls (0.36, -0.18) .. (0.32, -0.44);
+        \draw[draw=handline, line width=0.75pt] (0.20, 0.02) .. controls (0.24, -0.18) .. (0.22, -0.40);
+    \end{scope}
+}
+
+% 7. TI / TE: Closed fist with index finger pointing sharply UPWARD
+\newcommand{\signTI}[2]{%
+    \begin{scope}[shift={(#1,#2)}, scale=0.82]
+        % Wrist
+        \draw[fill=handfill, draw=handline, line width=1.05pt]
+            (-0.76, -0.24) -- (-0.38, -0.24) -- (-0.38, 0.06) -- (-0.76, 0.06);
+        % Fist base
+        \draw[fill=handfill, draw=handline, line width=1.15pt, rounded corners=5pt]
+            (-0.40, -0.32) rectangle (0.32, 0.14);
+        % Curled lower fingers
+        \draw[draw=handline, line width=0.8pt] (-0.10, -0.30) -- (-0.10, -0.02);
+        \draw[draw=handline, line width=0.8pt] (0.10, -0.30) -- (0.10, -0.02);
+        % Prominent index finger pointing sharply UP-RIGHT
+        \draw[fill=handfill, draw=handline, line width=1.15pt, rounded corners=3.5pt]
+            (0.06, 0.08) -- (0.38, 0.62) -- (0.56, 0.52) -- (0.26, -0.02) -- cycle;
+        % Red pull-up cue arrow
+        \draw[->, line width=1.0pt, red!75!black] (0.50, 0.10) -- (0.72, 0.56);
+    \end{scope}
+}
+
+% ================= TITLE =================
+\node[font=\sffamily\bfseries\large, anchor=west] at (0, 10.65)
+    {A. Rev. John Curwen's Hand Signs on an Ascending Major-Scale Pitch Ladder};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 10.25)
+    {Vertical spacing reflects true pitch distance: five \textbf{Tones (T)} are full steps; two \textbf{Semitones (S: m--f, t--d')} are half steps.};
+
+% ================= LEFT BODY-HEIGHT GUIDE STRIP =================
+\draw[rounded corners=4pt, draw=black!35, fill=black!3, line width=0.7pt] (0, 0.45) rectangle (2.65, 9.85);
+\node[font=\sffamily\bfseries\scriptsize, text=black!80] at (1.325, 9.55) {Body Level Guide};
+\draw[black!25, line width=0.5pt] (0.18, 9.32) -- (2.47, 9.32);
+
+% Vertical double arrow inside body guide
+\draw[<->, line width=1.0pt, blue!65!black] (0.36, 1.05) -- (0.36, 8.95);
+\node[font=\sffamily\tiny\bfseries, text=blue!70!black, rotate=90] at (0.18, 5.00) {PITCH RISING};
+
+% True proportional y-heights (12 semitones from y=1.15 to y=8.95 => 0.65 per semitone; Tone=1.30, Semitone=0.65)
+% Wait: let's check collisions! At 0.65 vertical spacing, horizontally adjacent steps are separated by dx = 1.92 cm, so ZERO overlap!
+% Let's compute exact y for each step (semitone = 0.65, tone = 1.30):
+% d  (0 st): y = 1.15
+% r  (2 st): y = 2.45
+% m  (4 st): y = 3.75
+% f  (5 st): y = 4.40  (semitone above m!)
+% s  (7 st): y = 5.70
+% l  (9 st): y = 7.00
+% t (11 st): y = 8.30
+% d'(12 st): y = 8.95  (semitone above t!)
+
+% Horizontal guide lines & body labels
+\foreach \y/\bname/\scol in {
+    1.15/{Waist (low)}/blue!75!black,
+    2.45/{Lower rib}/black!75,
+    3.75/{Mid chest}/red!75!black,
+    4.40/{Upper chest}/red!75!black,
+    5.70/{Collarbone}/black!75,
+    7.00/{Chin / mouth}/black!75,
+    8.30/{Eyes / nose}/red!75!black,
+    8.95/{Forehead (high)}/blue!75!black%
+} {
+    \node[font=\sffamily\scriptsize\bfseries, text=\scol, anchor=west] at (0.58, \y) {\bname};
+    \draw[dotted, black!22, line width=0.55pt] (2.65, \y) -- (18.40, \y);
+}
+
+% ================= STAIRCASE CARDS (x = 3.60 + i*1.98) =================
+% i = 0..7 => x = 3.65, 5.65, 7.65, 9.65, 11.65, 13.65, 15.65, 17.65 (width 18.6)
+\draw[rounded corners=4pt, draw=black!30, fill=white, line width=0.65pt] (2.80, 0.45) rectangle (18.60, 9.85);
+
+% Highlight bands for the two semitone intervals on the ladder
+\fill[red!6] (2.82, 3.75) rectangle (18.58, 4.40);
+\fill[red!6] (2.82, 8.30) rectangle (18.58, 8.95);
+
+% Step connecting lines (pitch staircase)
+\draw[line width=1.15pt, blue!55!black]
+    (3.75, 1.15) -- (5.72, 2.45) -- (7.69, 3.75);
+\draw[line width=1.5pt, red!75!black]
+    (7.69, 3.75) -- (9.66, 4.40);
+\draw[line width=1.15pt, blue!55!black]
+    (9.66, 4.40) -- (11.63, 5.70) -- (13.60, 7.00) -- (15.57, 8.30);
+\draw[line width=1.5pt, red!75!black]
+    (15.57, 8.30) -- (17.54, 8.95);
+
+% T and S badges on the connecting segments
+\foreach \x/\y/\lbl/\col in {
+    4.73/1.80/T/blue!75!black,
+    6.70/3.10/T/blue!75!black,
+    8.67/4.08/S/red!75!black,
+    10.64/5.05/T/blue!75!black,
+    12.61/6.35/T/blue!75!black,
+    14.58/7.65/T/blue!75!black,
+    16.55/8.63/S/red!75!black%
+} {
+    \node[circle, draw=\col, fill=white, line width=0.8pt, inner sep=1.2pt,
+          font=\sffamily\bfseries\tiny, text=\col] at (\x, \y) {\lbl};
+}
+
+% Place all 8 hand-sign medallions and labels
+% Card helper: circular pale badge behind each hand icon + clean text beneath
+\foreach \x/\y/\col in {
+    3.75/1.15/blue!70!black,
+    5.72/2.45/black!60,
+    7.69/3.75/red!70!black,
+    9.66/4.40/red!70!black,
+    11.63/5.70/black!60,
+    13.60/7.00/black!60,
+    15.57/8.30/red!70!black,
+    17.54/8.95/blue!70!black%
+} {
+    \fill[white] (\x, \y) circle (0.68);
+    \draw[\col, line width=0.9pt] (\x, \y) circle (0.68);
+}
+
+\signDO{3.75}{1.15}
+\signRE{5.72}{2.45}
+\signMI{7.69}{3.75}
+\signFA{9.66}{4.40}
+\signSOL{11.63}{5.70}
+\signLA{13.60}{7.00}
+\signTI{15.57}{8.30}
+\signDO{17.54}{8.95}
+
+% Labels cleanly positioned with generous breathing room — zero collisions!
+\node[font=\sffamily\bfseries\footnotesize, text=blue!75!black, anchor=south, align=center]
+    at (3.75, 1.96) {\textbf{doh (d)}\\{\scriptsize 1st $\cdot$ C}\\{\tiny Closed fist}};
+
+\node[font=\sffamily\bfseries\footnotesize, text=black!85, anchor=north, align=center]
+    at (5.72, 1.66) {\textbf{ray (r)}\\{\scriptsize 2nd $\cdot$ D}\\{\tiny Slanted up 45$^\circ$}};
+
+\node[font=\sffamily\bfseries\footnotesize, text=red!75!black, anchor=north, align=center]
+    at (7.69, 2.96) {\textbf{me (m)}\\{\scriptsize 3rd $\cdot$ E}\\{\tiny Flat palm down}};
+
+\node[font=\sffamily\bfseries\footnotesize, text=red!75!black, anchor=south, align=center]
+    at (9.66, 5.18) {\textbf{fah (f)}\\{\scriptsize 4th $\cdot$ F}\\{\tiny Thumb down}};
+
+\node[font=\sffamily\bfseries\footnotesize, text=black!85, anchor=north, align=center]
+    at (11.63, 4.92) {\textbf{soh (s)}\\{\scriptsize 5th $\cdot$ G}\\{\tiny Open palm in}};
+
+\node[font=\sffamily\bfseries\footnotesize, text=black!85, anchor=north, align=center]
+    at (13.60, 6.22) {\textbf{lah (l)}\\{\scriptsize 6th $\cdot$ A}\\{\tiny Drooping wrist}};
+
+\node[font=\sffamily\bfseries\footnotesize, text=red!75!black, anchor=north, align=center]
+    at (15.57, 7.52) {\textbf{te (t)}\\{\scriptsize 7th $\cdot$ B}\\{\tiny Index finger up}};
+
+\node[font=\sffamily\bfseries\footnotesize, text=blue!75!black, anchor=north, align=center]
+    at (17.54, 8.17) {\textbf{doh' (d')}\\{\scriptsize 8th $\cdot$ C'}\\{\tiny High fist}};
+
+% Right-edge semitone callouts inside main ladder
+\node[font=\sffamily\tiny\bfseries, text=red!75!black, fill=white, inner sep=1.5pt, anchor=east]
+    at (18.48, 4.08) {Semitone (m--f)};
+\node[font=\sffamily\tiny\bfseries, text=red!75!black, fill=white, inner sep=1.5pt, anchor=west]
+    at (2.94, 8.63) {Semitone (t--d')};
+
+% ================= PANEL B: BECE EXAM IDENTIFICATION SPOTLIGHT =================
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, -0.10)
+    {B. BECE Hand-Sign Identification Practice (Used in Exemplar 2 and Exercise Questions 9 \& 17)};
+
+\draw[rounded corners=4pt, draw=black!40, fill=black!2, line width=0.75pt] (0, -2.55) rectangle (18.60, -0.40);
+
+% Three unlabelled exam boxes: Sign X (MI), Sign Y (FA), Sign Z (TI)
+% Box 1: Sign X
+\draw[rounded corners=3pt, draw=blue!55!black, fill=white, line width=0.8pt] (0.45, -2.32) rectangle (6.10, -0.62);
+\node[font=\sffamily\bfseries\small, text=blue!75!black, anchor=west] at (0.72, -0.94) {Sign X};
+\node[font=\sffamily\scriptsize, text=black!65, anchor=west] at (0.72, -2.04) {Identify this hand sign};
+\begin{scope}[shift={(3.85, -1.45)}, scale=1.18]
+    \signMI{0}{0}
+\end{scope}
+
+% Box 2: Sign Y
+\draw[rounded corners=3pt, draw=teal!60!black, fill=white, line width=0.8pt] (6.48, -2.32) rectangle (12.13, -0.62);
+\node[font=\sffamily\bfseries\small, text=teal!75!black, anchor=west] at (6.75, -0.94) {Sign Y};
+\node[font=\sffamily\scriptsize, text=black!65, anchor=west] at (6.75, -2.04) {Identify this hand sign};
+\begin{scope}[shift={(9.90, -1.32)}, scale=1.18]
+    \signFA{0}{0}
+\end{scope}
+
+% Box 3: Sign Z
+\draw[rounded corners=3pt, draw=orange!75!black, fill=white, line width=0.8pt] (12.50, -2.32) rectangle (18.15, -0.62);
+\node[font=\sffamily\bfseries\small, text=orange!80!black, anchor=west] at (12.77, -0.94) {Sign Z};
+\node[font=\sffamily\scriptsize, text=black!65, anchor=west] at (12.77, -2.04) {Identify this hand sign};
+\begin{scope}[shift={(15.92, -1.52)}, scale=1.18]
+    \signTI{0}{0}
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

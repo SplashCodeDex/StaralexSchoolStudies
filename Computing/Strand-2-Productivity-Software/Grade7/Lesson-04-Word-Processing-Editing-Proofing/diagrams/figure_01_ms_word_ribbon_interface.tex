@@ -1,0 +1,272 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathmorphing}
+
+\definecolor{msBlue}{HTML}{1F4E79}
+\definecolor{msBlueLight}{HTML}{E8EEF5}
+\definecolor{msSoft}{HTML}{F4F7FB}
+\definecolor{msBorder}{HTML}{B0BCC9}
+\definecolor{msInk}{HTML}{1A1A1A}
+\definecolor{msMuted}{HTML}{555555}
+\definecolor{msRed}{HTML}{C02929}
+\definecolor{msGramBlue}{HTML}{1B6EC2}
+\definecolor{msAmberBg}{HTML}{FFF8E6}
+\definecolor{msAmberBorder}{HTML}{C28B00}
+\definecolor{msCalloutBg}{HTML}{F8FAFC}
+
+\begin{document}
+\begin{tikzpicture}[
+    line width=0.7pt,
+    font=\sffamily\footnotesize,
+    >={Stealth[length=5pt,width=4pt]},
+    callout/.style={
+        rectangle, rounded corners=2pt,
+        draw=msBlue, fill=msCalloutBg,
+        line width=0.65pt, inner sep=3.5pt,
+        font=\sffamily\scriptsize, align=center, text=msInk
+    },
+    leader/.style={->, draw=msBlue, line width=0.75pt},
+    badge/.style={
+        circle, fill=msBlue, text=white,
+        font=\sffamily\scriptsize\bfseries, inner sep=1.2pt, minimum size=11pt
+    }
+]
+
+% =============================================================================
+% MAIN MS WORD WINDOW FRAME: (3.6, 0.9) to (15.6, 8.8)  [12.0 cm x 7.9 cm]
+% =============================================================================
+\fill[white] (3.6,0.9) rectangle (15.6,8.8);
+
+% ---- 1. Title Bar (y = 8.25 to 8.80) ----------------------------------------
+\fill[msBlue] (3.6,8.25) rectangle (15.6,8.80);
+
+% Quick Access Toolbar box on Title Bar
+\draw[white!70, rounded corners=1.5pt, line width=0.55pt, fill=msBlue!80!black]
+    (3.75,8.33) rectangle (5.80,8.72);
+% Save icon (floppy mini)
+\draw[white, line width=0.6pt] (3.92,8.40) rectangle (4.22,8.65);
+\draw[white, line width=0.5pt] (4.00,8.55) rectangle (4.14,8.65);
+% Undo curved arrow
+\draw[white, line width=0.7pt, ->] (4.72,8.45) arc[start angle=-30, end angle=175, radius=0.14];
+% Redo curved arrow
+\draw[white, line width=0.7pt, ->] (5.16,8.45) arc[start angle=210, end angle=5, radius=0.14];
+% QAT customize tiny triangle
+\fill[white] (5.53,8.56) -- (5.67,8.56) -- (5.60,8.47) -- cycle;
+
+% Document title
+\node[white, font=\sffamily\footnotesize\bfseries] at (9.6,8.52) {Class\_Essay.docx -- Word};
+
+% Window control buttons (Minimise, Maximise/Restore, Close)
+\draw[white, line width=0.8pt] (14.15,8.48) -- (14.40,8.48); % Minimise
+\draw[white, line width=0.7pt] (14.62,8.42) rectangle (14.86,8.63); % Maximise
+\draw[white, line width=0.8pt] (15.10,8.42) -- (15.32,8.63) (15.32,8.42) -- (15.10,8.63); % Close
+
+% ---- 2. Ribbon Tabs Bar (y = 7.75 to 8.25) ----------------------------------
+\fill[msBlueLight] (3.6,7.75) rectangle (15.6,8.25);
+\draw[msBorder] (3.6,7.75) -- (15.6,7.75);
+
+% File tab (blue pill)
+\fill[msBlue!90!white] (3.65,7.75) rectangle (4.55,8.22);
+\node[white, font=\sffamily\scriptsize\bfseries] at (4.10,7.98) {File};
+
+% Active Home tab
+\fill[white] (4.60,7.74) rectangle (5.65,8.22);
+\draw[msBorder] (4.60,7.75) -- (4.60,8.22) -- (5.65,8.22) -- (5.65,7.75);
+\node[msBlue, font=\sffamily\scriptsize\bfseries] at (5.125,7.98) {Home};
+
+% Other Ribbon Tabs
+\node[msInk, font=\sffamily\scriptsize] at (6.25,7.98) {Insert};
+\node[msInk, font=\sffamily\scriptsize] at (7.35,7.98) {Design};
+\node[msInk, font=\sffamily\scriptsize] at (8.50,7.98) {Layout};
+\node[msInk, font=\sffamily\scriptsize] at (9.85,7.98) {References};
+\node[msInk, font=\sffamily\scriptsize] at (11.20,7.98) {Mailings};
+
+% Highlighted Review Tab (for Proofing)
+\fill[msAmberBg] (12.05,7.75) rectangle (13.30,8.22);
+\draw[msAmberBorder, line width=0.65pt] (12.05,7.75) rectangle (13.30,8.22);
+\node[msAmberBorder!80!black, font=\sffamily\scriptsize\bfseries] at (12.675,7.98) {Review};
+
+\node[msInk, font=\sffamily\scriptsize] at (14.05,7.98) {View};
+\node[msMuted, font=\sffamily\scriptsize] at (14.95,7.98) {Help};
+
+% ---- 3. Ribbon Command Groups Strip (y = 6.00 to 7.75) ----------------------
+\fill[white] (3.6,6.00) rectangle (15.6,7.75);
+\draw[msBorder] (3.6,6.00) -- (15.6,6.00);
+
+% Group 1: Clipboard (x = 3.7 to 6.45)
+\draw[msBorder, fill=msSoft, rounded corners=1.5pt] (3.78,6.40) rectangle (4.68,7.55);
+\node[msBlue, font=\sffamily\scriptsize\bfseries, align=center] at (4.23,6.98) {Paste\\{\tiny Ctrl+V}};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (4.80,7.22) rectangle (6.35,7.55);
+\node[msInk, font=\sffamily\tiny] at (5.575,7.385) {Cut (Ctrl+X)};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (4.80,6.81) rectangle (6.35,7.14);
+\node[msInk, font=\sffamily\tiny] at (5.575,6.975) {Copy (Ctrl+C)};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (4.80,6.40) rectangle (6.35,6.73);
+\node[msInk, font=\sffamily\tiny] at (5.575,6.565) {Format Painter};
+\node[msMuted, font=\sffamily\tiny\bfseries] at (5.08,6.16) {Clipboard};
+\draw[msBorder] (6.48,6.08) -- (6.48,7.65);
+
+% Group 2: Font & Paragraph (x = 6.55 to 9.15)
+\draw[msBorder, fill=white] (6.62,7.20) rectangle (8.10,7.54);
+\node[msInk, font=\sffamily\tiny, anchor=west] at (6.68,7.37) {Calibri};
+\draw[msBorder, fill=white] (8.16,7.20) rectangle (8.98,7.54);
+\node[msInk, font=\sffamily\tiny] at (8.57,7.37) {11};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (6.62,6.76) rectangle (7.02,7.08);
+\node[msInk, font=\sffamily\scriptsize\bfseries] at (6.82,6.92) {B};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (7.10,6.76) rectangle (7.50,7.08);
+\node[msInk, font=\sffamily\scriptsize\itshape] at (7.30,6.92) {I};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (7.58,6.76) rectangle (7.98,7.08);
+\node[msInk, font=\sffamily\scriptsize] at (7.78,6.92) {\underline{U}};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (8.10,6.76) rectangle (8.98,7.08);
+\node[msInk, font=\sffamily\tiny] at (8.54,6.92) {Align};
+\node[msMuted, font=\sffamily\tiny\bfseries] at (7.82,6.16) {Font \& Paragraph};
+\draw[msBorder] (9.12,6.08) -- (9.12,7.65);
+
+% Group 3: Editing (x = 9.20 to 11.75)
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (9.26,7.22) rectangle (11.62,7.55);
+\node[msBlue, font=\sffamily\tiny\bfseries] at (10.44,7.385) {Find (Ctrl+F)};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (9.26,6.81) rectangle (11.62,7.14);
+\node[msBlue, font=\sffamily\tiny\bfseries] at (10.44,6.975) {Replace (Ctrl+H)};
+\draw[msBorder, fill=msSoft, rounded corners=1pt] (9.26,6.40) rectangle (11.62,6.73);
+\node[msInk, font=\sffamily\tiny] at (10.44,6.565) {Select (Ctrl+A)};
+\node[msMuted, font=\sffamily\tiny\bfseries] at (10.44,6.16) {Editing};
+\draw[msBorder] (11.78,6.08) -- (11.78,7.65);
+
+% Group 4: Review -> Proofing inset (x = 11.90 to 15.48)
+\fill[msAmberBg, rounded corners=2pt] (11.90,6.08) rectangle (15.48,7.65);
+\draw[msAmberBorder, dashed, line width=0.65pt, rounded corners=2pt]
+    (11.90,6.08) rectangle (15.48,7.65);
+\draw[msAmberBorder, fill=white, rounded corners=1pt] (12.04,7.22) rectangle (15.34,7.55);
+\node[msInk, font=\sffamily\tiny\bfseries] at (13.69,7.385) {Spelling \& Grammar (F7)};
+\draw[msAmberBorder, fill=white, rounded corners=1pt] (12.04,6.81) rectangle (15.34,7.14);
+\node[msInk, font=\sffamily\tiny\bfseries] at (13.69,6.975) {Thesaurus (Shift+F7)};
+\draw[msAmberBorder, fill=white, rounded corners=1pt] (12.04,6.40) rectangle (15.34,6.73);
+\node[msInk, font=\sffamily\tiny\bfseries] at (13.69,6.565) {Word Count};
+\node[msAmberBorder!80!black, font=\sffamily\tiny\bfseries] at (13.69,6.21) {Proofing (Review Tab)};
+
+% ---- 4. Horizontal Ruler (y = 5.55 to 6.00) ---------------------------------
+\fill[gray!18] (3.6,5.55) rectangle (15.6,6.00);
+\fill[white] (4.5,5.62) rectangle (14.4,5.93);
+\draw[msBorder] (3.6,5.55) -- (15.6,5.55);
+\foreach \x/\n in {5.5/1, 6.5/2, 7.5/3, 8.5/4, 9.5/5, 10.5/6, 11.5/7, 12.5/8, 13.5/9} {
+    \draw[msMuted, line width=0.45pt] (\x,5.62) -- (\x,5.70);
+    \node[msMuted, font=\sffamily\tiny] at (\x,5.82) {\n};
+}
+% Indent markers on left margin
+\fill[msBlue] (4.5,5.92) -- (4.42,5.83) -- (4.58,5.83) -- cycle;
+\fill[msBlue] (4.5,5.63) -- (4.42,5.72) -- (4.58,5.72) -- cycle;
+
+% ---- 5. Document Editing Area & Vertical Scroll Bar (y = 1.48 to 5.55) ------
+\fill[gray!12] (3.6,1.48) rectangle (15.18,5.55);
+
+% White Document Page
+\fill[white] (4.35,1.65) rectangle (14.55,5.40);
+\draw[msBorder, line width=0.6pt] (4.35,1.65) rectangle (14.55,5.40);
+
+% Typed text inside page
+\node[msBlue, font=\sffamily\small\bfseries, anchor=west] at (4.75,4.95)
+    {Importance of Word Processing in School};
+
+\node[msInk, font=\sffamily\footnotesize, anchor=west] (line2a) at (4.75,4.28)
+    {Every JHS learner uses a};
+\node[msInk, font=\sffamily\footnotesize, anchor=west, inner sep=1pt] (misspelt) at (8.22,4.28)
+    {compter};
+\node[msInk, font=\sffamily\footnotesize, anchor=west] at (9.40,4.28)
+    {to type neat essays.};
+% Red wavy underline under "compter"
+\draw[msRed, line width=0.8pt, decorate,
+      decoration={snake, amplitude=0.85pt, segment length=3.2pt}]
+      (8.25,4.10) -- (9.34,4.10);
+
+\node[msInk, font=\sffamily\footnotesize, anchor=west, inner sep=1pt] (gramerr) at (4.75,3.55)
+    {The students was};
+\node[msInk, font=\sffamily\footnotesize, anchor=west] at (7.05,3.55)
+    {happy to proofread their work.};
+% Blue double underline under "The students was"
+\draw[msGramBlue, line width=0.65pt] (4.80,3.38) -- (6.98,3.38);
+\draw[msGramBlue, line width=0.65pt] (4.80,3.32) -- (6.98,3.32);
+
+\node[msInk, font=\sffamily\footnotesize, anchor=west] at (4.75,2.82)
+    {Proofing tools save time and improve accuracy.};
+% Blinking Insertion Point (Cursor) right after "accuracy."
+\draw[msInk, line width=1.4pt] (11.15,2.63) -- (11.15,3.03);
+\draw[msInk, line width=0.7pt] (11.07,3.03) -- (11.23,3.03);
+\draw[msInk, line width=0.7pt] (11.07,2.63) -- (11.23,2.63);
+
+% Subtle page footer key for underlines
+\draw[msRed, line width=0.75pt, decorate,
+      decoration={snake, amplitude=0.7pt, segment length=3pt}] (4.80,1.98) -- (5.55,1.98);
+\node[msRed, font=\sffamily\tiny, anchor=west] at (5.62,2.00) {Red wavy = Spelling error};
+\draw[msGramBlue, line width=0.6pt] (8.75,2.01) -- (9.50,2.01);
+\draw[msGramBlue, line width=0.6pt] (8.75,1.95) -- (9.50,1.95);
+\node[msGramBlue, font=\sffamily\tiny, anchor=west] at (9.58,2.00) {Blue double = Grammar error};
+
+% Vertical Scroll Bar (x = 15.18 to 15.60)
+\fill[gray!18] (15.18,1.48) rectangle (15.60,5.55);
+\draw[msBorder] (15.18,1.48) -- (15.18,5.55);
+\fill[msMuted] (15.39,5.42) -- (15.27,5.28) -- (15.51,5.28) -- cycle; % up arrow
+\fill[msMuted] (15.39,1.61) -- (15.27,1.75) -- (15.51,1.75) -- cycle; % down arrow
+\fill[gray!55, rounded corners=1.5pt] (15.24,3.40) rectangle (15.54,4.90); % thumb
+
+% ---- 6. Status Bar (y = 0.90 to 1.48) ---------------------------------------
+\fill[msBlueLight] (3.6,0.90) rectangle (15.6,1.48);
+\draw[msBorder] (3.6,1.48) -- (15.6,1.48);
+\node[msInk, font=\sffamily\tiny, anchor=west] at (3.80,1.19)
+    {Page 1 of 2 $\;\vert\;$ 248 words $\;\vert\;$ English (UK) $\;\vert\;$ Insert};
+% View modes + zoom slider on right
+\draw[msBlue, line width=0.6pt] (11.55,1.07) rectangle (11.83,1.31);
+\draw[msBlue, fill=msBlue!20, line width=0.6pt] (11.95,1.07) rectangle (12.23,1.31);
+\draw[msBlue, line width=0.6pt] (12.35,1.07) rectangle (12.63,1.31);
+\node[msMuted, font=\sffamily\tiny] at (13.05,1.19) {--};
+\draw[msBlue, line width=0.7pt] (13.22,1.19) -- (14.48,1.19);
+\fill[msBlue] (13.85,1.19) circle (0.08);
+\node[msMuted, font=\sffamily\tiny] at (14.66,1.19) {+};
+\node[msInk, font=\sffamily\tiny\bfseries] at (15.18,1.19) {100\%};
+
+% Outer border on top
+\draw[msBlue, line width=1.0pt, rounded corners=2pt] (3.6,0.90) rectangle (15.6,8.80);
+
+% =============================================================================
+% CALLOUTS (A) THROUGH (J) — ZERO OVERLAP, STRAIGHT LEADERS
+% =============================================================================
+% Top Row (y = 9.55)
+\node[callout] (cA) at (4.78,9.55) {\textbf{(A)} Quick Access Toolbar\\{\tiny Save, Undo, Redo}};
+\draw[leader] (cA.south) -- (4.78,8.74);
+
+\node[callout] (cB) at (9.60,9.55) {\textbf{(B)} Title Bar\\{\tiny Document name \& programme}};
+\draw[leader] (cB.south) -- (9.60,8.82);
+
+\node[callout] (cC) at (14.68,9.55) {\textbf{(C)} Window Controls\\{\tiny Minimise, Maximise, Close}};
+\draw[leader] (cC.south) -- (14.68,8.82);
+
+% Left Column (x = 1.48)
+\node[callout, text width=2.75cm] (cD) at (1.48,8.00) {\textbf{(D)} Ribbon Tabs\\{\tiny Home, Insert, Review, View}};
+\draw[leader] (cD.east) -- (3.58,8.00);
+
+\node[callout, text width=2.75cm] (cE) at (1.48,6.88) {\textbf{(E)} Ribbon Groups\\{\tiny Clipboard, Font, Editing}};
+\draw[leader] (cE.east) -- (3.58,6.88);
+
+\node[callout, text width=2.75cm] (cF) at (1.48,5.78) {\textbf{(F)} Horizontal Ruler\\{\tiny Margins, indents \& tabs}};
+\draw[leader] (cF.east) -- (3.58,5.78);
+
+\node[callout, text width=2.75cm] (cG) at (1.48,3.95) {\textbf{(G)} Document Area\\{\tiny Page workspace for typing}};
+\draw[leader] (cG.east) -- (4.32,3.95);
+
+% Right Column (x = 17.85)
+\node[callout, text width=2.95cm, draw=msAmberBorder, fill=msAmberBg] (cH) at (17.85,6.88)
+    {\textbf{(H)} Proofing Group\\{\tiny Review Tab: Spell, Grammar,\\Thesaurus, Word Count}};
+\draw[leader, draw=msAmberBorder] (cH.west) -- (15.52,6.88);
+
+\node[callout, text width=2.95cm] (cI) at (17.85,4.25) {\textbf{(I)} Vertical Scroll Bar\\{\tiny Move up \& down document}};
+\draw[leader] (cI.west) -- (15.62,4.25);
+
+\node[callout, text width=2.95cm] (cJ) at (17.85,2.82) {\textbf{(J)} Insertion Point\\{\tiny Blinking cursor where text\\enters or erases}};
+\draw[leader] (cJ.west) -- (11.28,2.82);
+
+% Bottom Row (y = 0.08)
+\node[callout, text width=11.0cm] (cK) at (9.60,0.08)
+    {\textbf{(K)} Status Bar --- Shows page number, Word Count, proofing language,\\Insert/Overtype mode, Document Views \& Zoom};
+\draw[leader] (cK.north) -- (9.60,0.88);
+
+\end{tikzpicture}
+\end{document}

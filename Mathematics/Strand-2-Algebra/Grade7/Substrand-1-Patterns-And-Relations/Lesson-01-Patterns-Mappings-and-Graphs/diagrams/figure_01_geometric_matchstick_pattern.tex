@@ -1,0 +1,60 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+% figure_01_geometric_matchstick_pattern — joined matchstick squares Term 1..4 (3n + 1)
+\begin{document}
+\begin{tikzpicture}[md]
+  % Unit square side length = 0.92 cm; clean horizontal spacing
+  \def\s{0.92}
+
+  % Helper macro: draw n joined squares starting at (x0, 0)
+  % First vertical left stick in mdRed (the "+1"), every C-shape of 3 sticks in mdAccent (the "3n")
+  \newcommand{\drawMatchTerm}[5]{% x0, n, termLbl, countLbl, midX
+    % Initial "+1" vertical stick on left
+    \draw[line width=2.0pt, color=mdRed, line cap=round] (#1, 0) -- (#1, \s);
+    % n repeating 3-stick groups (top, right, bottom)
+    \foreach \k in {1,...,#2} {
+      \pgfmathsetmacro{\xa}{#1 + (\k-1)*\s}
+      \pgfmathsetmacro{\xb}{#1 + \k*\s}
+      \draw[line width=1.8pt, color=mdAccent, line cap=round] (\xa, \s) -- (\xb, \s);
+      \draw[line width=1.8pt, color=mdAccent, line cap=round] (\xb, \s) -- (\xb, 0);
+      \draw[line width=1.8pt, color=mdAccent, line cap=round] (\xa, 0) -- (\xb, 0);
+    }
+    % Clean vertex dots
+    \foreach \k in {0,...,#2} {
+      \pgfmathsetmacro{\xv}{#1 + \k*\s}
+      \fill[mdInk] (\xv, 0) circle (1.7pt);
+      \fill[mdInk] (\xv, \s) circle (1.7pt);
+    }
+    \node[md label bold] at (#5, -0.42) {#3};
+    \node[md label accent] at (#5, -0.88) {#4};
+  }
+
+  % Term 1: x in [0, 0.92], mid = 0.46
+  \drawMatchTerm{0.00}{1}{$n = 1$}{$4$}{0.46}
+
+  % Term 2: x in [2.10, 3.94], mid = 3.02
+  \drawMatchTerm{2.10}{2}{$n = 2$}{$7$}{3.02}
+
+  % Term 3: x in [5.15, 7.91], mid = 6.53
+  \drawMatchTerm{5.15}{3}{$n = 3$}{$10$}{6.53}
+
+  % Term 4: x in [9.15, 12.83], mid = 10.99
+  \drawMatchTerm{9.15}{4}{$n = 4$}{$13$}{10.99}
+
+  % Constant difference "+3" arcs between count values
+  \draw[md arrow, color=mdRed, line width=0.9pt] (0.76, -1.08) to[bend right=28] node[midway, below=2pt, font=\sffamily\footnotesize\bfseries, color=mdRed] {$+3$} (2.72, -1.08);
+  \draw[md arrow, color=mdRed, line width=0.9pt] (3.32, -1.08) to[bend right=25] node[midway, below=2pt, font=\sffamily\footnotesize\bfseries, color=mdRed] {$+3$} (6.23, -1.08);
+  \draw[md arrow, color=mdRed, line width=0.9pt] (6.88, -1.08) to[bend right=22] node[midway, below=2pt, font=\sffamily\footnotesize\bfseries, color=mdRed] {$+3$} (10.64, -1.08);
+
+  % Compact top algebraic breakdown markers (no prose!)
+  \node[font=\sffamily\footnotesize\bfseries, text=mdRed] at (-0.25, 0.46) {$1$};
+  \draw[md brace] (0.04, 1.10) -- (0.90, 1.10) node[midway, above=5pt, font=\sffamily\footnotesize, text=mdAccent] {$1 \times 3$};
+  \draw[md brace] (2.14, 1.10) -- (3.92, 1.10) node[midway, above=5pt, font=\sffamily\footnotesize, text=mdAccent] {$2 \times 3$};
+  \draw[md brace] (5.19, 1.10) -- (7.89, 1.10) node[midway, above=5pt, font=\sffamily\footnotesize, text=mdAccent] {$3 \times 3$};
+  \draw[md brace] (9.19, 1.10) -- (12.81, 1.10) node[midway, above=5pt, font=\sffamily\footnotesize, text=mdAccent] {$4 \times 3$};
+
+  % Formula tag cleanly at right end (text=mdAccent, NEVER color=mdAccent!)
+  \node[draw=mdAccent, fill=mdFill, line width=0.9pt, rounded corners=2.5pt, inner sep=5pt, font=\sffamily\small\bfseries, text=mdAccent] at (14.55, 0.46) {$T_n = 3n + 1$};
+
+\end{tikzpicture}
+\end{document}

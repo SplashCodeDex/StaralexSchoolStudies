@@ -1,0 +1,221 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% 2 x 3 grid of Direct Data Entry (DDE) devices
+% Panel size: 5.5cm wide x 4.2cm tall; gaps: 0.45cm horizontal, 0.45cm vertical
+\tikzset{
+  panel/.style={
+    draw=mdInk!55,
+    fill=mdWhite,
+    rounded corners=4pt,
+    line width=0.8pt
+  },
+  panel hdr/.style={
+    fill=mdAccent,
+    text=mdWhite,
+    font=\sffamily\footnotesize\bfseries,
+    rounded corners=2.5pt,
+    minimum width=5.1cm,
+    minimum height=0.52cm,
+    align=center
+  },
+  sub note/.style={
+    font=\sffamily\scriptsize,
+    text=mdInk,
+    align=center,
+    text width=5.0cm
+  },
+  use tag/.style={
+    font=\sffamily\scriptsize\bfseries,
+    text=mdAccent,
+    align=center,
+    text width=5.0cm
+  }
+}
+
+% ==================== ROW 1, COL 1: (A) MAGNETIC STRIPE READER ====================
+\begin{scope}[shift={(0, 4.65)}]
+  \draw[panel] (0, 0) rectangle (5.5, 4.2);
+  \node[panel hdr] at (2.75, 3.78) {(A) Magnetic Stripe Reader};
+  % Bank card back view
+  \draw[draw=mdInk, fill=mdFill, rounded corners=3pt, line width=0.75pt] (0.55, 1.80) rectangle (3.15, 3.22);
+  % Dark magnetic stripe
+  \fill[mdInk!85] (0.55, 2.72) rectangle (3.15, 3.00);
+  \node[font=\sffamily\tiny\bfseries, text=mdWhite] at (1.85, 2.86) {MAGNETIC STRIPE};
+  % Signature box on card
+  \draw[draw=mdGrid, fill=mdWhite] (0.75, 2.15) rectangle (2.25, 2.48);
+  \node[font=\sffamily\tiny, text=mdMuted] at (1.50, 2.31) {Account / Track Data};
+  % Swipe arrow into reader slot
+  \draw[->, >={Stealth[length=4.5pt]}, mdRed, line width=1.0pt] (3.25, 2.52) -- (3.85, 2.52);
+  \node[font=\sffamily\tiny\bfseries, text=mdRed] at (3.55, 2.72) {Swipe};
+  % Slotted reader block
+  \draw[draw=mdInk, fill=mdInk!15, rounded corners=2pt, line width=0.8pt] (3.95, 1.78) rectangle (5.05, 3.22);
+  \fill[mdInk] (4.38, 1.92) rectangle (4.54, 3.08);
+  \node[font=\sffamily\tiny\bfseries, text=mdInk, align=center] at (4.50, 1.56) {Read Slot};
+  % Bottom descriptors
+  \node[sub note] at (2.75, 0.96) {Reads iron-oxide stripe by contact swiping};
+  \node[use tag] at (2.75, 0.38) {Uses: Older ATM cards, hotel key cards};
+\end{scope}
+
+% ==================== ROW 1, COL 2: (B) CHIP & PIN (EMV) READER ====================
+\begin{scope}[shift={(5.95, 4.65)}]
+  \draw[panel] (0, 0) rectangle (5.5, 4.2);
+  \node[panel hdr] at (2.75, 3.78) {(B) Chip \& PIN (EMV) Reader};
+  % Smart card inserted from left/bottom
+  \draw[draw=mdInk, fill=mdAccentSoft, rounded corners=3pt, line width=0.75pt] (0.50, 1.85) rectangle (2.75, 3.18);
+  % Gold metallic EMV chip
+  \draw[draw=mdAmber, fill=mdAmber!35, rounded corners=1.5pt, line width=0.7pt] (0.85, 2.32) rectangle (1.42, 2.78);
+  \draw[mdAmber, line width=0.45pt] (0.85, 2.55) -- (1.42, 2.55) (1.13, 2.32) -- (1.13, 2.78);
+  \node[font=\sffamily\tiny\bfseries, text=mdInk] at (2.05, 2.66) {EMV};
+  \node[font=\sffamily\tiny, text=mdInk] at (2.05, 2.40) {Microchip};
+  \node[font=\sffamily\tiny, text=mdMuted] at (1.62, 2.02) {4218 **** **** 9012};
+  % Insert arrow
+  \draw[->, >={Stealth[length=4.5pt]}, mdGreen, line width=1.0pt] (2.82, 2.52) -- (3.32, 2.52);
+  % POS Terminal with display & PIN keypad
+  \draw[draw=mdInk, fill=mdInk!12, rounded corners=3pt, line width=0.8pt] (3.40, 1.58) rectangle (5.05, 3.32);
+  \draw[draw=mdAccent, fill=mdWhite, rounded corners=1pt] (3.58, 2.74) rectangle (4.87, 3.16);
+  \node[font=\sffamily\tiny\bfseries, text=mdAccent] at (4.22, 2.95) {PIN: * * * *};
+  % 3x3 keypad buttons
+  \foreach \kx in {3.65, 4.08, 4.51} {
+    \foreach \ky in {1.76, 2.08, 2.40} {
+      \draw[draw=mdInk!70, fill=mdWhite, rounded corners=0.8pt] (\kx, \ky) rectangle (\kx+0.30, \ky+0.22);
+    }
+  }
+  % Bottom descriptors
+  \node[sub note] at (2.75, 0.96) {Reads encrypted microchip + secret 4-digit PIN};
+  \node[use tag] at (2.75, 0.38) {Uses: Bank Visa/MasterCard POS terminals};
+\end{scope}
+
+% ==================== ROW 1, COL 3: (C) RFID TAG & READER ====================
+\begin{scope}[shift={(11.9, 4.65)}]
+  \draw[panel] (0, 0) rectangle (5.5, 4.2);
+  \node[panel hdr] at (2.75, 3.78) {(C) RFID Tag \& Reader};
+  % RFID Card / Tag with antenna coil
+  \draw[draw=mdInk, fill=mdFill, rounded corners=3pt, line width=0.75pt] (0.50, 1.78) rectangle (2.35, 3.22);
+  \draw[draw=mdAccent, line width=0.65pt, rounded corners=2pt] (0.68, 1.96) rectangle (2.17, 3.04);
+  \draw[draw=mdAccent, line width=0.55pt, rounded corners=1.5pt] (0.82, 2.10) rectangle (2.03, 2.90);
+  \draw[draw=mdInk, fill=mdAccentSoft] (1.22, 2.34) rectangle (1.63, 2.66);
+  \node[font=\sffamily\tiny\bfseries, text=mdAccent] at (1.42, 1.56) {RFID Tag / Card};
+  % Radio waves (no line-of-sight needed)
+  \draw[mdGreen, line width=0.95pt] (2.58, 2.28) arc[start angle=-38, end angle=38, radius=0.35];
+  \draw[mdGreen, line width=0.95pt] (2.78, 2.19) arc[start angle=-40, end angle=40, radius=0.49];
+  \draw[mdGreen, line width=0.95pt] (2.98, 2.10) arc[start angle=-42, end angle=42, radius=0.62];
+  \node[font=\sffamily\tiny\bfseries, text=mdGreen] at (2.92, 3.24) {Radio Waves};
+  % RFID Reader unit
+  \draw[draw=mdInk, fill=mdInk!15, rounded corners=3pt, line width=0.8pt] (3.55, 1.78) rectangle (5.00, 3.22);
+  \draw[draw=mdGreen, fill=mdWhite, rounded corners=2pt] (3.75, 2.10) rectangle (4.80, 2.92);
+  \node[font=\sffamily\scriptsize\bfseries, text=mdAccent, align=center] at (4.27, 2.51) {RFID\\Reader};
+  % Bottom descriptors
+  \node[sub note] at (2.75, 0.96) {Contactless wireless reading; no line-of-sight};
+  \node[use tag] at (2.75, 0.38) {Uses: Ghana Card, e-passports, stock tags};
+\end{scope}
+
+% ==================== ROW 2, COL 1: (D) MICR CHEQUE READER ====================
+\begin{scope}[shift={(0, 0)}]
+  \draw[panel] (0, 0) rectangle (5.5, 4.2);
+  \node[panel hdr] at (2.75, 3.78) {(D) MICR Cheque Reader};
+  % Bank cheque layout
+  \draw[draw=mdInk, fill=mdFill, rounded corners=1.5pt, line width=0.75pt] (0.45, 1.75) rectangle (4.05, 3.25);
+  \node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] at (0.60, 3.04) {GHANA COMMERCIAL BANK};
+  \draw[mdGrid, line width=0.5pt] (0.60, 2.74) -- (3.85, 2.74);
+  \draw[mdGrid, line width=0.5pt] (0.60, 2.48) -- (2.95, 2.48);
+  \draw[draw=mdInk!60, fill=mdWhite] (3.08, 2.40) rectangle (3.88, 2.66);
+  \node[font=\sffamily\tiny\bfseries, text=mdInk] at (3.48, 2.53) {GHS 500};
+  % MICR E-13B ink strip at bottom of cheque
+  \draw[draw=mdRed, fill=mdWhite, line width=0.75pt] (0.58, 1.86) rectangle (3.92, 2.22);
+  \node[font=\ttfamily\scriptsize\bfseries, text=mdInk] at (2.25, 2.04) {0412 88901 0045};
+  % Magnetic read head scanning bottom band
+  \draw[draw=mdInk, fill=mdInk!20, rounded corners=2pt, line width=0.8pt] (4.22, 1.76) rectangle (5.12, 3.16);
+  \draw[->, >={Stealth[length=4pt]}, mdRed, line width=0.9pt] (4.22, 2.04) -- (3.95, 2.04);
+  \node[font=\sffamily\tiny\bfseries, text=mdInk, align=center] at (4.67, 2.48) {MICR\\Head};
+  % Bottom descriptors
+  \node[sub note] at (2.75, 0.96) {Reads magnetised iron-oxide ink characters};
+  \node[use tag] at (2.75, 0.38) {Uses: High-speed bank cheque clearing};
+\end{scope}
+
+% ==================== ROW 2, COL 2: (E) OCR & OMR OPTICAL READERS ====================
+\begin{scope}[shift={(5.95, 0)}]
+  \draw[panel] (0, 0) rectangle (5.5, 4.2);
+  \node[panel hdr] at (2.75, 3.78) {(E) OCR \& OMR Optical Readers};
+  % Left mini-card: OCR (printed text -> editable digital text)
+  \draw[draw=mdInk, fill=mdWhite, rounded corners=1.5pt, line width=0.7pt] (0.45, 1.72) rectangle (2.52, 3.24);
+  \node[font=\sffamily\tiny\bfseries, text=mdAccent] at (1.48, 3.04) {OCR (Text)};
+  \node[font=\sffamily\scriptsize\bfseries, text=mdInk] at (1.48, 2.66) {A B C 123};
+  \draw[->, >={Stealth[length=3.8pt]}, mdGreen, line width=0.8pt] (1.48, 2.46) -- (1.48, 2.18);
+  \node[font=\ttfamily\tiny, text=mdGreen] at (1.48, 1.98) {"ABC 123"};
+  % Right mini-card: OMR (shaded exam bubbles)
+  \draw[draw=mdInk, fill=mdFill, rounded corners=1.5pt, line width=0.7pt] (2.92, 1.72) rectangle (5.05, 3.24);
+  \node[font=\sffamily\tiny\bfseries, text=mdAccent] at (3.98, 3.04) {OMR (Bubbles)};
+  % Row 1 bubbles
+  \node[font=\sffamily\tiny, text=mdMuted] at (3.15, 2.66) {1.};
+  \draw[mdInk] (3.52, 2.66) circle (0.11);
+  \fill[mdInk] (3.92, 2.66) circle (0.11);
+  \draw[mdInk] (4.32, 2.66) circle (0.11);
+  \draw[mdInk] (4.72, 2.66) circle (0.11);
+  % Row 2 bubbles
+  \node[font=\sffamily\tiny, text=mdMuted] at (3.15, 2.26) {2.};
+  \draw[mdInk] (3.52, 2.26) circle (0.11);
+  \draw[mdInk] (3.92, 2.26) circle (0.11);
+  \fill[mdInk] (4.32, 2.26) circle (0.11);
+  \draw[mdInk] (4.72, 2.26) circle (0.11);
+  % Labels A B C D
+  \node[font=\sffamily\tiny, text=mdMuted] at (3.52, 1.94) {A};
+  \node[font=\sffamily\tiny, text=mdMuted] at (3.92, 1.94) {B};
+  \node[font=\sffamily\tiny, text=mdMuted] at (4.32, 1.94) {C};
+  \node[font=\sffamily\tiny, text=mdMuted] at (4.72, 1.94) {D};
+  % Bottom descriptors
+  \node[sub note] at (2.75, 0.96) {OCR converts text; OMR senses pencil marks};
+  \node[use tag] at (2.75, 0.38) {Uses: WAEC OMR sheets, passport OCR};
+\end{scope}
+
+% ==================== ROW 2, COL 3: (F) BARCODE & QR CODE SCANNER ====================
+\begin{scope}[shift={(11.9, 0)}]
+  \draw[panel] (0, 0) rectangle (5.5, 4.2);
+  \node[panel hdr] at (2.75, 3.78) {(F) Barcode \& QR Code Scanner};
+  % Left: 1D Barcode + red laser line
+  \draw[draw=mdGrid, fill=mdWhite, rounded corners=1.5pt] (0.45, 1.72) rectangle (2.68, 3.24);
+  \node[font=\sffamily\tiny\bfseries, text=mdAccent] at (1.56, 3.06) {1D Barcode};
+  \fill[mdInk] (0.68, 2.12) rectangle (0.78, 2.86);
+  \fill[mdInk] (0.85, 2.12) rectangle (0.90, 2.86);
+  \fill[mdInk] (0.98, 2.12) rectangle (1.12, 2.86);
+  \fill[mdInk] (1.20, 2.12) rectangle (1.26, 2.86);
+  \fill[mdInk] (1.34, 2.12) rectangle (1.48, 2.86);
+  \fill[mdInk] (1.56, 2.12) rectangle (1.62, 2.86);
+  \fill[mdInk] (1.70, 2.12) rectangle (1.86, 2.86);
+  \fill[mdInk] (1.94, 2.12) rectangle (2.00, 2.86);
+  \fill[mdInk] (2.08, 2.12) rectangle (2.22, 2.86);
+  \fill[mdInk] (2.30, 2.12) rectangle (2.42, 2.86);
+  \draw[mdRed, line width=0.95pt] (0.56, 2.48) -- (2.56, 2.48);
+  \node[font=\ttfamily\tiny, text=mdInk] at (1.56, 1.92) {6 03012 44109};
+
+  % Right: 2D QR Code with three finder patterns
+  \draw[draw=mdGrid, fill=mdWhite, rounded corners=1.5pt] (3.00, 1.72) rectangle (5.05, 3.24);
+  \node[font=\sffamily\tiny\bfseries, text=mdAccent] at (4.02, 3.06) {2D QR Code};
+  \begin{scope}[shift={(3.46, 1.82)}, scale=0.11]
+    % Top-left finder
+    \draw[fill=mdInk] (0,7) rectangle (3,10);
+    \draw[fill=mdWhite, draw=mdWhite] (0.5,7.5) rectangle (2.5,9.5);
+    \draw[fill=mdInk] (1,8) rectangle (2,9);
+    % Top-right finder
+    \draw[fill=mdInk] (7,7) rectangle (10,10);
+    \draw[fill=mdWhite, draw=mdWhite] (7.5,7.5) rectangle (9.5,9.5);
+    \draw[fill=mdInk] (8,8) rectangle (9,9);
+    % Bottom-left finder
+    \draw[fill=mdInk] (0,0) rectangle (3,3);
+    \draw[fill=mdWhite, draw=mdWhite] (0.5,0.5) rectangle (2.5,2.5);
+    \draw[fill=mdInk] (1,1) rectangle (2,2);
+    % Data modules
+    \foreach \x/\y in {4/9, 5/8, 4/6, 5/5, 6/6, 4/4, 6/4, 8/5, 9/4, 7/3, 4/2, 5/1, 6/2, 8/2, 9/1, 7/0, 8/0, 4/0, 1/5, 2/4} {
+      \fill[mdInk] (\x, \y) rectangle (\x+0.9, \y+0.9);
+    }
+  \end{scope}
+  % Bottom descriptors
+  \node[sub note] at (2.75, 0.96) {Optical laser/camera reads 1D bars or 2D grid};
+  \node[use tag] at (2.75, 0.38) {Uses: Supermarkets, ID cards, web URLs};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

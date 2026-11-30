@@ -1,0 +1,82 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    catbox/.style={
+        rounded corners=4pt,
+        line width=0.9pt,
+        inner sep=7pt,
+        text width=7.55cm,
+        minimum height=4.10cm,
+        align=left,
+        font=\sffamily\scriptsize
+    }
+]
+
+% Header banner
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, 11.45)
+    {Classification of Ghanaian Traditional Dances by Context of Performance};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 11.05)
+    {NaCCA B8.2.1.3.8: Four Major Performance Categories, Authentic Examples, Occasions and Key Features};
+
+% Central root box
+\node[rounded corners=4pt, draw=black!75, fill=black!6, line width=0.9pt,
+      font=\sffamily\bfseries\small, minimum width=9.6cm, minimum height=0.68cm, align=center]
+      (root) at (8.25, 10.22)
+      {GHANAIAN TRADITIONAL DANCE TYPES};
+
+% Top row: Religious/Ritual and War Dances (y = 9.35 down to ~5.25)
+\node[catbox, draw=violet!75!black, fill=violet!4, anchor=north west] (rel) at (0, 9.35) {
+    {\bfseries\small\color{violet!80!black}1. Religious / Ritual Dances}\\[4pt]
+    \textbf{Context \& Occasions:} Shrine worship, divination, spiritual healing, puberty rites (\textit{Dipo}) and purification ceremonies.\\[3.5pt]
+    \textbf{Authentic Dances:} \textbf{Akom} (Akan), \textbf{Tigari} (Northern/Akan), \textbf{Yeve} (Ewe), \textbf{Klama} (Krobo/Ga-Dangme).\\[3.5pt]
+    \textbf{Costumes \& Props:} White calico cloth, raffia skirts, white clay (\textit{hyire}), beads, cowries, talismans, flywhisks.\\[3.5pt]
+    \textbf{Instruments:} Shrine drums (\textit{atumpan, brekete, sogo}), iron bells (\textit{dawuro, gankogui}), gourd rattles.
+};
+
+\node[catbox, draw=red!75!black, fill=red!4, anchor=north west] (war) at (8.48, 9.35) {
+    {\bfseries\small\color{red!75!black}2. War Dances}\\[4pt]
+    \textbf{Context \& Occasions:} Historically battle preparation and victory; today warrior funerals, state durbars and festivals.\\[3.5pt]
+    \textbf{Authentic Dances:} \textbf{Asafo} (Fante/Akan), \textbf{Atsiagbekor} (Anlo-Ewe), \textbf{Takai} (Dagomba -- warrior roots), \textbf{Agbadza} (from \textit{Atrikpui}).\\[3.5pt]
+    \textbf{Costumes \& Props:} Red war cloth (\textit{koben}), smocks (\textit{fugu}), company flags (\textit{frankaa}), metal rods, wooden swords, horsetails.\\[3.5pt]
+    \textbf{Instruments:} \textit{Asafokyen}, \textit{atsimevu}, \textit{sogo}, \textit{lunna}, \textit{gungon}, double iron bells, whistles.
+};
+
+% Bottom row: Royal/Court and Socio-Cultural (cleanly spaced below top row)
+\node[catbox, draw=orange!80!black, fill=orange!5, anchor=north west, minimum height=4.25cm] (roy) at (0, 4.45) {
+    {\bfseries\small\color{orange!80!black}3. Royal / Court Dances}\\[4pt]
+    \textbf{Context \& Occasions:} Enstoolment/enskinment of chiefs, royal funerals, \textit{Akwasidae}, \textit{Damba} and grand state durbars.\\[3.5pt]
+    \textbf{Authentic Dances:} \textbf{Fontomfrom} (Akan), \textbf{Kete} (Akan), \textbf{Adowa} (Akan royal/funeral), \textbf{Takai} (Dagomba princes), \textbf{Damba}.\\[3.5pt]
+    \textbf{Costumes \& Props:} Handwoven \textit{Kente} or mourning cloth (\textit{kuntunkuni}), royal smocks, gold beads, white/red handkerchiefs.\\[3.5pt]
+    \textbf{Instruments:} \textit{Bommaa} (fontomfrom), \textit{atumpan}, \textit{kwadum}, \textit{apentemma}, \textit{lunna}, \textit{dawuro}.
+};
+
+\node[catbox, draw=teal!75!black, fill=teal!4, anchor=north west, minimum height=4.25cm] (soc) at (8.48, 4.45) {
+    {\bfseries\small\color{teal!80!black}4. Socio-Cultural, Recreational \& Occupational}\\[4pt]
+    \textbf{Context \& Occasions:} Festivals, bumper harvests, weddings, naming ceremonies, community joy, farming and hunting life.\\[3.5pt]
+    \textbf{Authentic Dances:} \textbf{Kpanlogo} (Ga), \textbf{Borborbor} \& \textbf{Agbadza} (Ewe), \textbf{Bamaya} (Dagomba), \textbf{Bawa} (Dagaaba), \textbf{Nagla} (Upper East), \textbf{Kundum} (Nzema/Ahanta), \textbf{Apatampa} (Fante).\\[3.5pt]
+    \textbf{Costumes \& Props:} Bright cloth wraps, \textit{kaba} \& slit, white handkerchiefs, ankle jingles, smocks.\\[3.5pt]
+    \textbf{Instruments:} \textit{Kpanlogo} drums, \textit{vuga}, \textit{gyil} xylophone, \textit{lunna}, \textit{axatse}, \textit{gankogui}.
+};
+
+% Clean connector arrows in the generous 0.80cm central/horizontal channels
+\coordinate (midX) at (8.25, 0);
+\draw[->, line width=1.1pt, violet!75!black] (root.south) -- (8.25, 9.65) -| (rel.north);
+\draw[->, line width=1.1pt, red!75!black] (root.south) -- (8.25, 9.65) -| (war.north);
+\draw[line width=1.0pt, black!45] (8.25, 9.65) -- (8.25, 4.80);
+\draw[->, line width=1.1pt, orange!80!black] (8.25, 4.80) -| (roy.north);
+\draw[->, line width=1.1pt, teal!75!black] (8.25, 4.80) -| (soc.north);
+
+% Auto-sized bottom exam-readiness bar anchored cleanly below both bottom cards
+\node[rounded corners=3.5pt, draw=black!50, fill=black!4, line width=0.75pt,
+      inner sep=6pt, text width=16.05cm, align=center, font=\sffamily\scriptsize,
+      anchor=north west] at (0, -0.15)
+    {\textbf{BECE Context Note:} Some dances span two contexts over time --- e.g.\ \textbf{Takai} (Dagomba war \& royal court), \textbf{Agbadza} (war origins, now social/funeral),\\and \textbf{Bamaya} (rain ritual origins, now harvest/recreational). Circular movement across Ghanaian dance symbolises \textbf{togetherness and community}.};
+
+\end{tikzpicture}
+\end{document}

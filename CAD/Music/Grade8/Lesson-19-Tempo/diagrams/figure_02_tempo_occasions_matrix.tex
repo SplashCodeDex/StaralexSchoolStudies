@@ -1,0 +1,115 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth
+]
+
+% ================= TITLE =================
+\node[font=\sffamily\bfseries\large, anchor=west] at (0, 8.65)
+    {A. Matching Musical Tempo to Moods, Movements and Ghanaian Occasions};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 8.25)
+    {Musicians choose slow, moderate or fast tempos to fit the cultural setting, emotion and physical energy of each event.};
+
+% ================= THREE-COLUMN MATRIX (width = 18.0 cm) =================
+% Generous bottom padding (y = 1.85 .. 7.90) + ragged-right text (no ugly mid-word hyphens!)
+
+% --- COLUMN 1: SLOW TEMPO ---
+\draw[rounded corners=5pt, draw=blue!70!black, fill=blue!3, line width=0.9pt] (0, 1.85) rectangle (5.75, 7.90);
+\fill[blue!75!black, rounded corners=4pt] (0, 6.84) rectangle (5.75, 7.90);
+\node[font=\sffamily\bfseries\normalsize, text=white] at (2.875, 7.56) {1. SLOW TEMPO};
+\node[font=\sffamily\bfseries\scriptsize, text=blue!15] at (2.875, 7.12) {Largo $\cdot$ Adagio \ (40--74 BPM)};
+
+\node[font=\sffamily\bfseries\scriptsize, text=blue!75!black, anchor=west] at (0.28, 6.50) {MOOD \& EMOTION};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (0.28, 6.32)
+    {Solemn, mournful, peaceful, respectful, soothing and meditative.};
+
+\draw[blue!25, line width=0.5pt] (0.25, 5.46) -- (5.50, 5.46);
+\node[font=\sffamily\bfseries\scriptsize, text=blue!75!black, anchor=west] at (0.28, 5.18) {GHANAIAN \& EVERYDAY OCCASIONS};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (0.28, 4.98)
+    {$\bullet$ Funerals \& dirges (solemn \textit{Adowa}, \textit{Nnwomkoro} laments)\\[2pt]
+     $\bullet$ Quiet church worship \& prayers\\[2pt]
+     $\bullet$ Lullabies putting babies to sleep\\[2pt]
+     $\bullet$ Personal study, rest \& reflection};
+
+\draw[blue!25, line width=0.5pt] (0.25, 3.16) -- (5.50, 3.16);
+\node[font=\sffamily\bfseries\scriptsize, text=blue!75!black, anchor=west] at (0.28, 2.88) {MOVEMENT \& EXPRESSION};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (0.28, 2.68)
+    {Slow, graceful hand gestures, calm swaying and dignified stillness.};
+
+% --- COLUMN 2: MODERATE TEMPO ---
+\draw[rounded corners=5pt, draw=teal!70!black, fill=teal!3, line width=0.9pt] (6.12, 1.85) rectangle (11.87, 7.90);
+\fill[teal!75!black, rounded corners=4pt] (6.12, 6.84) rectangle (11.87, 7.90);
+\node[font=\sffamily\bfseries\normalsize, text=white] at (8.995, 7.56) {2. MODERATE TEMPO};
+\node[font=\sffamily\bfseries\scriptsize, text=teal!15] at (8.995, 7.12) {Andante $\cdot$ Moderato \ (74--116 BPM)};
+
+\node[font=\sffamily\bfseries\scriptsize, text=teal!75!black, anchor=west] at (6.40, 6.50) {MOOD \& EMOTION};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (6.40, 6.32)
+    {Steady, dignified, confident, orderly, balanced and purposeful.};
+
+\draw[teal!25, line width=0.5pt] (6.37, 5.46) -- (11.62, 5.46);
+\node[font=\sffamily\bfseries\scriptsize, text=teal!75!black, anchor=west] at (6.40, 5.18) {GHANAIAN \& EVERYDAY OCCASIONS};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (6.40, 4.98)
+    {$\bullet$ National Anthem \& morning assembly\\[2pt]
+     $\bullet$ 6th March Independence march-past\\[2pt]
+     $\bullet$ Stately royal processions (\textit{Fontomfrom})\\[2pt]
+     $\bullet$ Speech-day choral hymns \& storytelling};
+
+\draw[teal!25, line width=0.5pt] (6.37, 3.16) -- (11.62, 3.16);
+\node[font=\sffamily\bfseries\scriptsize, text=teal!75!black, anchor=west] at (6.40, 2.88) {MOVEMENT \& EXPRESSION};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (6.40, 2.68)
+    {Regular walking steps, disciplined parade marching and poised posture.};
+
+% --- COLUMN 3: FAST TEMPO ---
+\draw[rounded corners=5pt, draw=red!72!black, fill=orange!4, line width=0.9pt] (12.25, 1.85) rectangle (18.00, 7.90);
+\fill[red!75!black, rounded corners=4pt] (12.25, 6.84) rectangle (18.00, 7.90);
+\node[font=\sffamily\bfseries\normalsize, text=white] at (15.125, 7.56) {3. FAST TEMPO};
+\node[font=\sffamily\bfseries\scriptsize, text=orange!20] at (15.125, 7.12) {Allegro $\cdot$ Presto \ (116--200 BPM)};
+
+\node[font=\sffamily\bfseries\scriptsize, text=red!75!black, anchor=west] at (12.53, 6.50) {MOOD \& EMOTION};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (12.53, 6.32)
+    {Joyful, lively, exciting, energetic, triumphant and celebratory.};
+
+\draw[red!25, line width=0.5pt] (12.50, 5.46) -- (17.75, 5.46);
+\node[font=\sffamily\bfseries\scriptsize, text=red!75!black, anchor=west] at (12.53, 5.18) {GHANAIAN \& EVERYDAY OCCASIONS};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (12.53, 4.98)
+    {$\bullet$ Festivals (Homowo, Hogbetsotso, Aboakyir)\\[2pt]
+     $\bullet$ Weddings, birthdays \& dance parties\\[2pt]
+     $\bullet$ Energetic dances (\textit{Kpanlogo}, \textit{Borborbor}, \textit{Agbadza})\\[2pt]
+     $\bullet$ School sports-day cheering \& jama};
+
+\draw[red!25, line width=0.5pt] (12.50, 3.16) -- (17.75, 3.16);
+\node[font=\sffamily\bfseries\scriptsize, text=red!75!black, anchor=west] at (12.53, 2.88) {MOVEMENT \& EXPRESSION};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=5.15cm] at (12.53, 2.68)
+    {Energetic rhythmic footwork, brisk clapping, athletic leaps and rapid drumming.};
+
+% ================= PANEL B: BECE SCENARIO PRACTICE CARDS =================
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, 1.24)
+    {B. BECE Occasion-Matching Practice Cards (Used in Exercise Question 17)};
+
+\draw[rounded corners=4pt, draw=black!40, fill=black!2, line width=0.75pt] (0, -0.92) rectangle (18.00, 0.96);
+
+% Card A
+\draw[rounded corners=3pt, draw=blue!60!black, fill=white, line width=0.8pt] (0.35, -0.68) rectangle (5.75, 0.72);
+\node[font=\sffamily\bfseries\small, text=blue!75!black, anchor=west] at (0.58, 0.44) {Occasion A};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=4.95cm] at (0.58, 0.22)
+    {A royal funeral dirge with graceful, unhurried \textit{Adowa} hand gestures and solemn mourning songs.};
+
+% Card B
+\draw[rounded corners=3pt, draw=teal!65!black, fill=white, line width=0.8pt] (6.30, -0.68) rectangle (11.70, 0.72);
+\node[font=\sffamily\bfseries\small, text=teal!75!black, anchor=west] at (6.53, 0.44) {Occasion B};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=4.95cm] at (6.53, 0.22)
+    {JHS cadets marching evenly in step during the 6th March Independence Day parade.};
+
+% Card C
+\draw[rounded corners=3pt, draw=red!70!black, fill=white, line width=0.8pt] (12.25, -0.68) rectangle (17.65, 0.72);
+\node[font=\sffamily\bfseries\small, text=red!75!black, anchor=west] at (12.48, 0.44) {Occasion C};
+\node[font=\sffamily\scriptsize, text=black!85, anchor=north west, align=flush left, text width=4.95cm] at (12.48, 0.22)
+    {A lively wedding reception featuring energetic \textit{Kpanlogo} drumming and party dancing.};
+
+\end{tikzpicture}
+\end{document}

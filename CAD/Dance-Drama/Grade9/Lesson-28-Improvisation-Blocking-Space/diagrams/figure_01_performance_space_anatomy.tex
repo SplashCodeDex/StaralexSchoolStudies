@@ -1,0 +1,157 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    zone/.style={
+        font=\sffamily\scriptsize,
+        align=center
+    }
+]
+
+% Title and subtitle
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, 11.45)
+    {Anatomy of a Proscenium Performance Space and the Nine Stage Areas};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 11.05)
+    {Bird's-eye plan showing theatre sections and stage directions named from the \textbf{performer's perspective facing the audience}};
+
+% ================= OUTER THEATRE SHELL (Backstage + Wings + Main Stage) =================
+% Coordinates: x from 0.0 to 16.0, main stage x from 2.8 to 13.2 (width 10.4), y from 4.0 to 9.1 (height 5.1)
+% Backstage: x=0.0..16.0, y=9.1..10.55
+\draw[fill=black!8, draw=black!65, line width=0.9pt] (0.0, 9.10) rectangle (16.0, 10.55);
+% Dressing room (top left) & Green room (top right) inside backstage band
+\draw[fill=black!13, draw=black!55, line width=0.7pt] (0.0, 9.10) rectangle (3.20, 10.55);
+\node[zone, text=black!85] at (1.60, 9.83) {\textbf{DRESSING}\\\textbf{ROOMS}\\[-1pt]\tiny Costumes \& make-up};
+
+\draw[fill=black!13, draw=black!55, line width=0.7pt] (12.80, 9.10) rectangle (16.0, 10.55);
+\node[zone, text=black!85] at (14.40, 9.83) {\textbf{GREEN}\\\textbf{ROOM}\\[-1pt]\tiny Performers' lounge};
+
+\node[zone, text=black!85] at (8.00, 9.83)
+    {\textbf{BACKSTAGE (Rear Crossover \& Storage)}\\[-1pt]\tiny Hidden space behind backdrop for scenery storage, set changes and unseen crossing};
+
+% Back curtain / cyclorama line
+\draw[line width=1.4pt, black!75, densely dashed] (2.80, 9.10) -- (13.20, 9.10);
+
+% ================= WINGS (Left & Right of Main Stage) =================
+% Left of page = Actor's Right = Wing (Stage Right)
+\draw[fill=orange!8, draw=orange!65!black, line width=0.85pt] (0.0, 4.00) rectangle (2.80, 9.10);
+\node[zone, text=orange!75!black] at (1.22, 6.75)
+    {\textbf{WINGS}\\\textbf{(Stage Right)}\\[4pt]\tiny Concealed side area\\[-1pt]\tiny where actors wait\\[-1pt]\tiny before entering \&\\[-1pt]\tiny store hand props};
+% Wing masking legs (short horizontal lines, clear of text)
+\foreach \wy in {5.1, 6.5, 7.9} {
+    \draw[line width=1.6pt, black!65] (2.42, \wy) -- (2.80, \wy);
+}
+
+% Right of page = Actor's Left = Wing (Stage Left)
+\draw[fill=orange!8, draw=orange!65!black, line width=0.85pt] (13.20, 4.00) rectangle (16.0, 9.10);
+\node[zone, text=orange!75!black] at (14.78, 6.75)
+    {\textbf{WINGS}\\\textbf{(Stage Left)}\\[4pt]\tiny Concealed side area\\[-1pt]\tiny for unseen entrances,\\[-1pt]\tiny exits \& quick\\[-1pt]\tiny prop cues};
+\foreach \wy in {5.1, 6.5, 7.9} {
+    \draw[line width=1.6pt, black!65] (13.20, \wy) -- (13.58, \wy);
+}
+
+% ================= MAIN STAGE — 9 STAGE AREAS GRID =================
+% x = 2.80 to 13.20 (cols: 2.80..6.267, 6.267..9.733, 9.733..13.20)
+% y = 4.00 to 9.10 (rows: 4.00..5.70, 5.70..7.40, 7.40..9.10)
+\draw[fill=blue!5, draw=blue!70!black, line width=1.0pt] (2.80, 4.00) rectangle (13.20, 9.10);
+
+% Highlight Centre Stage softly
+\fill[blue!12] (6.267, 5.70) rectangle (9.733, 7.40);
+
+% Internal grid lines
+\draw[dashed, blue!55!black, line width=0.7pt] (6.267, 4.00) -- (6.267, 9.10);
+\draw[dashed, blue!55!black, line width=0.7pt] (9.733, 4.00) -- (9.733, 9.10);
+\draw[dashed, blue!55!black, line width=0.7pt] (2.80, 5.70) -- (13.20, 5.70);
+\draw[dashed, blue!55!black, line width=0.7pt] (2.80, 7.40) -- (13.20, 7.40);
+
+% Row 1: Upstage (y center = 8.25)
+\node[zone, text=blue!80!black] at (4.533, 8.25) {\textbf{\small UR}\\[1pt]\scriptsize Upstage Right};
+\node[zone, text=blue!80!black] at (8.000, 8.25) {\textbf{\small UC}\\[1pt]\scriptsize Upstage Centre};
+\node[zone, text=blue!80!black] at (11.467, 8.25) {\textbf{\small UL}\\[1pt]\scriptsize Upstage Left};
+
+% Row 2: Centre (y center = 6.55)
+\node[zone, text=blue!80!black] at (4.533, 6.55) {\textbf{\small SR / CR}\\[1pt]\scriptsize Stage Right\\[-1pt]\tiny (Centre Right)};
+\node[zone, text=blue!90!black] at (8.000, 6.55) {\textbf{\small CS (C)}\\[1pt]\scriptsize\textbf{Centre Stage}\\[-1pt]\tiny (Strongest focus)};
+\node[zone, text=blue!80!black] at (11.467, 6.55) {\textbf{\small SL / CL}\\[1pt]\scriptsize Stage Left\\[-1pt]\tiny (Centre Left)};
+
+% Row 3: Downstage (y center = 4.85)
+\node[zone, text=blue!80!black] at (4.533, 4.85) {\textbf{\small DR}\\[1pt]\scriptsize Downstage Right};
+\node[zone, text=blue!80!black] at (8.000, 4.85) {\textbf{\small DC}\\[1pt]\scriptsize Downstage Centre};
+\node[zone, text=blue!80!black] at (11.467, 4.85) {\textbf{\small DL}\\[1pt]\scriptsize Downstage Left};
+
+% Subtle "FURTHEST FROM AUDIENCE" / "CLOSEST TO AUDIENCE" edge markers inside wings border? Place cleanly on outer margin?
+% Actually put neat side arrows inside left/right edges of main stage? No, keep inside clean; put an orientation badge below backstage or inside top-right? Better: clean arrows on the left/right edges below wings!
+
+% ================= PROSCENIUM ARCH & MAIN CURTAIN =================
+% Structural piers flanking the stage opening at y = 3.68 .. 4.18
+\draw[fill=black!75, draw=black, line width=0.8pt] (0.0, 3.65) rectangle (3.00, 4.00);
+\draw[fill=black!75, draw=black, line width=0.8pt] (13.00, 3.65) rectangle (16.0, 4.00);
+% Main curtain line across opening
+\draw[line width=1.6pt, red!70!black, dash pattern=on 5pt off 3pt] (3.00, 3.83) -- (13.00, 3.83);
+
+% Labels for Proscenium Arch (outside piers, clean leader arrows)
+\node[font=\sffamily\scriptsize\bfseries, text=black!85, fill=white, inner sep=2pt] at (1.50, 3.30) {PROSCENIUM ARCH};
+\draw[->, black!75, line width=0.7pt] (1.50, 3.45) -- (1.50, 3.65);
+\node[font=\sffamily\scriptsize\bfseries, text=black!85, fill=white, inner sep=2pt] at (14.50, 3.30) {PROSCENIUM ARCH};
+\draw[->, black!75, line width=0.7pt] (14.50, 3.45) -- (14.50, 3.65);
+
+% Main curtain label
+\node[font=\sffamily\tiny\bfseries, text=red!75!black, fill=white, inner sep=1.5pt] at (8.00, 3.83) {PROSCENIUM OPENING / MAIN CURTAIN LINE};
+
+% ================= APRON (FORESTAGE) =================
+\draw[fill=teal!12, draw=teal!70!black, line width=0.95pt]
+    (3.25, 3.65) -- (12.75, 3.65)
+    .. controls (12.40, 2.55) and (10.60, 2.38) .. (8.00, 2.38)
+    .. controls (5.40, 2.38) and (3.60, 2.55) .. (3.25, 3.65) -- cycle;
+
+\node[zone, text=teal!80!black] at (8.00, 3.05)
+    {\textbf{APRON (Forestage)}\\[-1pt]\tiny Extends beyond proscenium arch towards audience --- used for narration \& \textbf{asides}};
+
+% ================= ORCHESTRA PIT =================
+\draw[fill=black!7, draw=black!55, line width=0.75pt]
+    (4.20, 2.26)
+    .. controls (5.60, 2.02) and (10.40, 2.02) .. (11.80, 2.26)
+    -- (11.60, 1.72)
+    .. controls (10.30, 1.48) and (5.70, 1.48) .. (4.40, 1.72) -- cycle;
+\node[font=\sffamily\tiny\bfseries, text=black!75] at (8.00, 1.86) {ORCHESTRA PIT (Lowered space for live musicians / drummers)};
+
+% ================= AUDITORIUM (HOUSE / OUT FRONT) =================
+\draw[rounded corners=4pt, fill=black!3, draw=black!55, line width=0.85pt] (0.0, 0.05) rectangle (16.0, 1.42);
+\node[font=\sffamily\footnotesize\bfseries, text=black!85] at (6.20, 1.08)
+    {AUDITORIUM (House / Out Front)};
+\node[font=\sffamily\scriptsize, text=black!65] at (6.20, 0.72)
+    {Audience seating area facing the stage \quad $\uparrow$ \quad (Viewers look UP towards Upstage)};
+
+% Subtle curved seating arcs on left side of auditorium (cleanly below text)
+\foreach \ry in {0.20, 0.36} {
+    \draw[black!30, line width=0.7pt] (0.9, \ry) .. controls (3.2, \ry+0.10) and (9.2, \ry+0.10) .. (11.5, \ry);
+}
+
+% Control booth (Lighting & Sound Booth) at rear-right of Auditorium
+\draw[rounded corners=2pt, fill=blue!8, draw=blue!60!black, line width=0.75pt] (12.35, 0.22) rectangle (15.75, 1.25);
+\node[zone, text=blue!80!black] at (14.05, 0.74)
+    {\textbf{CONTROL BOOTH}\\[-1pt]\tiny Lighting \& sound\\[-1pt]\tiny technicians};
+
+% ================= PERSPECTIVE REMINDER CALLOUTS (Left & Right empty space beside Apron) =================
+\draw[rounded corners=3pt, fill=blue!4, draw=blue!55!black, line width=0.7pt] (0.0, 1.65) rectangle (3.65, 2.95);
+\node[font=\sffamily\tiny, align=left, text width=3.38cm, text=black!85] at (1.83, 2.30) {
+    \textbf{\color{blue!75!black}Actor's Perspective Rule:}\\[1pt]
+    Stand on stage facing viewers ($\downarrow$):\\
+    $\bullet$ Your \textbf{right} = Stage Right (left of plan)\\
+    $\bullet$ Your \textbf{left} = Stage Left (right of plan)
+};
+
+\draw[rounded corners=3pt, fill=teal!5, draw=teal!60!black, line width=0.7pt] (12.35, 1.65) rectangle (16.0, 2.95);
+\node[font=\sffamily\tiny, align=left, text width=3.38cm, text=black!85] at (14.18, 2.30) {
+    \textbf{\color{teal!75!black}Stage Depth Terms:}\\[1pt]
+    $\bullet$ \textbf{Upstage (U):} rear, furthest from viewers\\
+    $\bullet$ \textbf{Centre (C):} middle playing depth\\
+    $\bullet$ \textbf{Downstage (D):} front, near viewers
+};
+
+\end{tikzpicture}
+\end{document}

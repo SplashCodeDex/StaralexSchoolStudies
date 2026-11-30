@@ -1,0 +1,168 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth
+]
+
+% Semibreve (whole note) macro
+\newcommand{\wholenote}[3][black]{%
+    \fill[white] (#2, #3) ellipse (0.175 and 0.112);
+    \draw[line width=1.35pt, #1] (#2, #3) ellipse (0.175 and 0.112);
+    \draw[line width=0.55pt, #1] (#2-0.07, #3+0.068) .. controls (#2-0.11, #3) .. (#2-0.07, #3-0.068);
+    \draw[line width=0.55pt, #1] (#2+0.07, #3+0.068) .. controls (#2+0.11, #3) .. (#2+0.07, #3-0.068);
+}
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0.15, 8.18)
+    {A. The I -- vi -- IV -- V Ostinato Bass Line in C Major (Bass Staff, 4/4 Time)};
+\node[font=\sffamily\scriptsize, text=black!70, anchor=west] at (0.15, 7.80)
+    {Four-bar repeating bass roots (\textbf{C -- A -- F -- G} / \textbf{d -- l$_1$ -- f$_1$ -- s$_1$}). Primary chords (\textbf{I, IV, V}) shaded blue; minor chord (\textbf{vi}) shaded amber.};
+
+% ================= PANEL A: BASS STAFF =================
+% Staff lines at y = 4.65 + k*0.34  (k=0: G2=4.65, B2=4.99, D3=5.33, F3=5.67, A3=6.01; half-step = 0.17)
+% Key pitches: F2 = 4.48, G2 = 4.65, A2 = 4.82, C3 = 5.16
+\def\ybase{4.65}
+\def\sp{0.34}
+\def\staffL{0.20}
+\def\staffR{16.80}
+
+% Highlight columns per bar:
+% Bar 1: 2.50..6.00 (cx=4.25), Bar 2: 6.00..9.50 (cx=7.75), Bar 3: 9.50..13.00 (cx=11.25), Bar 4: 13.00..16.50 (cx=14.75)
+\fill[blue!7, rounded corners=3pt]   (2.68, 2.52) rectangle (5.84, 6.42);
+\fill[orange!9, rounded corners=3pt] (6.16, 2.52) rectangle (9.34, 6.42);
+\fill[blue!7, rounded corners=3pt]   (9.66, 2.52) rectangle (12.84, 6.42);
+\fill[blue!7, rounded corners=3pt]   (13.16, 2.52) rectangle (16.34, 6.42);
+
+% Five staff lines
+\foreach \k in {0,1,2,3,4} {
+    \draw[line width=0.65pt, black!85] (\staffL, \ybase+\k*\sp) -- (\staffR, \ybase+\k*\sp);
+}
+
+% Opening bar line
+\draw[line width=0.9pt] (\staffL, \ybase) -- (\staffL, \ybase+4*\sp);
+
+% Opening repeat sign (||:) at x = 2.40
+\draw[line width=2.0pt] (2.36, \ybase) -- (2.36, \ybase+4*\sp);
+\draw[line width=0.75pt] (2.49, \ybase) -- (2.49, \ybase+4*\sp);
+\fill[black] (2.60, \ybase+1.5*\sp) circle (0.052);
+\fill[black] (2.60, \ybase+2.5*\sp) circle (0.052);
+
+% Internal bar lines
+\foreach \bx in {6.00, 9.50, 13.00} {
+    \draw[line width=0.8pt, black!85] (\bx, \ybase) -- (\bx, \ybase+4*\sp);
+}
+
+% Closing repeat sign (:||) at x = 16.80
+\fill[black] (16.46, \ybase+1.5*\sp) circle (0.052);
+\fill[black] (16.46, \ybase+2.5*\sp) circle (0.052);
+\draw[line width=0.75pt] (16.64, \ybase) -- (16.64, \ybase+4*\sp);
+\draw[line width=2.2pt] (16.80, \ybase) -- (16.80, \ybase+4*\sp);
+
+% Bass Clef (F-clef) anchored on line 4 (F3 = \ybase + 3*\sp = 5.67)
+\begin{scope}[shift={(0.42, \ybase)}]
+    \fill[black] (0.22, 1.02) circle (0.105);
+    \draw[line width=1.75pt, black, line cap=round]
+        (0.22, 1.02)
+        .. controls (0.22, 1.36) and (0.78, 1.40) .. (0.88, 1.02)
+        .. controls (0.96, 0.68) and (0.62, 0.25) .. (0.12, 0.04);
+    \fill[black] (1.08, 1.19) circle (0.058);
+    \fill[black] (1.08, 0.85) circle (0.058);
+\end{scope}
+
+% Time signature 4/4 at x = 1.92
+\node[font=\sffamily\bfseries\Large, black] at (1.92, \ybase+3.0*\sp) {4};
+\node[font=\sffamily\bfseries\Large, black] at (1.92, \ybase+1.0*\sp) {4};
+
+% Ostinato Bass Semibreves (4 beats each)
+% Bar 1: C3 (2nd space = 5.16)
+\wholenote[blue!75!black]{4.25}{5.16}
+% Bar 2: A2 (1st space = 4.82)
+\wholenote[orange!75!black]{7.75}{4.82}
+% Bar 3: F2 (space below 1st line = 4.48)
+\wholenote[blue!75!black]{11.25}{4.48}
+% Bar 4: G2 (1st line = 4.65)
+\wholenote[blue!75!black]{14.75}{4.65}
+
+% Bar labels above staff
+\node[font=\sffamily\bfseries\scriptsize, text=blue!75!black]   at (4.25, 6.60)  {Bar 1 (4 beats)};
+\node[font=\sffamily\bfseries\scriptsize, text=orange!75!black] at (7.75, 6.60)  {Bar 2 (4 beats)};
+\node[font=\sffamily\bfseries\scriptsize, text=blue!75!black]   at (11.25, 6.60) {Bar 3 (4 beats)};
+\node[font=\sffamily\bfseries\scriptsize, text=blue!75!black]   at (14.75, 6.60) {Bar 4 (4 beats)};
+
+% Loop-back ostinato arrow cleanly above bar labels
+\draw[->, line width=1.15pt, teal!75!black, rounded corners=8pt]
+    (16.15, 6.76) -- (16.15, 7.26) -- (2.95, 7.26) -- (2.95, 6.76);
+\node[font=\sffamily\bfseries\scriptsize, text=teal!80!black, fill=white, inner sep=3pt]
+    at (9.55, 7.26) {Repeat continuously (Ostinato Bass Loop: I $\to$ vi $\to$ IV $\to$ V $\to$ I)};
+
+% Row headings to left of bar columns
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=black!70] at (2.42, 4.02) {Chord:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=black!70] at (2.42, 3.60) {Bass Root:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=black!70] at (2.42, 3.18) {Full Triad:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=black!70] at (2.42, 2.76) {Solfa Triad:};
+
+% Bar metadata
+\foreach \x/\ch/\rt/\tri/\sol/\col in {
+    4.25/{\textbf{I} (C Major)}/{C \;(d)}/{C -- E -- G}/{d -- m -- s}/blue!75!black,
+    7.75/{\textbf{vi} (A Minor)}/{A \;(l$_1$)}/{A -- C -- E}/{l -- d' -- m'}/orange!75!black,
+    11.25/{\textbf{IV} (F Major)}/{F \;(f$_1$)}/{F -- A -- C}/{f -- l -- d'}/blue!75!black,
+    14.75/{\textbf{V} (G Major)}/{G \;(s$_1$)}/{G -- B -- D}/{s -- t -- r'}/blue!75!black%
+} {
+    \node[font=\sffamily\small, text=\col] at (\x, 4.02) {\ch};
+    \node[font=\sffamily\bfseries\scriptsize, text=black!85] at (\x, 3.60) {\rt};
+    \node[font=\sffamily\scriptsize, text=black!85] at (\x, 3.18) {\tri};
+    \node[font=\sffamily\scriptsize, text=black!75] at (\x, 2.76) {\sol};
+}
+
+\draw[black!18, line width=0.45pt] (0.20, 4.28) -- (16.80, 4.28);
+\draw[black!18, line width=0.45pt] (0.20, 2.48) -- (16.80, 2.48);
+
+% ================= PANEL B: HARMONIC FLOW CYCLE =================
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0.15, 2.12)
+    {B. Harmonic Cycle and Smooth Common-Tone Connections};
+
+% 4 boxes across 0.20..16.80: width=3.40, gap=1.00
+\draw[rounded corners=4pt, draw=blue!65!black, fill=blue!5, line width=0.9pt]     (0.20, 0.56) rectangle (3.60, 1.72);
+\draw[rounded corners=4pt, draw=orange!70!black, fill=orange!7, line width=0.9pt] (4.60, 0.56) rectangle (8.00, 1.72);
+\draw[rounded corners=4pt, draw=blue!65!black, fill=blue!5, line width=0.9pt]     (9.00, 0.56) rectangle (12.40, 1.72);
+\draw[rounded corners=4pt, draw=teal!70!black, fill=teal!6, line width=0.9pt]     (13.40, 0.56) rectangle (16.80, 1.72);
+
+\node[font=\sffamily\bfseries\footnotesize, text=blue!75!black]   at (1.90, 1.46) {I --- Tonic (C)};
+\node[font=\sffamily\scriptsize\bfseries]                         at (1.90, 1.12) {C -- E -- G};
+\node[font=\sffamily\tiny, text=black!70]                         at (1.90, 0.78) {Stable ``home'' chord};
+
+\node[font=\sffamily\bfseries\footnotesize, text=orange!75!black] at (6.30, 1.46) {vi --- Submediant (Am)};
+\node[font=\sffamily\scriptsize\bfseries]                         at (6.30, 1.12) {A -- C -- E};
+\node[font=\sffamily\tiny, text=black!70]                         at (6.30, 0.78) {Warm, reflective minor colour};
+
+\node[font=\sffamily\bfseries\footnotesize, text=blue!75!black]   at (10.70, 1.46) {IV --- Subdominant (F)};
+\node[font=\sffamily\scriptsize\bfseries]                         at (10.70, 1.12) {F -- A -- C};
+\node[font=\sffamily\tiny, text=black!70]                         at (10.70, 0.78) {Open, lifting progression};
+
+\node[font=\sffamily\bfseries\footnotesize, text=teal!75!black]   at (15.10, 1.46) {V --- Dominant (G)};
+\node[font=\sffamily\scriptsize\bfseries]                         at (15.10, 1.12) {G -- B -- D};
+\node[font=\sffamily\tiny, text=black!70]                         at (15.10, 0.78) {Tension pulling back to I};
+
+% Forward arrows + common-tone notes
+\draw[->, line width=1.05pt, black!75] (3.66, 1.14) -- (4.54, 1.14);
+\node[font=\sffamily\tiny\bfseries, text=black!75, align=center] at (4.10, 1.44) {shares\\C \& E};
+
+\draw[->, line width=1.05pt, black!75] (8.06, 1.14) -- (8.94, 1.14);
+\node[font=\sffamily\tiny\bfseries, text=black!75, align=center] at (8.50, 1.44) {shares\\A \& C};
+
+\draw[->, line width=1.05pt, black!75] (12.46, 1.14) -- (13.34, 1.14);
+\node[font=\sffamily\tiny\bfseries, text=black!75, align=center] at (12.90, 1.44) {stepwise\\lift F$\to$G};
+
+% Return cadence arrow along bottom
+\draw[->, line width=1.15pt, teal!75!black, rounded corners=6pt]
+    (15.10, 0.56) -- (15.10, 0.12) -- (1.90, 0.12) -- (1.90, 0.54);
+\node[font=\sffamily\scriptsize\bfseries, text=teal!80!black, fill=white, inner sep=3pt]
+    at (8.50, 0.12) {V $\to$ I Cadence Pull: leading note B (t) resolves smoothly upward to tonic C (d')};
+
+\end{tikzpicture}
+\end{document}

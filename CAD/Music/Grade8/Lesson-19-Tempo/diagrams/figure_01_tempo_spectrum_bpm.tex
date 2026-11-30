@@ -1,0 +1,187 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth
+]
+
+% ================= PANEL A: BPM TEMPO SPECTRUM =================
+\node[font=\sffamily\bfseries\large, anchor=west] at (0, 6.25)
+    {A. The Musical Tempo Spectrum --- Italian Markings and Beats Per Minute (BPM)};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 5.85)
+    {Tempo measures the speed of the steady beat. As BPM rises from left to right, music moves from solemn stillness to rapid excitement.};
+
+% Map BPM (40..200) to x (0.8..17.6): x = 0.8 + (bpm - 40) * (16.8 / 160) = 0.8 + (bpm - 40)*0.105
+% 40 -> 0.80, 60 -> 2.90, 72 -> 4.16, 80 -> 5.00, 96 -> 6.68, 100 -> 7.10, 112 -> 8.36,
+% 120 -> 9.20, 140 -> 11.30, 152 -> 12.56, 160 -> 13.40, 168 -> 14.24, 180 -> 15.50, 200 -> 17.60
+
+% Coloured zone bands along spectrum bar (y = 3.15 .. 3.75)
+\fill[blue!75!black, rounded corners=2pt] (0.80, 3.15) rectangle (2.90, 3.75);    % Largo (40-60)
+\fill[blue!50!cyan]                       (2.90, 3.15) rectangle (4.37, 3.75);    % Adagio (60-74)
+\fill[teal!70!black]                      (4.37, 3.15) rectangle (6.89, 3.75);    % Andante (74-98)
+\fill[green!55!black]                     (6.89, 3.15) rectangle (8.78, 3.75);    % Moderato (98-116)
+\fill[orange!85!black]                    (8.78, 3.15) rectangle (13.40, 3.75);   % Allegro (116-160)
+\fill[red!78!black, rounded corners=2pt]  (13.40, 3.15) rectangle (17.60, 3.75);  % Presto (160-200)
+\draw[line width=0.8pt, black!75, rounded corners=2pt] (0.80, 3.15) rectangle (17.60, 3.75);
+
+% Zone short labels inside bar
+\node[font=\sffamily\bfseries\scriptsize, text=white] at (1.85, 3.45) {VERY SLOW};
+\node[font=\sffamily\bfseries\scriptsize, text=white] at (3.64, 3.45) {SLOW};
+\node[font=\sffamily\bfseries\scriptsize, text=white] at (5.63, 3.45) {WALKING};
+\node[font=\sffamily\bfseries\scriptsize, text=white] at (7.84, 3.45) {MEDIUM};
+\node[font=\sffamily\bfseries\scriptsize, text=white] at (11.09, 3.45) {FAST \& LIVELY};
+\node[font=\sffamily\bfseries\scriptsize, text=white] at (15.50, 3.45) {VERY FAST};
+
+% BPM ticks below bar (y = 3.15 down to 2.95)
+\foreach \bpm in {40,60,80,100,120,140,160,180,200} {
+    \pgfmathsetmacro{\tx}{0.80 + (\bpm - 40)*0.105}
+    \draw[line width=0.75pt, black!80] (\tx, 3.15) -- (\tx, 2.96);
+    \node[font=\sffamily\scriptsize\bfseries, text=black!80] at (\tx, 2.74) {\bpm};
+}
+\node[font=\sffamily\scriptsize\bfseries, text=black!65, anchor=east] at (0.62, 2.74) {BPM:};
+
+% Direction arrow above ticks
+\draw[->, line width=1.1pt, black!70] (0.80, 5.45) -- (17.60, 5.45);
+\node[font=\sffamily\scriptsize\bfseries, text=blue!75!black, fill=white, inner sep=2pt, anchor=west]
+    at (0.95, 5.45) {$\longleftarrow$ SLOWER (Fewer beats per minute)};
+\node[font=\sffamily\scriptsize\bfseries, text=red!75!black, fill=white, inner sep=2pt, anchor=east]
+    at (17.45, 5.45) {FASTER (More beats per minute) $\longrightarrow$};
+
+% TOP CALLOUT CARDS (3 evenly spaced: Largo, Andante, Allegro)
+% Card 1: Largo -> x=1.85
+\draw[rounded corners=3pt, draw=blue!75!black, fill=blue!5, line width=0.75pt] (0.25, 4.18) rectangle (3.65, 5.16);
+\node[font=\sffamily\bfseries\small, text=blue!75!black] at (1.95, 4.92) {Largo (40--60)};
+\node[font=\sffamily\scriptsize, text=black!80, align=center] at (1.95, 4.48) {Very slow, broad\\and solemn};
+\draw[->, line width=0.8pt, blue!75!black] (1.85, 4.18) -- (1.85, 3.77);
+
+% Card 2: Andante -> x=5.63
+\draw[rounded corners=3pt, draw=teal!75!black, fill=teal!6, line width=0.75pt] (4.05, 4.18) rectangle (7.85, 5.16);
+\node[font=\sffamily\bfseries\small, text=teal!75!black] at (5.95, 4.92) {Andante (74--98)};
+\node[font=\sffamily\scriptsize, text=black!80, align=center] at (5.95, 4.48) {Steady walking pace\\(flowing, unhurried)};
+\draw[->, line width=0.8pt, teal!75!black] (5.63, 4.18) -- (5.63, 3.77);
+
+% Card 3: Allegro -> x=11.09
+\draw[rounded corners=3pt, draw=orange!80!black, fill=orange!7, line width=0.75pt] (9.15, 4.18) rectangle (13.25, 5.16);
+\node[font=\sffamily\bfseries\small, text=orange!80!black] at (11.20, 4.92) {Allegro (116--160)};
+\node[font=\sffamily\scriptsize, text=black!80, align=center] at (11.20, 4.48) {Fast, lively and bright\\(\textit{Allegretto} = lightly fast)};
+\draw[->, line width=0.8pt, orange!80!black] (11.09, 4.18) -- (11.09, 3.77);
+
+% BOTTOM CALLOUT CARDS (3 evenly spaced: Adagio, Moderato, Presto)
+% Card 4: Adagio -> x=3.64
+\draw[rounded corners=3pt, draw=blue!55!cyan, fill=cyan!6, line width=0.75pt] (1.75, 1.30) rectangle (5.55, 2.28);
+\node[font=\sffamily\bfseries\small, text=blue!55!cyan!90!black] at (3.65, 2.04) {Adagio (60--74)};
+\node[font=\sffamily\scriptsize, text=black!80, align=center] at (3.65, 1.60) {Slow, stately and\\expressive};
+\draw[->, line width=0.8pt, blue!55!cyan] (3.64, 2.28) -- (3.64, 3.13);
+
+% Card 5: Moderato -> x=7.84
+\draw[rounded corners=3pt, draw=green!55!black, fill=green!6, line width=0.75pt] (6.15, 1.30) rectangle (10.15, 2.28);
+\node[font=\sffamily\bfseries\small, text=green!50!black] at (8.15, 2.04) {Moderato (98--116)};
+\node[font=\sffamily\scriptsize, text=black!80, align=center] at (8.15, 1.60) {Moderate, medium\\speed (not rushed)};
+\draw[->, line width=0.8pt, green!55!black] (7.84, 2.28) -- (7.84, 3.13);
+
+% Card 6: Presto -> arrow at x=16.50 (cleanly between 180 and 200!)
+\draw[rounded corners=3pt, draw=red!75!black, fill=red!6, line width=0.75pt] (13.45, 1.30) rectangle (17.60, 2.28);
+\node[font=\sffamily\bfseries\small, text=red!75!black] at (15.52, 2.04) {Presto (160--200)};
+\node[font=\sffamily\scriptsize, text=black!80, align=center] at (15.52, 1.60) {Very fast, hurried\\and exciting};
+\draw[->, line width=0.8pt, red!75!black] (16.50, 2.28) -- (16.50, 3.13);
+
+% ================= PANEL B: METRONOME & TEMPO MODIFIERS =================
+\node[font=\sffamily\bfseries\large, anchor=west] at (0, 0.62)
+    {B. Measuring Tempo (Metronome) and Changing Speed Within a Piece};
+
+% Left Box: Mechanical Metronome (x = 0 .. 7.45, y = -4.25 .. 0.25)
+\draw[rounded corners=4pt, draw=black!45, fill=black!2, line width=0.8pt] (0, -4.25) rectangle (7.45, 0.25);
+\node[font=\sffamily\bfseries\small, text=blue!75!black, anchor=west] at (0.28, -0.10)
+    {1. The Metronome (Beats Per Minute)};
+
+% Draw clean pyramidal metronome centred at x = 1.85
+\begin{scope}[shift={(1.85, -3.72)}]
+    % Outer wooden pyramid body
+    \draw[fill=orange!18, draw=brown!70!black, line width=1.15pt, rounded corners=2pt]
+        (-1.12, 0) -- (-0.42, 3.15) -- (0.42, 3.15) -- (1.12, 0) -- cycle;
+    % Inner scale plate
+    \draw[fill=white, draw=black!55, line width=0.7pt]
+        (-0.56, 0.42) -- (-0.24, 2.90) -- (0.24, 2.90) -- (0.56, 0.42) -- cycle;
+    % Calibrated scale ticks
+    \foreach \yk in {0.92, 1.28, 1.64, 2.00, 2.36, 2.66} {
+        \draw[black!45, line width=0.5pt] (-0.18, \yk) -- (0.18, \yk);
+    }
+    \node[font=\sffamily\tiny\bfseries, text=blue!75!black] at (0, 2.78) {40};
+    \node[font=\sffamily\tiny\bfseries, text=red!75!black]  at (0, 0.72) {200};
+    % Base foot
+    \draw[fill=brown!55!black, draw=brown!70!black] (-1.22, -0.16) rectangle (1.22, 0);
+    % Oscillating pendulum rod tilted right + ghost tilted left
+    \draw[dashed, line width=0.75pt, black!40] (0, 0.42) -- (-0.68, 2.86);
+    \draw[line width=1.35pt, black!85] (0, 0.42) -- (0.68, 2.86);
+    % Sliding counterweight trapezoid on rod
+    \begin{scope}[shift={(0.46, 2.06)}, rotate=-15.5]
+        \draw[fill=blue!65!black, draw=black, line width=0.8pt]
+            (-0.20, -0.14) -- (-0.14, 0.14) -- (0.14, 0.14) -- (0.20, -0.14) -- cycle;
+    \end{scope}
+    % Swing arrows at top
+    \draw[<->, line width=0.95pt, orange!80!black] (-0.56, 2.98) .. controls (0, 3.22) .. (0.56, 2.98);
+    % Pivot screw
+    \fill[black!80] (0, 0.42) circle (0.065);
+\end{scope}
+
+% Metronome callouts on right side of Left Box
+\draw[<-, line width=0.75pt, blue!75!black] (2.48, -1.62) -- (3.35, -1.12);
+\node[font=\sffamily\scriptsize, text=black!85, anchor=west, align=left] at (3.42, -1.08)
+    {\textbf{Sliding weight:}\\Move \textbf{UP} = Slower BPM\\Move \textbf{DOWN} = Faster BPM};
+
+\draw[rounded corners=3pt, draw=blue!50!black, fill=white, line width=0.7pt] (3.35, -2.72) rectangle (7.22, -1.86);
+\node[font=\sffamily\bfseries\scriptsize, text=blue!75!black] at (5.285, -2.08) {Metronome Mark Example:};
+\node[font=\sffamily\scriptsize, text=black!85] at (5.285, -2.46) {\textbf{Crotchet = 120} \ (120 BPM)};
+
+\node[font=\sffamily\scriptsize, text=black!75, anchor=west, align=left] at (3.42, -3.45)
+    {Counts steady ticks per minute\\so every performer keeps the\\exact same speed together.};
+
+% Right Box: Tempo Modifiers (x = 7.80 .. 17.60, y = -4.25 .. 0.25)
+\draw[rounded corners=4pt, draw=black!45, fill=black!2, line width=0.8pt] (7.80, -4.25) rectangle (17.60, 0.25);
+\node[font=\sffamily\bfseries\small, text=teal!75!black, anchor=west] at (8.08, -0.10)
+    {2. Essential Italian Tempo-Change Terms (Gradual \& Return)};
+
+% Row 1: Accelerando
+\draw[rounded corners=3pt, draw=orange!75!black, fill=white, line width=0.75pt] (8.05, -1.28) rectangle (17.35, -0.46);
+\node[font=\sffamily\bfseries\footnotesize, text=orange!80!black, anchor=west] at (8.25, -0.72) {Accelerando (accel.)};
+\node[font=\sffamily\scriptsize, text=black!75, anchor=west] at (8.25, -1.05) {Gradually getting \textbf{faster} (speeding up)};
+% Visual beat dots accelerating (cleanly in x = 14.00 .. 17.05)
+\foreach \dx in {14.00, 14.74, 15.34, 15.82, 16.20, 16.50, 16.74, 16.92} {
+    \fill[orange!80!black] (\dx, -0.78) circle (0.072);
+}
+\draw[->, line width=0.9pt, orange!80!black] (13.95, -1.06) -- (17.08, -1.06);
+
+% Row 2: Ritardando / Rallentando
+\draw[rounded corners=3pt, draw=blue!70!black, fill=white, line width=0.75pt] (8.05, -2.22) rectangle (17.35, -1.40);
+\node[font=\sffamily\bfseries\footnotesize, text=blue!75!black, anchor=west] at (8.25, -1.66) {Ritardando (rit.) / Rallentando (rall.)};
+\node[font=\sffamily\scriptsize, text=black!75, anchor=west] at (8.25, -1.99) {Gradually getting \textbf{slower} (slowing down)};
+% Visual beat dots decelerating (cleanly in x = 14.00 .. 17.05)
+\foreach \dx in {14.00, 14.18, 14.42, 14.72, 15.10, 15.58, 16.18, 16.92} {
+    \fill[blue!75!black] (\dx, -1.72) circle (0.072);
+}
+\draw[->, line width=0.9pt, blue!75!black] (13.95, -2.00) -- (17.08, -2.00);
+
+% Row 3: Poco a poco
+\draw[rounded corners=3pt, draw=teal!70!black, fill=white, line width=0.75pt] (8.05, -3.16) rectangle (17.35, -2.34);
+\node[font=\sffamily\bfseries\footnotesize, text=teal!75!black, anchor=west] at (8.25, -2.60) {Poco a poco};
+\node[font=\sffamily\scriptsize, text=black!75, anchor=west] at (8.25, -2.93) {\textbf{``Little by little''} / gradually};
+% Small stepped progression bars (cleanly in x = 14.20 .. 16.95)
+\foreach \i/\bh in {0/0.14, 1/0.24, 2/0.34, 3/0.44, 4/0.54} {
+    \pgfmathsetmacro{\bx}{14.20 + \i*0.56}
+    \fill[teal!70!black] (\bx, -3.02) rectangle (\bx+0.34, -3.02+\bh);
+}
+
+% Row 4: A tempo
+\draw[rounded corners=3pt, draw=red!70!black, fill=white, line width=0.75pt] (8.05, -4.10) rectangle (17.35, -3.28);
+\node[font=\sffamily\bfseries\footnotesize, text=red!75!black, anchor=west] at (8.25, -3.54) {A tempo};
+\node[font=\sffamily\scriptsize, text=black!75, anchor=west] at (8.25, -3.87) {\textbf{Return to the original speed}};
+% Return arrow icon (cleanly in x = 14.15 .. 16.95)
+\draw[->, line width=1.15pt, red!75!black] (16.85, -3.84) .. controls (16.85, -3.38) and (14.25, -3.38) .. (14.25, -3.82);
+\node[font=\sffamily\tiny\bfseries, text=red!75!black] at (15.55, -3.92) {Back to original BPM};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,114 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    belt/.style={
+        rounded corners=3.5pt,
+        line width=0.85pt,
+        inner sep=6pt,
+        text width=8.65cm,
+        align=left,
+        font=\sffamily\scriptsize
+    }
+]
+
+% Header
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, 10.65)
+    {Ethnic Belts, Signature Dances and Traditional Stage Layout in Ghana};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 10.25)
+    {Left: Regional ethnic distribution of Ghanaian dances \quad$\cdot$\quad Right: Classic performance arena (\textit{Kpanlogo} / festival layout)};
+
+% LEFT PANEL: 4 Ethnic Belts positioned relatively so they can NEVER overlap
+\node[font=\sffamily\bfseries\footnotesize, text=black!80, anchor=west] (lhdr) at (0, 9.72)
+    {A. Major Ethnic Belts \& Signature Dances (North to South)};
+
+\node[belt, draw=orange!80!black, fill=orange!5, below=0.14cm of lhdr.south west, anchor=north west] (north) {
+    {\bfseries\footnotesize\color{orange!80!black}1. Northern Savannah Belt (Mole-Dagbani, Dagaaba, Kasena-Nankana)}\\[3pt]
+    \textbf{Dances:} \textbf{Takai} (Dagomba royal/war), \textbf{Bamaya} (Dagomba social/rain), \textbf{Damba} (festival), \textbf{Bawa} (Dagaaba harvest), \textbf{Nagla} (Upper East).\\[2pt]
+    \textbf{Key Instruments:} \textit{Lunna} (hourglass talking drum), \textit{gungon} (bass drum), \textit{gyil} (xylophone), flutes, ankle jingles.
+};
+
+\node[belt, draw=blue!70!black, fill=blue!4, below=0.20cm of north.south west, anchor=north west] (forest) {
+    {\bfseries\footnotesize\color{blue!75!black}2. Middle / Forest Belt (Akan --- Asante, Akuapem, Akyem, Bono)}\\[3pt]
+    \textbf{Dances:} \textbf{Fontomfrom} (royal state), \textbf{Kete} (royal court), \textbf{Adowa} (royal/funeral), \textbf{Akom} \& \textbf{Tigari} (religious/shrine).\\[2pt]
+    \textbf{Key Instruments:} \textit{Bommaa}, \textit{atumpan} (talking drums), \textit{kwadum}, \textit{apentemma}, \textit{donno}, \textit{dawuro} bell, \textit{ntorwa} rattle.
+};
+
+\node[belt, draw=teal!75!black, fill=teal!4, below=0.20cm of forest.south west, anchor=north west] (coast) {
+    {\bfseries\footnotesize\color{teal!80!black}3. Coastal Belt (Fante, Nzema/Ahanta, Ga-Dangme / Krobo)}\\[3pt]
+    \textbf{Dances:} \textbf{Asafo} (Fante war), \textbf{Apatampa} (Fante social), \textbf{Kundum} (Nzema/Ahanta harvest), \textbf{Kpanlogo} (Ga), \textbf{Klama} (Krobo ritual), \textbf{Kpatse}, \textbf{Gome}.\\[2pt]
+    \textbf{Key Instruments:} \textit{Kpanlogo} peg drums, \textit{asafokyen}, \textit{nono} bell, \textit{fao} rattle, castanets.
+};
+
+\node[belt, draw=violet!75!black, fill=violet!4, below=0.20cm of coast.south west, anchor=north west] (volta) {
+    {\bfseries\footnotesize\color{violet!80!black}4. Eastern / Volta Belt (Anlo-Ewe, Northern \& Central Ewe)}\\[3pt]
+    \textbf{Dances:} \textbf{Atsiagbekor} (war), \textbf{Agbadza} (war origins/social), \textbf{Borborbor} (recreational), \textbf{Yeve} (religious), \textbf{Gahu} \& \textbf{Gota} (social).\\[2pt]
+    \textbf{Key Instruments:} \textit{Atsimevu}, \textit{sogo}, \textit{kidi}, \textit{kagan}, \textit{vuga}, \textit{gankogui} (double bell), \textit{axatse} (beaded rattle).
+};
+
+% RIGHT PANEL: Performance Stage Layout & Space Requirements
+\node[font=\sffamily\bfseries\footnotesize, text=black!80, anchor=west] (rhdr) at (9.45, 9.72)
+    {B. Stage Arrangement (\textit{Kpanlogo} / Festival Arena)};
+
+\begin{scope}[shift={(9.45, 3.25)}]
+    % Outer stage border (width = 7.10, height = 6.12)
+    \draw[rounded corners=4pt, draw=black!65, fill=white, line width=0.9pt] (0, 0) rectangle (7.10, 6.12);
+
+    % Back zone: Drummers in semi-circle
+    \draw[rounded corners=3pt, draw=orange!75!black, fill=orange!6, line width=0.75pt] (0.75, 4.55) rectangle (6.35, 5.88);
+    \node[font=\sffamily\scriptsize\bfseries, text=orange!80!black] at (3.55, 5.62) {DRUMMERS (Rear Semi-Circle / Line)};
+    % Drum circles
+    \foreach \x/\lbl in {1.50/D1, 2.45/D2, 4.65/D3, 5.60/D4} {
+        \fill[orange!30, draw=orange!80!black] (\x, 5.00) circle (0.24);
+        \node[font=\sffamily\tiny\bfseries] at (\x, 5.00) {\lbl};
+    }
+    % Master drummer highlighted at centre (generous circle radius)
+    \fill[red!20, draw=red!75!black, line width=0.95pt] (3.55, 5.00) circle (0.37);
+    \node[font=\sffamily\tiny\bfseries, text=red!80!black, align=center] at (3.55, 5.00) {Master};
+
+    % Singers / Chorus flanking sides
+    \draw[rounded corners=2.5pt, draw=blue!65!black, fill=blue!6, line width=0.7pt] (0.18, 1.55) rectangle (1.16, 4.35);
+    \node[font=\sffamily\tiny\bfseries, text=blue!75!black, rotate=90, align=center] at (0.67, 2.95) {SINGERS \&\\CLAPPERS};
+
+    \draw[rounded corners=2.5pt, draw=blue!65!black, fill=blue!6, line width=0.7pt] (5.94, 1.55) rectangle (6.92, 4.35);
+    \node[font=\sffamily\tiny\bfseries, text=blue!75!black, rotate=90, align=center] at (6.43, 2.95) {SINGERS \&\\CLAPPERS};
+
+    % Central dance arena with circular formation
+    \draw[rounded corners=3pt, draw=teal!70!black, fill=teal!5, line width=0.8pt] (1.36, 1.55) rectangle (5.74, 4.35);
+    \node[font=\sffamily\scriptsize\bfseries, text=teal!80!black] at (3.55, 4.08) {DANCERS (Front Arena)};
+
+    % Circular path symbolising community & togetherness
+    \draw[dashed, line width=0.95pt, teal!75!black, ->] (3.55, 3.62) arc (90:-245:0.86);
+    \node[font=\sffamily\tiny\bfseries, text=teal!85!black, align=center] at (3.55, 2.76) {Circular\\Formation\\(Unity)};
+
+    % Dancer dots around circle
+    \foreach \ang in {35, 145, 215, 325} {
+        \fill[teal!70!black] ({3.55 + 0.86*cos(\ang)}, {2.76 + 0.86*sin(\ang)}) circle (0.10);
+    }
+
+    % Clean downward sightline arrow cleanly between Dancers box and Audience box
+    \draw[->, line width=0.95pt, black!70] (3.55, 1.54) -- (3.55, 1.06);
+    \node[font=\sffamily\tiny, text=black!75, anchor=west] at (3.68, 1.30) {Facing audience};
+
+    % Audience strip at bottom
+    \draw[rounded corners=3pt, draw=black!55, fill=black!8, line width=0.75pt] (0.25, 0.20) rectangle (6.85, 1.02);
+    \node[font=\sffamily\scriptsize\bfseries, text=black!85, align=center] at (3.55, 0.61)
+        {AUDIENCE / SPECTATORS\\[-1pt]{\tiny Clear view of facial expressions, gestures \& footwork}};
+\end{scope}
+
+% Bottom-right auto-sized card: Performance Space Requirements (NEVER overflows!)
+\node[rounded corners=3.5pt, draw=black!60, fill=black!4, line width=0.8pt,
+      inner sep=6.5pt, text width=6.62cm, align=left, font=\sffamily\scriptsize,
+      anchor=north west] (spacebox) at (9.45, 2.95) {
+    {\bfseries\footnotesize\color{black!85}C. Performance Space Requirements}\\[4pt]
+    \textbf{Small Space Dances:} compact solo/pair spotlight, subtle hand \& wrist gestures --- \textbf{Adowa, Kete, Kpatse}.\\[4pt]
+    \textbf{Large Space Dances:} wide group circles, vigorous leaps \& martial formations --- \textbf{Atsiagbekor, Agbadza, Bawa, Nagla, Borborbor, Asafo}.
+};
+
+\end{tikzpicture}
+\end{document}

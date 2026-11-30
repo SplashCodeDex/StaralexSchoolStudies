@@ -1,0 +1,44 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{calc}
+
+\begin{document}
+\begin{tikzpicture}[line cap=round, line join=round, scale=0.95]
+  % Left panel: 6(b) Ladder 13 m against 12 m wall, 5 m ground
+  \begin{scope}[shift={(0,0)}]
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (2.4,0);
+    \coordinate (C) at (0,4.2);
+
+    \draw[very thick] (A) -- (B) -- (C) -- cycle;
+    % Right angle at A
+    \draw[thick] (0,0.35) -- (0.35,0.35) -- (0.35,0);
+
+    % Labels
+    \node[left=4pt, font=\bfseries, align=right] at (0, 2.1) {Wall\\$12\text{ m}$};
+    \node[below=4pt, font=\bfseries] at (1.2, 0) {Ground $= 5\text{ m}$};
+    \node[above right=3pt, font=\bfseries, red!75!black, align=left] at (1.25, 2.2) {Ladder\\$L = 13\text{ m}$};
+    \node[font=\sffamily\bfseries] at (1.2, -1.0) {6(b): $L^2 = 5^2 + 12^2 = 169 \Rightarrow L = 13\text{ m}$};
+  \end{scope}
+
+  % Right panel: 6(c) Triangle PQR right-angled at R, QR=6 cm, PR=8 cm, PQ=10 cm
+  \begin{scope}[shift={(6.8,0)}]
+    \coordinate (R) at (0,0);
+    \coordinate (Q) at (2.8,0);
+    \coordinate (P) at (0,3.8);
+
+    \draw[very thick] (R) -- (Q) -- (P) -- cycle;
+    % Right angle at R
+    \draw[thick] (0,0.35) -- (0.35,0.35) -- (0.35,0);
+
+    \node[below left=2pt, font=\large\bfseries] at (R) {$R$};
+    \node[below right=2pt, font=\large\bfseries] at (Q) {$Q$};
+    \node[above left=2pt, font=\large\bfseries] at (P) {$P$};
+
+    \node[left=4pt, font=\bfseries] at (0, 1.9) {$8\text{ cm}$};
+    \node[below=4pt, font=\bfseries] at (1.4, 0) {$6\text{ cm}$};
+    \node[above right=3pt, font=\bfseries, red!75!black] at (1.45, 2.0) {$|PQ| = 10\text{ cm}$};
+    \node[font=\sffamily\bfseries] at (1.5, -1.0) {6(c): $|PQ|^2 = 6^2 + 8^2 = 100 \Rightarrow |PQ| = 10\text{ cm}$};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

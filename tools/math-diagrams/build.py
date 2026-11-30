@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent
 TEMPLATES = ROOT / "templates"
 STYLES = ROOT / "styles"
 CATALOG = ROOT / "catalog.json"
-DEFAULT_DPI = 200
+DEFAULT_DPI = 300
 
 
 def _ensure_path_env() -> None:
@@ -40,8 +40,8 @@ def _ensure_path_env() -> None:
         os.environ["PATH"] = str(miktex) + os.pathsep + os.environ.get("PATH", "")
 
 
-def compile_tex(tex_path: Path, out_png: Path, dpi: int = DEFAULT_DPI, also_svg: bool = True) -> None:
-    """pdflatex standalone → PDF → trimmed PNG (+ SVG via dvisvgm)."""
+def compile_tex(tex_path: Path, out_png: Path, dpi: int = DEFAULT_DPI, also_svg: bool = False) -> None:
+    """pdflatex standalone → PDF → trimmed PNG (300 DPI, no retained SVG/PDF)."""
     _ensure_path_env()
     tex_path = tex_path.resolve()
     out_png = out_png.resolve()
@@ -138,8 +138,8 @@ def build_entry(entry: dict, dpi: int) -> Path:
     out = Path(entry["out"])
     if not out.is_absolute():
         out = (ROOT.parents[1] / out).resolve()
-    print(f"  [{tid}] -> {out} (+ .svg)")
-    compile_tex(tex, out, dpi=dpi, also_svg=True)
+    print(f"  [{tid}] -> {out}")
+    compile_tex(tex, out, dpi=dpi, also_svg=False)
     return out
 
 

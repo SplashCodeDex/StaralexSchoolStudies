@@ -1,0 +1,202 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    grpbox/.style={
+        rounded corners=3pt,
+        line width=0.8pt,
+        fill=white
+    },
+    cmd/.style={
+        rounded corners=2pt,
+        draw=black!35,
+        fill=black!3,
+        font=\sffamily\tiny,
+        align=center,
+        inner sep=2.5pt
+    },
+    badge/.style={
+        circle,
+        fill=red!75!black,
+        text=white,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1.4pt,
+        minimum size=11pt
+    }
+]
+
+% Title and subtitle
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, 10.65)
+    {Microsoft Word Insert Tab Ribbon and Contextual Visual Tools};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 10.25)
+    {Core commands for inserting pictures, screenshots, SmartArt diagrams, charts, online video, hyperlinks and report headers};
+
+% ================= TOP RIBBON TAB STRIP (y = 9.25 .. 9.85) =================
+\draw[fill=blue!80!black, draw=blue!85!black] (0, 9.25) rectangle (16.2, 9.85);
+\node[font=\sffamily\scriptsize\bfseries, text=white] at (0.70, 9.55) {File};
+\node[font=\sffamily\scriptsize, text=white!85] at (1.95, 9.55) {Home};
+% Active INSERT tab
+\draw[fill=white, draw=white] (2.65, 9.25) rectangle (4.05, 9.80);
+\node[font=\sffamily\scriptsize\bfseries, text=blue!80!black] at (3.35, 9.52) {Insert};
+\node[font=\sffamily\scriptsize, text=white!85] at (4.85, 9.55) {Design};
+\node[font=\sffamily\scriptsize, text=white!85] at (6.10, 9.55) {Layout};
+\node[font=\sffamily\scriptsize, text=white!85] at (7.60, 9.55) {References};
+\node[font=\sffamily\scriptsize, text=white!85] at (9.15, 9.55) {Review};
+\node[font=\sffamily\scriptsize, text=white!85] at (10.35, 9.55) {View};
+\node[font=\sffamily\tiny\itshape, text=white!80, anchor=east] at (16.00, 9.55)
+    {Contextual tabs appear automatically when an object is selected};
+
+% ================= MAIN RIBBON BAR BACKGROUND (y = 6.15 .. 9.25) =================
+\draw[fill=black!3, draw=black!55, line width=0.85pt] (0, 6.15) rectangle (16.2, 9.25);
+
+% --- GROUP A: Pages & Tables (x = 0.18 .. 2.75) ---
+\draw[grpbox, draw=black!45] (0.18, 6.32) rectangle (2.75, 9.08);
+\node[cmd, text width=0.95cm] at (0.85, 8.20) {\textbf{Cover}\\\textbf{Page}};
+\node[cmd, text width=0.95cm] at (2.08, 8.20) {\textbf{Page}\\\textbf{Break}};
+\node[cmd, text width=2.10cm, fill=blue!6, draw=blue!45] at (1.47, 7.22) {\textbf{Table} (rows \& columns)};
+\node[font=\sffamily\tiny\bfseries, text=black!70] at (1.47, 6.52) {Pages \& Tables};
+\node[badge] at (0.40, 8.95) {A};
+
+% --- GROUP B: Illustrations (x = 2.92 .. 8.55) — HIGHLIGHTED CORE ---
+\draw[grpbox, draw=blue!75!black, fill=blue!3, line width=1.05pt] (2.92, 6.32) rectangle (8.55, 9.08);
+\node[cmd, text width=1.18cm, fill=white, draw=blue!60!black] (piccmd) at (3.76, 8.10) {\textbf{Pictures}\\[-1pt]This Device\\Online};
+\node[cmd, text width=1.02cm, fill=white, draw=blue!50!black] at (5.08, 8.10) {\textbf{Shapes}\\[-1pt]Lines \&\\Callouts};
+\node[cmd, text width=1.18cm, fill=teal!15, draw=teal!75!black, line width=0.8pt] (smartcmd) at (6.40, 8.10) {\textbf{\color{teal!80!black}SmartArt}\\[-1pt]Diagrams\\\& Flows};
+\node[cmd, text width=0.98cm, fill=white, draw=blue!50!black] at (7.72, 8.10) {\textbf{Chart}\\[-1pt]Data\\Graphs};
+\node[cmd, text width=5.00cm, fill=orange!12, draw=orange!75!black, line width=0.8pt] (scrcmd) at (5.73, 7.12)
+    {\textbf{\color{orange!85!black}Screenshot} \quad (Available Windows gallery \;+\; \textbf{Screen Clipping} tool)};
+\node[font=\sffamily\tiny\bfseries, text=blue!80!black] at (5.73, 6.52) {Illustrations Group};
+\node[badge] at (3.16, 8.95) {B};
+
+% --- GROUP C: Media (x = 8.72 .. 10.85) ---
+\draw[grpbox, draw=orange!75!black, fill=orange!3, line width=0.95pt] (8.72, 6.32) rectangle (10.85, 9.08);
+\node[cmd, text width=1.75cm, fill=white, draw=orange!75!black] at (9.78, 8.15) {\textbf{\color{orange!85!black}Online Video}\\[-1pt]Embed web\\video URL};
+\node[cmd, text width=1.75cm, fill=white, draw=black!40] at (9.78, 7.18) {\textbf{Object}\\[-1pt]Local audio /\\media file};
+\node[font=\sffamily\tiny\bfseries, text=orange!80!black] at (9.78, 6.52) {Media / Text};
+\node[badge] at (8.94, 8.95) {C};
+
+% --- GROUP D: Links (x = 11.02 .. 13.45) ---
+\draw[grpbox, draw=teal!70!black, fill=teal!3, line width=0.95pt] (11.02, 6.32) rectangle (13.45, 9.08);
+\node[cmd, text width=2.00cm, fill=white, draw=teal!75!black] at (12.23, 8.15) {\textbf{\color{teal!80!black}Link (Hyperlink)}\\[-1pt]Shortcut: \textbf{Ctrl+K}\\Web / File / Place};
+\node[cmd, text width=2.00cm, fill=white, draw=black!40] at (12.23, 7.18) {\textbf{Bookmark} \;\&\; \textbf{Cross-ref}};
+\node[font=\sffamily\tiny\bfseries, text=teal!80!black] at (12.23, 6.52) {Links Group};
+\node[badge] at (11.24, 8.95) {D};
+
+% --- GROUP E: Header & Footer (x = 13.62 .. 16.02) ---
+\draw[grpbox, draw=black!50] (13.62, 6.32) rectangle (16.02, 9.08);
+\node[cmd, text width=1.95cm] at (14.82, 8.22) {\textbf{Header} \;\&\; \textbf{Footer}};
+\node[cmd, text width=1.95cm] at (14.82, 7.22) {\textbf{Page Number}\\[-1pt]Top / Bottom};
+\node[font=\sffamily\tiny\bfseries, text=black!70] at (14.82, 6.52) {Header \& Footer};
+\node[badge] at (13.84, 8.95) {E};
+
+% ================= CONNECTING ARROWS TO CONTEXTUAL WORKSPACES =================
+\draw[->, line width=1.25pt, blue!75!black] (3.75, 6.32) -- (3.75, 5.45);
+\draw[->, line width=1.25pt, teal!75!black] (6.80, 6.32) -- (6.80, 5.78) -- (11.80, 5.78) -- (11.80, 5.45);
+
+% ================= BOTTOM-LEFT: PICTURE FORMAT CONTEXTUAL TAB (x = 0..7.85, y = 0.25..5.40) =================
+\draw[rounded corners=4pt, draw=blue!70!black, fill=blue!2, line width=0.9pt] (0, 0.25) rectangle (7.85, 5.40);
+\draw[fill=blue!70!black, draw=blue!70!black] (0, 4.82) rectangle (7.85, 5.40);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.25, 5.11)
+    {Picture Format Tab (Image / Screenshot Selected)};
+\node[badge] at (7.52, 5.11) {F};
+
+% Three visual tool mini-cards inside Picture Format
+% 1. Picture Styles
+\draw[rounded corners=2pt, fill=white, draw=blue!50!black] (0.25, 2.55) rectangle (2.55, 4.58);
+\node[font=\sffamily\tiny\bfseries, text=blue!80!black] at (1.40, 4.36) {1. Picture Styles};
+\draw[fill=blue!10, draw=black!70, line width=1.3pt] (0.62, 3.25) rectangle (2.18, 4.08);
+\draw[fill=teal!35, draw=none] (0.72, 3.35) -- (1.20, 3.82) -- (1.58, 3.55) -- (1.82, 3.74) -- (2.08, 3.35) -- cycle;
+\fill[orange!70] (1.88, 3.92) circle (0.10);
+\node[font=\sffamily\tiny, align=center, text=black!75] at (1.40, 2.86) {Frames, borders,\\shadows \& soft edges};
+
+% 2. Crop Tool
+\draw[rounded corners=2pt, fill=white, draw=orange!75!black] (2.75, 2.55) rectangle (5.15, 4.58);
+\node[font=\sffamily\tiny\bfseries, text=orange!80!black] at (3.95, 4.36) {2. Crop Tool};
+% Outer grey discarded region + inner kept region with black L crop handles
+\draw[fill=black!12, draw=black!35, dashed] (3.08, 3.22) rectangle (4.82, 4.10);
+\draw[fill=white, draw=orange!75!black, line width=0.8pt] (3.35, 3.38) rectangle (4.55, 3.95);
+% Black corner crop handles
+\foreach \cx/\cy/\dx/\dy in {3.35/3.95/0.16/-0.16, 4.55/3.95/-0.16/-0.16, 3.35/3.38/0.16/0.16, 4.55/3.38/-0.16/0.16} {
+    \draw[line width=1.8pt, black] (\cx,\cy+\dy) -- (\cx,\cy) -- (\cx+\dx,\cy);
+}
+\node[font=\sffamily\tiny, align=center, text=black!75] at (3.95, 2.86) {Trims unwanted edges\\(\textbf{Ctrl+drag} = all 4 sides)};
+
+% 3. Wrap Text
+\draw[rounded corners=2pt, fill=white, draw=teal!70!black] (5.35, 2.55) rectangle (7.60, 4.58);
+\node[font=\sffamily\tiny\bfseries, text=teal!80!black] at (6.47, 4.36) {3. Wrap Text};
+% Mini text lines wrapping around square box
+\foreach \ly in {4.04, 3.88, 3.72, 3.56, 3.40, 3.24} {
+    \draw[black!45, line width=0.7pt] (5.55, \ly) -- (6.18, \ly);
+}
+\draw[fill=teal!20, draw=teal!75!black] (6.30, 3.44) rectangle (7.40, 4.02);
+\node[font=\sffamily\tiny\bfseries, text=teal!85!black] at (6.85, 3.73) {IMG};
+\draw[black!45, line width=0.7pt] (5.55, 3.24) -- (7.40, 3.24);
+\node[font=\sffamily\tiny, align=center, text=black!75] at (6.47, 2.86) {Square, Tight, Top/Bot,\\Behind or In Front};
+
+% Bottom note inside Picture Format panel
+\draw[rounded corners=2pt, fill=white, draw=black!30] (0.25, 0.45) rectangle (7.60, 2.32);
+\node[font=\sffamily\tiny, align=left, text width=7.05cm, text=black!85] at (3.93, 1.38) {
+    \textbf{\color{blue!80!black}Key Exam Distinctions:}\\[2pt]
+    $\bullet$ \textbf{Resizing vs.\ Cropping:} Resizing scales the whole picture larger or smaller; \textbf{cropping} cuts away unwanted outer parts without stretching the subject.\\[2pt]
+    $\bullet$ \textbf{Print Screen (\texttt{PrtSc}) vs.\ Word Screenshot:} \texttt{PrtSc} copies the entire screen to the Clipboard for manual pasting; Word's \textbf{Insert $\to$ Screenshot} inserts any \textbf{opened window} directly or lets you drag a custom \textbf{Screen Clipping} region.
+};
+
+% ================= BOTTOM-RIGHT: SMARTART DESIGN & TEXT PANE (x = 8.20..16.20, y = 0.25..5.40) =================
+\draw[rounded corners=4pt, draw=teal!70!black, fill=teal!2, line width=0.9pt] (8.20, 0.25) rectangle (16.20, 5.40);
+\draw[fill=teal!70!black, draw=teal!70!black] (8.20, 4.82) rectangle (16.20, 5.40);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (8.45, 5.11)
+    {SmartArt Design \& Text Pane (Live-Synced Diagram)};
+\node[badge] at (15.87, 5.11) {G};
+
+% Mini Text Pane on left
+\draw[rounded corners=2pt, fill=white, draw=black!55, line width=0.8pt] (8.45, 2.35) rectangle (11.15, 4.58);
+\draw[fill=black!10, draw=black!45] (8.45, 4.22) rectangle (11.15, 4.58);
+\node[font=\sffamily\tiny\bfseries, text=black!80] at (9.80, 4.40) {Text Pane (Type Here)};
+\node[font=\sffamily\tiny, align=left, text width=2.45cm, text=black!85] at (9.82, 3.28) {
+    $\bullet$ \textbf{1. Research}\\
+    \quad -- Gather data\\[3pt]
+    $\bullet$ \textbf{2. Draft Report}\\
+    \quad -- Add visuals\\[3pt]
+    $\bullet$ \textbf{3. Proof \& Export}\\
+    \quad -- Save as PDF
+};
+
+% Live sync arrow
+\draw[<->, line width=1.1pt, teal!80!black] (11.22, 3.45) -- (11.78, 3.45);
+\node[font=\sffamily\tiny\bfseries, text=teal!80!black] at (11.50, 3.75) {Live};
+\node[font=\sffamily\tiny\bfseries, text=teal!80!black] at (11.50, 3.16) {Sync};
+
+% Mini SmartArt Graphic Canvas on right
+\draw[rounded corners=2pt, fill=white, draw=teal!70!black, line width=0.8pt] (11.85, 2.35) rectangle (15.95, 4.58);
+\node[font=\sffamily\tiny\bfseries, text=teal!80!black] at (13.90, 4.38) {SmartArt Graphic (Process Layout)};
+
+% 3 Process SmartArt shapes connected by arrows
+\draw[rounded corners=2pt, fill=blue!12, draw=blue!70!black, line width=0.75pt] (12.02, 2.85) rectangle (13.10, 4.02);
+\node[font=\sffamily\tiny, align=center] at (12.56, 3.44) {\textbf{1. Research}\\[2pt]Gather\\data};
+
+\draw[->, line width=1.0pt, teal!75!black] (13.14, 3.44) -- (13.34, 3.44);
+
+\draw[rounded corners=2pt, fill=teal!15, draw=teal!70!black, line width=0.75pt] (13.36, 2.85) rectangle (14.44, 4.02);
+\node[font=\sffamily\tiny, align=center] at (13.90, 3.44) {\textbf{2. Draft}\\[2pt]Add\\visuals};
+
+\draw[->, line width=1.0pt, teal!75!black] (14.48, 3.44) -- (14.68, 3.44);
+
+\draw[rounded corners=2pt, fill=orange!15, draw=orange!75!black, line width=0.75pt] (14.70, 2.85) rectangle (15.78, 4.02);
+\node[font=\sffamily\tiny, align=center] at (15.24, 3.44) {\textbf{3. Export}\\[2pt]Save as\\PDF};
+
+% Controls strip below SmartArt canvas
+\draw[rounded corners=2pt, fill=white, draw=black!30] (8.45, 0.45) rectangle (15.95, 2.15);
+\node[font=\sffamily\tiny, align=left, text width=7.20cm, text=black!85] at (12.20, 1.30) {
+    \textbf{\color{teal!80!black}Key SmartArt Design Controls:}\\[2pt]
+    $\bullet$ \textbf{Add Shape / Enter in Text Pane:} inserts a new node automatically without manually redrawing boxes.\\
+    $\bullet$ \textbf{Demote (\texttt{Tab}) / Promote (\texttt{Shift+Tab}):} moves a bullet point down or up one hierarchy level.\\
+    $\bullet$ \textbf{Change Colors \& SmartArt Styles:} re-themes the entire diagram consistently to match the report's design.
+};
+
+\end{tikzpicture}
+\end{document}

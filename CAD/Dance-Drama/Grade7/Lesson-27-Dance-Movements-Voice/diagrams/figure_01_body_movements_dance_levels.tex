@@ -1,0 +1,146 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth
+]
+
+% Header
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, 11.75)
+    {Ghanaian Dance Body Movements, Dance Levels and Basic Body Profiles};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 11.35)
+    {NaCCA B7.2.1.3.8: Spatial Dance Levels (High, Medium, Low), Locomotor vs.\ Non-Locomotor Action and Stage Profiles};
+
+% ============================================================
+% LEFT PANEL (A): Three Dance Levels (generous heights, zero clipping!)
+% ============================================================
+\node[font=\sffamily\bfseries\footnotesize, text=black!85, anchor=west] at (0, 10.78)
+    {A. The Three Dance Levels (Vertical Use of Space)};
+
+\begin{scope}[shift={(0, 0.20)}]
+    % Outer container (width=8.10, height=10.35)
+    \draw[rounded corners=4pt, draw=black!60, fill=white, line width=0.85pt] (0, 0) rectangle (8.10, 10.35);
+
+    % ---- HIGH LEVEL BAND (y = 7.00 .. 10.12, h = 3.12) ----
+    \draw[rounded corners=3pt, draw=orange!80!black, fill=orange!5, line width=0.8pt] (0.22, 7.00) rectangle (7.88, 10.12);
+    \draw[dashed, black!35, line width=0.6pt] (0.42, 7.36) -- (2.15, 7.36);
+    \begin{scope}[shift={(1.28, 7.46)}, line cap=round, line join=round]
+        \fill[orange!85!black] (0, 1.88) circle (0.16);
+        \draw[line width=2.2pt, orange!85!black] (0, 1.68) -- (0, 0.98);
+        \draw[line width=1.8pt, orange!85!black] (0, 1.56) -- (-0.42, 2.06);
+        \draw[line width=1.8pt, orange!85!black] (0, 1.56) -- (0.44, 2.10);
+        \draw[line width=2.0pt, orange!85!black] (0, 0.98) -- (-0.34, 0.56) -- (-0.50, 0.26);
+        \draw[line width=2.0pt, orange!85!black] (0, 0.98) -- (0.34, 0.60) -- (0.18, 0.24);
+        \draw[->, line width=0.8pt, orange!75!black] (-0.64, 0.16) -- (-0.64, 0.72);
+    \end{scope}
+    \node[anchor=north west, text width=5.32cm, font=\sffamily\scriptsize, align=left] at (2.36, 9.96) {
+        {\bfseries\footnotesize\color{orange!85!black}HIGH LEVEL (Leaping, Raised Arms)}\\[3pt]
+        \textbf{Body Position:} Feet lifted off the floor or rising on tiptoes; arms extended overhead.\\[2.5pt]
+        \textbf{Expressive Meaning:} Joy, triumph, excitement, victory or calling to the heavens.\\[2.5pt]
+        \textbf{Ghanaian Examples:} Athletic leaps in \textit{Bawa}, \textit{Nagla} and martial jumps in \textit{Atsiagbekor}.
+    };
+
+    % ---- MEDIUM LEVEL BAND (y = 3.62 .. 6.74, h = 3.12) ----
+    \draw[rounded corners=3pt, draw=teal!75!black, fill=teal!5, line width=0.8pt] (0.22, 3.62) rectangle (7.88, 6.74);
+    \draw[black!40, line width=0.7pt] (0.42, 4.00) -- (2.15, 4.00);
+    \begin{scope}[shift={(1.28, 4.00)}, line cap=round, line join=round]
+        \fill[teal!80!black] (0, 2.02) circle (0.16);
+        \draw[line width=2.2pt, teal!80!black] (0, 1.82) -- (0.06, 1.08);
+        \draw[line width=1.8pt, teal!80!black] (0.02, 1.66) -- (-0.42, 1.42) -- (-0.62, 1.60);
+        \draw[line width=1.8pt, teal!80!black] (0.02, 1.66) -- (0.46, 1.42) -- (0.64, 1.62);
+        \draw[line width=2.0pt, teal!80!black] (0.06, 1.08) -- (-0.26, 0.56) -- (-0.18, 0.02);
+        \draw[line width=2.0pt, teal!80!black] (0.06, 1.08) -- (0.34, 0.56) -- (0.26, 0.02);
+    \end{scope}
+    \node[anchor=north west, text width=5.32cm, font=\sffamily\scriptsize, align=left] at (2.36, 6.58) {
+        {\bfseries\footnotesize\color{teal!80!black}MEDIUM LEVEL (Grounded Bent Knees)}\\[3pt]
+        \textbf{Body Position:} Standing with relaxed, slightly bent knees (grounded Ghanaian stance) and balanced alignment.\\[2.5pt]
+        \textbf{Expressive Meaning:} Everyday dialogue, dignity, social celebration and rhythmic stability.\\[2.5pt]
+        \textbf{Ghanaian Examples:} \textit{Adowa} gliding, \textit{Kpanlogo} footwork and \textit{Borborbor} circular stepping.
+    };
+
+    % ---- LOW LEVEL BAND (y = 0.24 .. 3.36, h = 3.12) ----
+    \draw[rounded corners=3pt, draw=blue!70!black, fill=blue!4, line width=0.8pt] (0.22, 0.24) rectangle (7.88, 3.36);
+    \draw[black!40, line width=0.7pt] (0.42, 0.72) -- (2.15, 0.72);
+    \begin{scope}[shift={(1.28, 0.72)}, line cap=round, line join=round]
+        \fill[blue!80!black] (0.26, 1.32) circle (0.16);
+        \draw[line width=2.2pt, blue!80!black] (0.16, 1.14) -- (-0.12, 0.56);
+        \draw[line width=1.8pt, blue!80!black] (0.06, 0.96) -- (0.46, 0.76) -- (0.64, 0.92);
+        \draw[line width=1.8pt, blue!80!black] (0.06, 0.96) -- (-0.34, 0.72);
+        \draw[line width=2.0pt, blue!80!black] (-0.12, 0.56) -- (-0.18, 0.04) -- (-0.58, 0.04);
+        \draw[line width=2.0pt, blue!80!black] (-0.12, 0.56) -- (0.28, 0.36) -- (0.22, 0.04);
+    \end{scope}
+    \node[anchor=north west, text width=5.32cm, font=\sffamily\scriptsize, align=left] at (2.36, 3.20) {
+        {\bfseries\footnotesize\color{blue!80!black}LOW LEVEL (Kneeling, Squatting, Crouch)}\\[3pt]
+        \textbf{Body Position:} Close to or touching the ground --- kneeling, deep squatting, sitting or crawling.\\[2.5pt]
+        \textbf{Expressive Meaning:} Deep respect or submission before a chief, mourning/grief, pleading or ambush.\\[2.5pt]
+        \textbf{Ghanaian Examples:} Kneeling to greet chiefs in \textit{Adowa/Kete}, low crouches in \textit{Atsiagbekor}.
+    };
+\end{scope}
+
+% ============================================================
+% RIGHT PANEL TOP (B): Movement Categories & Learning Order
+% ============================================================
+\node[font=\sffamily\bfseries\footnotesize, text=black!85, anchor=west] at (8.52, 10.78)
+    {B. Movement Categories \& Learning Order (B7.2.1.3.8)};
+
+% Card B1: Locomotor vs Non-Locomotor (y = 7.60 .. 10.55)
+\draw[rounded corners=4pt, draw=violet!75!black, fill=violet!4, line width=0.85pt] (8.52, 7.60) rectangle (16.45, 10.55);
+\node[anchor=north west, text width=7.52cm, font=\sffamily\scriptsize, align=left] at (8.72, 10.38) {
+    {\bfseries\footnotesize\color{violet!80!black}1. Locomotor vs.\ Non-Locomotor Movements}\\[4pt]
+    \textbf{Locomotor (Travelling):} The body travels from one location to another across space --- \textit{walking, running, leaping, hopping, skipping, sliding, gliding}.\\[5pt]
+    \textbf{Non-Locomotor (On-the-Spot):} Movement occurs without displacing the body to a new spot --- \textit{bending, twisting, shaking, bouncing, swaying, kneeling, sitting, arm gestures}.
+};
+
+% Card B2: Recommended Body Movement Pattern Order (y = 4.65 .. 7.32) — NO nested tikzpicture!
+\draw[rounded corners=4pt, draw=teal!75!black, fill=teal!4, line width=0.85pt] (8.52, 4.65) rectangle (16.45, 7.32);
+\node[anchor=north west, font=\sffamily\footnotesize\bfseries, text=teal!80!black] at (8.72, 7.16)
+    {2. Recommended Dance Movement Pattern Order};
+
+% Flat sequence pills drawn directly in outer coordinates
+\node[rounded corners=2.5pt, draw=teal!80!black, fill=white, line width=0.8pt, inner sep=4pt, font=\sffamily\scriptsize\bfseries] (ord1) at (9.48, 6.38) {1. Legs};
+\node[rounded corners=2.5pt, draw=teal!80!black, fill=white, line width=0.8pt, inner sep=4pt, font=\sffamily\scriptsize\bfseries] (ord2) at (11.42, 6.38) {2. Arms};
+\node[rounded corners=2.5pt, draw=teal!80!black, fill=white, line width=0.8pt, inner sep=4pt, font=\sffamily\scriptsize\bfseries] (ord3) at (13.42, 6.38) {3. Torso};
+\node[rounded corners=2.5pt, draw=teal!80!black, fill=white, line width=0.8pt, inner sep=4pt, font=\sffamily\scriptsize\bfseries] (ord4) at (15.42, 6.38) {4. Head};
+\draw[->, line width=1.0pt, teal!80!black] (ord1.east) -- (ord2.west);
+\draw[->, line width=1.0pt, teal!80!black] (ord2.east) -- (ord3.west);
+\draw[->, line width=1.0pt, teal!80!black] (ord3.east) -- (ord4.west);
+
+\node[anchor=north west, text width=7.52cm, font=\sffamily\scriptsize, align=left] at (8.72, 5.90) {
+    Master grounded footwork first (\textbf{Legs}), coordinate expressive gestures (\textbf{Arms}), add shoulder/waist contractions (\textbf{Torso}), then finish with eye focus and facial expression (\textbf{Head}).
+};
+
+% ============================================================
+% RIGHT PANEL BOTTOM (C): Five Stage Body Profiles (braced labels!)
+% ============================================================
+\node[font=\sffamily\bfseries\footnotesize, text=black!85, anchor=west] at (8.52, 4.18)
+    {C. Basic Stage Body Profiles (Facing the Audience)};
+
+\begin{scope}[shift={(8.52, 0.20)}]
+    \draw[rounded corners=4pt, draw=black!60, fill=black!3, line width=0.85pt] (0, 0) rectangle (7.93, 3.74);
+
+    % Five top-down performer icons (labels with '/' wrapped in braces!)
+    \foreach \x/\ang/\lbl/\sub in {
+        0.84/-90/{Full Front}/{(Open)},
+        2.40/-50/{1/4 Turn}/{(Shared)},
+        3.96/0/{Profile}/{(1/2 Side)},
+        5.52/45/{3/4 Turn}/{(Away)},
+        7.08/90/{Full Back}/{(Closed)}
+    } {
+        \fill[white, draw=blue!75!black, line width=0.9pt] (\x, 2.48) circle (0.30);
+        \draw[->, line width=1.15pt, red!75!black] (\x, 2.48) -- ({\x + 0.56*cos(\ang)}, {2.48 + 0.56*sin(\ang)});
+        \node[font=\sffamily\scriptsize\bfseries, text=black!85] at (\x, 1.56) {\lbl};
+        \node[font=\sffamily\tiny, text=black!65] at (\x, 1.24) {\sub};
+    }
+
+    % Audience strip at bottom (fits cleanly inside box!)
+    \draw[rounded corners=2.5pt, draw=black!50, fill=black!10, line width=0.7pt] (0.28, 0.22) rectangle (7.65, 0.88);
+    \node[font=\sffamily\scriptsize\bfseries, text=black!85, align=center] at (3.965, 0.55)
+        {AUDIENCE SIDE\\[-1pt]{\tiny Arrows show performer's facing direction to express intention}};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

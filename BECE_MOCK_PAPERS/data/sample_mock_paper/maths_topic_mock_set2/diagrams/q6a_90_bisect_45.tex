@@ -1,0 +1,54 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{calc,arrows.meta}
+
+\begin{document}
+\begin{tikzpicture}[>=latex, line cap=round, line join=round, scale=1.0]
+  % Q6(a)(iii): Construct 90 deg at P on line QR and bisect to 45 deg
+  \coordinate (P) at (0,0);
+  \def\r{2.0}
+  \def\R{3.2}
+
+  % Straight line QR
+  \draw[very thick] (-3.6, 0) node[left=3pt, font=\large\bfseries] {$Q$} -- (4.8, 0) node[right=3pt, font=\large\bfseries] {$R$};
+  \filldraw[black] (P) circle (2pt) node[below=4pt, font=\large\bfseries] {$P$};
+
+  % Equal arcs on either side of P cutting QR at M1 (-r,0) and M2 (r,0)
+  \coordinate (M1) at (-\r, 0);
+  \coordinate (M2) at (\r, 0);
+  \draw[thick, blue!70!black] (\r, 0) arc (0:180:\r);
+
+  % Arcs from M1 and M2 of radius R > r meeting above P at T
+  \pgfmathsetmacro{\yT}{sqrt(\R*\R - \r*\r)}
+  \coordinate (T) at (0, \yT);
+  \pgfmathsetmacro{\aOne}{atan2(\yT, \r)}
+  \pgfmathsetmacro{\aTwo}{180 - \aOne}
+  \draw[thick, blue!70!black] ($(M1) + ({\aOne-12}:\R)$) arc ({\aOne-12}:{\aOne+12}:\R);
+  \draw[thick, blue!70!black] ($(M2) + ({\aTwo-12}:\R)$) arc ({\aTwo-12}:{\aTwo+12}:\R);
+
+  % 90-degree perpendicular ray PS
+  \draw[very thick] (P) -- (0, 4.4) node[above=2pt, font=\large\bfseries] {$S$ ($90^\circ$)};
+  \draw[thick] (0, 0.35) -- (0.35, 0.35) -- (0.35, 0);
+
+  % Bisect 90 deg using cuts M2=(r,0) and M3=(0,r)
+  \coordinate (M3) at (0, \r);
+  \def\Rb{2.4}
+  \pgfmathsetmacro{\dmid}{\r*cos(45)}
+  \pgfmathsetmacro{\h}{sqrt(\Rb*\Rb - (\r*sin(45))*(\r*sin(45)))}
+  \pgfmathsetmacro{\dtot}{\dmid + \h}
+  \pgfmathsetmacro{\bOne}{atan2(\dtot*sin(45), \dtot*cos(45) - \r)}
+  \pgfmathsetmacro{\bTwo}{atan2(\dtot*sin(45) - \r, \dtot*cos(45))}
+  \draw[thick, red!75!black] ($(M2) + ({\bOne-14}:\Rb)$) arc ({\bOne-14}:{\bOne+14}:\Rb);
+  \draw[thick, red!75!black] ($(M3) + ({\bTwo-14}:\Rb)$) arc ({\bTwo-14}:{\bTwo+14}:\Rb);
+
+  % Bisector ray at 45 deg
+  \draw[very thick, red!75!black, dashed] (P) -- ({45:4.6}) node[above right=2pt, font=\large\bfseries] {$T$ ($45^\circ$)};
+
+  % Angle arc 45 deg
+  \draw[thick] (1.1, 0) arc (0:45:1.1);
+  \node[font=\bfseries] at ({22.5:1.5}) {$45^\circ$};
+  \node[font=\bfseries] at ({67.5:1.45}) {$45^\circ$};
+
+  \node[font=\sffamily\bfseries] at (0.6, -0.9) {6(a)(iii): $90^\circ$ at $P$ on line $QR$, bisected to $45^\circ$};
+\end{tikzpicture}
+\end{document}

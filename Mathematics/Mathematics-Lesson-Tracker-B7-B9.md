@@ -13,10 +13,10 @@
 
 | Grade | Level | Indicators | Planned Lessons | Delivered | Pending | Completion |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Grade 7** | Basic 7 / JHS 1 | 71 | 16 | 4 | 12 | 25.0% |
-| **Grade 8** | Basic 8 / JHS 2 | 58 | 20 | 0 | 20 | 0.0% |
-| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 24 | 6 | 80.0% |
-| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **28** | **38** | **42.4%** |
+| **Grade 7** | Basic 7 / JHS 1 | 71 | 16 | 5 | 11 | 31.3% |
+| **Grade 8** | Basic 8 / JHS 2 | 58 | 20 | 1 | 19 | 5.0% |
+| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 25 | 5 | 83.3% |
+| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **31** | **35** | **47.0%** |
 
 *Note:* Grade 9 counts include 24 core B9 lesson modules plus 6 prerequisite/mock bridge packages delivered inside `Mathematics/Strand-*/Grade9/` (covering essential B7/B8 foundations in Triangles, Constructions, Perimeter/Area, Polygon Area, and Circle Measures).
 
@@ -24,11 +24,11 @@
 
 | Main Strand | B7 | B8 | B9 | Total | Delivered | BECE Tagged | Share | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Strand 1: Number** | 4 | 7 | 9 | 20 | 12 | 1,769 | 51.9% | 60.0% (B7 100%; B9 Surds complete; SSNIT pending) |
-| **Strand 2: Algebra** | 3 | 4 | 5 | 12 | 3 | 560 | 16.4% | 25.0% (Simultaneous graphs & Formula/Factorisation pending) |
+| **Strand 1: Number** | 4 | 7 | 9 | 20 | 14 | 1,769 | 51.9% | 70.0% (B7 & B9 100%; B8 L01 Built) |
+| **Strand 2: Algebra** | 3 | 4 | 5 | 12 | 4 | 560 | 16.4% | 33.3% (B7 L05 Built; Simultaneous & Factorisation pending) |
 | **Strand 3: Geometry & Measurement** | 6 | 6 | 13 | 25 | 11 | 719 | 21.1% | 44.0% (3D Nets/Vectors II & Enlargement pending) |
 | **Strand 4: Handling Data** | 3 | 3 | 3 | 9 | 2 | 362 | 10.6% | 22.2% (Histograms/Bias/Outliers pending) |
-| **Curriculum Total** | **16** | **20** | **30** | **66** | **28** | **3,410** | **100.0%** | **42.4%** |
+| **Curriculum Total** | **16** | **20** | **30** | **66** | **31** | **3,410** | **100.0%** | **47.0%** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -46,7 +46,7 @@
 | **S3.3** Position & Transformation | 56 | 11 | 32 | 99 | 2.9% | Standard (Obj heavy) |
 | **S4.1** Data | 110 | 30 | 87 | 227 | 6.7% | High |
 | **S4.2** Chance or Probability | 86 | 24 | 25 | 135 | 4.0% | Standard |
-| **Total Tagged Mathematics Bank** | **1,744** | **451** | **1,215** | **3,410** | **100.0%** | **42.4% Lessons Built** |
+| **Total Tagged Mathematics Bank** | **1,744** | **451** | **1,215** | **3,410** | **100.0%** | **47.0% Lessons Built** |
 
 ---
 
@@ -79,7 +79,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 
 | # | Term | Lesson Title & Sub-strand | Indicators | BECE Weight | Target Folder & Status |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **05** | T2 | **Patterns, Verbal Rules, Mappings & Tables of Values** — *SS1 Patterns & Relations* | B7.2.1.1.1–4 | 141 (4.1%) | `Mathematics/.../Grade7/Substrand-1-Patterns-And-Relations/Lesson-01-Patterns-Mappings-and-Graphs/` — **[ ] Pending** |
+| **05** | T2 | **Patterns, Verbal Rules, Mappings & Tables of Values** — *SS1 Patterns & Relations* | B7.2.1.1.1–4 | 141 (4.1%) | `Mathematics/.../Grade7/Substrand-1-Patterns-And-Relations/Lesson-01-Patterns-Mappings-and-Graphs/` — **[x] Delivered** (PDF + 18 worked + 8×5 + 3 PNGs) |
 | **06** | T2 | **Algebraic Expressions — Translation, Like Terms & Substitution** — *SS2 Algebraic Expressions* | B7.2.2.1.1–5 | 261 (7.7%) | `Mathematics/.../Grade7/Substrand-2-Algebraic-Expressions/Lesson-01-Algebraic-Expressions-and-Substitution/` — **[ ] Pending** |
 | **07** | T2 | **Linear Equations in One Variable — Balance Models & Algebra Tiles** — *SS3 Variables & Equations* | B7.2.3.1.1–4 | 158 (4.6%) | `Mathematics/.../Grade7/Substrand-3-Variables-And-Equations/Lesson-01-Linear-Equations-One-Variable/` — **[ ] Pending** |
 
@@ -112,7 +112,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 
 | # | Term | Lesson Title & Sub-strand | Indicators | BECE Weight | Target Folder & Status |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | T1 | **Large Numbers, Skip Counting, Standard Form ($A \times 10^n$) & Significant Rounding** — *SS1 Number & Numeration Systems* | B8.1.1.1.1–6 | 286 (8.4%) | `Mathematics/.../Grade8/Substrand-1-Numeration-Systems/Lesson-01-Standard-Form-and-Place-Value/` — **[ ] Pending** |
+| **01** | T1 | **Large Numbers, Skip Counting, Standard Form ($A \times 10^n$) & Significant Rounding** — *SS1 Number & Numeration Systems* | B8.1.1.1.1–6 | 286 (8.4%) | `Mathematics/.../Grade8/Substrand-1-Numeration-Systems/Lesson-01-Standard-Form-and-Place-Value/` — **[x] Delivered** (PDF + 18 worked + 8×5 + 2 PNGs) |
 | **02** | T1 | **Sets of Factors, Perfect Squares, Square Roots & Set Operations ($\cup, \cap$)** — *SS1 Number & Numeration Systems* | B8.1.1.2.1–2 | 286 (8.4%) | `Mathematics/.../Grade8/Substrand-1-Numeration-Systems/Lesson-02-Factor-Sets-and-Square-Roots/` — **[ ] Pending** |
 | **03** | T1 | **Mental Mathematics & Multi-Digit Four Operations (Whole Numbers & Decimals)** — *SS2 Number Operations* | B8.1.2.1.1–3, B8.1.2.2.1–3 | 1,039 (30.5%) | `Mathematics/.../Grade8/Substrand-2-Number-Operations/Lesson-01-Mental-Math-and-Multi-Digit-Ops/` — **[ ] Pending** |
 | **04** | T1 | **Laws of Indices, Order of Operations (BODMAS/PEMDAS) & Exponential Equations** — *SS2 Number Operations* | B8.1.2.3.1–4 | 1,039 (30.5%) | `Mathematics/.../Grade8/Substrand-2-Number-Operations/Lesson-02-Laws-of-Indices-and-Exponential-Equations/` — **[ ] Pending** |
@@ -168,7 +168,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 | **06** | T1 | **Surds (Simple/Compound, Identities, Simplification, Rationalisation & Non-Perfect Roots)** — *SS2 Number Operations* | B9.1.2.4.1–4 *(incl. B9.1.2.3.4)* | 1,039 (30.5%) | `Mathematics/.../Grade9/Substrand-2-Number-Operations/Lesson-04-Surds-And-Irrational-Roots/` — **[x] Delivered** (PDF + 15 worked + 8×5 + 3 PNGs) |
 | **07** | T1 | **Fraction Arithmetic, Order of Operations (BODMAS/PEMDAS) & Percentages** — *SS3 FDP* | B9.1.3.1.1–3 | 164 (4.8%) | `Mathematics/.../Grade9/Substrand-3-Fractions-Decimals-Percentages/Lesson-01-Fractions-Decimals-And-Percentages/` — **[x] Delivered** (PDF + 20 worked + 8×5) |
 | **08** | T1 | **Ratio, Proportion, Rates, Wages & Commercial Financial Maths** — *SS4 Ratios & Proportions* | B9.1.4.1.1–2 *(partial)* | 280 (8.2%) | `Mathematics/.../Grade9/Substrand-4-Ratios-And-Proportions/Lesson-01-Ratios-Proportion-And-Financial-Maths/` — **[x] Delivered** (PDF + 20 worked + 8×5) |
-| **09** | T1 | **Taxes (VAT/NHIL), Asset Depreciation, Insurance & SSNIT Contributions/Benefits (Act 766 & PNDCL 247)** — *SS4 Ratios & Proportions* | B9.1.4.1.2–3 | 280 (8.2%) | `Mathematics/.../Grade9/Substrand-4-Ratios-And-Proportions/Lesson-02-Taxes-Depreciation-And-SSNIT/` — **[ ] Pending (Gap: NHIL, Depreciation & SSNIT)** |
+| **09** | T1 | **Taxes (VAT/NHIL), Asset Depreciation, Insurance & SSNIT Contributions/Benefits (Act 766 & PNDCL 247)** — *SS4 Ratios & Proportions* | B9.1.4.1.2–3 | 280 (8.2%) | `Mathematics/.../Grade9/Substrand-4-Ratios-And-Proportions/Lesson-02-Taxes-Depreciation-And-SSNIT/` — **[x] Delivered** (PDF + 17 worked + 8×5 + 2 PNGs) |
 
 ## Strand 2: Algebra *(Term 2 — 16.4% BECE Bank Weight)*
 
@@ -225,11 +225,11 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 
 | Rotation Round | Focus Tier | Strand 1: Number | Strand 2: Algebra | Strand 3: Geometry & Measurement | Strand 4: Handling Data |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Round 1** | **B9 Closure I** | **G9 L09:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
+| **Round 1** *(In Progress)* | **B9 Closure I** | [x] **G9 L09:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
 | **Round 2** | **B9 Closure II + B7 I** | *(G9 & G7 S1 100% Built)* | **G9 L11:** Simultaneous Linear Graphs (`B9.2.1.1.2–3`) | **G9 L27:** Geometric Enlargement & Similarity (`B9.3.3.1.1–3`) | **G7 L14:** Questionnaires, Tally Tables & Bar Charts (`B7.4.1.1.1–3`) |
-| **Round 3** | **B7 Rotation I** | *(G7 S1 100% Built)* | **G7 L05:** Patterns, Mappings & Tables (`B7.2.1.1.1–4`) | **G7 L08 & L10:** Angle Theorems & Circle Circumference (`B7.3.1.1`, `B7.3.2.1`) | **G7 L15:** Mean & Median of Ungrouped Data (`B7.4.1.2.1–2`) |
+| **Round 3** *(In Progress)* | **B7 Rotation I** | *(G7 S1 100% Built)* | [x] **G7 L05:** Patterns, Mappings & Tables (`B7.2.1.1.1–4`) | **G7 L08 & L10:** Angle Theorems & Circle Circumference (`B7.3.1.1`, `B7.3.2.1`) | **G7 L15:** Mean & Median of Ungrouped Data (`B7.4.1.2.1–2`) |
 | **Round 4** | **B7 Rotation II** | *(G7 S1 100% Built)* | **G7 L06–L07:** Algebraic Expressions & Linear Equations (`B7.2.2–3`) | **G7 L09, L11–L13:** Bisectors, Triangle/Quad Areas, Bearings/Vectors & Reflection (`B7.3.1–3`) | **G7 L16:** Single-Event Probability (`B7.4.2.1.1–3`) |
-| **Round 5** | **B8 Rotation I** | **G8 L01–L02:** Standard Form & Factor Sets/Venn (`B8.1.1.1–2`) | **G8 L08:** Gradient ($m$) & $y = mx + c$ (`B8.2.1.1.1–3`) | **G8 L12 & L14:** Parallel Transversals, Circle Area & Pythagoras (`B8.3.1.1`, `B8.3.2.1`) | **G8 L18:** Pie, Stem-Leaf, Waffle & Box Plots (`B8.4.1.1.1–3`) |
+| **Round 5** *(In Progress)* | **B8 Rotation I** | [x] **G8 L01:** Standard Form; **G8 L02:** Factor Sets/Venn (`B8.1.1.1–2`) | **G8 L08:** Gradient ($m$) & $y = mx + c$ (`B8.2.1.1.1–3`) | **G8 L12 & L14:** Parallel Transversals, Circle Area & Pythagoras (`B8.3.1.1`, `B8.3.2.1`) | **G8 L18:** Pie, Stem-Leaf, Waffle & Box Plots (`B8.4.1.1.1–3`) |
 | **Round 6** | **B8 Rotation II** | **G8 L03–L05:** Multi-Digit Ops, Laws of Indices & BODMAS Fractions (`B8.1.2–3`) | **G8 L09–L10:** Binomial Expansion, Algebraic Fractions & Factorisation (`B8.2.2.1.1–4`) | **G8 L13 & L15:** Standard Constructions/Loci & Basic Trig ($\sin/\cos/\tan$) (`B8.3.1.2`, `B8.3.2.1.5`) | **G8 L19:** Central Tendency Comparison (`B8.4.1.2.1–2`) |
 | **Round 7** | **B8 Closure** | **G8 L06–L07:** Travel Graphs & Direct Proportion $y = kx$ (`B8.1.4.1.1–5`) | **G8 L11:** Linear Inequalities & Solution Domains (`B8.2.3.1.1–3`) | **G8 L16–L17:** 2D Vector Arithmetic & Coordinate Rotation (`B8.3.2.2`, `B8.3.3.1`) | **G8 L20:** Compound Independent Probability (`B8.4.2.1.1–2`) |
 

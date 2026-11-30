@@ -1,0 +1,108 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% 12 integer columns (0..11) + decimal point column + 4 decimal columns (12..15)
+% Cell width w = 1.04 cm; decimal separator width d = 0.44 cm
+\def\cw{1.04}
+\def\dw{0.44}
+
+% X-coordinates of integer columns 0..11: x = i * cw
+% Decimal separator column: x = 12*cw to 12*cw + dw
+% Decimal columns 0..3: x = 12*cw + dw + j*cw
+
+% ---- ROW 1: PERIOD GROUP HEADERS (y = 2.65 to 3.25) ----
+\draw[draw=mdAccent, fill=mdAccentSoft, line width=0.8pt] (0, 2.65) rectangle (3*\cw, 3.25);
+\node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (1.5*\cw, 2.95) {Billions};
+
+\draw[draw=mdInk!70, fill=mdFill, line width=0.8pt] (3*\cw, 2.65) rectangle (6*\cw, 3.25);
+\node[font=\sffamily\footnotesize\bfseries, text=mdInk] at (4.5*\cw, 2.95) {Millions};
+
+\draw[draw=mdAccent, fill=mdAccentSoft, line width=0.8pt] (6*\cw, 2.65) rectangle (9*\cw, 3.25);
+\node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (7.5*\cw, 2.95) {Thousands};
+
+\draw[draw=mdInk!70, fill=mdFill, line width=0.8pt] (9*\cw, 2.65) rectangle (12*\cw, 3.25);
+\node[font=\sffamily\footnotesize\bfseries, text=mdInk] at (10.5*\cw, 2.95) {Units};
+
+% Decimal point header cell
+\draw[draw=mdRed, fill=mdRed!12, line width=0.8pt] (12*\cw, 2.65) rectangle (12*\cw+\dw, 3.25);
+\node[font=\sffamily\footnotesize\bfseries, text=mdRed] at (12*\cw+0.5*\dw, 2.95) {$\cdot$};
+
+% Decimal fractions period header
+\draw[draw=mdGreen, fill=mdGreen!14, line width=0.8pt] (12*\cw+\dw, 2.65) rectangle (16*\cw+\dw, 3.25);
+\node[font=\sffamily\footnotesize\bfseries, text=mdGreen] at (14*\cw+\dw, 2.95) {Decimal Fractions};
+
+% ---- INTEGER COLUMNS (0..11) ----
+% Rows:
+%   y = 2.00..2.65: Column Name (HB, TB, B, ...)
+%   y = 1.25..2.00: Power of 10 (10^{11} .. 10^{0})
+%   y = 0.45..1.25: Sample Digits (3 4 7, 2 8 5, 6 0 9, 4 1 2)
+\foreach \i/\abbr/\pow/\dig in {
+  0/{HB}/{11}/{3},
+  1/{TB}/{10}/{4},
+  2/{B}/{9}/{7},
+  3/{HM}/{8}/{2},
+  4/{TM}/{7}/{8},
+  5/{M}/{6}/{5},
+  6/{HTh}/{5}/{6},
+  7/{TTh}/{4}/{0},
+  8/{Th}/{3}/{9},
+  9/{H}/{2}/{4},
+  10/{T}/{1}/{1},
+  11/{U}/{0}/{2}
+} {
+  \draw[md thin, fill=mdWhite] (\i*\cw, 2.00) rectangle ({\i*\cw+\cw}, 2.65);
+  \draw[md thin, fill=mdFill!60] (\i*\cw, 1.25) rectangle ({\i*\cw+\cw}, 2.00);
+  \draw[md thin, fill=mdWhite] (\i*\cw, 0.45) rectangle ({\i*\cw+\cw}, 1.25);
+  \node[font=\sffamily\scriptsize\bfseries, text=mdMuted] at ({\i*\cw+0.5*\cw}, 2.325) {\abbr};
+  \node[font=\sffamily\scriptsize, text=mdAccent] at ({\i*\cw+0.5*\cw}, 1.625) {$10^{\pow}$};
+  \node[font=\sffamily\normalsize\bfseries, text=mdInk] at ({\i*\cw+0.5*\cw}, 0.85) {\dig};
+}
+
+% Thick period dividers (between Billions|Millions|Thousands|Units)
+\foreach \k in {3, 6, 9} {
+  \draw[mdAccent, line width=1.1pt] (\k*\cw, 0.45) -- (\k*\cw, 3.25);
+}
+
+% ---- DECIMAL POINT COLUMN ----
+\draw[draw=mdRed, fill=mdRed!8, line width=0.8pt] (12*\cw, 0.45) rectangle (12*\cw+\dw, 2.65);
+\node[font=\sffamily\Large\bfseries, text=mdRed] at (12*\cw+0.5*\dw, 0.85) {.};
+
+% ---- DECIMAL COLUMNS (0..3 -> 10^{-1} .. 10^{-4}) ----
+\foreach \j/\abbr/\pow/\dig in {
+  0/{t}/{-1}/{5},
+  1/{h}/{-2}/{8},
+  2/{th}/{-3}/{0},
+  3/{tth}/{-4}/{6}
+} {
+  \pgfmathsetmacro{\xstart}{12*\cw + \dw + \j*\cw}
+  \draw[md thin, fill=mdWhite] (\xstart, 2.00) rectangle ({\xstart+\cw}, 2.65);
+  \draw[md thin, fill=mdGreen!8] (\xstart, 1.25) rectangle ({\xstart+\cw}, 2.00);
+  \draw[md thin, fill=mdWhite] (\xstart, 0.45) rectangle ({\xstart+\cw}, 1.25);
+  \node[font=\sffamily\scriptsize\bfseries, text=mdGreen] at ({\xstart+0.5*\cw}, 2.325) {\abbr};
+  \node[font=\sffamily\scriptsize, text=mdGreen] at ({\xstart+0.5*\cw}, 1.625) {$10^{\pow}$};
+  \node[font=\sffamily\normalsize\bfseries, text=mdInk] at ({\xstart+0.5*\cw}, 0.85) {\dig};
+}
+
+% Outer crisp border
+\draw[mdInk, line width=0.9pt] (0, 0.45) rectangle (16*\cw+\dw, 3.25);
+
+% ---- SCALING DIRECTION ARROWS & KEY BELOW GRID ----
+\draw[<-, >={Stealth[length=5pt]}, mdAccent, line width=1.0pt] (0.2, -0.05) -- (7.4, -0.05);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent, fill=mdWhite, inner sep=2pt] at (3.8, -0.05) {$\times 10$ per step left};
+
+\draw[->, >={Stealth[length=5pt]}, mdGreen, line width=1.0pt] (9.6, -0.05) -- (16*\cw+\dw-0.2, -0.05);
+\node[font=\sffamily\scriptsize\bfseries, text=mdGreen, fill=mdWhite, inner sep=2pt] at (13.3, -0.05) {$\div 10$ per step right};
+
+% Compact abbreviation key (not a prose caption)
+\node[font=\sffamily\scriptsize, text=mdMuted, align=center] at (8*\cw+0.5*\dw, -0.68)
+  {HB $10^{11}$\quad TB $10^{10}$\quad B $10^{9}$\quad HM $10^{8}$\quad TM $10^{7}$\quad M $10^{6}$\quad HTh $10^{5}$\quad TTh $10^{4}$\quad Th $10^{3}$\quad H $10^{2}$\quad T $10^{1}$\quad U $10^{0}$\\[2pt]
+   t $\tfrac{1}{10}$ (tenths)\qquad h $\tfrac{1}{100}$ (hundredths)\qquad th $\tfrac{1}{1000}$ (thousandths)\qquad tth $\tfrac{1}{10000}$ (ten-thousandths)};
+
+\node[font=\sffamily\small\bfseries, text=mdAccent] at (8*\cw+0.5*\dw, -1.42)
+  {$347{,}285{,}609{,}412.5806$};
+
+\end{tikzpicture}
+\end{document}

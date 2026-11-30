@@ -1,0 +1,204 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% Style definitions for generation cards
+\tikzset{
+  gen card/.style={
+    draw=mdInk!55,
+    fill=mdWhite,
+    rounded corners=4pt,
+    line width=0.8pt
+  },
+  gen card five/.style={
+    draw=mdAccent,
+    fill=mdFill,
+    rounded corners=4pt,
+    line width=1.4pt
+  },
+  gen hdr/.style={
+    fill=mdInk!85,
+    text=mdWhite,
+    font=\sffamily\footnotesize\bfseries,
+    align=center,
+    rounded corners=2.5pt,
+    minimum width=3.0cm,
+    minimum height=0.68cm,
+    inner sep=2pt
+  },
+  gen hdr five/.style={
+    fill=mdAccent,
+    text=mdWhite,
+    font=\sffamily\footnotesize\bfseries,
+    align=center,
+    rounded corners=2.5pt,
+    minimum width=3.15cm,
+    minimum height=0.68cm,
+    inner sep=2pt
+  },
+  icon box/.style={
+    draw=mdGrid,
+    fill=mdWhite,
+    rounded corners=2.5pt,
+    line width=0.55pt
+  },
+  tech title/.style={
+    font=\sffamily\footnotesize\bfseries,
+    text=mdInk,
+    align=center,
+    text width=2.95cm
+  },
+  spec text/.style={
+    font=\sffamily\scriptsize,
+    text=mdMuted,
+    align=center,
+    text width=2.95cm
+  },
+  ex badge/.style={
+    draw=mdGrid,
+    fill=mdFill,
+    rounded corners=2pt,
+    font=\sffamily\scriptsize\bfseries,
+    text=mdAccent,
+    align=center,
+    text width=2.8cm,
+    inner sep=2.5pt
+  }
+}
+
+% Card spacing: 5 cards across, width 3.25cm (5th: 3.4cm), gap 0.45cm
+% Centres at x = 0, 3.7, 7.4, 11.1, 14.9
+
+% ==================== 1ST GENERATION ====================
+\draw[gen card] (-1.62, 0) rectangle (1.62, 6.2);
+\node[gen hdr] at (0, 5.72) {1st Generation\\[-1pt]\tiny 1940 -- 1956};
+\draw[icon box] (-1.2, 3.55) rectangle (1.2, 5.18);
+% Vacuum tube drawing
+\draw[draw=mdInk, fill=mdFill, line width=0.8pt] (-0.36, 3.92) -- (-0.36, 4.78) arc[start angle=180, end angle=0, radius=0.36] -- (0.36, 3.92) -- cycle;
+\draw[draw=mdInk, fill=mdInk!20] (-0.42, 3.75) rectangle (0.42, 3.92);
+\draw[mdAmber, line width=0.9pt] (-0.14, 3.92) -- (-0.14, 4.55) -- (0, 4.72) -- (0.14, 4.55) -- (0.14, 3.92);
+\draw[mdRed, line width=0.6pt] (-0.18, 4.32) -- (0.18, 4.32);
+\foreach \px in {-0.28, -0.09, 0.09, 0.28} {
+  \draw[mdInk, line width=0.7pt] (\px, 3.75) -- (\px, 3.60);
+}
+\node[tech title] at (0, 3.05) {Vacuum Tubes};
+\node[spec text] at (0, 2.00) {Room-sized machines;\\very high heat \& power;\\machine language (0s/1s)};
+\node[ex badge] at (0, 0.58) {ENIAC, UNIVAC I};
+
+% Arrow 1 -> 2
+\draw[->, >={Stealth[length=5pt]}, mdAccent, line width=1.1pt] (1.67, 3.6) -- (2.03, 3.6);
+
+% ==================== 2ND GENERATION ====================
+\begin{scope}[xshift=3.7cm]
+\draw[gen card] (-1.62, 0) rectangle (1.62, 6.2);
+\node[gen hdr] at (0, 5.72) {2nd Generation\\[-1pt]\tiny 1956 -- 1963};
+\draw[icon box] (-1.2, 3.55) rectangle (1.2, 5.18);
+% Transistor drawing
+\draw[draw=mdInk, fill=mdInk!15, line width=0.85pt] (-0.38, 4.18) -- (0.38, 4.18) arc[start angle=0, end angle=180, radius=0.38] -- cycle;
+\draw[mdInk, line width=0.8pt] (-0.22, 4.18) -- (-0.22, 3.66);
+\draw[mdInk, line width=0.8pt] (0, 4.18) -- (0, 3.66);
+\draw[mdInk, line width=0.8pt] (0.22, 4.18) -- (0.22, 3.66);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (-0.22, 3.85) [left=1pt] {E};
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (0.22, 3.85) [right=1pt] {C};
+\node[font=\sffamily\tiny\bfseries, text=mdInk] at (0, 4.35) {NPN};
+\node[tech title] at (0, 3.05) {Transistors};
+\node[spec text] at (0, 2.00) {Smaller, faster \& cooler;\\magnetic core memory;\\assembly \& COBOL};
+\node[ex badge] at (0, 0.58) {IBM 1401, IBM 7094};
+\end{scope}
+
+% Arrow 2 -> 3
+\draw[->, >={Stealth[length=5pt]}, mdAccent, line width=1.1pt] (5.37, 3.6) -- (5.73, 3.6);
+
+% ==================== 3RD GENERATION ====================
+\begin{scope}[xshift=7.4cm]
+\draw[gen card] (-1.62, 0) rectangle (1.62, 6.2);
+\node[gen hdr] at (0, 5.72) {3rd Generation\\[-1pt]\tiny 1964 -- 1971};
+\draw[icon box] (-1.2, 3.55) rectangle (1.2, 5.18);
+% Integrated Circuit (IC) DIP chip
+\draw[draw=mdInk, fill=mdInk!80, rounded corners=1.5pt] (-0.52, 3.92) rectangle (0.52, 4.82);
+\draw[mdWhite, line width=0.6pt] (-0.52, 4.46) arc[start angle=90, end angle=-90, radius=0.09];
+\node[font=\sffamily\scriptsize\bfseries, text=mdWhite] at (0.04, 4.37) {IC};
+\foreach \px in {-0.38, -0.13, 0.13, 0.38} {
+  \draw[mdInk, line width=0.9pt] (\px, 4.82) -- (\px, 5.02);
+  \draw[mdInk, line width=0.9pt] (\px, 3.92) -- (\px, 3.72);
+}
+\node[tech title] at (0, 3.05) {Integrated Circuits};
+\node[spec text] at (0, 2.00) {Silicon chips (SSI/MSI);\\keyboard \& monitor I/O;\\operating systems};
+\node[ex badge] at (0, 0.58) {IBM System/360};
+\end{scope}
+
+% Arrow 3 -> 4
+\draw[->, >={Stealth[length=5pt]}, mdAccent, line width=1.1pt] (9.07, 3.6) -- (9.43, 3.6);
+
+% ==================== 4TH GENERATION ====================
+\begin{scope}[xshift=11.1cm]
+\draw[gen card] (-1.62, 0) rectangle (1.62, 6.2);
+\node[gen hdr] at (0, 5.72) {4th Generation\\[-1pt]\tiny 1971 -- 2010s};
+\draw[icon box] (-1.2, 3.55) rectangle (1.2, 5.18);
+% VLSI Microprocessor drawing
+\draw[draw=mdInk, fill=mdAccentSoft, rounded corners=1.5pt, line width=0.8pt] (-0.48, 3.88) rectangle (0.48, 4.84);
+\draw[draw=mdAccent, fill=mdWhite, line width=0.6pt] (-0.28, 4.08) rectangle (0.28, 4.64);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (0, 4.36) {VLSI};
+\foreach \p in {-0.34, -0.17, 0, 0.17, 0.34} {
+  \draw[mdInk, line width=0.65pt] (\p, 4.84) -- (\p, 5.01);
+  \draw[mdInk, line width=0.65pt] (\p, 3.88) -- (\p, 3.71);
+  \draw[mdInk, line width=0.65pt] (-0.48, 4.36+\p) -- (-0.65, 4.36+\p);
+  \draw[mdInk, line width=0.65pt] (0.48, 4.36+\p) -- (0.65, 4.36+\p);
+}
+\node[tech title] at (0, 3.05) {VLSI Microprocessors};
+\node[spec text] at (0, 2.00) {Thousands of circuits per\\chip; desktop PCs, GUIs,\\mouse \& Internet};
+\node[ex badge] at (0, 0.58) {Intel 4004, PCs, Laptops};
+\end{scope}
+
+% Arrow 4 -> 5
+\draw[->, >={Stealth[length=5pt]}, mdAccent, line width=1.4pt] (12.77, 3.6) -- (13.15, 3.6);
+
+% ==================== 5TH GENERATION (HIGHLIGHTED) ====================
+\begin{scope}[xshift=14.9cm]
+\draw[gen card five] (-1.70, 0) rectangle (1.70, 6.2);
+\node[gen hdr five] at (0, 5.72) {5th Generation\\[-1pt]\tiny Present \& Beyond};
+\draw[icon box, draw=mdAccent!60] (-1.28, 3.55) rectangle (1.28, 5.18);
+% ULSI + Parallel Cores + AI Neural Mesh icon
+\draw[draw=mdAccent, fill=mdAccentSoft, rounded corners=1.5pt, line width=0.8pt] (-1.05, 3.84) rectangle (-0.08, 4.88);
+% 4 parallel cores inside ULSI chip
+\draw[draw=mdAccent, fill=mdWhite] (-0.95, 4.42) rectangle (-0.60, 4.77);
+\draw[draw=mdAccent, fill=mdWhite] (-0.52, 4.42) rectangle (-0.17, 4.77);
+\draw[draw=mdAccent, fill=mdWhite] (-0.95, 3.95) rectangle (-0.60, 4.30);
+\draw[draw=mdAccent, fill=mdWhite] (-0.52, 3.95) rectangle (-0.17, 4.30);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (-0.56, 3.68) {ULSI};
+% Mini AI neural net beside ULSI chip
+\foreach \y in {4.02, 4.36, 4.70} {
+  \node[circle, draw=mdGreen, fill=mdGreen!20, inner sep=1.6pt] (L\y) at (0.28, \y) {};
+}
+\foreach \y in {4.18, 4.54} {
+  \node[circle, draw=mdAccent, fill=mdAccentSoft, inner sep=1.8pt] (R\y) at (0.95, \y) {};
+}
+\foreach \ya in {4.02, 4.36, 4.70} {
+  \foreach \yb in {4.18, 4.54} {
+    \draw[mdMuted, line width=0.45pt] (0.36, \ya) -- (0.87, \yb);
+  }
+}
+\node[font=\sffamily\tiny\bfseries, text=mdGreen] at (0.62, 3.68) {AI / Qubits};
+
+\node[tech title, text=mdAccent, text width=3.1cm] at (0, 3.05) {ULSI, AI \& Parallel};
+\node[spec text, text=mdInk, text width=3.1cm] at (0, 2.00) {Millions of transistors;\\parallel processing, NLP\\\& quantum computing};
+\node[ex badge, draw=mdAccent, fill=mdWhite, text width=2.95cm] at (0, 0.58) {Google Sycamore, AI};
+\end{scope}
+
+% ==================== BOTTOM TREND STRIP ====================
+\draw[draw=mdGrid, fill=mdFill, rounded corners=3pt, line width=0.6pt] (-1.62, -1.08) rectangle (16.60, -0.32);
+
+% Left-to-right trend 1: Speed, Memory & Intelligence INCREASING
+\draw[->, >={Stealth[length=5.5pt]}, mdGreen, line width=1.2pt] (-1.30, -0.54) -- (7.10, -0.54);
+\node[font=\sffamily\scriptsize\bfseries, text=mdGreen, fill=mdFill, inner sep=2pt] at (2.85, -0.54) {Speed, Chip Density \& Intelligence: INCREASING};
+
+% Left-to-right trend 2: Physical Size, Heat & Power DECREASING
+\draw[->, >={Stealth[length=5.5pt]}, mdRed, line width=1.2pt] (7.80, -0.54) -- (16.25, -0.54);
+\node[font=\sffamily\scriptsize\bfseries, text=mdRed, fill=mdFill, inner sep=2pt] at (12.00, -0.54) {Physical Size, Heat \& Cost per Task: DECREASING};
+
+\node[font=\sffamily\scriptsize, text=mdMuted] at (7.49, -0.89) {Hardware shift: Vacuum Tubes $\rightarrow$ Transistors $\rightarrow$ ICs $\rightarrow$ VLSI Microprocessors $\rightarrow$ ULSI + Parallel AI \& Quantum Processors};
+
+\end{tikzpicture}
+\end{document}

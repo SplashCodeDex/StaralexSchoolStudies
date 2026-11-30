@@ -1,0 +1,55 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md, x=1.75cm, y=0.25cm]
+  % Grid lines
+  \foreach \x in {0,1,2,3,4} {
+    \draw[md grid] (\x, 0) -- (\x, 22);
+  }
+  \foreach \y in {0,4,8,12,16,20} {
+    \draw[md grid] (0, \y) -- (4.3, \y);
+  }
+
+  % Axes
+  \draw[md axis] (0, 0) -- (4.45, 0) node[right] {Years ($n$)};
+  \draw[md axis] (0, 0) -- (0, 23) node[above] {Book Value (GHS '000)};
+
+  % Axis ticks & labels
+  \foreach \x in {0,1,2,3,4} {
+    \draw[md tick] (\x, -0.45) -- (\x, 0.45);
+    \node[below=3pt] at (\x, 0) {\x};
+  }
+  \foreach \y in {4,8,12,16,20} {
+    \draw[md tick] (-0.07, \y) -- (0.07, \y);
+    \node[left=4pt] at (0, \y) {\y};
+  }
+  \node[below left=2pt] at (0, 0) {0};
+
+  % Straight-Line Depreciation: V = 20 - 4n
+  \draw[md highlight, dashed] (0, 20) -- (1, 16) -- (2, 12) -- (3, 8) -- (4, 4);
+  \foreach \x/\y in {0/20, 1/16, 2/12, 3/8, 4/4} {
+    \fill[mdRed] (\x, \y) circle (2.2pt);
+  }
+  \node[font=\sffamily\scriptsize, text=mdRed, below left=2pt] at (2, 12) {12.00};
+  \node[font=\sffamily\scriptsize, text=mdRed, below left=2pt] at (3, 8) {8.00};
+  \node[font=\sffamily\scriptsize, text=mdRed, right=4pt] at (4, 4) {4.00 (Straight-line)};
+
+  % Reducing-Balance Depreciation: V = 20*(0.8)^n
+  \draw[md accent] (0, 20) -- (1, 16) -- (2, 12.8) -- (3, 10.24) -- (4, 8.192);
+  \foreach \x/\y in {0/20, 1/16, 2/12.8, 3/10.24, 4/8.192} {
+    \fill[mdAccent] (\x, \y) circle (2.4pt);
+  }
+  \node[font=\sffamily\scriptsize, text=mdAccent, above right=2pt] at (1, 16) {16.00};
+  \node[font=\sffamily\scriptsize, text=mdAccent, above right=2pt] at (2, 12.8) {12.80};
+  \node[font=\sffamily\scriptsize, text=mdAccent, above right=2pt] at (3, 10.24) {10.24};
+  \node[font=\sffamily\scriptsize, text=mdAccent, right=4pt] at (4, 8.192) {8.19 (Reducing balance)};
+
+  % Legend box top right
+  \draw[md thin, fill=mdWhite] (2.05, 18.2) rectangle (4.35, 22.4);
+  \draw[md accent] (2.2, 21.1) -- (2.65, 21.1);
+  \node[right, font=\sffamily\scriptsize] at (2.7, 21.1) {$V_n = 20(0.8)^n$};
+  \draw[md highlight, dashed] (2.2, 19.3) -- (2.65, 19.3);
+  \node[right, font=\sffamily\scriptsize] at (2.7, 19.3) {$V_n = 20 - 4n$};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,167 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    card/.style={
+        rounded corners=4pt,
+        line width=0.85pt,
+        fill=white
+    }
+]
+
+% Title & subtitle
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, 10.65)
+    {Microsoft Word SmartArt Graphic Categories --- Visual Decision Map};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 10.25)
+    {Choose the SmartArt category that best matches the logical structure of your information in a project report};
+
+% Card grid geometry: 4 columns x 2 rows
+% Cols: x=0.0..3.85, 4.10..7.95, 8.20..12.05, 12.30..16.15 (width 3.85, gap 0.25)
+% Row 1: y=5.25..9.85 (height 4.60)
+% Row 2: y=0.25..4.85 (height 4.60)
+
+% ===================== CARD 1: LIST =====================
+\draw[card, draw=blue!70!black, fill=blue!2] (0.00, 5.25) rectangle (3.85, 9.85);
+\node[font=\sffamily\footnotesize\bfseries, text=blue!80!black] at (1.925, 9.52) {1. List};
+% Icon: 3 stacked bars with bullet dots
+\foreach \ly/\lbl in {8.75/Item A, 8.10/Item B, 7.45/Item C} {
+    \fill[blue!75!black] (0.68, \ly) circle (0.14);
+    \draw[rounded corners=2pt, fill=white, draw=blue!65!black, line width=0.75pt] (0.95, \ly-0.20) rectangle (3.25, \ly+0.20);
+    \node[font=\sffamily\tiny\bfseries, text=blue!85!black] at (2.10, \ly) {\lbl};
+}
+\node[font=\sffamily\tiny, align=left, text width=3.45cm, text=black!85, anchor=north west] at (0.20, 7.05) {
+    \textbf{Best for:} Non-sequential groups of related facts or features.\\[2pt]
+    \textbf{Example:} Types of storage devices or lab safety rules.
+};
+
+% ===================== CARD 2: PROCESS =====================
+\draw[card, draw=teal!70!black, fill=teal!2] (4.10, 5.25) rectangle (7.95, 9.85);
+\node[font=\sffamily\footnotesize\bfseries, text=teal!80!black] at (6.025, 9.52) {2. Process};
+% Icon: 3 horizontal connected step boxes
+\draw[rounded corners=2pt, fill=white, draw=teal!70!black, line width=0.75pt] (4.35, 7.75) rectangle (5.28, 8.55);
+\node[font=\sffamily\tiny\bfseries, text=teal!85!black] at (4.815, 8.15) {Input};
+\draw[->, line width=1.1pt, teal!80!black] (5.30, 8.15) -- (5.56, 8.15);
+
+\draw[rounded corners=2pt, fill=teal!15, draw=teal!70!black, line width=0.75pt] (5.58, 7.75) rectangle (6.48, 8.55);
+\node[font=\sffamily\tiny\bfseries, text=teal!85!black] at (6.03, 8.15) {Process};
+\draw[->, line width=1.1pt, teal!80!black] (6.50, 8.15) -- (6.76, 8.15);
+
+\draw[rounded corners=2pt, fill=white, draw=teal!70!black, line width=0.75pt] (6.78, 7.75) rectangle (7.70, 8.55);
+\node[font=\sffamily\tiny\bfseries, text=teal!85!black] at (7.24, 8.15) {Output};
+
+\node[font=\sffamily\tiny, align=left, text width=3.45cm, text=black!85, anchor=north west] at (4.30, 7.05) {
+    \textbf{Best for:} Ordered step-by-step workflows with clear start and end.\\[2pt]
+    \textbf{Example:} IPO cycle or steps to publish a report.
+};
+
+% ===================== CARD 3: CYCLE =====================
+\draw[card, draw=orange!75!black, fill=orange!2] (8.20, 5.25) rectangle (12.05, 9.85);
+\node[font=\sffamily\footnotesize\bfseries, text=orange!80!black] at (10.125, 9.52) {3. Cycle};
+% Icon: 3 nodes in a circular loop centered at (10.125, 8.18)
+\draw[->, line width=1.0pt, orange!80!black] (10.48, 8.85) arc[start angle=62, end angle=-22, radius=0.80];
+\draw[->, line width=1.0pt, orange!80!black] (10.50, 7.48) arc[start angle=-58, end angle=-138, radius=0.80];
+\draw[->, line width=1.0pt, orange!80!black] (9.42, 7.82) arc[start angle=204, end angle=120, radius=0.80];
+
+\draw[fill=white, draw=orange!80!black, line width=0.75pt] (10.125, 8.92) ellipse (0.44 and 0.22);
+\node[font=\sffamily\tiny\bfseries, text=orange!85!black] at (10.125, 8.92) {Plan};
+\draw[fill=white, draw=orange!80!black, line width=0.75pt] (10.85, 7.66) ellipse (0.44 and 0.22);
+\node[font=\sffamily\tiny\bfseries, text=orange!85!black] at (10.85, 7.66) {Test};
+\draw[fill=white, draw=orange!80!black, line width=0.75pt] (9.40, 7.66) ellipse (0.44 and 0.22);
+\node[font=\sffamily\tiny\bfseries, text=orange!85!black] at (9.40, 7.66) {Refine};
+
+\node[font=\sffamily\tiny, align=left, text width=3.45cm, text=black!85, anchor=north west] at (8.40, 7.05) {
+    \textbf{Best for:} Continuous repeating loops with no final end.\\[2pt]
+    \textbf{Example:} System life cycle or water cycle.
+};
+
+% ===================== CARD 4: HIERARCHY =====================
+\draw[card, draw=purple!70!black, fill=purple!2] (12.30, 5.25) rectangle (16.15, 9.85);
+\node[font=\sffamily\footnotesize\bfseries, text=purple!80!black] at (14.225, 9.52) {4. Hierarchy};
+% Icon: Org chart tree
+\draw[rounded corners=1.5pt, fill=purple!15, draw=purple!75!black, line width=0.75pt] (13.45, 8.68) rectangle (15.00, 9.10);
+\node[font=\sffamily\tiny\bfseries, text=purple!85!black] at (14.225, 8.89) {Headmaster};
+\draw[purple!70!black, line width=0.8pt] (14.225, 8.68) -- (14.225, 8.32);
+\draw[purple!70!black, line width=0.8pt] (13.15, 8.32) -- (15.30, 8.32);
+\draw[purple!70!black, line width=0.8pt] (13.15, 8.32) -- (13.15, 8.02);
+\draw[purple!70!black, line width=0.8pt] (15.30, 8.32) -- (15.30, 8.02);
+\draw[rounded corners=1.5pt, fill=white, draw=purple!70!black, line width=0.75pt] (12.55, 7.56) rectangle (13.75, 8.02);
+\node[font=\sffamily\tiny, text=purple!85!black] at (13.15, 7.79) {Acad.\ Asst.};
+\draw[rounded corners=1.5pt, fill=white, draw=purple!70!black, line width=0.75pt] (14.70, 7.56) rectangle (15.90, 8.02);
+\node[font=\sffamily\tiny, text=purple!85!black] at (15.30, 7.79) {Admin.\ Asst.};
+
+\node[font=\sffamily\tiny, align=left, text width=3.45cm, text=black!85, anchor=north west] at (12.50, 7.05) {
+    \textbf{Best for:} Top-down ranks, reporting trees and folder structures.\\[2pt]
+    \textbf{Example:} School organogram or OS folder tree.
+};
+
+% ===================== CARD 5: RELATIONSHIP =====================
+\draw[card, draw=red!70!black, fill=red!2] (0.00, 0.25) rectangle (3.85, 4.85);
+\node[font=\sffamily\footnotesize\bfseries, text=red!75!black] at (1.925, 4.52) {5. Relationship};
+% Icon: Overlapping Venn circles
+\fill[blue!22, fill opacity=0.65] (1.42, 3.25) circle (0.76);
+\fill[red!22, fill opacity=0.65] (2.42, 3.25) circle (0.76);
+\draw[blue!70!black, line width=0.8pt] (1.42, 3.25) circle (0.76);
+\draw[red!70!black, line width=0.8pt] (2.42, 3.25) circle (0.76);
+\node[font=\sffamily\tiny\bfseries, text=blue!80!black] at (1.12, 3.25) {A};
+\node[font=\sffamily\tiny\bfseries, text=red!80!black] at (2.72, 3.25) {B};
+\node[font=\sffamily\tiny\bfseries, text=black!85] at (1.92, 3.25) {Both};
+
+\node[font=\sffamily\tiny, align=left, text width=3.45cm, text=black!85, anchor=north west] at (0.20, 2.08) {
+    \textbf{Best for:} Comparing, contrasting or linking converging ideas.\\[2pt]
+    \textbf{Example:} Cloud vs.\ local storage or cause-and-effect.
+};
+
+% ===================== CARD 6: MATRIX =====================
+\draw[card, draw=blue!65!black, fill=blue!2] (4.10, 0.25) rectangle (7.95, 4.85);
+\node[font=\sffamily\footnotesize\bfseries, text=blue!75!black] at (6.025, 4.52) {6. Matrix};
+% Icon: 2x2 quadrants around centre badge
+\draw[fill=blue!10, draw=blue!60!black, line width=0.7pt] (5.12, 3.30) rectangle (5.98, 4.02);
+\draw[fill=teal!12, draw=teal!60!black, line width=0.7pt] (6.07, 3.30) rectangle (6.93, 4.02);
+\draw[fill=orange!12, draw=orange!65!black, line width=0.7pt] (5.12, 2.52) rectangle (5.98, 3.24);
+\draw[fill=purple!12, draw=purple!60!black, line width=0.7pt] (6.07, 2.52) rectangle (6.93, 3.24);
+\node[font=\sffamily\tiny\bfseries, text=blue!80!black] at (5.55, 3.66) {S};
+\node[font=\sffamily\tiny\bfseries, text=teal!80!black] at (6.50, 3.66) {W};
+\node[font=\sffamily\tiny\bfseries, text=orange!80!black] at (5.55, 2.88) {O};
+\node[font=\sffamily\tiny\bfseries, text=purple!80!black] at (6.50, 2.88) {T};
+\fill[white, draw=black!70, line width=0.8pt] (6.025, 3.27) circle (0.24);
+\node[font=\sffamily\tiny\bfseries] at (6.025, 3.27) {All};
+
+\node[font=\sffamily\tiny, align=left, text width=3.45cm, text=black!85, anchor=north west] at (4.30, 2.08) {
+    \textbf{Best for:} Showing how four parts relate to one central whole.\\[2pt]
+    \textbf{Example:} SWOT project audit or 4-part safety matrix.
+};
+
+% ===================== CARD 7: PYRAMID =====================
+\draw[card, draw=teal!70!black, fill=teal!2] (8.20, 0.25) rectangle (12.05, 4.85);
+\node[font=\sffamily\footnotesize\bfseries, text=teal!80!black] at (10.125, 4.52) {7. Pyramid};
+% Icon: 3-tier pyramid
+\draw[fill=teal!12, draw=teal!75!black, line width=0.75pt] (9.10, 2.52) -- (11.15, 2.52) -- (10.82, 3.04) -- (9.43, 3.04) -- cycle;
+\draw[fill=teal!24, draw=teal!75!black, line width=0.75pt] (9.43, 3.04) -- (10.82, 3.04) -- (10.48, 3.56) -- (9.77, 3.56) -- cycle;
+\draw[fill=teal!38, draw=teal!75!black, line width=0.75pt] (9.77, 3.56) -- (10.48, 3.56) -- (10.125, 4.10) -- cycle;
+\node[font=\sffamily\tiny\bfseries, text=teal!90!black] at (10.125, 2.78) {Base (Broad)};
+\node[font=\sffamily\tiny\bfseries, text=teal!90!black] at (10.125, 3.30) {Middle};
+\node[font=\sffamily\tiny\bfseries, text=teal!95!black] at (10.125, 3.74) {Top};
+
+\node[font=\sffamily\tiny, align=left, text width=3.45cm, text=black!85, anchor=north west] at (8.40, 2.08) {
+    \textbf{Best for:} Proportional, foundational or largest-to-smallest tiers.\\[2pt]
+    \textbf{Example:} Memory hierarchy or community priority levels.
+};
+
+% ===================== CARD 8: QUICK DECISION GUIDE =====================
+\draw[card, draw=black!70, fill=black!5, line width=0.95pt] (12.30, 0.25) rectangle (16.15, 4.85);
+\node[font=\sffamily\footnotesize\bfseries, text=black!85] at (14.225, 4.52) {SmartArt vs.\ Others};
+
+\node[font=\sffamily\tiny, align=left, text width=3.45cm, text=black!85, anchor=north west] at (12.50, 4.20) {
+    \textbf{\color{teal!80!black}Use SmartArt} when turning \textbf{text concepts, processes or hierarchies} into auto-aligned diagrams.\\[6pt]
+    \textbf{\color{blue!80!black}Use a Chart} when plotting \textbf{numerical data} (bar, line or pie graphs from a spreadsheet grid).\\[6pt]
+    \textbf{\color{orange!85!black}Use Shapes} when drawing custom \textbf{arrows, callouts or geometric figures} freely on the page.\\[6pt]
+    \textbf{\color{purple!80!black}Use WordArt} for decorative stylised \textbf{report titles \& banners}.
+};
+
+\end{tikzpicture}
+\end{document}

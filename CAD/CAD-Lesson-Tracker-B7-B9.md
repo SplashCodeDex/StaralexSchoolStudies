@@ -13,10 +13,10 @@
 
 | Grade | Level | Indicators | Total Lessons | Delivered | Pending | Completion |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Grade 7** | Basic 7 / JHS 1 | 33 | 33 | 18 | 15 | 54.5% |
-| **Grade 8** | Basic 8 / JHS 2 | 34 | 33 | 18 | 15 | 54.5% |
-| **Grade 9** | Basic 9 / JHS 3 | 34 | 33 | 20 | 13 | 60.6% |
-| **Total** | **JHS 1–3 Cycle** | **101** | **99** | **56** | **43** | **56.6%** |
+| **Grade 7** | Basic 7 / JHS 1 | 33 | 33 | 20 | 13 | 60.6% |
+| **Grade 8** | Basic 8 / JHS 2 | 34 | 33 | 20 | 13 | 60.6% |
+| **Grade 9** | Basic 9 / JHS 3 | 34 | 33 | 22 | 11 | 66.7% |
+| **Total** | **JHS 1–3 Cycle** | **101** | **99** | **62** | **37** | **62.6%** |
 
 ### Rollup by Discipline Group, Sub-strand & BECE Bank Weighting
 
@@ -29,15 +29,15 @@
 | **1B. Visual Arts — SS2: Creative & Aesthetic Expression** | 3 | 3 | 3 | 9 | 9 | 64 | 7.1% | 100.0% Complete |
 | **1B. Visual Arts — SS3: Connections in Local & Global Cultures** | 2 | 2 | 2 | 6 | 6 | 18 | 2.0% | 100.0% Complete |
 | *Subtotal — Visual Arts (incl. Design) [Lessons 01–18]* | *18* | *18* | *18* | *54* | *54* | *432* | *47.6%* | *100.0% Complete* |
-| **2. Music — SS1: Media and Techniques** | 3 | 3 | 2 | 8 | 1 | 112 | 12.3% | 12.5% In Progress |
+| **2. Music — SS1: Media and Techniques** | 3 | 3 | 2 | 8 | 4 | 112 | 12.3% | 50.0% In Progress (G9 100%) |
 | **2. Music — SS2: Creative & Aesthetic Expression** | 3 | 3 | 3 | 9 | 0 | 65 | 7.2% | 0.0% Pending |
 | **2. Music — SS3: Connections in Local & Global Cultures** | 2 | 2 | 3 | 7 | 0 | 67 | 7.4% | 0.0% Pending |
-| *Subtotal — Music [Lessons 19–26]* | *8* | *8* | *8* | *24* | *1* | *244* | *26.9%* | *4.2% In Progress* |
-| **3. Dance Drama — SS1: Media and Techniques** | 2 | 2 | 3 | 7 | 1 | 173 | 19.1% | 14.3% In Progress |
+| *Subtotal — Music [Lessons 19–26]* | *8* | *8* | *8* | *24* | *4* | *244* | *26.9%* | *16.7% In Progress* |
+| **3. Dance Drama — SS1: Media and Techniques** | 2 | 2 | 3 | 7 | 4 | 173 | 19.1% | 57.1% In Progress |
 | **3. Dance Drama — SS2: Creative & Aesthetic Expression** | 3 | 3 | 2 | 8 | 0 | 32 | 3.5% | 0.0% Pending |
 | **3. Dance Drama — SS3: Connections in Local & Global Cultures** | 2 | 2 | 2 | 6 | 0 | 26 | 2.9% | 0.0% Pending |
-| *Subtotal — Dance Drama [Lessons 27–33]* | *7* | *7* | *7* | *21* | *1* | *231* | *25.5%* | *4.8% In Progress* |
-| **Curriculum Total** | **33** | **33** | **33** | **99** | **56** | **907** | **100.0%** | **56.6% Complete** |
+| *Subtotal — Dance Drama [Lessons 27–33]* | *7* | *7* | *7* | *21* | *4* | *231* | *25.5%* | *19.0% In Progress* |
+| **Curriculum Total** | **33** | **33** | **33** | **99** | **62** | **907** | **100.0%** | **62.6% Complete** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -49,13 +49,13 @@
 | **1B.1 Visual Arts: Media & Techniques** | 61 | 18 | 32 | 111 | 12.2% | High (100% Built) |
 | **1B.2 Visual Arts: Creative & Aesthetic Expression** | 37 | 11 | 16 | 64 | 7.1% | Moderate-High (100% Built) |
 | **1B.3 Visual Arts: Connections in Local/Global Cultures** | 11 | 3 | 4 | 18 | 2.0% | Standard (100% Built) |
-| **2.1 Music: Media & Techniques** | 65 | 29 | 18 | 112 | 12.3% | **Critical (#2 — 1/8 Built)** |
+| **2.1 Music: Media & Techniques** | 65 | 29 | 18 | 112 | 12.3% | **Critical (#2 — 4/8 Built)** |
 | **2.2 Music: Creative & Aesthetic Expression** | 49 | 10 | 6 | 65 | 7.2% | **High (Pending)** |
 | **2.3 Music: Connections in Local/Global Cultures** | 27 | 21 | 19 | 67 | 7.4% | **High — Paper 2 Heavy (Pending)** |
-| **3.1 Dance Drama: Media & Techniques** | 99 | 55 | 19 | 173 | 19.1% | **Critical (#1 — 1/7 Built)** |
+| **3.1 Dance Drama: Media & Techniques** | 99 | 55 | 19 | 173 | 19.1% | **Critical (#1 — 4/7 Built)** |
 | **3.2 Dance Drama: Creative & Aesthetic Expression** | 13 | 10 | 9 | 32 | 3.5% | Standard (Pending) |
 | **3.3 Dance Drama: Connections in Local/Global Cultures** | 12 | 12 | 2 | 26 | 2.9% | Standard — Paper 2 Heavy (Pending) |
-| **Total Tagged CAD Bank** | **521** | **213** | **173** | **907** | **100.0%** | **56.6% Lessons Built** |
+| **Total Tagged CAD Bank** | **521** | **213** | **173** | **907** | **100.0%** | **62.6% Lessons Built** |
 
 ---
 
@@ -109,7 +109,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **19** | Singing the Diatonic Major Scale (Solfège, John Curwen's Hand Signs & Treble Staff Letter Names A–G) | Media and Techniques | B7.2.1.2.5 | `CAD/Music/Grade7/Lesson-19-Major-Scale-Singing/` | [ ] Pending |
+| **19** | Singing the Diatonic Major Scale (Solfège, John Curwen's Hand Signs & Treble Staff Letter Names A–G) | Media and Techniques | B7.2.1.2.5 | `CAD/Music/Grade7/Lesson-19-Major-Scale-Singing/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **20** | Note Durational Values — Symbols and Performing Values Against the Semibreve by Clapping | Media and Techniques | B7.2.1.2.6 | `CAD/Music/Grade7/Lesson-20-Note-Values/` | [ ] Pending |
 | **21** | Conducting Songs in Simple Duple, Triple and Quadruple Time | Media and Techniques | B7.2.1.2.7 | `CAD/Music/Grade7/Lesson-21-Conducting-Simple-Time/` | [ ] Pending |
 | **22** | Creating and Producing Own Musical Works Reflecting Community History and Culture | Creative and Aesthetic Expression | B7.2.2.2.4 | `CAD/Music/Grade7/Lesson-22-Create-Community-Music/` | [ ] Pending |
@@ -122,7 +122,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **27** | Ghanaian Dance and Body Movements, Positions and Voice Projection Patterns | Media and Techniques | B7.2.1.3.8 | `CAD/Dance-Drama/Grade7/Lesson-27-Dance-Movements-Voice/` | [ ] Pending |
+| **27** | Ghanaian Dance and Body Movements, Positions and Voice Projection Patterns | Media and Techniques | B7.2.1.3.8 | `CAD/Dance-Drama/Grade7/Lesson-27-Dance-Movements-Voice/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **28** | Techniques of Dance, Body Movement and Voice Projection in the Performance Space | Media and Techniques | B7.2.1.3.9 | `CAD/Dance-Drama/Grade7/Lesson-28-Performance-Space/` | [ ] Pending |
 | **29** | Designing and Producing Own Dance Piece and Drama Skit Reflecting Community Culture | Creative and Aesthetic Expression | B7.2.2.3.7 | `CAD/Dance-Drama/Grade7/Lesson-29-Dance-Piece-Skit/` | [ ] Pending |
 | **30** | Planning a Performance — Venue Selection, Publicity, Rehearsal and Recording | Creative and Aesthetic Expression | B7.2.2.3.8 | `CAD/Dance-Drama/Grade7/Lesson-30-Performance-Planning/` | [ ] Pending |
@@ -170,7 +170,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **19** | Tempo — How Fast or Slow Music is Heard (Allegro, Poco a Poco, Largo) and Occasion Suitability | Media and Techniques | B8.2.1.2.5 | `CAD/Music/Grade8/Lesson-19-Tempo/` | [ ] Pending |
+| **19** | Tempo — How Fast or Slow Music is Heard (Allegro, Poco a Poco, Largo) and Occasion Suitability | Media and Techniques | B8.2.1.2.5 | `CAD/Music/Grade8/Lesson-19-Tempo/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **20** | Dynamics — Benefits of Soft and Loud Music (Piano, Forte, Crescendo, Diminuendo) | Media and Techniques | B8.2.1.2.6 | `CAD/Music/Grade8/Lesson-20-Dynamics/` | [ ] Pending |
 | **21** | Simple Musical Forms Heard Aurally — AB, ABA, AA, AABA, ABAB and ABC (Binary, Ternary, Through-Composed) | Media and Techniques | B8.2.1.2.7 | `CAD/Music/Grade8/Lesson-21-Simple-Musical-Forms/` | [ ] Pending |
 | **22** | Designing and Producing Own Musical Genre Reflecting Different Times, Cultures and Environment | Creative and Aesthetic Expression | B8.2.2.2.4 | `CAD/Music/Grade8/Lesson-22-Musical-Genre-Production/` | [ ] Pending |
@@ -183,7 +183,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **27** | Identifying Ghanaian Dance Types and Their Context of Performance — Religious, War and Socio-Cultural Categories | Media and Techniques | B8.2.1.3.8 | `CAD/Dance-Drama/Grade8/Lesson-27-Ghanaian-Dance-Types/` | [ ] Pending |
+| **27** | Identifying Ghanaian Dance Types and Their Context of Performance — Religious, War and Socio-Cultural Categories | Media and Techniques | B8.2.1.3.8 | `CAD/Dance-Drama/Grade8/Lesson-27-Ghanaian-Dance-Types/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **28** | Rhythm (Beat, Tempo, Intensity) and Dynamics (Fast, Slow, Smooth, Flow) in Dance and Drama Choreography | Media and Techniques | B8.2.1.3.9 | `CAD/Dance-Drama/Grade8/Lesson-28-Rhythm-and-Dynamics/` | [ ] Pending |
 | **29** | Designing and Producing Own Dance and Drama Reflecting Different Times and Cultures | Creative and Aesthetic Expression | B8.2.2.3.7 | `CAD/Dance-Drama/Grade8/Lesson-29-Dance-Drama-Production/` | [ ] Pending |
 | **30** | Planning and Displaying Own and Others' Dance and Drama Pieces — Venue Preparation and Performance | Creative and Aesthetic Expression | B8.2.2.3.8 | `CAD/Dance-Drama/Grade8/Lesson-30-Venue-Preparation-Performance/` | [ ] Pending |
@@ -232,7 +232,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
 | **19** | Singing Triads on All Seven Degrees of the Scale (Horizontally as Arpeggios and Vertically in Harmony) | Media and Techniques | B9.2.1.2.5 | `CAD/Music/Grade9/Lesson-19-Triads-Arpeggios-Harmony/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
-| **20** | Creating and Improvising a Melody Over the I, VI, IV and V Ostinato Bass Line | Media and Techniques | B9.2.1.2.6 | `CAD/Music/Grade9/Lesson-20-Melody-Ostinato-Bass/` | [ ] Pending |
+| **20** | Creating and Improvising a Melody Over the I, VI, IV and V Ostinato Bass Line | Media and Techniques | B9.2.1.2.6 | `CAD/Music/Grade9/Lesson-20-Melody-Ostinato-Bass/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **21** | Designing and Producing Own Musical Work on Emerging Topical Issues Across Africa | Creative and Aesthetic Expression | B9.2.2.2.4 | `CAD/Music/Grade9/Lesson-21-African-Topical-Music/` | [ ] Pending |
 | **22** | Planning and Displaying Musical Works — Concert on Topical Issues (Climate Change, Sanitation, Pension) | Creative and Aesthetic Expression | B9.2.2.2.5 | `CAD/Music/Grade9/Lesson-22-Topical-Concert-Display/` | [ ] Pending |
 | **23** | Appreciation and Appraisal of Own and Others' Musical Works Across Africa | Creative and Aesthetic Expression | B9.2.2.2.6 | `CAD/Music/Grade9/Lesson-23-African-Music-Appraisal/` | [ ] Pending |
@@ -245,7 +245,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
 | **27** | Creating a Simple Dance Drama and/or One-Act Play on a Topical Issue | Media and Techniques | B9.2.1.3.7 | `CAD/Dance-Drama/Grade9/Lesson-27-Dance-Drama-Topical-Play/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
-| **28** | Approaches to Improvisation, Harmony/Balance and Blocking in the Performance Space | Media and Techniques | B9.2.1.3.8 | `CAD/Dance-Drama/Grade9/Lesson-28-Improvisation-Blocking-Space/` | [ ] Pending |
+| **28** | Approaches to Improvisation, Harmony/Balance and Blocking in the Performance Space | Media and Techniques | B9.2.1.3.8 | `CAD/Dance-Drama/Grade9/Lesson-28-Improvisation-Blocking-Space/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **29** | Practising Improvisation and Blocking — Stage Movements (DR, UL, DC) and Stage Positions (Profiles & Positions 1st–4th) | Media and Techniques | B9.2.1.3.9 | `CAD/Dance-Drama/Grade9/Lesson-29-Stage-Movements-Positions/` | [ ] Pending |
 | **30** | Performing an Original Dance Drama and/or One-Act Play on Socio-Cultural Issues (Sanitation, Energy, Pension) | Creative and Aesthetic Expression | B9.2.2.3.7 | `CAD/Dance-Drama/Grade9/Lesson-30-Perform-Socio-Cultural-Drama/` | [ ] Pending |
 | **31** | Post-Performance Analysis and Appraisal of Own and Others' Dance Drama Artworks | Creative and Aesthetic Expression | B9.2.2.3.8–9 | `CAD/Dance-Drama/Grade9/Lesson-31-Post-Performance-Analysis/` | [ ] Pending |
@@ -273,12 +273,12 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 | **Round 1** *(Complete)* | **B9 Core I** *(SS1 Media & Tech)* | [x] **G9 L19:** Scale Triads & Arpeggios (`B9.2.1.2.5`) | [x] **G9 L27:** Topical One-Act Play & Dance Drama (`B9.2.1.3.7`) |
 | **Round 2** | **B9 Core II** *(SS2 Expression)* | **G9 L21:** African Topical Music (`B9.2.2.2.4`) | **G9 L30:** Socio-Cultural Play Performance (`B9.2.2.3.7`) |
 | **Round 3** | **B9 Core III** *(SS3 Connections)* | **G9 L24:** African Art Composers — Akin Euba & Nketia (`B9.2.3.2.3`) | **G9 L32:** African Creative Work Ideas (`B9.2.3.3.5`) |
-| **Round 4** | **B9 Core IV** *(SS1 Media & Tech)* | **G9 L20:** Melody Over I–VI–IV–V Ostinato (`B9.2.1.2.6`) | **G9 L28:** Improvisation, Balance & Stage Blocking (`B9.2.1.3.8`) |
+| **Round 4** *(Complete)* | **B9 Core IV** *(SS1 Media & Tech)* | [x] **G9 L20:** Melody Over I–VI–IV–V Ostinato (`B9.2.1.2.6`) | [x] **G9 L28:** Improvisation, Balance & Stage Blocking (`B9.2.1.3.8`) |
 | **Round 5** | **B9 Core V** *(SS1/SS2/SS3)* | **G9 L22 & L25:** Topical Concert & African Genres (`B9.2.2.2.5`, `B9.2.3.2.4`) | **G9 L29:** Stage Movements (DR/UL/DC) & Positions 1st–4th (`B9.2.1.3.9`) |
 | **Round 6** | **B9 Closure** *(SS2/SS3)* | **G9 L23 & L26:** Continental Appraisal & Movie Report (`B9.2.2.2.6`, `B9.2.3.2.4`) | **G9 L31 & L33:** Post-Performance Analysis & Review (`B9.2.2.3.8–9`, `B9.2.3.3.6–7`) |
-| **Round 7** | **B7 Foundations I** *(SS1)* | **G7 L19–L21:** Major Scale (Curwen/Treble), Note Values & Simple Time (`B7.2.1.2.5–7`) | **G7 L27–L28:** Ghanaian Dance Movements, Voice & Space (`B7.2.1.3.8–9`) |
+| **Round 7** *(In Progress)* | **B7 Foundations I** *(SS1)* | [x] **G7 L19:** Major Scale; **G7 L20–L21:** Note Values & Simple Time (`B7.2.1.2.5–7`) | [x] **G7 L27:** Ghanaian Dance & Voice; **G7 L28:** Performance Space (`B7.2.1.3.8–9`) |
 | **Round 8** | **B7 Foundations II** *(SS2–SS3)* | **G7 L22–L26:** Community Music, Concert & Musicians (`B7.2.2.2.4–6`, `B7.2.3.2.3–4`) | **G7 L29–L33:** Skit Production, Appraisal & Artistes (`B7.2.2.3.7–9`, `B7.2.3.3.5–6`) |
-| **Round 9** | **B8 Intermediate I** *(SS1)* | **G8 L19–L21:** Tempo, Dynamics & Musical Forms (`B8.2.1.2.5–7`) | **G8 L27–L28:** Ghanaian Dance Categories, Rhythm & Dynamics (`B8.2.1.3.8–9`) |
+| **Round 9** *(In Progress)* | **B8 Intermediate I** *(SS1)* | [x] **G8 L19:** Tempo; **G8 L20–L21:** Dynamics & Musical Forms (`B8.2.1.2.5–7`) | [x] **G8 L27:** Ghanaian Dance Categories; **G8 L28:** Rhythm & Dynamics (`B8.2.1.3.8–9`) |
 | **Round 10** | **B8 Intermediate II** *(SS2–SS3)* | **G8 L22–L26:** Genre Production, Amu & Nketia (`B8.2.2.2.4–6`, `B8.2.3.2.4–5`) | **G8 L29–L33:** Cultural Drama, Appraisal & Artistes (`B8.2.2.3.7–9`, `B8.2.3.3.6–7`) |
 
 3. **Bank Query & PDF Build Workflow:**

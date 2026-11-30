@@ -1,0 +1,187 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathmorphing}
+
+\definecolor{msBlue}{HTML}{1F4E79}
+\definecolor{msBlueSoft}{HTML}{E8EEF5}
+\definecolor{msSoft}{HTML}{F7F9FC}
+\definecolor{msBorder}{HTML}{B4C0CE}
+\definecolor{msInk}{HTML}{1A1A1A}
+\definecolor{msMuted}{HTML}{555555}
+\definecolor{msRed}{HTML}{B82E2E}
+\definecolor{msRedSoft}{HTML}{FDF0F0}
+\definecolor{msGreen}{HTML}{216E45}
+\definecolor{msGreenSoft}{HTML}{EDF8F1}
+\definecolor{msAmber}{HTML}{A67400}
+\definecolor{msAmberSoft}{HTML}{FFF8E6}
+\definecolor{msGramBlue}{HTML}{1B6EC2}
+
+\begin{document}
+\begin{tikzpicture}[
+    line width=0.75pt,
+    font=\sffamily\footnotesize,
+    >={Stealth[length=5pt,width=4pt]},
+    panel/.style={rectangle, rounded corners=4pt, draw=msBorder, fill=msSoft, line width=0.7pt},
+    ptitle/.style={rectangle, rounded corners=2pt, fill=msBlue, text=white, font=\sffamily\scriptsize\bfseries, inner xsep=6pt, inner ysep=2.5pt},
+    nodebox/.style={rectangle, rounded corners=2.5pt, draw=msBlue, fill=white, line width=0.7pt, align=center, inner sep=4pt, font=\sffamily\scriptsize},
+    btn/.style={rectangle, rounded corners=1.5pt, draw=msBlue, fill=msBlueSoft, line width=0.55pt, inner xsep=4pt, inner ysep=2pt, font=\sffamily\tiny\bfseries, text=msBlue},
+    arr/.style={->, line width=0.85pt, draw=msBlue}
+]
+
+% =============================================================================
+% PANEL 1 (TOP-LEFT): CLIPBOARD EDITING WORKFLOW  (0.0, 4.95) to (12.0, 9.65)
+% =============================================================================
+\draw[panel] (0.0,4.95) rectangle (12.0,9.65);
+\node[ptitle, anchor=west] at (0.25,9.35) {1. CLIPBOARD WORKFLOW: CUT, COPY \& PASTE};
+
+% Source selected text
+\node[nodebox, draw=msInk, fill=yellow!25, text width=1.95cm] (src) at (1.35,7.05)
+    {\textbf{Selected Text}\\[2pt]``Accra''\\{\tiny (Drag or Double-click)}};
+
+% Upper branch: CUT
+\node[nodebox, draw=msRed, fill=msRedSoft, text width=2.15cm] (cut) at (4.55,8.25)
+    {\textbf{Cut (Ctrl+X)}\\{\tiny Removes original text}};
+
+% Lower branch: COPY
+\node[nodebox, draw=msBlue, fill=msBlueSoft, text width=2.15cm] (copy) at (4.55,5.85)
+    {\textbf{Copy (Ctrl+C)}\\{\tiny Keeps original text}};
+
+% Clipboard (RAM)
+\node[nodebox, draw=msAmber, fill=msAmberSoft, text width=2.15cm, minimum height=1.55cm] (clip) at (7.80,7.05)
+    {\textbf{Clipboard}\\[2pt]{\tiny Temporary RAM}\\[1pt]{\tiny holding area}};
+
+% Destination Paste
+\node[nodebox, draw=msGreen, fill=msGreenSoft, text width=2.05cm] (paste) at (10.75,7.05)
+    {\textbf{Paste (Ctrl+V)}\\[2pt]{\tiny Inserts at cursor}\\[1pt]{\tiny (Move or Duplicate)}};
+
+% Arrows in Panel 1
+\draw[arr, draw=msRed] (src.east) -- (2.95,7.05) |- (cut.west);
+\draw[arr, draw=msBlue] (src.east) -- (2.95,7.05) |- (copy.west);
+\draw[arr, draw=msRed] (cut.east) -| (6.20,7.45) -- (clip.west |- 6.20,7.45);
+\draw[arr, draw=msBlue] (copy.east) -| (6.20,6.65) -- (clip.west |- 6.20,6.65);
+\draw[arr, draw=msGreen, line width=1.0pt] (clip.east) -- (paste.west);
+
+% =============================================================================
+% PANEL 2 (TOP-RIGHT): UNDO / REDO & BACKSPACE VS DELETE (12.4, 4.95) to (19.6, 9.65)
+% =============================================================================
+\draw[panel] (12.4,4.95) rectangle (19.6,9.65);
+\node[ptitle, anchor=west] at (12.65,9.35) {2. UNDO / REDO \& ERASING KEYS};
+
+% Undo / Redo row
+\node[nodebox, draw=msBlue, fill=white, text width=2.55cm] (undo) at (14.15,8.30)
+    {\textbf{Undo (Ctrl+Z)}\\{\tiny Reverses last action}};
+\node[nodebox, draw=msGreen, fill=white, text width=2.55cm] (redo) at (17.85,8.30)
+    {\textbf{Redo (Ctrl+Y)}\\{\tiny Repeats undone action}};
+\draw[<->, line width=0.85pt, draw=msInk] (undo.east) -- (redo.west);
+
+% Divider
+\draw[msBorder, dashed] (12.65,7.50) -- (19.35,7.50);
+
+% Backspace vs Delete visual box
+\node[font=\sffamily\scriptsize\bfseries, text=msBlue] at (16.0,7.22)
+    {Character Deletion at the Insertion Point ($\vert$)};
+
+% Letter tiles: G H A N | A
+\foreach \i/\ch in {0/G, 1/H, 2/A, 3/N} {
+    \draw[msBorder, fill=white] (14.15+\i*0.62, 6.22) rectangle (14.72+\i*0.62, 6.82);
+    \node[msInk, font=\sffamily\small\bfseries] at (14.435+\i*0.62, 6.52) {\ch};
+}
+% Highlight N (left of cursor) in red soft
+\draw[msRed, fill=msRedSoft, line width=0.8pt] (16.01,6.22) rectangle (16.58,6.82);
+\node[msRed, font=\sffamily\small\bfseries] at (16.295,6.52) {N};
+
+% Insertion point bar
+\draw[msInk, line width=1.8pt] (16.70,6.12) -- (16.70,6.92);
+
+% Highlight A (right of cursor) in blue soft
+\draw[msBlue, fill=msBlueSoft, line width=0.8pt] (16.82,6.22) rectangle (17.39,6.82);
+\node[msBlue, font=\sffamily\small\bfseries] at (17.105,6.52) {A};
+
+% Backspace & Delete arrows below tiles
+\draw[->, msRed, line width=0.9pt] (16.65,5.98) -- (15.85,5.98);
+\node[msRed, font=\sffamily\scriptsize\bfseries, align=center] at (14.45,5.48)
+    {Backspace Key\\{\tiny Erases LEFT of cursor}};
+
+\draw[->, msBlue, line width=0.9pt] (16.75,5.98) -- (17.55,5.98);
+\node[msBlue, font=\sffamily\scriptsize\bfseries, align=center] at (18.05,5.48)
+    {Delete Key\\{\tiny Erases RIGHT of cursor}};
+
+% =============================================================================
+% PANEL 3 (BOTTOM-LEFT): FIND & REPLACE WORKFLOW  (0.0, 0.0) to (9.2, 4.55)
+% =============================================================================
+\draw[panel] (0.0,0.0) rectangle (9.2,4.55);
+\node[ptitle, anchor=west] at (0.25,4.25) {3. SEARCH \& REPLACE (Ctrl+F / Ctrl+H)};
+
+% Find & Replace Dialogue Box Mockup
+\draw[msBlue, fill=white, rounded corners=2pt, line width=0.75pt] (0.30,0.35) rectangle (5.15,3.78);
+\fill[msBlue] (0.30,3.40) rectangle (5.15,3.78);
+\node[white, font=\sffamily\tiny\bfseries, anchor=west] at (0.45,3.59) {Find and Replace (Ctrl+H)};
+
+\node[msInk, font=\sffamily\tiny\bfseries, anchor=west] at (0.45,3.02) {Find what:};
+\draw[msBorder, fill=msRedSoft] (2.05,2.85) rectangle (4.95,3.20);
+\node[msRed, font=\sffamily\scriptsize\bfseries, anchor=west] at (2.18,3.02) {JSS};
+
+\node[msInk, font=\sffamily\tiny\bfseries, anchor=west] at (0.45,2.35) {Replace with:};
+\draw[msBorder, fill=msGreenSoft] (2.05,2.18) rectangle (4.95,2.53);
+\node[msGreen, font=\sffamily\scriptsize\bfseries, anchor=west] at (2.18,2.35) {JHS};
+
+% Action buttons
+\node[btn] at (1.15,1.55) {Find Next};
+\node[btn] at (2.60,1.55) {Replace};
+\node[btn, fill=msGreenSoft, draw=msGreen, text=msGreen] at (4.18,1.55) {Replace All};
+
+\node[msMuted, font=\sffamily\tiny, align=center] at (2.72,0.80)
+    {\textbf{Ctrl+F} = Find only \quad$\vert$\quad \textbf{Ctrl+H} = Find \& Replace};
+
+% Arrow to transformation preview
+\draw[arr, line width=1.0pt, draw=msGreen] (5.25,2.15) -- (6.05,2.15);
+
+% Before / After Document Preview
+\node[nodebox, draw=msRed, fill=msRedSoft, text width=2.65cm] (bef) at (7.60,3.05)
+    {\textbf{Before}\\[1pt]``Every \textbf{JSS} pupil\\studies Computing.''};
+\draw[arr, draw=msGreen] (bef.south) -- (7.60,1.98);
+\node[nodebox, draw=msGreen, fill=msGreenSoft, text width=2.65cm] (aft) at (7.60,1.15)
+    {\textbf{After (Replace All)}\\[1pt]``Every \textbf{JHS} pupil\\studies Computing.''};
+
+% =============================================================================
+% PANEL 4 (BOTTOM-RIGHT): PROOFING TOOLS (REVIEW TAB) (9.6, 0.0) to (19.6, 4.55)
+% =============================================================================
+\draw[panel] (9.6,0.0) rectangle (19.6,4.55);
+\node[ptitle, anchor=west] at (9.85,4.25) {4. PROOFING \& LANGUAGE TOOLS (REVIEW TAB)};
+
+% Card A: Spell Check
+\draw[msRed, fill=white, rounded corners=2.5pt] (9.85,0.32) rectangle (12.92,3.78);
+\fill[msRed, rounded corners=1.5pt] (9.85,3.30) rectangle (12.92,3.78);
+\node[white, font=\sffamily\scriptsize\bfseries] at (11.385,3.54) {Spell Check (F7)};
+\node[msInk, font=\sffamily\footnotesize\bfseries] at (11.385,2.85) {compter};
+\draw[msRed, line width=0.8pt, decorate,
+      decoration={snake, amplitude=0.8pt, segment length=3pt}] (10.75,2.63) -- (12.02,2.63);
+\node[msRed, font=\sffamily\tiny\bfseries] at (11.385,2.30) {Red wavy underline};
+\node[msInk, font=\sffamily\tiny, align=center, text width=2.75cm] at (11.385,1.25)
+    {Word not in dictionary.\\[2pt]\textbf{Options:}\\Change / Change All\\Ignore Once / Ignore All\\Add to Dictionary};
+
+% Card B: Grammar Check
+\draw[msGramBlue, fill=white, rounded corners=2.5pt] (13.10,0.32) rectangle (16.17,3.78);
+\fill[msGramBlue, rounded corners=1.5pt] (13.10,3.30) rectangle (16.17,3.78);
+\node[white, font=\sffamily\scriptsize\bfseries] at (14.635,3.54) {Grammar Check (F7)};
+\node[msInk, font=\sffamily\footnotesize\bfseries] at (14.635,2.85) {They is here};
+\draw[msGramBlue, line width=0.65pt] (13.75,2.65) -- (15.52,2.65);
+\draw[msGramBlue, line width=0.65pt] (13.75,2.59) -- (15.52,2.59);
+\node[msGramBlue, font=\sffamily\tiny\bfseries] at (14.635,2.30) {Blue double (or green wavy)};
+\node[msInk, font=\sffamily\tiny, align=center, text width=2.75cm] at (14.635,1.25)
+    {Flags tense, subject--verb\\agreement \& punctuation.\\[2pt]\textbf{Note:} AutoCorrect fixes\\common typos automatically.};
+
+% Card C: Thesaurus & Word Count
+\draw[msGreen, fill=white, rounded corners=2.5pt] (16.35,0.32) rectangle (19.38,3.78);
+\fill[msGreen, rounded corners=1.5pt] (16.35,3.30) rectangle (19.38,3.78);
+\node[white, font=\sffamily\scriptsize\bfseries] at (17.865,3.54) {Thesaurus (Shift+F7)};
+\node[msGreen, font=\sffamily\scriptsize\bfseries] at (17.865,2.88) {fast $\rightarrow$ quick, rapid};
+\node[msMuted, font=\sffamily\tiny] at (17.865,2.46) {Synonyms \& Antonyms};
+\draw[msBorder, dashed] (16.55,2.15) -- (19.18,2.15);
+\node[msBlue, font=\sffamily\scriptsize\bfseries] at (17.865,1.78) {Word Count};
+\node[msInk, font=\sffamily\tiny, align=center, text width=2.70cm] at (17.865,0.98)
+    {Counts pages, words,\\characters, paragraphs\\\& lines (Status Bar /\\Review tab).};
+
+\end{tikzpicture}
+\end{document}

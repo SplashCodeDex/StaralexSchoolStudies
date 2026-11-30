@@ -13,29 +13,29 @@
 
 | Grade | Level | Indicators | Total Lessons | Delivered | Pending | Completion |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Grade 7** | Basic 7 / JHS 1 | 50 | 20 | 3 | 17 | 15.0% |
-| **Grade 8** | Basic 8 / JHS 2 | 38 | 19 | 0 | 19 | 0.0% |
-| **Grade 9** | Basic 9 / JHS 3 | 37 | 21 | 5 | 16 | 23.8% |
-| **Total** | **JHS 1–3 Cycle** | **125** | **60** | **8** | **52** | **13.3%** |
+| **Grade 7** | Basic 7 / JHS 1 | 50 | 20 | 4 | 16 | 20.0% |
+| **Grade 8** | Basic 8 / JHS 2 | 38 | 19 | 1 | 18 | 5.3% |
+| **Grade 9** | Basic 9 / JHS 3 | 37 | 21 | 6 | 15 | 28.6% |
+| **Total** | **JHS 1–3 Cycle** | **125** | **60** | **11** | **49** | **18.3%** |
 
 ### Rollup by Main Strand & BECE Bank Weighting
 
 | Main Strand | B7 | B8 | B9 | Total | Delivered | BECE Tagged | Share | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Strand 1: Introduction to Computing** | 3 | 4 | 5 | 12 | 8 | 452 | 36.4% | 66.7% Active (G7 & G9 100% Complete) |
-| **Strand 2: Productivity Software** | 7 | 7 | 6 | 20 | 0 | 354 | 28.5% | 0.0% Pending (Word & Excel #2–#3 in Bank) |
+| **Strand 1: Introduction to Computing** | 3 | 4 | 5 | 12 | 9 | 452 | 36.4% | 75.0% Active (G7 & G9 100%; G8 L01 Built) |
+| **Strand 2: Productivity Software** | 7 | 7 | 6 | 20 | 2 | 354 | 28.5% | 10.0% Active (G7 L04 & G9 L06 Built) |
 | **Strand 3: Communication Networks** | 5 | 4 | 5 | 14 | 0 | 271 | 21.8% | 0.0% Pending |
 | **Strand 4: Computational Thinking** | 5 | 4 | 5 | 14 | 0 | 166 | 13.4% | 0.0% Pending |
-| **Curriculum Total** | **20** | **19** | **21** | **60** | **8** | **1,243** | **100.0%** | **13.3% Complete** |
+| **Curriculum Total** | **20** | **19** | **21** | **60** | **11** | **1,243** | **100.0%** | **18.3% Complete** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
 | Strand & Sub-strand | Paper 1 (Obj) | Paper 2 (Theory/Essay) | Marking Scheme | Total Tagged | Share of Bank | Priority Tier |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **S1.1 Components of Computers & Computer Systems** | 293 | 55 | 18 | 366 | 29.4% | **Critical (#1 — G7 & G9 Built)** |
+| **S1.1 Components of Computers & Computer Systems** | 293 | 55 | 18 | 366 | 29.4% | **Critical (#1 — G7, G9 & G8 L01 Built)** |
 | **S1.2 Technology in the Community** | 8 | 3 | 2 | 13 | 1.0% | Standard (G7 & G9 Built) |
 | **S1.3 Health & Safety in the Use of ICT Tools** | 46 | 10 | 17 | 73 | 5.9% | **High (G7 & G9 Built)** |
-| **S2.1 Introduction to Word Processing** | 94 | 27 | 4 | 125 | 10.1% | **Critical (#3 — Pending)** |
+| **S2.1 Introduction to Word Processing** | 94 | 27 | 4 | 125 | 10.1% | **Critical (#3 — G7 L04 & G9 L06 Built)** |
 | **S2.2 Introduction to Presentation Software** | 38 | 2 | 9 | 49 | 3.9% | Moderate (Pending) |
 | **S2.3 Introduction to Desktop Publishing** *(B8–B9)* | 31 | 10 | 4 | 45 | 3.6% | Moderate (Pending) |
 | **S2.4 Introduction to Electronic Spreadsheet** | 108 | 17 | 10 | 135 | 10.9% | **Critical (#2 — Pending)** |
@@ -47,7 +47,7 @@
 | **S4.2 Algorithm** | 51 | 6 | 5 | 62 | 5.0% | Moderate (Pending) |
 | **S4.3 Robotics** | 15 | 1 | 1 | 17 | 1.4% | Standard (Pending) |
 | **S4.4 Artificial Intelligence** | 21 | 3 | 4 | 28 | 2.3% | Standard (Pending) |
-| **Total Tagged Computing Bank** | **940** | **173** | **130** | **1,243** | **100.0%** | **36.4% Strand 1 Active** |
+| **Total Tagged Computing Bank** | **940** | **173** | **130** | **1,243** | **100.0%** | **18.3% Lessons Built** |
 
 ---
 
@@ -79,7 +79,7 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 |---|--------------|------------|------------|---------------------|--------|
-| **04** | Word Processing I — Editing, Search, Replace & Proofing | Introduction to Word Processing | B7.2.1.1.1–4 | `Computing/Strand-2-Productivity-Software/Grade7/Lesson-04-Word-Processing-Editing-Proofing/` | [ ] Pending |
+| **04** | Word Processing I — Editing, Search, Replace & Proofing | Introduction to Word Processing | B7.2.1.1.1–4 | `Computing/Strand-2-Productivity-Software/Grade7/Lesson-04-Word-Processing-Editing-Proofing/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **05** | Word Processing II — Typography, Paragraph Layout & Custom Tabs | Introduction to Word Processing | B7.2.1.1.5–7 | `Computing/Strand-2-Productivity-Software/Grade7/Lesson-05-Word-Processing-Typography-Layout/` | [ ] Pending |
 | **06** | Presentation I — Workspace Navigation, Text Boxes & Special Characters | Introduction to Presentation Software | B7.2.2.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade7/Lesson-06-Presentation-Interface-Text/` | [ ] Pending |
 | **07** | Presentation II — Slide Master, Design Templates & Alignment Controls | Introduction to Presentation Software | B7.2.2.2.1–3 | `Computing/Strand-2-Productivity-Software/Grade7/Lesson-07-Presentation-Slide-Master-Themes/` | [ ] Pending |
@@ -117,7 +117,7 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 |---|--------------|------------|------------|---------------------|--------|
-| **01** | Fifth-Generation Computers & Direct Data Entry (DDE) Technologies | Components of Computers and Computer Systems | B8.1.1.1.1–2 | `Computing/Strand-1-Introduction-To-Computing/Grade8/Lesson-01-Fifth-Gen-Computers-DDE/` | [ ] Pending |
+| **01** | Fifth-Generation Computers & Direct Data Entry (DDE) Technologies | Components of Computers and Computer Systems | B8.1.1.1.1–2 | `Computing/Strand-1-Introduction-To-Computing/Grade8/Lesson-01-Fifth-Gen-Computers-DDE/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **02** | Specialist Output Devices, Flash Storage & Solid-State Drives (SSDs) | Components of Computers and Computer Systems | B8.1.1.1.3–4 | `Computing/Strand-1-Introduction-To-Computing/Grade8/Lesson-02-Specialist-Output-Flash-SSDs/` | [ ] Pending |
 | **03** | Windows Charms Bar & Drive Management (Partitioning & Maintenance) | Components of Computers and Computer Systems | B8.1.1.2.1–2 | `Computing/Strand-1-Introduction-To-Computing/Grade8/Lesson-03-Charms-Drive-Management/` | [ ] Pending |
 | **04** | Assistive Tech, Portable Computing Devices & Workstation Health Risks | Technology in the Community<br>Health and Safety in ICT | B8.1.2.1.1–3<br>B8.1.3.1.1–2 | `Computing/Strand-1-Introduction-To-Computing/Grade8/Lesson-04-Assistive-Tech-Workstation-Health/` | [ ] Pending |
@@ -172,7 +172,7 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 |---|--------------|------------|------------|---------------------|--------|
-| **06** | Word Processing — SmartArt Diagrams, Multimedia & Comprehensive Project Reports | Introduction to Word Processing | B9.2.1.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-06-Word-Processing-SmartArt-Multimedia/` | [ ] Pending |
+| **06** | Word Processing — SmartArt Diagrams, Multimedia & Comprehensive Project Reports | Introduction to Word Processing | B9.2.1.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-06-Word-Processing-SmartArt-Multimedia/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **07** | Presentation — Slide Animations, Transition Choreography & Delivery Techniques | Introduction to Presentation | B9.2.2.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-07-Presentation-Animations-Delivery/` | [ ] Pending |
 | **08** | Desktop Publishing — Multi-Panel Brochures, Newsletters & Commercial Critique | Introduction to Desktop Publishing | B9.2.3.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-08-Desktop-Publishing-Brochures-Critique/` | [ ] Pending |
 | **09** | Electronic Spreadsheet I — Multi-Level Sorting, Auto-Filtering & Data Validation | Introduction to Electronic Spreadsheet | B9.2.4.1.1 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-09-Spreadsheet-Sorting-Filtering-Validation/` | [ ] Pending |
@@ -218,15 +218,15 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | Rotation Round | Focus Tier | Strand 1 *(Hardware/OS)* | Strand 2 *(Productivity Software)* | Strand 3 *(Networks & Security)* | Strand 4 *(Code, Algo, Robotics & AI)* |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Round 1** | **B9 Core I** | *(G9 S1 100% Built)* | **G9 L06:** MS Word SmartArt & Multimedia (`B9.2.1.1.1–3`) | **G9 L12:** E-Commerce, MoMo & Cashless (`B9.3.1.1.1`) | **G9 L17:** Binary Representation Base 10 ↔ Base 2 (`B9.4.1.1.1`) |
+| **Round 1** *(In Progress)* | **B9 Core I** | *(G9 S1 100% Built)* | [x] **G9 L06:** MS Word SmartArt & Multimedia (`B9.2.1.1.1–3`) | **G9 L12:** E-Commerce, MoMo & Cashless (`B9.3.1.1.1`) | **G9 L17:** Binary Representation Base 10 ↔ Base 2 (`B9.4.1.1.1`) |
 | **Round 2** | **B9 Core II** | *(G9 S1 100% Built)* | **G9 L09:** Excel Sorting, Filtering & Validation (`B9.2.4.1.1`) | **G9 L15:** Cyberbullying & 10 Hacking Techs (`B9.3.3.1.1–2`) | **G9 L19:** Flowcharts & Structured Pseudocode (`B9.4.2.1.1–2`) |
 | **Round 3** | **B9 Core III** | *(G9 S1 100% Built)* | **G9 L07:** PowerPoint Animations & Delivery (`B9.2.2.1.1–3`) | **G9 L13:** E-Learning & LMS Systems (`B9.3.1.1.2`) | **G9 L18:** IDEs & Text-Based Coding (`B9.4.1.1.2`) |
 | **Round 4** | **B9 Core IV** | *(G9 S1 100% Built)* | **G9 L08:** DTP Multi-Panel Brochures (`B9.2.3.1.1–3`) | **G9 L14:** Social Media Privacy & Cyber-Safety (`B9.3.2.1.1`) | **G9 L20:** Robot Fabrication & Sensor Coding (`B9.4.3.1.1`) |
 | **Round 5** | **B9 Closure** | *(G9 S1 100% Built)* | **G9 L10–L11:** Excel Conditional Formatting, Charts & Pivot Tables (`B9.2.4.1.2–3`) | **G9 L16:** School/Club Blog Publishing (`B9.3.4.1.1–3`) | **G9 L21:** Expert Systems & AI Ethics (`B9.4.4.1.1`) |
-| **Round 6** | **B7 Core I** | *(G7 S1 100% Built)* | **G7 L04 & L08:** Word Editing & Excel Interface (`B7.2.1.1.1–4`, `B7.2.3.1.1–4`) | **G7 L11:** Network Topologies (`B7.3.1.1.1–2`) | **G7 L16:** Block Programming & Data Types (`B7.4.1.1.1–2`) |
+| **Round 6** *(In Progress)* | **B7 Core I** | *(G7 S1 100% Built)* | [x] **G7 L04:** Word Editing; **G7 L08:** Excel Interface (`B7.2.1.1.1–4`, `B7.2.3.1.1–4`) | **G7 L11:** Network Topologies (`B7.3.1.1.1–2`) | **G7 L16:** Block Programming & Data Types (`B7.4.1.1.1–2`) |
 | **Round 7** | **B7 Core II** | *(G7 S1 100% Built)* | **G7 L05–L07:** Word Layout & PowerPoint (`B7.2.1.1.5–7`, `B7.2.2.1–2`) | **G7 L13–L14:** Email Protocols & CIA Triad (`B7.3.2.1.1–2`, `B7.3.3.1.1–3`) | **G7 L17–L18:** Variables & Algorithm Control (`B7.4.1.1.3`, `B7.4.2.1.1–2`) |
 | **Round 8** | **B7 Closure** | *(G7 S1 100% Built)* | **G7 L09–L10:** Excel Autofill & Formulas (`B7.2.3.2.1–3`, `B7.2.3.3.1`) | **G7 L12 & L15:** Net Entrepreneurship & CRAAP (`B7.3.1.1.3`, `B7.3.4.1.1–3`) | **G7 L19–L20:** Robotics & Everyday AI (`B7.4.3.1.1`, `B7.4.4.1.1`) |
-| **Round 9** | **B8 Core I** | **G8 L01–L02:** 5th-Gen/DDE & Flash/SSDs (`B8.1.1.1.1–4`) | **G8 L05 & L09:** Word Tables & Excel Functions (`B8.2.1.1.1–3`, `B8.2.4.1.1`) | **G8 L12–L13:** Data Comm Models, Media & DNS (`B8.3.1.1.1–2`) | **G8 L16–L17:** Operators, Branching & Iteration (`B8.4.1.1.1`, `B8.4.2.1.1–2`) |
+| **Round 9** *(In Progress)* | **B8 Core I** | [x] **G8 L01:** 5th-Gen/DDE; **G8 L02:** Flash/SSDs (`B8.1.1.1.1–4`) | **G8 L05 & L09:** Word Tables & Excel Functions (`B8.2.1.1.1–3`, `B8.2.4.1.1`) | **G8 L12–L13:** Data Comm Models, Media & DNS (`B8.3.1.1.1–2`) | **G8 L16–L17:** Operators, Branching & Iteration (`B8.4.1.1.1`, `B8.4.2.1.1–2`) |
 | **Round 10** | **B8 Closure** | **G8 L03–L04:** Charms/Drives & Assistive Tech (`B8.1.1.2.1–2`, `B8.1.2–3`) | **G8 L06–L08, L10–L11:** PPT, DTP I–II & Excel `$` Refs (`B8.2.2–4`) | **G8 L14–L15:** 4 Data Threats & Boolean Search (`B8.3.2–4`) | **G8 L18–L19:** Sense-Think-Act Robotics & ANNs (`B8.4.3.1.1`, `B8.4.4.1.1`) |
 
 3. **Bank Query & PDF Build Workflow:**

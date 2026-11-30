@@ -1,0 +1,201 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    panel/.style={
+        rounded corners=4pt,
+        line width=0.85pt,
+        fill=white
+    }
+]
+
+% Helper macro: top-down performer marker
+% angle=0 faces UP (+y), angle=180 faces DOWN (-y / audience), angle=-90 faces RIGHT, angle=90 faces LEFT
+% angle=-145 faces DOWN-RIGHT, angle=145 faces DOWN-LEFT
+\newcommand{\actor}[5]{
+    \colorlet{actcol}{#4}
+    \begin{scope}[shift={(#1,#2)}, rotate=#3]
+        \fill[actcol!20!white, draw=actcol, line width=0.85pt] (0,0) ellipse (0.27 and 0.15);
+        \fill[actcol] (-0.08, 0.14) -- (0.08, 0.14) -- (0, 0.29) -- cycle;
+        \fill[white, draw=actcol, line width=0.85pt] (0,0) circle (0.14);
+    \end{scope}
+    \node[font=\sffamily\tiny\bfseries, text=actcol] at (#1,#2) {#5};
+}
+
+% Title & subtitle
+\node[font=\sffamily\bfseries\normalsize, anchor=west] at (0, 11.75)
+    {Blocking Patterns, Sightlines (Masking), Stage Balance and the Aside};
+\node[font=\sffamily\footnotesize, text=black!70, anchor=west] at (0, 11.35)
+    {Triangles on performers show the direction they face; arrows show stage pathways and audience sightlines};
+
+% =========================================================================
+% PANEL 1 (TOP-LEFT): LINEAR BLOCKING PATTERN  (x: 0..7.7, y: 5.85..10.95)
+% =========================================================================
+\draw[panel, draw=blue!70!black, fill=blue!2] (0, 5.85) rectangle (7.70, 10.95);
+\node[font=\sffamily\footnotesize\bfseries, text=blue!80!black, anchor=west] at (0.25, 10.65)
+    {1. Linear Blocking Pattern};
+\node[font=\sffamily\tiny, text=black!65, anchor=west] at (0.25, 10.33)
+    {Straight rows, columns or diagonal crosses across the stage};
+
+% Mini stage box
+\draw[fill=white, draw=black!55, line width=0.75pt] (0.35, 7.05) rectangle (7.35, 10.05);
+\draw[fill=black!10, draw=black!45] (0.35, 6.65) rectangle (7.35, 7.05);
+\node[font=\sffamily\tiny\bfseries, text=black!75] at (3.85, 6.85) {AUDIENCE};
+
+% Horizontal straight chorus row upstage
+\draw[dashed, blue!45, line width=0.8pt] (1.10, 9.35) -- (6.60, 9.35);
+\actor{1.45}{9.35}{180}{blue!75!black}{1}
+\actor{2.65}{9.35}{180}{blue!75!black}{2}
+\actor{3.85}{9.35}{180}{blue!75!black}{3}
+\actor{5.05}{9.35}{180}{blue!75!black}{4}
+\actor{6.25}{9.35}{180}{blue!75!black}{5}
+\node[font=\sffamily\tiny, text=blue!75!black, anchor=west] at (0.50, 9.80) {Horizontal line (order, formality)};
+
+% Strong diagonal cross pathway (UL -> DC) — clean gap from Actor A's nose!
+\draw[->, line width=1.4pt, orange!80!black] (5.68, 8.56) -- (2.38, 7.52);
+\actor{6.05}{8.68}{112}{orange!80!black}{A}
+\actor{2.05}{7.42}{165}{orange!80!black}{A'}
+\node[font=\sffamily\tiny\bfseries, text=orange!80!black, fill=white, inner sep=1.5pt] at (4.45, 7.82)
+    {Diagonal cross (power \& focus)};
+
+% Panel 1 footer (wrapped cleanly inside panel width)
+\node[font=\sffamily\tiny, text=black!80, align=left, text width=7.15cm, anchor=north west] at (0.28, 6.55)
+    {\textbf{Effect:} Conveys discipline, marching, formality or confrontation (e.g.\ \textit{Asafo}, \textit{Atsiagbekor}, processions).};
+
+% =========================================================================
+% PANEL 2 (TOP-RIGHT): CIRCULAR BLOCKING PATTERN (x: 8.1..15.8, y: 5.85..10.95)
+% =========================================================================
+\draw[panel, draw=teal!70!black, fill=teal!2] (8.10, 5.85) rectangle (15.80, 10.95);
+\node[font=\sffamily\footnotesize\bfseries, text=teal!80!black, anchor=west] at (8.35, 10.65)
+    {2. Circular Blocking Pattern};
+\node[font=\sffamily\tiny, text=black!65, anchor=west] at (8.35, 10.33)
+    {Rings, arcs and curved pathways around a shared centre};
+
+% Mini stage box
+\draw[fill=white, draw=black!55, line width=0.75pt] (8.45, 7.05) rectangle (15.45, 10.05);
+\draw[fill=black!10, draw=black!45] (8.45, 6.65) rectangle (15.45, 7.05);
+\node[font=\sffamily\tiny\bfseries, text=black!75] at (11.95, 6.85) {AUDIENCE};
+
+% Dashed circular pathway centered at (11.95, 8.55), radius 1.08
+\draw[dashed, teal!60!black, line width=0.95pt] (11.95, 8.55) circle (1.08);
+% Curved motion arrows along circle
+\draw[->, line width=1.1pt, teal!75!black] (12.80, 9.22) arc[start angle=38, end angle=115, radius=1.08];
+\draw[->, line width=1.1pt, teal!75!black] (11.10, 7.88) arc[start angle=218, end angle=295, radius=1.08];
+
+% Centre focal figure (Master Drummer / Narrator)
+\actor{11.95}{8.55}{180}{orange!80!black}{M}
+\node[font=\sffamily\tiny\bfseries, text=orange!80!black] at (11.95, 8.08) {Focal point};
+
+% 5 dancers spaced around circle
+\actor{11.95}{9.63}{180}{teal!75!black}{1}
+\actor{12.98}{8.88}{108}{teal!75!black}{2}
+\actor{12.58}{7.68}{36}{teal!75!black}{3}
+\actor{11.32}{7.68}{-36}{teal!75!black}{4}
+\actor{10.92}{8.88}{-108}{teal!75!black}{5}
+
+\node[font=\sffamily\tiny, text=teal!80!black, align=left, anchor=west] at (8.60, 9.80)
+    {Open ring / curved pathway};
+
+% Panel 2 footer (wrapped cleanly inside panel width)
+\node[font=\sffamily\tiny, text=black!80, align=left, text width=7.15cm, anchor=north west] at (8.38, 6.55)
+    {\textbf{Effect:} Symbolises \textbf{togetherness, unity \& community} (e.g.\ \textit{Boboobo}, \textit{Kpanlogo}, storytelling rings).};
+
+% =========================================================================
+% PANEL 3 (BOTTOM-LEFT): MASKING ERROR vs STAGGERED FIX (x: 0..7.7, y: 0.25..5.45)
+% =========================================================================
+\draw[panel, draw=red!70!black, fill=red!1] (0, 0.25) rectangle (7.70, 5.45);
+\node[font=\sffamily\footnotesize\bfseries, text=red!75!black, anchor=west] at (0.25, 5.15)
+    {3. Masking (Error) vs.\ Open Staggered Blocking};
+\node[font=\sffamily\tiny, text=black!65, anchor=west] at (0.25, 4.83)
+    {Never block another performer from the audience's line of sight};
+
+% Left sub-stage: WRONG (Masking)
+\draw[fill=white, draw=red!65!black, line width=0.8pt] (0.30, 1.50) rectangle (3.70, 4.55);
+\draw[fill=red!10, draw=red!60!black] (0.30, 1.12) rectangle (3.70, 1.50);
+\node[font=\sffamily\tiny\bfseries, text=red!75!black] at (2.00, 1.31) {AUDIENCE (Blocked Sightline)};
+\node[font=\sffamily\tiny\bfseries, text=red!75!black] at (2.00, 4.35) {AVOID: Masking};
+
+% Sightline from audience stopped at Actor A
+\draw[line width=1.1pt, red!75!black] (2.00, 1.50) -- (2.00, 2.40);
+\draw[dashed, line width=1.0pt, red!55] (2.00, 2.82) -- (2.00, 3.65);
+\actor{2.00}{2.60}{180}{red!75!black}{A}
+\actor{2.00}{3.78}{180}{black!55}{B}
+\node[font=\sffamily\tiny\bfseries, text=red!75!black, fill=white, inner sep=1pt] at (2.94, 3.78) {Hidden!};
+\node[font=\sffamily\tiny, text=black!75, align=center] at (1.02, 2.60) {A masks\\B from view};
+
+% Right sub-stage: CORRECT (Staggered triangle / Cheating out)
+\draw[fill=white, draw=teal!70!black, line width=0.8pt] (4.00, 1.50) rectangle (7.40, 4.55);
+\draw[fill=teal!10, draw=teal!65!black] (4.00, 1.12) rectangle (7.40, 1.50);
+\node[font=\sffamily\tiny\bfseries, text=teal!75!black] at (5.70, 1.31) {AUDIENCE (Clear Sightlines)};
+\node[font=\sffamily\tiny\bfseries, text=teal!75!black] at (5.70, 4.35) {FIX: Stagger \& Open Up};
+
+% Unobstructed sightlines to both actors
+\draw[->, line width=0.95pt, teal!65!black] (4.95, 1.50) -- (4.95, 2.38);
+\draw[->, line width=0.95pt, teal!65!black] (6.45, 1.50) -- (6.45, 3.40);
+% A faces DOWN-RIGHT (-145 deg), B faces DOWN-LEFT (+145 deg): both open to audience AND each other!
+\actor{4.95}{2.68}{-145}{teal!75!black}{A}
+\actor{6.45}{3.70}{145}{blue!75!black}{B}
+% Label placed cleanly in open upper-left white space (zero overlap with arrows!)
+\node[font=\sffamily\tiny, text=teal!80!black, align=center] at (4.95, 3.75) {Both faces visible\\(angled $45^\circ$ open)};
+
+% Panel 3 footer (wrapped cleanly inside panel width)
+\node[font=\sffamily\tiny, text=black!80, align=left, text width=7.15cm, anchor=north west] at (0.28, 1.00)
+    {\textbf{Rule:} Stagger actors in triangles and \textbf{cheat out} ($45^\circ$) so neither actor masks or upstages the other.};
+
+% =========================================================================
+% PANEL 4 (BOTTOM-RIGHT): STAGE BALANCE & ASIDE (x: 8.1..15.8, y: 0.25..5.45)
+% =========================================================================
+\draw[panel, draw=orange!75!black, fill=orange!2] (8.10, 0.25) rectangle (15.80, 5.45);
+\node[font=\sffamily\footnotesize\bfseries, text=orange!80!black, anchor=west] at (8.35, 5.15)
+    {4. Stage Balance \& Delivering an Aside};
+\node[font=\sffamily\tiny, text=black!65, anchor=west] at (8.35, 4.83)
+    {Balanced visual weight across centre axis + direct audience address};
+
+% Mini stage + apron (spacious apron above audience bar!)
+\draw[fill=white, draw=black!55, line width=0.75pt] (8.45, 2.48) rectangle (15.45, 4.55);
+% Apron projection (y = 2.48 down to 1.62)
+\draw[fill=teal!10, draw=teal!65!black, line width=0.8pt]
+    (9.05, 2.48) -- (14.85, 2.48)
+    .. controls (14.55, 1.72) and (13.45, 1.62) .. (11.95, 1.62)
+    .. controls (10.45, 1.62) and (9.35, 1.72) .. (9.05, 2.48) -- cycle;
+\node[font=\sffamily\tiny\bfseries, text=teal!75!black] at (10.25, 2.04) {APRON};
+
+% Auditorium bar (cleanly below speech waves)
+\draw[fill=black!10, draw=black!45] (8.45, 1.12) rectangle (15.45, 1.48);
+\node[font=\sffamily\tiny\bfseries, text=black!75] at (11.95, 1.30) {AUDIENCE};
+
+% Centre balance axis
+\draw[dotted, black!45, line width=0.9pt] (11.95, 2.48) -- (11.95, 4.55);
+\node[font=\sffamily\tiny, text=black!55, fill=white, inner sep=1pt] at (11.95, 4.38) {Balance axis};
+
+% Asymmetrical balance: Group of 2 talking on Stage Left (right of plan)
+\actor{13.40}{3.78}{-90}{blue!75!black}{C}
+\actor{14.55}{3.78}{90}{blue!75!black}{D}
+\node[font=\sffamily\tiny, text=blue!80!black, align=center] at (13.98, 3.16) {Other characters\\(cannot hear aside)};
+
+% Balancing actor/prop on Stage Right (left of plan) for stage harmony
+\draw[rounded corners=1.5pt, fill=black!10, draw=black!55] (9.10, 3.55) rectangle (9.80, 4.02);
+\node[font=\sffamily\tiny, text=black!75] at (9.45, 3.78) {Prop};
+\actor{10.55}{3.78}{-145}{blue!75!black}{E}
+\node[font=\sffamily\tiny, text=black!70, align=center] at (9.95, 3.16) {Balanced visual\\weight (SR)};
+
+% Actor stepping forward onto Apron delivering ASIDE directly to audience
+\draw[->, dashed, orange!80!black, line width=0.95pt] (11.35, 3.35) -- (11.85, 2.38);
+\actor{11.95}{2.08}{180}{orange!80!black}{P}
+% Compact speech wave arcs cleanly inside gap between P (y=2.08) and Audience (y=1.48)
+\draw[orange!85!black, line width=0.9pt] (11.72, 1.74) arc[start angle=-140, end angle=-40, radius=0.30];
+\draw[orange!85!black, line width=0.9pt] (11.60, 1.62) arc[start angle=-140, end angle=-40, radius=0.45];
+\node[font=\sffamily\tiny\bfseries, text=orange!80!black, fill=white, draw=orange!40, rounded corners=1.5pt, inner sep=1.5pt, anchor=west] at (12.50, 2.06)
+    {ASIDE (to audience)};
+
+% Panel 4 footer (wrapped cleanly inside panel width)
+\node[font=\sffamily\tiny, text=black!80, align=left, text width=7.15cm, anchor=north west] at (8.38, 1.00)
+    {\textbf{Balance \& Aside:} Spread actors and props across SR \& SL for harmony; step forward on the apron for an \textbf{aside}.};
+
+\end{tikzpicture}
+\end{document}
