@@ -110,10 +110,10 @@ def build_manifest(repo_root: pathlib.Path, remote_root: str) -> dict[str, pathl
 
 
 def export_mocks_via_word(repo_root: pathlib.Path, out_dir: pathlib.Path, remote_root: str) -> dict[str, pathlib.Path]:
-    """Export the Staralex mock .docx files to PDF in out_dir using Microsoft Word COM.
+    """Export the Staralex mock .docx files (Set 1 & Set 2) to PDF in out_dir using Word COM.
 
-    Copies each .docx into a temporary staging folder first so open Word lock
-    files (~$...) on the working copy never block read-only export.
+    Stages clean copies without sibling ~$ owner lock files, strips Zone.Identifier
+    streams via Unblock-File, and uses OpenNoRepairDialog to avoid headless modal hangs.
     """
     existing_srcs = [repo_root / rel for rel in MOCK_DOCX_SOURCES if (repo_root / rel).exists()]
     if not existing_srcs:
@@ -124,28 +124,44 @@ def export_mocks_via_word(repo_root: pathlib.Path, out_dir: pathlib.Path, remote
     for src in existing_srcs:
         staged = stage_dir / src.name
         shutil.copy2(src, staged)
-        staged_list.append(str(staged))
+        staged_list.append(str(staged.resolve()))
     ps = r"""
 $ErrorActionPreference = 'Stop'
-$outDir = $env:MOCK_OUT_DIR
+$outDir = [System.IO.Path]::GetFullPath($env:MOCK_OUT_DIR)
 $srcs = $env:MOCK_SRCS -split '\|'
 $w = New-Object -ComObject Word.Application
 $w.Visible = $false
 $w.DisplayAlerts = 0
+$w.ScreenUpdating = $false
 $w.AutomationSecurity = 3
+$w.Options.ConfirmConversions = $false
 try {
     foreach ($src in $srcs) {
-        $dst = Join-Path $outDir ([System.IO.Path]::GetFileNameWithoutExtension($src) + '.pdf')
-        $doc = $w.Documents.Open($src, $false, $true, $false, '', '', $false, '', '', 0, 0, $false, $false, 0, $true)
-        $doc.ExportAsFixedFormat($dst, 17)
-        $doc.Close($false)
+        $absSrc = [System.IO.Path]::GetFullPath($src)
+        Unblock-File -Path $absSrc -ErrorAction SilentlyContinue
+        $dst = [System.IO.Path]::GetFullPath((Join-Path $outDir ([System.IO.Path]::GetFileNameWithoutExtension($absSrc) + '.pdf')))
+        $doc = $null
+        try {
+            $doc = $w.Documents.OpenNoRepairDialog($absSrc, $false, $true, $false)
+            $doc.ExportAsFixedFormat($dst, 17)
+        } finally {
+            if ($doc) {
+                $doc.Close($false)
+                [System.Runtime.InteropServices.Marshal]::ReleaseComObject($doc) | Out-Null
+            }
+        }
     }
 } finally {
-    $w.Quit()
+    if ($w) {
+        $w.Quit()
+        [System.Runtime.InteropServices.Marshal]::ReleaseComObject($w) | Out-Null
+    }
+    [System.GC]::Collect()
+    [System.GC]::WaitForPendingFinalizers()
 }
 """
     env = os.environ.copy()
-    env["MOCK_OUT_DIR"] = str(out_dir)
+    env["MOCK_OUT_DIR"] = str(out_dir.resolve())
     env["MOCK_SRCS"] = "|".join(staged_list)
     subprocess.run(["powershell", "-NoProfile", "-Command", ps], env=env, check=True, timeout=180)
     return {
