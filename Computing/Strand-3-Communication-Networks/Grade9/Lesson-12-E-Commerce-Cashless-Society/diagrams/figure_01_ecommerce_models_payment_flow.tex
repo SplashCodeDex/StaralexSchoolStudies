@@ -1,0 +1,171 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    modelcard/.style={
+        rounded corners=3.5pt,
+        line width=0.85pt,
+        fill=white
+    },
+    stagebox/.style={
+        rounded corners=3pt,
+        line width=0.85pt,
+        align=center
+    },
+    badge/.style={
+        circle,
+        fill=mdRed,
+        draw=white,
+        line width=0.7pt,
+        text=white,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1.2pt,
+        minimum size=11pt
+    }
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 9.25)
+    {E-Commerce Business Models and Online Payment Gateway Flow};
+\node[font=\sffamily\footnotesize, text=mdMuted, anchor=west] at (0, 8.85)
+    {Top: Four main e-commerce trading models (A--D) \quad $\bullet$ \quad Bottom: Secure 5-stage online checkout and payment settlement flow};
+
+% ================= TOP BAND: 4 E-COMMERCE MODELS (y = 4.95 .. 8.45) =================
+% Card widths: 3.92 cm, gap 0.28 cm -> 0.00..3.92, 4.20..8.12, 8.40..12.32, 12.60..16.52
+
+% --- CARD A: B2B ---
+\draw[modelcard, draw=mdAccent, fill=mdFill] (0.00, 5.15) rectangle (3.92, 8.45);
+\draw[fill=mdAccent, draw=mdAccent] (0.00, 7.90) rectangle (3.92, 8.45);
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (0.14, 8.175) {B2B (Business-to-Business)};
+\node[badge] at (3.65, 8.175) {A};
+% Mini icon: Factory -> Shop
+\draw[rounded corners=1.5pt, fill=white, draw=mdAccent, line width=0.7pt] (0.30, 6.85) rectangle (1.58, 7.55);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, align=center] at (0.94, 7.20) {Wholesaler /\\Manufacturer};
+\draw[->, line width=1.1pt, mdAccent] (1.64, 7.20) -- (2.26, 7.20);
+\draw[rounded corners=1.5pt, fill=white, draw=mdAccent, line width=0.7pt] (2.32, 6.85) rectangle (3.62, 7.55);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, align=center] at (2.97, 7.20) {Retailer /\\Company};
+\node[font=\sffamily\tiny, align=left, text width=3.55cm, text=mdInk, anchor=north west] at (0.16, 6.68) {
+    \textbf{Trade:} Bulk goods/services sold between businesses.\\[2pt]
+    \textbf{Examples:} Alibaba, bulk supply portals, school ICT procurement.
+};
+
+% --- CARD B: B2C ---
+\draw[modelcard, draw=mdGreen, fill=mdGreen!5] (4.20, 5.15) rectangle (8.12, 8.45);
+\draw[fill=mdGreen, draw=mdGreen] (4.20, 7.90) rectangle (8.12, 8.45);
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (4.34, 8.175) {B2C (Business-to-Consumer)};
+\node[badge] at (7.85, 8.175) {B};
+% Mini icon: Online Shop -> Buyer
+\draw[rounded corners=1.5pt, fill=white, draw=mdGreen, line width=0.7pt] (4.50, 6.85) rectangle (5.78, 7.55);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, align=center] at (5.14, 7.20) {Online\\Storefront};
+\draw[->, line width=1.1pt, mdGreen] (5.84, 7.20) -- (6.46, 7.20);
+\draw[rounded corners=1.5pt, fill=white, draw=mdGreen, line width=0.7pt] (6.52, 6.85) rectangle (7.82, 7.55);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, align=center] at (7.17, 7.20) {Individual\\Customer};
+\node[font=\sffamily\tiny, align=left, text width=3.55cm, text=mdInk, anchor=north west] at (4.36, 6.68) {
+    \textbf{Trade:} Companies sell directly to everyday buyers online.\\[2pt]
+    \textbf{Examples:} Jumia Ghana, Melcom Online, Amazon, Hubtel.
+};
+
+% --- CARD C: C2C ---
+\draw[modelcard, draw=mdAmber, fill=mdAmber!6] (8.40, 5.15) rectangle (12.32, 8.45);
+\draw[fill=mdAmber, draw=mdAmber] (8.40, 7.90) rectangle (12.32, 8.45);
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (8.54, 8.175) {C2C (Consumer-to-Consumer)};
+\node[badge] at (12.05, 8.175) {C};
+% Mini icon: Person <-> Person
+\draw[rounded corners=1.5pt, fill=white, draw=mdAmber, line width=0.7pt] (8.70, 6.85) rectangle (9.96, 7.55);
+\node[font=\sffamily\tiny\bfseries, text=mdAmber!90!black, align=center] at (9.33, 7.20) {Private\\Seller};
+\draw[<->, line width=1.1pt, mdAmber] (10.02, 7.20) -- (10.68, 7.20);
+\draw[rounded corners=1.5pt, fill=white, draw=mdAmber, line width=0.7pt] (10.74, 6.85) rectangle (12.02, 7.55);
+\node[font=\sffamily\tiny\bfseries, text=mdAmber!90!black, align=center] at (11.38, 7.20) {Private\\Buyer};
+\node[font=\sffamily\tiny, align=left, text width=3.55cm, text=mdInk, anchor=north west] at (8.56, 6.68) {
+    \textbf{Trade:} Individuals buy and sell via a shared marketplace.\\[2pt]
+    \textbf{Examples:} Jiji Ghana, Tonaton, eBay, Facebook Marketplace.
+};
+
+% --- CARD D: C2B ---
+\draw[modelcard, draw=mdRed, fill=mdRed!5] (12.60, 5.15) rectangle (16.52, 8.45);
+\draw[fill=mdRed, draw=mdRed] (12.60, 7.90) rectangle (16.52, 8.45);
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (12.74, 8.175) {C2B (Consumer-to-Business)};
+\node[badge] at (16.25, 8.175) {D};
+% Mini icon: Freelancer -> Company
+\draw[rounded corners=1.5pt, fill=white, draw=mdRed, line width=0.7pt] (12.90, 6.85) rectangle (14.18, 7.55);
+\node[font=\sffamily\tiny\bfseries, text=mdRed, align=center] at (13.54, 7.20) {Freelancer /\\Creator};
+\draw[->, line width=1.1pt, mdRed] (14.24, 7.20) -- (14.86, 7.20);
+\draw[rounded corners=1.5pt, fill=white, draw=mdRed, line width=0.7pt] (14.92, 6.85) rectangle (16.22, 7.55);
+\node[font=\sffamily\tiny\bfseries, text=mdRed, align=center] at (15.57, 7.20) {Hiring\\Business};
+\node[font=\sffamily\tiny, align=left, text width=3.55cm, text=mdInk, anchor=north west] at (12.76, 6.68) {
+    \textbf{Trade:} Individuals sell skills, media or services to firms.\\[2pt]
+    \textbf{Examples:} Upwork, Fiverr, stock photography, brand influencers.
+};
+
+% Note bar for B2G
+\draw[rounded corners=2pt, draw=mdGrid, fill=mdFill] (0.00, 4.48) rectangle (16.52, 4.96);
+\node[font=\sffamily\tiny, text=mdInk] at (8.26, 4.72) {
+    \textbf{\color{mdAccent}Also Note --- B2G (Business-to-Government):} Companies supply goods, digital tenders, tax filings and e-services to public agencies (e.g.\ \textbf{Ghana.gov} portal and GRA online filing).
+};
+
+% ================= BOTTOM BAND: ONLINE PAYMENT GATEWAY FLOW (y = 0.25 .. 4.18) =================
+\draw[rounded corners=4pt, draw=mdAccent, fill=mdWhite, line width=0.9pt] (0.00, 0.25) rectangle (16.52, 4.18);
+\draw[fill=mdAccentSoft, draw=mdAccent] (0.00, 3.68) rectangle (16.52, 4.18);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent, anchor=west] at (0.20, 3.93)
+    {Secure Online Payment Gateway Flow (How Digital Checkout Settles Money Safely)};
+\node[font=\sffamily\tiny\itshape, text=mdMuted, anchor=east] at (16.32, 3.93)
+    {Protected end-to-end by HTTPS / SSL encryption, PIN \& OTP};
+
+% 5 Pipeline boxes (y = 1.45 .. 3.25)
+% Box 1: Buyer
+\draw[stagebox, draw=mdInk!70, fill=mdFill] (0.25, 1.45) rectangle (2.95, 3.22);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (1.60, 2.95) {1. Buyer};
+\node[font=\sffamily\tiny, align=center, text width=2.45cm, text=mdInk] at (1.60, 2.15)
+    {Adds items to\\shopping cart \&\\clicks \textbf{Checkout}};
+
+% Arrow 1 -> 2
+\draw[->, line width=1.2pt, mdAccent] (2.98, 2.34) -- (3.62, 2.34);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, align=center] at (3.30, 2.75) {HTTPS};
+
+% Box 2: Storefront
+\draw[stagebox, draw=mdGreen, fill=mdGreen!7] (3.65, 1.45) rectangle (6.35, 3.22);
+\node[font=\sffamily\scriptsize\bfseries, text=mdGreen] at (5.00, 2.95) {2. Storefront};
+\node[font=\sffamily\tiny, align=center, text width=2.45cm, text=mdInk] at (5.00, 2.15)
+    {Displays padlock\\(\texttt{https://}) \& sends\\encrypted order total};
+
+% Arrow 2 -> 3
+\draw[->, line width=1.2pt, mdAccent] (6.38, 2.34) -- (6.92, 2.34);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (6.65, 2.75) {SSL};
+
+% Box 3: Payment Gateway (BADGE E — CORE HIGHLIGHT)
+\draw[stagebox, draw=mdAccent, fill=mdAccentSoft, line width=1.2pt] (6.95, 1.45) rectangle (9.85, 3.22);
+\node[badge] at (9.85, 3.22) {E};
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (8.40, 2.92) {3. Payment Gateway};
+\node[font=\sffamily\tiny, align=center, text width=2.65cm, text=mdInk] at (8.40, 2.12)
+    {Encrypts card / MoMo\\details \& routes securely\\(Hubtel, Paystack, ExpressPay)};
+
+% Arrow 3 -> 4
+\draw[->, line width=1.2pt, mdAccent] (9.88, 2.34) -- (10.68, 2.34);
+\node[font=\sffamily\tiny\bfseries, text=mdRed, align=center] at (10.28, 2.86) {PIN /\\OTP};
+
+% Box 4: Bank / MoMo Network
+\draw[stagebox, draw=mdAmber, fill=mdAmber!8] (10.72, 1.45) rectangle (13.38, 3.22);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAmber!90!black] at (12.05, 2.92) {4. Bank / MoMo};
+\node[font=\sffamily\tiny, align=center, text width=2.45cm, text=mdInk] at (12.05, 2.12)
+    {Checks balance,\\validates PIN / OTP\\\& approves debit};
+
+% Arrow 4 -> 5
+\draw[->, line width=1.2pt, mdGreen] (13.38, 2.34) -- (13.98, 2.34);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen] at (13.68, 2.75) {OK};
+
+% Box 5: Merchant
+\draw[stagebox, draw=mdInk!75, fill=mdFill] (14.00, 1.45) rectangle (16.30, 3.22);
+\node[font=\sffamily\scriptsize\bfseries, text=mdInk] at (15.15, 2.95) {5. Merchant};
+\node[font=\sffamily\tiny, align=center, text width=2.10cm, text=mdInk] at (15.15, 2.15)
+    {Receives funds,\\issues e-receipt \&\\ships product};
+
+% Bottom return confirmation arrow
+\draw[->, line width=1.0pt, mdGreen, dashed] (15.15, 1.42) -- (15.15, 0.72) -- (1.60, 0.72) -- (1.60, 1.42);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, fill=white, inner sep=2.5pt] at (8.38, 0.72)
+    {Instant SMS / Email Receipt + Order Tracking Confirmation Sent Back to Buyer};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,147 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0.10, 9.15)
+    {Six-Stage Musical Composition and Public Sensitisation Design Cycle};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0.10, 8.75)
+    {From selecting an emerging African topical issue to rehearsing and performing an original musical work (NaCCA B9.2.2.2.4)};
+
+% Card helper style
+\tikzset{
+    stagebox/.style={rounded corners=4pt, line width=0.95pt, fill=mdWhite},
+    stagebody/.style={font=\sffamily\scriptsize, text=mdInk, align=left, text width=4.22cm},
+    badge/.style={circle, font=\sffamily\bfseries\footnotesize, text=mdWhite, inner sep=0pt, minimum size=0.52cm}
+}
+
+% ================= TOP ROW: STAGES 1 -> 2 -> 3 =================
+% Card coords: width=4.60, height=2.25, y=6.15..8.40
+% X spans: C1=[0.10..4.70] (cx=2.40), C2=[5.80..10.40] (cx=8.10), C3=[11.50..16.10] (cx=13.80)
+
+% --- STAGE 1 ---
+\draw[stagebox, draw=mdAccent] (0.10, 6.15) rectangle (4.70, 8.40);
+\fill[mdAccent, rounded corners=3pt] (0.10, 7.82) rectangle (4.70, 8.40);
+\fill[mdAccent] (0.10, 7.82) rectangle (4.70, 8.00);
+\node[badge, fill=mdInk] at (0.48, 8.11) {1};
+\node[font=\sffamily\bfseries\footnotesize, text=mdWhite, anchor=west] at (0.82, 8.11) {Research Topical Issue};
+\node[stagebody, anchor=north west] at (0.24, 7.72) {%
+    $\bullet$ Choose an African issue\\
+    \phantom{$\bullet$ }(climate, galamsey, pension).\\
+    $\bullet$ Listen to existing songs\\
+    \phantom{$\bullet$ }and consult the community.%
+};
+
+% --- STAGE 2 ---
+\draw[stagebox, draw=mdAccent] (5.80, 6.15) rectangle (10.40, 8.40);
+\fill[mdAccent, rounded corners=3pt] (5.80, 7.82) rectangle (10.40, 8.40);
+\fill[mdAccent] (5.80, 7.82) rectangle (10.40, 8.00);
+\node[badge, fill=mdInk] at (6.18, 8.11) {2};
+\node[font=\sffamily\bfseries\footnotesize, text=mdWhite, anchor=west] at (6.52, 8.11) {Choose Genre \& Form};
+\node[stagebody, anchor=north west] at (5.94, 7.72) {%
+    $\bullet$ Pick tradition: Indigenous,\\
+    \phantom{$\bullet$ }Art or African Pop music.\\
+    $\bullet$ Select form: Call-Response,\\
+    \phantom{$\bullet$ }AB, ABA or Verse-Chorus.%
+};
+
+% --- STAGE 3 ---
+\draw[stagebox, draw=mdGreen] (11.50, 6.15) rectangle (16.10, 8.40);
+\fill[mdGreen, rounded corners=3pt] (11.50, 7.82) rectangle (16.10, 8.40);
+\fill[mdGreen] (11.50, 7.82) rectangle (16.10, 8.00);
+\node[badge, fill=mdInk] at (11.88, 8.11) {3};
+\node[font=\sffamily\bfseries\footnotesize, text=mdWhite, anchor=west] at (12.22, 8.11) {Craft Lyrics \& Message};
+\node[stagebody, anchor=north west] at (11.64, 7.72) {%
+    $\bullet$ Write simple, memorable\\
+    \phantom{$\bullet$ }sensitisation words \& hooks.\\
+    $\bullet$ Include local proverbs and\\
+    \phantom{$\bullet$ }a positive call to action.%
+};
+
+% Top row forward arrows
+\draw[->, line width=1.4pt, mdAccent] (4.76, 7.28) -- (5.74, 7.28);
+\draw[->, line width=1.4pt, mdAccent] (10.46, 7.28) -- (11.44, 7.28);
+
+% ================= CENTRE HUB: SENSITISATION GOAL & 3 TRADITIONS =================
+\draw[rounded corners=5pt, draw=mdAccent, fill=mdFill, line width=1.1pt] (2.95, 4.10) rectangle (13.25, 5.48);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent] at (8.10, 5.18)
+    {CENTRAL PURPOSE: PUBLIC SENSITISATION \& CULTURAL EXPRESSION};
+\node[font=\sffamily\scriptsize, text=mdMuted] at (8.10, 4.84)
+    {Drawing inspiration from all three musical traditions across Africa:};
+
+% Three tradition pills inside hub
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdGreen, line width=0.75pt] (3.30, 4.24) rectangle (6.30, 4.64);
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen] at (4.80, 4.44) {Indigenous / Traditional};
+
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdAccent, line width=0.75pt] (6.60, 4.24) rectangle (9.60, 4.64);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent] at (8.10, 4.44) {African Art Music};
+
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdAmber, line width=0.75pt] (9.90, 4.24) rectangle (12.90, 4.64);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAmber] at (11.40, 4.44) {African Popular / Pop};
+
+% ================= BOTTOM ROW: STAGES 6 <- 5 <- 4 =================
+% Y spans: 1.15..3.40
+
+% --- STAGE 4 (bottom-right) ---
+\draw[stagebox, draw=mdAmber] (11.50, 1.15) rectangle (16.10, 3.40);
+\fill[mdAmber, rounded corners=3pt] (11.50, 2.82) rectangle (16.10, 3.40);
+\fill[mdAmber] (11.50, 2.82) rectangle (16.10, 3.00);
+\node[badge, fill=mdInk] at (11.88, 3.11) {4};
+\node[font=\sffamily\bfseries\footnotesize, text=mdWhite, anchor=west] at (12.22, 3.11) {Melody, Ostinato \& Beat};
+\node[stagebody, anchor=north west] at (11.64, 2.72) {%
+    $\bullet$ Set singable tune over an\\
+    \phantom{$\bullet$ }ostinato (e.g. I--vi--IV--V).\\
+    $\bullet$ Match tempo, time signature\\
+    \phantom{$\bullet$ }and African bell timeline.%
+};
+
+% --- STAGE 5 (bottom-centre) ---
+\draw[stagebox, draw=mdRed] (5.80, 1.15) rectangle (10.40, 3.40);
+\fill[mdRed, rounded corners=3pt] (5.80, 2.82) rectangle (10.40, 3.40);
+\fill[mdRed] (5.80, 2.82) rectangle (10.40, 3.00);
+\node[badge, fill=mdInk] at (6.18, 3.11) {5};
+\node[font=\sffamily\bfseries\footnotesize, text=mdWhite, anchor=west] at (6.52, 3.11) {Arrange Ensemble Parts};
+\node[stagebody, anchor=north west] at (5.94, 2.72) {%
+    $\bullet$ Assign lead vocals, chorus\\
+    \phantom{$\bullet$ }harmony and dance cues.\\
+    $\bullet$ Combine local \& modern\\
+    \phantom{$\bullet$ }instruments plus dynamics.%
+};
+
+% --- STAGE 6 (bottom-left) ---
+\draw[stagebox, draw=mdAccent] (0.10, 1.15) rectangle (4.70, 3.40);
+\fill[mdAccent, rounded corners=3pt] (0.10, 2.82) rectangle (4.70, 3.40);
+\fill[mdAccent] (0.10, 2.82) rectangle (4.70, 3.00);
+\node[badge, fill=mdInk] at (0.48, 3.11) {6};
+\node[font=\sffamily\bfseries\footnotesize, text=mdWhite, anchor=west] at (0.82, 3.11) {Rehearse \& Perform};
+\node[stagebody, anchor=north west] at (0.24, 2.72) {%
+    $\bullet$ Follow timed rehearsal plan\\
+    \phantom{$\bullet$ }(singing, drums, dance, kit).\\
+    $\bullet$ Present live at venue to\\
+    \phantom{$\bullet$ }educate and move audience.%
+};
+
+% Right vertical arrow (Stage 3 -> Stage 4)
+\draw[->, line width=1.4pt, mdGreen] (13.80, 6.09) -- (13.80, 3.46);
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen, fill=mdWhite, inner sep=2pt, align=center]
+    at (14.88, 4.78) {Set words\\to music};
+
+% Bottom row arrows (4 -> 5 -> 6)
+\draw[->, line width=1.4pt, mdAmber] (11.44, 2.28) -- (10.46, 2.28);
+\draw[->, line width=1.4pt, mdRed]   (5.74, 2.28) -- (4.76, 2.28);
+
+% Left feedback arrow (Stage 6 -> Stage 1, dashed)
+\draw[->, dashed, line width=1.25pt, mdAccent] (2.40, 3.46) -- (2.40, 6.09);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent, fill=mdWhite, inner sep=2pt, align=center]
+    at (1.22, 4.78) {Appraise\\\& Refine};
+
+% ================= BOTTOM FOOTER STRIP =================
+\draw[rounded corners=3pt, fill=mdAccentSoft, draw=mdAccent, line width=0.7pt] (0.10, 0.05) rectangle (16.10, 0.86);
+\node[font=\sffamily\scriptsize, text=mdInk, align=center, text width=15.5cm] at (8.10, 0.455)
+    {\textbf{Target Emerging African Topical Issues:} Climate Change \;|\; Galamsey (Illegal Mining) \;|\; Sanitation \;|\; Clean Water\\[2pt]
+    Energy Waste \& Conservation \;|\; Public Health / Disease \;|\; War, Terrorism \& Peace \;|\; Democracy \;|\; SSNIT Pension Scheme};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,166 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    pillar/.style={
+        rounded corners=3.5pt,
+        line width=0.85pt,
+        fill=white
+    },
+    shield/.style={
+        rounded corners=2.5pt,
+        line width=0.8pt,
+        fill=white
+    },
+    badge/.style={
+        circle,
+        fill=mdRed,
+        draw=white,
+        line width=0.75pt,
+        text=white,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1.2pt,
+        minimum size=11pt
+    }
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 9.35)
+    {Ghana's Cashless Society Payment Ecosystem and Digital Security Shields};
+\node[font=\sffamily\footnotesize, text=mdMuted, anchor=west] at (0, 8.95)
+    {Five NaCCA cashless payment pillars (A--E) safeguarded by four core digital transaction security controls (S1--S4)};
+
+% ================= FIVE PILLAR CARDS (y = 3.20 .. 8.55) =================
+% Width 3.12 cm, gap 0.23 cm ->
+% C1: 0.00..3.12, C2: 3.35..6.47, C3: 6.70..9.82, C4: 10.05..13.17, C5: 13.40..16.52
+
+% --- PILLAR A: MOBILE MONEY (MoMo) ---
+\draw[pillar, draw=mdAmber, fill=mdAmber!6] (0.00, 3.25) rectangle (3.12, 8.55);
+\draw[fill=mdAmber, draw=mdAmber] (0.00, 7.98) rectangle (3.12, 8.55);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.14, 8.265) {Mobile Money};
+\node[badge] at (2.86, 8.265) {A};
+% Phone icon
+\draw[rounded corners=2.5pt, fill=white, draw=mdInk!75, line width=0.9pt] (1.02, 5.95) rectangle (2.10, 7.72);
+\draw[fill=mdAmber!18, draw=mdAmber] (1.12, 6.32) rectangle (2.00, 7.45);
+\node[font=\sffamily\tiny\bfseries, text=mdInk, align=center] at (1.56, 7.05) {MoMo\\USSD};
+\node[font=\ttfamily\tiny\bfseries, text=mdAccent] at (1.56, 6.56) {*170\#};
+\fill[mdInk!60] (1.56, 6.12) circle (0.07);
+\node[font=\sffamily\tiny, align=left, text width=2.82cm, text=mdInk, anchor=north west] at (0.15, 5.78) {
+    \textbf{How it works:} Digital wallet linked to a SIM card (USSD or app).\\[2pt]
+    \textbf{Ghana networks:} MTN MoMo, Telecel Cash, AT Money.\\[2pt]
+    \textbf{Use:} Pay bills, send funds, buy airtime.
+};
+
+% --- PILLAR B: GhQR CODE ---
+\draw[pillar, draw=mdAccent, fill=mdFill] (3.35, 3.25) rectangle (6.47, 8.55);
+\draw[fill=mdAccent, draw=mdAccent] (3.35, 7.98) rectangle (6.47, 8.55);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (3.49, 8.265) {QR Code (GhQR)};
+\node[badge] at (6.21, 8.265) {B};
+% Crisp drawn 2D QR code matrix (centered around x=4.91, y=6.83)
+\draw[fill=white, draw=mdInk!75, line width=0.8pt] (4.06, 5.98) rectangle (5.76, 7.68);
+% Three finder squares (top-left, top-right, bottom-left)
+\foreach \qx/\qy in {4.18/7.16, 5.24/7.16, 4.18/6.10} {
+    \draw[fill=mdInk, draw=none] (\qx, \qy) rectangle (\qx+0.40, \qy+0.40);
+    \draw[fill=white, draw=none] (\qx+0.07, \qy+0.07) rectangle (\qx+0.33, \qy+0.33);
+    \draw[fill=mdInk, draw=none] (\qx+0.13, \qy+0.13) rectangle (\qx+0.27, \qy+0.27);
+}
+% Data modules in QR grid
+\foreach \mx/\my in {4.72/7.40, 4.86/7.26, 5.00/7.40, 4.72/7.12, 4.86/6.96, 5.04/6.82, 5.22/6.96, 5.44/6.82, 4.72/6.68, 4.88/6.54, 5.14/6.54, 5.42/6.54, 4.74/6.24, 5.00/6.24, 5.26/6.38, 5.44/6.16, 4.30/6.74, 4.46/6.88, 4.46/6.62} {
+    \fill[mdInk] (\mx, \my) rectangle (\mx+0.11, \my+0.11);
+}
+\node[font=\sffamily\tiny, align=left, text width=2.82cm, text=mdInk, anchor=north west] at (3.50, 5.78) {
+    \textbf{How it works:} 2-D matrix code scanned by smartphone camera or USSD.\\[2pt]
+    \textbf{System:} \textbf{GhQR} (GhIPSS) links banks \& MoMo wallets.\\[2pt]
+    \textbf{Use:} Instant contactless shop checkout.
+};
+
+% --- PILLAR C: TRANSACTION CARDS ---
+\draw[pillar, draw=mdGreen, fill=mdGreen!5] (6.70, 3.25) rectangle (9.82, 8.55);
+\draw[fill=mdGreen, draw=mdGreen] (6.70, 7.98) rectangle (9.82, 8.55);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (6.84, 8.265) {Transaction Cards};
+\node[badge] at (9.56, 8.265) {C};
+% EMV Card icon
+\draw[rounded corners=3pt, fill=mdGreen!85!black, draw=mdInk!80, line width=0.8pt] (7.12, 6.20) rectangle (9.40, 7.56);
+% Gold EMV chip
+\draw[rounded corners=1pt, fill=mdAmber!60, draw=mdInk!70, line width=0.5pt] (7.34, 6.92) rectangle (7.74, 7.22);
+\draw[mdInk!60, line width=0.4pt] (7.34, 7.07) -- (7.74, 7.07) (7.54, 6.92) -- (7.54, 7.22);
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=east] at (9.26, 7.30) {EMV CHIP};
+\node[font=\ttfamily\tiny, text=white] at (8.26, 6.62) {4532 **** 8910};
+\node[font=\sffamily\tiny\bfseries, text=white!90, anchor=west] at (7.30, 6.36) {DEBIT / E-ZWICH};
+\node[font=\sffamily\tiny, align=left, text width=2.82cm, text=mdInk, anchor=north west] at (6.85, 5.78) {
+    \textbf{Types:} Debit, Credit, ATM, Prepaid \& biometric \textbf{E-zwich}.\\[2pt]
+    \textbf{Readers:} POS chip/NFC terminal, magnetic stripe reader \& ATM.\\[2pt]
+    \textbf{Use:} Supermarkets, fuel, online sites.
+};
+
+% --- PILLAR D: ONLINE BANKING ---
+\draw[pillar, draw=mdAccent!85!black, fill=mdFill] (10.05, 3.25) rectangle (13.17, 8.55);
+\draw[fill=mdAccent!85!black, draw=mdAccent!85!black] (10.05, 7.98) rectangle (13.17, 8.55);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (10.19, 8.265) {Online Banking};
+\node[badge] at (12.91, 8.265) {D};
+% Laptop / Banking screen icon
+\draw[rounded corners=2pt, fill=white, draw=mdInk!75, line width=0.8pt] (10.65, 6.32) rectangle (12.57, 7.58);
+\draw[fill=mdAccentSoft, draw=mdAccent] (10.75, 6.44) rectangle (12.47, 7.46);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, align=center] at (11.61, 7.12) {24/7 Bank Portal};
+\node[font=\sffamily\tiny, text=mdInk] at (11.61, 6.72) {Transfers \& Bills};
+\draw[fill=mdGrid, draw=mdInk!75, line width=0.7pt] (10.42, 6.12) -- (12.80, 6.12) -- (12.66, 6.32) -- (10.56, 6.32) -- cycle;
+\node[font=\sffamily\tiny, align=left, text width=2.82cm, text=mdInk, anchor=north west] at (10.20, 5.78) {
+    \textbf{How it works:} Web portal or bank mobile app over the Internet.\\[2pt]
+    \textbf{Activities:} Balance checks, funds transfer, e-statements, bill pay.\\[2pt]
+    \textbf{Benefit:} No physical banking queues.
+};
+
+% --- PILLAR E: CRYPTOCURRENCY (BITCOIN) ---
+\draw[pillar, draw=mdRed, fill=mdRed!5] (13.40, 3.25) rectangle (16.52, 8.55);
+\draw[fill=mdRed, draw=mdRed] (13.40, 7.98) rectangle (16.52, 8.55);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (13.54, 8.265) {Cryptocurrency};
+\node[badge] at (16.26, 8.265) {E};
+% Decentralised P2P nodes around central B coin
+\foreach \ang in {30, 102, 174, 246, 318} {
+    \draw[mdRed!65, line width=0.7pt] (14.96, 6.84) -- ++(\ang:0.78);
+    \fill[mdRed!20, draw=mdRed, line width=0.65pt] ($(14.96, 6.84)+(\ang:0.78)$) circle (0.14);
+}
+\draw[fill=mdAmber!25, draw=mdAmber!90!black, line width=1.0pt] (14.96, 6.84) circle (0.40);
+\node[font=\sffamily\small\bfseries, text=mdAmber!85!black] at (14.96, 6.84) {BTC};
+\node[font=\sffamily\tiny, align=left, text width=2.82cm, text=mdInk, anchor=north west] at (13.55, 5.78) {
+    \textbf{How it works:} Decentralised peer-to-peer digital currency.\\[2pt]
+    \textbf{Technology:} Public \textbf{Blockchain} ledger; no central bank.\\[2pt]
+    \textbf{Example:} \textbf{Bitcoin} (high volatility; caution required).
+};
+
+% ================= CONNECTING SHIELD BAR =================
+\foreach \cx in {1.56, 4.91, 8.26, 11.61, 14.96} {
+    \draw[->, line width=0.9pt, mdAccent] (\cx, 2.72) -- (\cx, 3.22);
+}
+
+% ================= BOTTOM STRIP: 4 DIGITAL SECURITY SHIELDS (y = 0.25 .. 2.70) =================
+\draw[rounded corners=4pt, draw=mdAccent, fill=mdAccentSoft!55, line width=0.95pt] (0.00, 0.25) rectangle (16.52, 2.70);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent, anchor=west] at (0.20, 2.43)
+    {Four Essential Digital Transaction Security Shields (Protecting Every Cashless Payment)};
+
+% 4 Shield boxes: width 3.88 cm, gap 0.22 cm -> 0.20..4.08, 4.30..8.18, 8.40..12.28, 12.50..16.32
+\draw[shield, draw=mdGreen] (0.20, 0.42) rectangle (4.06, 2.15);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, anchor=west] at (0.34, 1.92) {S1. HTTPS / SSL Padlock};
+\node[font=\sffamily\tiny, align=left, text width=3.58cm, text=mdInk, anchor=north west] at (0.32, 1.72)
+    {Check for \texttt{https://} and the browser padlock before paying; SSL/TLS encrypts card and login data in transit.};
+
+\draw[shield, draw=mdAccent] (4.28, 0.42) rectangle (8.16, 2.15);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] at (4.42, 1.92) {S2. Secret Personal PIN};
+\node[font=\sffamily\tiny, align=left, text width=3.58cm, text=mdInk, anchor=north west] at (4.40, 1.72)
+    {4-digit MoMo or ATM code that authorises debits. Shield the keypad and \textbf{never share your PIN} with callers or agents.};
+
+\draw[shield, draw=mdAmber] (8.38, 0.42) rectangle (12.26, 2.15);
+\node[font=\sffamily\tiny\bfseries, text=mdAmber!90!black, anchor=west] at (8.52, 1.92) {S3. OTP (One-Time Password)};
+\node[font=\sffamily\tiny, align=left, text width=3.58cm, text=mdInk, anchor=north west] at (8.50, 1.72)
+    {Temporary single-use code sent by SMS or app to confirm a transaction; expires in minutes and stops stolen-card abuse.};
+
+\draw[shield, draw=mdRed] (12.48, 0.42) rectangle (16.32, 2.15);
+\node[font=\sffamily\tiny\bfseries, text=mdRed, anchor=west] at (12.62, 1.92) {S4. 2FA \& Anti-Phishing};
+\node[font=\sffamily\tiny, align=left, text width=3.56cm, text=mdInk, anchor=north west] at (12.60, 1.72)
+    {Two-factor authentication adds a second check; ignore fake reversal SMS, lottery emails and bogus MoMo approval prompts.};
+
+\end{tikzpicture}
+\end{document}

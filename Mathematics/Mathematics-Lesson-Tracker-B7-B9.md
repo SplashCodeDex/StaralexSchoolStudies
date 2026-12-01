@@ -15,8 +15,8 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Grade 7** | Basic 7 / JHS 1 | 71 | 16 | 5 | 11 | 31.3% |
 | **Grade 8** | Basic 8 / JHS 2 | 58 | 20 | 1 | 19 | 5.0% |
-| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 25 | 5 | 83.3% |
-| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **31** | **35** | **47.0%** |
+| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 28 | 2 | 93.3% |
+| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **34** | **32** | **51.5%** |
 
 *Note:* Grade 9 counts include 24 core B9 lesson modules plus 6 prerequisite/mock bridge packages delivered inside `Mathematics/Strand-*/Grade9/` (covering essential B7/B8 foundations in Triangles, Constructions, Perimeter/Area, Polygon Area, and Circle Measures).
 
@@ -25,10 +25,10 @@
 | Main Strand | B7 | B8 | B9 | Total | Delivered | BECE Tagged | Share | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Strand 1: Number** | 4 | 7 | 9 | 20 | 14 | 1,769 | 51.9% | 70.0% (B7 & B9 100%; B8 L01 Built) |
-| **Strand 2: Algebra** | 3 | 4 | 5 | 12 | 4 | 560 | 16.4% | 33.3% (B7 L05 Built; Simultaneous & Factorisation pending) |
-| **Strand 3: Geometry & Measurement** | 6 | 6 | 13 | 25 | 11 | 719 | 21.1% | 44.0% (3D Nets/Vectors II & Enlargement pending) |
-| **Strand 4: Handling Data** | 3 | 3 | 3 | 9 | 2 | 362 | 10.6% | 22.2% (Histograms/Bias/Outliers pending) |
-| **Curriculum Total** | **16** | **20** | **30** | **66** | **31** | **3,410** | **100.0%** | **47.0%** |
+| **Strand 2: Algebra** | 3 | 4 | 5 | 12 | 5 | 560 | 16.4% | 41.7% (B7 L05 & B9 L13 Built; Simultaneous pending) |
+| **Strand 3: Geometry & Measurement** | 6 | 6 | 13 | 25 | 12 | 719 | 21.1% | 48.0% (B9 L26 Built; Enlargement pending) |
+| **Strand 4: Handling Data** | 3 | 3 | 3 | 9 | 3 | 362 | 10.6% | 33.3% (B9 100% Complete) |
+| **Curriculum Total** | **16** | **20** | **30** | **66** | **34** | **3,410** | **100.0%** | **51.5%** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -46,7 +46,7 @@
 | **S3.3** Position & Transformation | 56 | 11 | 32 | 99 | 2.9% | Standard (Obj heavy) |
 | **S4.1** Data | 110 | 30 | 87 | 227 | 6.7% | High |
 | **S4.2** Chance or Probability | 86 | 24 | 25 | 135 | 4.0% | Standard |
-| **Total Tagged Mathematics Bank** | **1,744** | **451** | **1,215** | **3,410** | **100.0%** | **47.0% Lessons Built** |
+| **Total Tagged Mathematics Bank** | **1,744** | **451** | **1,215** | **3,410** | **100.0%** | **51.5% Lessons Built** |
 
 ---
 
@@ -177,7 +177,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 | **10** | T2 | **Linear Relations, Gradient & Unit Rate as Slope** — *SS1 Patterns & Relations* | B9.1.4.1.4, B9.2.1.1.1 | 141 (4.1%) | `Mathematics/.../Grade9/Substrand-1-Patterns-And-Relations/Lesson-01-Linear-Relations-And-Gradient/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 1 PNG) |
 | **11** | T2 | **Simultaneous Linear Relations & Graphical Solution by Intersection** — *SS1 Patterns & Relations* | B9.2.1.1.2–3 | 141 (4.1%) | `Mathematics/.../Grade9/Substrand-1-Patterns-And-Relations/Lesson-02-Simultaneous-Linear-Graphs/` — **[ ] Pending (Gap: Simultaneous Graphs)** |
 | **12** | T2 | **Substitution, Simplification & Real-Life Algebraic Modelling** — *SS2 Algebraic Expressions* | B9.2.2.1.2, B9.2.2.1.4 | 261 (7.7%) | `Mathematics/.../Grade9/Substrand-2-Algebraic-Expressions/Lesson-01-Algebraic-Expressions-And-Modelling/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 2 PNGs) |
-| **13** | T2 | **Change of Subject of Formulae & Quadratic Factorisation (Difference of Squares & Trinomials)** — *SS2 Algebraic Expressions* | B9.2.2.1.1, B9.2.2.1.3 | 261 (7.7%) | `Mathematics/.../Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/` — **[ ] Pending (Gap: Change of Subject & Quadratics)** |
+| **13** | T2 | **Change of Subject of Formulae & Quadratic Factorisation (Difference of Squares & Trinomials)** — *SS2 Algebraic Expressions* | B9.2.2.1.1, B9.2.2.1.3 | 261 (7.7%) | `Mathematics/.../Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 3 PNGs) |
 | **14** | T2 | **Linear Equations, Rational-Coefficient Inequalities & Number-Line Solutions** — *SS3 Variables & Equations* | B9.2.3.1.1–3 | 158 (4.6%) | `Mathematics/.../Grade9/Substrand-3-Variables-And-Equations/Lesson-01-Equations-And-Inequalities/` — **[x] Delivered** (PDF + 21 worked + 8×5 + 4 PNGs) |
 
 ## Strand 3: Geometry and Measurement *(Terms 2–3 — 21.1% BECE Bank Weight)*
@@ -195,7 +195,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 | **23** | T3 | **[Bridge A] Perimeter & Area Basics — Squares, Rectangles & Rectilinear Shapes** — *SS2 Measurement & Vectors* | B7.3.2.1.1, B7.3.2.1.3 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-03-Perimeter-And-Area-Basics/` — **[x] Delivered** (PDF + 15 worked + 5×5 + 3 PNGs) |
 | **24** | T3 | **[Bridge C] Area of Polygons — Parallelogram, Triangle, Trapezium, Rhombus & Kite** — *SS2 Measurement & Vectors* | B7.3.2.2.1–2, B8.3.2.1.4 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-04-Area-Of-Polygons/` — **[x] Delivered** (PDF + 15 worked + 5×5 + 3 PNGs) |
 | **25** | T3 | **[Bridge D] Circle Parts, Circumference & Area Measures** — *SS2 Measurement & Vectors* | B7.3.2.1.2, B8.3.2.1.1 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-05-Circle-Parts-And-Measures/` — **[x] Delivered** (PDF + 15 worked + 5×5 + 6 PNGs) |
-| **26** | T3 | **3D Nets & Surface Area (Cuboids & Triangular Prisms), Parallel/Perpendicular Vectors & Parallelogram Law** — *SS2 Measurement & Vectors* | B9.3.2.1.1–3, B9.3.2.2.1–2 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/` — **[ ] Pending (Gap: 3D Nets/Surface Area & Orthogonal Vectors)** |
+| **26** | T3 | **3D Nets & Surface Area (Cuboids & Triangular Prisms), Parallel/Perpendicular Vectors & Parallelogram Law** — *SS2 Measurement & Vectors* | B9.3.2.1.1–3, B9.3.2.2.1–2 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 4 PNGs) |
 | **27** | T3 | **Geometric Enlargement, Scale Factors ($k > 0, 0 < k < 1, k < 0$), Area Scale ($k^2$) & Similarity** — *SS3 Position & Transformation* | B9.3.3.1.1–3 | 99 (2.9%) | `Mathematics/.../Grade9/Substrand-3-Position-And-Transformation/Lesson-01-Enlargement-And-Similarity/` — **[ ] Pending (Gap: Entire B9 Enlargement unit)** |
 
 ## Strand 4: Handling Data *(Term 3 — 10.6% BECE Bank Weight)*
@@ -203,7 +203,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 | # | Term | Lesson Title & Sub-strand | Indicators | BECE Weight | Folder & Status |
 | :---: | :---: | :--- | :--- | :---: | :--- |
 | **28** | T3 | **Data Types, Frequency Tables, Stem-and-Leaf & Descriptive Statistics** — *SS1 Data & Statistics* | B9.4.1.1.1–2, B9.4.1.2.2 | 227 (6.7%) | `Mathematics/.../Grade9/Substrand-1-Data-And-Statistics/Lesson-01-Data-Statistics-And-Representations/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 2 PNGs) |
-| **29** | T3 | **Survey Bias & Ethics, Continuous Grouped Histograms, Modal Estimation & Outlier Effects** — *SS1 Data & Statistics* | B9.4.1.1.3, B9.4.1.2.1, B9.4.1.2.3 | 227 (6.7%) | `Mathematics/.../Grade9/Substrand-1-Data-And-Statistics/Lesson-02-Histograms-Survey-Bias-And-Outliers/` — **[ ] Pending (Gap: Histograms, Survey Ethics & Outliers)** |
+| **29** | T3 | **Survey Bias & Ethics, Continuous Grouped Histograms, Modal Estimation & Outlier Effects** — *SS1 Data & Statistics* | B9.4.1.1.3, B9.4.1.2.1, B9.4.1.2.3 | 227 (6.7%) | `Mathematics/.../Grade9/Substrand-1-Data-And-Statistics/Lesson-02-Histograms-Survey-Bias-And-Outliers/` — **[x] Delivered** (PDF + 17 worked + 8×5 + 3 PNGs) |
 | **30** | T3 | **Probability, Sample Spaces & Dependent Two-Stage Events** — *SS2 Chance & Probability* | B9.4.2.1.1–2 | 135 (4.0%) | `Mathematics/.../Grade9/Substrand-2-Chance-And-Probability/Lesson-01-Probability/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 1 PNG) |
 
 ---
@@ -225,7 +225,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 
 | Rotation Round | Focus Tier | Strand 1: Number | Strand 2: Algebra | Strand 3: Geometry & Measurement | Strand 4: Handling Data |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Round 1** *(In Progress)* | **B9 Closure I** | [x] **G9 L09:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
+| **Round 1** *(Complete)* | **B9 Closure I** | [x] **G9 L09:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | [x] **G9 L13:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | [x] **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | [x] **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
 | **Round 2** | **B9 Closure II + B7 I** | *(G9 & G7 S1 100% Built)* | **G9 L11:** Simultaneous Linear Graphs (`B9.2.1.1.2–3`) | **G9 L27:** Geometric Enlargement & Similarity (`B9.3.3.1.1–3`) | **G7 L14:** Questionnaires, Tally Tables & Bar Charts (`B7.4.1.1.1–3`) |
 | **Round 3** *(In Progress)* | **B7 Rotation I** | *(G7 S1 100% Built)* | [x] **G7 L05:** Patterns, Mappings & Tables (`B7.2.1.1.1–4`) | **G7 L08 & L10:** Angle Theorems & Circle Circumference (`B7.3.1.1`, `B7.3.2.1`) | **G7 L15:** Mean & Median of Ungrouped Data (`B7.4.1.2.1–2`) |
 | **Round 4** | **B7 Rotation II** | *(G7 S1 100% Built)* | **G7 L06–L07:** Algebraic Expressions & Linear Equations (`B7.2.2–3`) | **G7 L09, L11–L13:** Bisectors, Triangle/Quad Areas, Bearings/Vectors & Reflection (`B7.3.1–3`) | **G7 L16:** Single-Event Probability (`B7.4.2.1.1–3`) |

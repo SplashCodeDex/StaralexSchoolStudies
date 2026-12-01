@@ -1,0 +1,118 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0.05, 8.95)
+    {Ensemble Rehearsal Plan and Time-Allocation Matrix (120-Minute Session)};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0.05, 8.55)
+    {Structured allocation across the five NaCCA rehearsal pillars for a Grade 9 African topical music performance (B9.2.2.2.4)};
+
+% ================= PANEL A: GANTT TIMELINE =================
+% Left pillar labels: x = 0.05..3.55
+% Chart axis: x = 3.80..12.20  (width = 8.40 cm => 0.07 cm per minute; 15 min = 1.05 cm)
+% Right lead/deliverable column: x = 12.45..16.45
+
+\node[font=\sffamily\bfseries\footnotesize, text=mdAccent, anchor=west] at (0.05, 8.08)
+    {A. Timed Rehearsal Schedule (0 to 120 Minutes)};
+
+% Column headers at y = 7.62
+\fill[mdAccent, rounded corners=2pt] (0.05, 7.36) rectangle (3.55, 7.82);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (1.80, 7.59) {Rehearsal Pillar};
+
+\fill[mdAccent, rounded corners=2pt] (3.80, 7.36) rectangle (12.20, 7.82);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (8.00, 7.59) {Session Timeline (Minutes)};
+
+\fill[mdAccent, rounded corners=2pt] (12.45, 7.36) rectangle (16.45, 7.82);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (14.45, 7.59) {Lead Role \& Key Focus};
+
+% Grid background for rows (y = 2.60..7.25; 5 rows of 0.93 cm each)
+% Row centres: R1=6.78, R2=5.85, R3=4.92, R4=3.99, R5=3.06
+\draw[draw=mdGrid, fill=mdFill, line width=0.6pt] (3.80, 2.60) rectangle (12.20, 7.25);
+
+% Alternating subtle horizontal row guides
+\foreach \ry in {3.53, 4.46, 5.39, 6.32} {
+    \draw[mdGrid, line width=0.45pt] (0.05, \ry) -- (16.45, \ry);
+}
+\draw[mdGrid, line width=0.55pt] (0.05, 2.60) -- (16.45, 2.60);
+
+% Vertical time ticks every 15 min (0, 15, 30, 45, 60, 75, 90, 105, 120)
+\foreach \m in {0, 15, 30, 45, 60, 75, 90, 105, 120} {
+    \pgfmathsetmacro{\tx}{3.80 + \m * 0.07}
+    \draw[mdGrid, dashed, line width=0.45pt] (\tx, 2.60) -- (\tx, 7.25);
+    \draw[mdInk, line width=0.6pt] (\tx, 2.60) -- (\tx, 2.50);
+    \node[font=\sffamily\scriptsize, text=mdMuted] at (\tx, 2.32) {\m};
+}
+\node[font=\sffamily\scriptsize\bfseries, text=mdMuted] at (8.00, 2.02) {Elapsed Rehearsal Time (minutes)};
+
+% Helper macro for each row: \rehearsalrow{ycenter}{num}{title}{sub}{tstart}{tend}{color}{durlabel}{lead}{focus}
+\newcommand{\rehearsalrow}[9]{%
+    % Left box
+    \node[font=\sffamily\bfseries\scriptsize, text=#7, anchor=west] at (0.12, #1+0.16) {#2. #3};
+    \node[font=\sffamily\tiny, text=mdMuted, anchor=west] at (0.12, #1-0.16) {#4};
+    % Gantt bar
+    \pgfmathsetmacro{\bxA}{3.80 + #5 * 0.07}
+    \pgfmathsetmacro{\bxB}{3.80 + #6 * 0.07}
+    \pgfmathsetmacro{\bxM}{0.5 * (\bxA + \bxB)}
+    \draw[rounded corners=2.5pt, fill=#7, draw=#7, line width=0.7pt] (\bxA, #1-0.27) rectangle (\bxB, #1+0.27);
+    \node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (\bxM, #1) {#8};
+    % Right focus column
+    \node[font=\sffamily\scriptsize, text=mdInk, anchor=west, align=left, text width=3.95cm] at (12.50, #1) {#9};
+}
+
+% Row 1: Singing (0-30 min, 30 min = 25%)
+\rehearsalrow{6.78}{1}{Singing \& Vocals}{0:00--0:30 (25\%)}{0}{30}{mdAccent}{30 min}{\textbf{Choir Leader:} warm-ups,\\pitch, topical lyrics \& harmony}
+
+% Row 2: Drumming (30-55 min, 25 min = 21%)
+\rehearsalrow{5.85}{2}{Drumming \& Band}{0:30--0:55 (21\%)}{30}{55}{mdRed}{25 min}{\textbf{Master Drummer:} bell line,\\I--vi--IV--V bass \& steady beat}
+
+% Row 3: Dancing (55-80 min, 25 min = 21%)
+\rehearsalrow{4.92}{3}{Dancing \& Movement}{0:55--1:20 (21\%)}{55}{80}{mdGreen}{25 min}{\textbf{Choreographer:} dance steps,\\stage spacing \& gesture cues}
+
+% Row 4: Costume & Props (80-95 min, 15 min = 12%)
+\rehearsalrow{3.99}{4}{Costume \& Props}{1:20--1:35 (12\%)}{80}{95}{mdAmber}{15 min}{\textbf{Wardrobe Lead:} cultural attire,\\fit check, placards \& props}
+
+% Row 5: Venue & Full Run (95-120 min, 25 min = 21%)
+\rehearsalrow{3.06}{5}{Venue \& Full Run}{1:35--2:00 (21\%)}{95}{120}{mdInk}{25 min}{\textbf{Music Director:} sound check,\\stage entries, exits \& full run}
+
+% ================= PANEL B: PROPORTIONAL TIME SHARE & READINESS =================
+\node[font=\sffamily\bfseries\footnotesize, text=mdAccent, anchor=west] at (0.05, 1.56)
+    {B. Share of Total Rehearsal Budget (100\% = 120 Minutes)};
+
+% Stacked horizontal bar x = 0.05..16.45 (width = 16.40 cm)
+% Shares: 25% (4.10), 21% (3.444), 21% (3.444), 12% (1.968), 21% (3.444) => sum = 16.40
+\fill[mdAccent] (0.05, 0.86) rectangle (4.15, 1.34);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (2.10, 1.10) {Singing: 25\% (30m)};
+
+\fill[mdRed] (4.15, 0.86) rectangle (7.594, 1.34);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (5.872, 1.10) {Drumming: 21\% (25m)};
+
+\fill[mdGreen] (7.594, 0.86) rectangle (11.038, 1.34);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (9.316, 1.10) {Dancing: 21\% (25m)};
+
+\fill[mdAmber] (11.038, 0.86) rectangle (13.006, 1.34);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (12.022, 1.10) {Costume: 12\%};
+
+\fill[mdInk] (13.006, 0.86) rectangle (16.45, 1.34);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite] at (14.728, 1.10) {Venue/Run: 21\% (25m)};
+
+% Border around stacked bar
+\draw[mdInk, line width=0.7pt] (0.05, 0.86) rectangle (16.45, 1.34);
+
+% Bottom 3 readiness checkpoints
+\draw[rounded corners=3pt, fill=mdFill, draw=mdAccent, line width=0.65pt] (0.05, 0.08) rectangle (5.30, 0.66);
+\node[font=\sffamily\scriptsize, text=mdInk, align=center] at (2.675, 0.37)
+    {\textbf{Check 1 — Clarity:} Every topical lyric\\heard cleanly above drums};
+
+\draw[rounded corners=3pt, fill=mdFill, draw=mdGreen, line width=0.65pt] (5.625, 0.08) rectangle (10.875, 0.66);
+\node[font=\sffamily\scriptsize, text=mdInk, align=center] at (8.25, 0.37)
+    {\textbf{Check 2 — Unity:} Voices, drums and\\dancers share one steady tempo};
+
+\draw[rounded corners=3pt, fill=mdFill, draw=mdAmber, line width=0.65pt] (11.20, 0.08) rectangle (16.45, 0.66);
+\node[font=\sffamily\scriptsize, text=mdInk, align=center] at (13.825, 0.37)
+    {\textbf{Check 3 — Logistics:} Costumes safe,\\venue acoustics \& cues verified};
+
+\end{tikzpicture}
+\end{document}

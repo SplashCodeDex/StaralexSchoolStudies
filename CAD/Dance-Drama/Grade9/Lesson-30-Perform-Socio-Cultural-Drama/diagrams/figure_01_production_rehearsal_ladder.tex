@@ -1,0 +1,118 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0.10, 9.05)
+    {Five-Stage Production Rehearsal Ladder (From Script to Live Curtain)};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0.10, 8.65)
+    {Sequential rehearsal pipeline for staging an original socio-cultural dance drama or one-act play (NaCCA B9.2.2.3.7)};
+
+\tikzset{
+    stepcard/.style={rounded corners=4pt, line width=0.95pt, fill=mdWhite},
+    stepbody/.style={font=\sffamily\scriptsize, text=mdInk, align=left, text width=2.70cm},
+    stepnum/.style={circle, font=\sffamily\bfseries\scriptsize, text=mdWhite, inner sep=0pt, minimum size=0.46cm}
+}
+
+% Helper macro: \ladderstep{x0}{y0}{num}{title}{sub}{color}{bullets}
+% Card width = 2.98, height = 3.20
+\newcommand{\ladderstep}[7]{%
+    \draw[stepcard, draw=#6] (#1, #2) rectangle (#1+2.98, #2+3.20);
+    \fill[#6, rounded corners=3pt] (#1, #2+2.42) rectangle (#1+2.98, #2+3.20);
+    \fill[#6] (#1, #2+2.42) rectangle (#1+2.98, #2+2.60);
+    \node[stepnum, fill=mdWhite, text=#6, draw=#6, line width=0.6pt] at (#1+0.34, #2+2.81) {#3};
+    \node[font=\sffamily\bfseries\scriptsize, text=mdWhite, anchor=west, align=left, text width=2.25cm]
+        at (#1+0.64, #2+2.81) {#4};
+    \node[font=\sffamily\tiny\bfseries, text=#6, anchor=west] at (#1+0.12, #2+2.20) {#5};
+    \draw[#6!35, line width=0.5pt] (#1+0.12, #2+2.04) -- (#1+2.86, #2+2.04);
+    \node[stepbody, anchor=north west] at (#1+0.12, #2+1.98) {#7};
+}
+
+% Step 1: x=0.10, y=1.55..4.75
+\ladderstep{0.10}{1.55}{1}{Table Read}{Seated Script Study}{mdAccent}{%
+    $\bullet$ Read dialogue aloud\\
+    \phantom{$\bullet$ }in a circle.\\
+    $\bullet$ Clarify theme, tone\\
+    \phantom{$\bullet$ }and character goals.\\
+    $\bullet$ Fix diction \& pace.%
+}
+
+% Step 2: x=3.44, y=2.35..5.55
+\ladderstep{3.44}{2.35}{2}{Blocking\\Rehearsal}{Space \& Movement}{mdGreen}{%
+    $\bullet$ Map UL--DR zones\\
+    \phantom{$\bullet$ }and stage crosses.\\
+    $\bullet$ Fix masking and\\
+    \phantom{$\bullet$ }upstaging errors.\\
+    $\bullet$ Drill hand props.%
+}
+
+% Step 3: x=6.78, y=3.15..6.35
+\ladderstep{6.78}{3.15}{3}{Music \&\\Dance Sync}{Rhythm Integration}{mdAmber}{%
+    $\bullet$ Unite live drummers,\\
+    \phantom{$\bullet$ }singers \& dancers.\\
+    $\bullet$ Match dance cues\\
+    \phantom{$\bullet$ }to dialogue pauses.\\
+    $\bullet$ Lock tempo shifts.%
+}
+
+% Step 4: x=10.12, y=3.95..7.15
+\ladderstep{10.12}{3.95}{4}{Technical /\\Cue Run}{Lights, Sound \& Set}{mdRed}{%
+    $\bullet$ Test mics, lighting\\
+    \phantom{$\bullet$ }and sound cues.\\
+    $\bullet$ Practise quick set\\
+    \phantom{$\bullet$ }and prop hand-offs.\\
+    $\bullet$ Stage Manager leads.%
+}
+
+% Step 5: x=13.46, y=4.75..7.95
+\ladderstep{13.46}{4.75}{5}{Dress Run \&\\Live Curtain}{Full Performance}{mdInk}{%
+    $\bullet$ Full non-stop run\\
+    \phantom{$\bullet$ }in full costume.\\
+    $\bullet$ Check quick changes\\
+    \phantom{$\bullet$ }and total run time.\\
+    $\bullet$ Perform live!%
+}
+
+% Stepped connecting arrows between consecutive cards
+\draw[->, line width=1.35pt, mdAccent] (3.08, 3.60) -- (3.26, 3.60) -- (3.26, 4.15) -- (3.42, 4.15);
+\draw[->, line width=1.35pt, mdGreen]  (6.42, 4.40) -- (6.60, 4.40) -- (6.60, 4.95) -- (6.76, 4.95);
+\draw[->, line width=1.35pt, mdAmber]  (9.76, 5.20) -- (9.94, 5.20) -- (9.94, 5.75) -- (10.10, 5.75);
+\draw[->, line width=1.35pt, mdRed]    (13.10, 6.00) -- (13.28, 6.00) -- (13.28, 6.55) -- (13.44, 6.55);
+
+% ================= CALLOUT UNDER STAIRS (Production Crew & Materials) =================
+% Fits cleanly in x=6.78..16.44, y=0.86..2.86 (below Step 3 bottom=3.15, right of Step 2 right=6.42)
+\draw[rounded corners=4pt, fill=mdFill, draw=mdAccent, line width=0.85pt] (6.78, 0.86) rectangle (16.44, 2.86);
+\node[font=\sffamily\bfseries\footnotesize, text=mdAccent, anchor=west] at (6.96, 2.58)
+    {Core Production Team \& Essential Materials Ready Before Stage 4};
+\draw[mdGrid, line width=0.5pt] (6.96, 2.38) -- (16.26, 2.38);
+
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=4.65cm] at (6.96, 2.30) {%
+    \textbf{Production Roles:}\\
+    $\bullet$ Playwright, Director \& Choreographer\\
+    $\bullet$ Stage Manager (calls all live cues)\\
+    $\bullet$ Cast, Drummers \& Tech/Costume Crew%
+};
+
+\draw[mdGrid, dashed, line width=0.5pt] (11.72, 1.00) -- (11.72, 2.28);
+
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=4.45cm] at (11.88, 2.30) {%
+    \textbf{Selected Stage Materials:}\\
+    $\bullet$ Costumes, make-up \& hand/set props\\
+    $\bullet$ Scenery backdrop \& stage lighting\\
+    $\bullet$ Drums, bells, mics \& cue sheets%
+};
+
+% Small themes badge below Step 1 & Step 2 (x=0.10..6.42, y=0.86..1.38)
+\draw[rounded corners=3pt, fill=mdAccentSoft, draw=mdAccent, line width=0.7pt] (0.10, 0.86) rectangle (6.42, 1.38);
+\node[font=\sffamily\scriptsize, text=mdInk, align=center] at (3.26, 1.12)
+    {\textbf{Themes:} SSNIT Pension \,|\, Sanitation \,|\, Energy};
+
+% ================= FULL-WIDTH DIRECTION BAR AT BOTTOM =================
+\draw[->, line width=1.6pt, mdAccent] (0.15, 0.42) -- (16.38, 0.42);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent, fill=mdWhite, inner sep=4pt] at (8.27, 0.42)
+    {INCREASING STAGE READINESS: SCRIPT EXPLORATION $\longrightarrow$ TECHNICAL POLISH $\longrightarrow$ LIVE PERFORMANCE};
+
+\end{tikzpicture}
+\end{document}

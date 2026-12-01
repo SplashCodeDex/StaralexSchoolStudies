@@ -1,0 +1,93 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+% figure_04_triangle_parallelogram_laws — Side-by-side Triangle Law (AB + BC = AC)
+% and Parallelogram Law (OA + OB = OC diagonal from common tail O).
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % =========================================================================
+  % LEFT PANEL: Triangle Law (Head-to-Tail)
+  % =========================================================================
+  \begin{scope}
+    \coordinate (A) at (0.4, 0.55);
+    \coordinate (B) at (3.9, 1.05);
+    \coordinate (C) at (5.3, 3.65);
+
+    % Subtle triangle tint
+    \fill[mdFill] (A) -- (B) -- (C) -- cycle;
+
+    % Vectors
+    \draw[md accent, line width=1.45pt, ->, >={Stealth[length=5.5pt]}] (A) -- (B);
+    \draw[md, draw=mdGreen, line width=1.45pt, ->, >={Stealth[length=5.5pt]}] (B) -- (C);
+    \draw[md highlight, line width=1.55pt, ->, >={Stealth[length=5.5pt]}] (A) -- (C);
+
+    % Vertices
+    \node[md point] at (A) {};
+    \node[md point] at (B) {};
+    \node[md point] at (C) {};
+
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk, below left=2pt]  at (A) {$A$};
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk, below right=2pt] at (B) {$B$};
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk, above right=2pt] at (C) {$C$};
+
+    % Vector labels (all clearly off strokes)
+    \node[font=\sffamily\normalsize\bfseries, text=mdAccent] at (2.25, 0.42) {$\mathbf{a}$};
+    \node[font=\sffamily\normalsize\bfseries, text=mdGreen]  at (4.98, 2.25) {$\mathbf{b}$};
+    \node[font=\sffamily\normalsize\bfseries, text=mdRed]    at (2.15, 2.50) {$\mathbf{a} + \mathbf{b}$};
+
+    % Title & formula
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk] at (2.85, 4.35) {Triangle Law (Head-to-Tail)};
+    \node[font=\sffamily\small, text=mdInk] at (2.85, -0.30)
+      {$\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$};
+  \end{scope}
+
+  % =========================================================================
+  % RIGHT PANEL: Parallelogram Law (Common Tail O)
+  % =========================================================================
+  \begin{scope}[xshift=7.3cm]
+    \coordinate (O)  at (0.4, 0.55);
+    \coordinate (A2) at (3.9, 1.05);  % vector a = (3.5, 0.5)
+    \coordinate (B2) at (1.8, 3.15);  % vector b = (1.4, 2.6)
+    \coordinate (C2) at (5.3, 3.65);  % O + a + b
+
+    % Light parallelogram fill
+    \fill[mdFill] (O) -- (A2) -- (C2) -- (B2) -- cycle;
+
+    % Dashed completion sides parallel to a and b
+    \draw[md dashed, color=mdMuted, line width=0.85pt] (A2) -- (C2);
+    \draw[md dashed, color=mdMuted, line width=0.85pt] (B2) -- (C2);
+
+    % Vectors from common tail O
+    \draw[md accent, line width=1.45pt, ->, >={Stealth[length=5.5pt]}] (O) -- (A2);
+    \draw[md, draw=mdGreen, line width=1.45pt, ->, >={Stealth[length=5.5pt]}] (O) -- (B2);
+    \draw[md highlight, line width=1.55pt, ->, >={Stealth[length=5.5pt]}] (O) -- (C2);
+
+    % Vertices
+    \node[md point] at (O) {};
+    \node[md point] at (A2) {};
+    \node[md point] at (B2) {};
+    \node[md point] at (C2) {};
+
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk, below left=2pt]  at (O)  {$O$};
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk, below right=2pt] at (A2) {$A$};
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk, above left=2pt]  at (B2) {$B$};
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk, above right=2pt] at (C2) {$C$};
+
+    % Vector labels clearly placed off every stroke
+    \node[font=\sffamily\normalsize\bfseries, text=mdAccent] at (2.25, 0.42) {$\mathbf{a}$};
+    \node[font=\sffamily\normalsize\bfseries, text=mdGreen]  at (0.72, 2.02) {$\mathbf{b}$};
+    % Diagonal O->C2 goes from (0.4, 0.55) to (5.3, 3.65): at x=3.25, y=2.35; place label clearly below-right at (3.55, 1.80)
+    \node[font=\sffamily\normalsize\bfseries, text=mdRed]    at (3.62, 1.78) {$\mathbf{a} + \mathbf{b}$};
+
+    % Ghost labels on parallel opposite sides (subtle muted hints)
+    \node[font=\sffamily\footnotesize, text=mdMuted] at (3.55, 3.68) {$\mathbf{a}$};
+    \node[font=\sffamily\footnotesize, text=mdMuted] at (4.92, 2.25) {$\mathbf{b}$};
+
+    % Title & formula
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk] at (2.85, 4.35) {Parallelogram Law (Common Tail)};
+    \node[font=\sffamily\small, text=mdInk] at (2.85, -0.30)
+      {$\overrightarrow{OA} + \overrightarrow{OB} = \overrightarrow{OC}$};
+  \end{scope}
+
+\end{tikzpicture}
+\end{document}

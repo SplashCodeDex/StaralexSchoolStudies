@@ -14,6 +14,7 @@ import hashlib
 import os
 import pathlib
 import shlex
+import shutil
 import subprocess
 import tempfile
 
@@ -32,8 +33,14 @@ HARVESTED_SUBJ_MAP = {
 
 MOCK_DOCX_SOURCES = [
     "BECE_MOCK_PAPERS/data/sample_mock_paper/computing/Staralex_Computing_Mock_2027_Paper1_and_2.docx",
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/computing_mock_set2/Staralex_Computing_Mock2_2027_Candidates_Paper1_and_2.docx",
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/computing_mock_set2/Staralex_Computing_Mock2_2027_Marking_Scheme.docx",
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/computing_mock_set2/Staralex_Computing_Mock2_2027_Paper1_and_2.docx",
     "BECE_MOCK_PAPERS/data/sample_mock_paper/creative_arts_and_design/CDT_CAD_Staralex_Mock_Oct2026_Paper1and2.docx",
     "BECE_MOCK_PAPERS/data/sample_mock_paper/maths_topic_mock_set1/Staralex_Mathematics_Mock_2027_Paper1_and_2.docx",
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/maths_topic_mock_set2/Staralex_Mathematics_Mock2_2027_Candidates_Paper1_and_2.docx",
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/maths_topic_mock_set2/Staralex_Mathematics_Mock2_2027_Marking_Scheme.docx",
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/maths_topic_mock_set2/Staralex_Mathematics_Mock2_2027_Paper1_and_2.docx",
 ]
 
 
@@ -103,10 +110,21 @@ def build_manifest(repo_root: pathlib.Path, remote_root: str) -> dict[str, pathl
 
 
 def export_mocks_via_word(repo_root: pathlib.Path, out_dir: pathlib.Path, remote_root: str) -> dict[str, pathlib.Path]:
-    """Export the 3 Staralex mock .docx files to PDF in out_dir using Microsoft Word COM."""
-    src_list = [str(repo_root / rel) for rel in MOCK_DOCX_SOURCES if (repo_root / rel).exists()]
-    if not src_list:
+    """Export the Staralex mock .docx files to PDF in out_dir using Microsoft Word COM.
+
+    Copies each .docx into a temporary staging folder first so open Word lock
+    files (~$...) on the working copy never block read-only export.
+    """
+    existing_srcs = [repo_root / rel for rel in MOCK_DOCX_SOURCES if (repo_root / rel).exists()]
+    if not existing_srcs:
         return {}
+    stage_dir = out_dir / "_docx_stage"
+    stage_dir.mkdir(parents=True, exist_ok=True)
+    staged_list: list[str] = []
+    for src in existing_srcs:
+        staged = stage_dir / src.name
+        shutil.copy2(src, staged)
+        staged_list.append(str(staged))
     ps = r"""
 $ErrorActionPreference = 'Stop'
 $outDir = $env:MOCK_OUT_DIR
@@ -128,8 +146,8 @@ try {
 """
     env = os.environ.copy()
     env["MOCK_OUT_DIR"] = str(out_dir)
-    env["MOCK_SRCS"] = "|".join(src_list)
-    subprocess.run(["powershell", "-NoProfile", "-Command", ps], env=env, check=True, timeout=60)
+    env["MOCK_SRCS"] = "|".join(staged_list)
+    subprocess.run(["powershell", "-NoProfile", "-Command", ps], env=env, check=True, timeout=180)
     return {
         f"{remote_root.rstrip('/')}/06-BECE-and-Mock-Exams/Staralex-Sample-Mock/{p.name}": p
         for p in sorted(out_dir.glob("*.pdf"))
@@ -173,7 +191,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Sync StaralexSchoolStudies PDFs incrementally over ADB.")
     p.add_argument("--target", default=None, help=f"ADB serial or IP:port (auto-detects active device, fallback: {DEFAULT_TARGET})")
     p.add_argument("--remote-root", default=DEFAULT_REMOTE_ROOT, help=f"Remote folder (default: {DEFAULT_REMOTE_ROOT})")
-    p.add_argument("--export-mocks", action="store_true", help="Also export and sync the 3 Staralex mock .docx papers via Word")
+    p.add_argument("--export-mocks", action="store_true", help="Also export and sync all Staralex mock .docx papers (Set 1 & Set 2) via Word")
     p.add_argument("--no-prune", action="store_true", help="Do not delete stale remote files or empty directories")
     p.add_argument("--dry-run", action="store_true", help="Print pending relocations, pushes, and prunes without modifying the phone")
     args = p.parse_args()

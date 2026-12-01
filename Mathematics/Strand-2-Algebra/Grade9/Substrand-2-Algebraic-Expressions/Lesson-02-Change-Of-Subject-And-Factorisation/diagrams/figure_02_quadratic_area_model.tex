@@ -1,0 +1,68 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+  % -------------------------------------------------------------------------
+  % Area-model grid for (x + 3)(x + 2) = x^2 + 5x + 6
+  % Let x = 2.8 cm, 3 units = 2.1 cm, 2 units = 1.5 cm
+  % -------------------------------------------------------------------------
+  \def\wx{2.8}
+  \def\wthree{2.1}
+  \def\htwo{1.5}
+  \def\W{4.9}
+  \def\H{4.3}
+
+  % Top-left: x * x = x^2
+  \fill[mdAccentSoft] (0,\htwo) rectangle (\wx,\H);
+  % Top-right: 3 * x = 3x
+  \fill[mdFill] (\wx,\htwo) rectangle (\W,\H);
+  % Bottom-left: x * 2 = 2x
+  \fill[mdFill] (0,0) rectangle (\wx,\htwo);
+  % Bottom-right: 3 * 2 = 6
+  \fill[mdAmber!18] (\wx,0) rectangle (\W,\htwo);
+
+  % Grid borders
+  \draw[md shape, fill=none, line width=1.0pt] (0,0) rectangle (\W,\H);
+  \draw[md, line width=0.85pt] (\wx,0) -- (\wx,\H);
+  \draw[md, line width=0.85pt] (0,\htwo) -- (\W,\htwo);
+
+  % Subtle unit tick divisions inside the constant/linear parts
+  \draw[md grid, dashed] (\wx+0.7, 0) -- (\wx+0.7, \H);
+  \draw[md grid, dashed] (\wx+1.4, 0) -- (\wx+1.4, \H);
+  \draw[md grid, dashed] (0, 0.75) -- (\W, 0.75);
+
+  % Cell labels
+  \node[md label accent, font=\sffamily\large\bfseries, fill=mdAccentSoft] at (1.4, 2.9) {$x^2$};
+  \node[md label bold, fill=mdFill] at (3.85, 2.9) {$+3x$};
+  \node[md label bold, fill=mdFill] at (1.4, 0.75) {$+2x$};
+  \node[md label bold, text=mdAmber!85!black, fill=mdAmber!18] at (3.85, 0.75) {$+6$};
+
+  % Top edge factor labels
+  \node[md label bold] at (1.4, \H+0.35) {$x$};
+  \node[md label accent] at (3.85, \H+0.35) {$+3$};
+  \draw[md brace] (0,\H+0.68) -- (\W,\H+0.68)
+    node[midway, above=6pt, md label accent] {Width $= x + 3$};
+
+  % Left edge factor labels
+  \node[md label bold] at (-0.42, 2.9) {$x$};
+  \node[md label accent] at (-0.45, 0.75) {$+2$};
+  \draw[md brace] (-0.85,0) -- (-0.85,\H)
+    node[midway, left=6pt, md label accent, align=right] {Height\\$= x + 2$};
+
+  % Right-side explanatory callout panel
+  \node[md box, draw=mdAccent, fill=mdWhite, anchor=west, align=left, inner sep=7pt, text width=4.8cm] at (5.55, 2.15) {
+    \textbf{How factorisation works}\\[4pt]
+    Find two numbers $p$ and $q$:\\[3pt]
+    \textbullet\ \textbf{Sum} (middle $x$-terms):\\
+    \quad $3x + 2x = {\color{mdAccent}5x} \;\Rightarrow\; p + q = 5$\\[4pt]
+    \textbullet\ \textbf{Product} (corner block):\\
+    \quad $3 \times 2 = {\color{mdAmber!85!black}6} \;\Rightarrow\; p \times q = 6$\\[5pt]
+    \textbf{Total Area:}\\
+    $x^2 + 5x + 6 = {\color{mdAccent}(x + 3)(x + 2)}$
+  };
+
+  % Connecting arrows from cells to callout
+  \draw[md arrow, draw=mdAccent, line width=0.85pt] (4.95, 2.75) -- (5.50, 2.75);
+  \draw[md arrow, draw=mdAmber!85!black, line width=0.85pt] (4.95, 0.95) -- (5.50, 1.55);
+\end{tikzpicture}
+\end{document}

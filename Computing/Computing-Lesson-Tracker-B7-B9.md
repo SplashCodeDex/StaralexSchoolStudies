@@ -15,8 +15,8 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Grade 7** | Basic 7 / JHS 1 | 50 | 20 | 4 | 16 | 20.0% |
 | **Grade 8** | Basic 8 / JHS 2 | 38 | 19 | 1 | 18 | 5.3% |
-| **Grade 9** | Basic 9 / JHS 3 | 37 | 21 | 6 | 15 | 28.6% |
-| **Total** | **JHS 1–3 Cycle** | **125** | **60** | **11** | **49** | **18.3%** |
+| **Grade 9** | Basic 9 / JHS 3 | 37 | 21 | 8 | 13 | 38.1% |
+| **Total** | **JHS 1–3 Cycle** | **125** | **60** | **13** | **47** | **21.7%** |
 
 ### Rollup by Main Strand & BECE Bank Weighting
 
@@ -24,9 +24,9 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Strand 1: Introduction to Computing** | 3 | 4 | 5 | 12 | 9 | 452 | 36.4% | 75.0% Active (G7 & G9 100%; G8 L01 Built) |
 | **Strand 2: Productivity Software** | 7 | 7 | 6 | 20 | 2 | 354 | 28.5% | 10.0% Active (G7 L04 & G9 L06 Built) |
-| **Strand 3: Communication Networks** | 5 | 4 | 5 | 14 | 0 | 271 | 21.8% | 0.0% Pending |
-| **Strand 4: Computational Thinking** | 5 | 4 | 5 | 14 | 0 | 166 | 13.4% | 0.0% Pending |
-| **Curriculum Total** | **20** | **19** | **21** | **60** | **11** | **1,243** | **100.0%** | **18.3% Complete** |
+| **Strand 3: Communication Networks** | 5 | 4 | 5 | 14 | 1 | 271 | 21.8% | 7.1% Active (G9 L12 Built) |
+| **Strand 4: Computational Thinking** | 5 | 4 | 5 | 14 | 1 | 166 | 13.4% | 7.1% Active (G9 L17 Built) |
+| **Curriculum Total** | **20** | **19** | **21** | **60** | **13** | **1,243** | **100.0%** | **21.7% Complete** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -39,15 +39,15 @@
 | **S2.2 Introduction to Presentation Software** | 38 | 2 | 9 | 49 | 3.9% | Moderate (Pending) |
 | **S2.3 Introduction to Desktop Publishing** *(B8–B9)* | 31 | 10 | 4 | 45 | 3.6% | Moderate (Pending) |
 | **S2.4 Introduction to Electronic Spreadsheet** | 108 | 17 | 10 | 135 | 10.9% | **Critical (#2 — Pending)** |
-| **S3.1 Computer Networks** | 57 | 8 | 11 | 76 | 6.1% | **High (Pending)** |
+| **S3.1 Computer Networks** | 57 | 8 | 11 | 76 | 6.1% | **High (G9 L12 Built)** |
 | **S3.2 Internet and Social Media** | 46 | 9 | 11 | 66 | 5.3% | Moderate-High (Pending) |
 | **S3.3 Information Security** | 41 | 11 | 11 | 63 | 5.1% | Moderate-High (Pending) |
 | **S3.4 Web Technologies** | 45 | 4 | 17 | 66 | 5.3% | Moderate-High (Pending) |
-| **S4.1 Introduction to Programming** | 46 | 7 | 6 | 59 | 4.7% | Moderate (Pending) |
+| **S4.1 Introduction to Programming** | 46 | 7 | 6 | 59 | 4.7% | Moderate (G9 L17 Built) |
 | **S4.2 Algorithm** | 51 | 6 | 5 | 62 | 5.0% | Moderate (Pending) |
 | **S4.3 Robotics** | 15 | 1 | 1 | 17 | 1.4% | Standard (Pending) |
 | **S4.4 Artificial Intelligence** | 21 | 3 | 4 | 28 | 2.3% | Standard (Pending) |
-| **Total Tagged Computing Bank** | **940** | **173** | **130** | **1,243** | **100.0%** | **18.3% Lessons Built** |
+| **Total Tagged Computing Bank** | **940** | **173** | **130** | **1,243** | **100.0%** | **21.7% Lessons Built** |
 
 ---
 
@@ -183,7 +183,7 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 |---|--------------|------------|------------|---------------------|--------|
-| **12** | E-Commerce, Mobile Money (MoMo) & Cashless Society Foundations | Computer Networks | B9.3.1.1.1 | `Computing/Strand-3-Communication-Networks/Grade9/Lesson-12-E-Commerce-Cashless-Society/` | [ ] Pending |
+| **12** | E-Commerce, Mobile Money (MoMo) & Cashless Society Foundations | Computer Networks | B9.3.1.1.1 | `Computing/Strand-3-Communication-Networks/Grade9/Lesson-12-E-Commerce-Cashless-Society/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **13** | E-Learning Systems, LMS Infrastructures & Distance Learning Potentials | Computer Networks | B9.3.1.1.2 | `Computing/Strand-3-Communication-Networks/Grade9/Lesson-13-E-Learning-LMS-Systems/` | [ ] Pending |
 | **14** | Social Media Hazards, Privacy Management & Youth Cyber-Safety | Internet and Social Media | B9.3.2.1.1 | `Computing/Strand-3-Communication-Networks/Grade9/Lesson-14-Social-Media-Hazards-Cyber-Safety/` | [ ] Pending |
 | **15** | Interpersonal Cyber Harms & Ten Information Hacking Techniques | Information Security | B9.3.3.1.1–2 | `Computing/Strand-3-Communication-Networks/Grade9/Lesson-15-Cyberbullying-Ten-Hacking-Techniques/` | [ ] Pending |
@@ -193,7 +193,7 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 |---|--------------|------------|------------|---------------------|--------|
-| **17** | Number Systems — Binary Data Representation (Base 10 $\leftrightarrow$ Base 2) & Character Codes | Introduction to Programming | B9.4.1.1.1 | `Computing/Strand-4-Computational-Thinking/Grade9/Lesson-17-Binary-Data-Representation/` | [ ] Pending |
+| **17** | Number Systems — Binary Data Representation (Base 10 $\leftrightarrow$ Base 2) & Character Codes | Introduction to Programming | B9.4.1.1.1 | `Computing/Strand-4-Computational-Thinking/Grade9/Lesson-17-Binary-Data-Representation/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **18** | Integrated Development Environments (IDEs) & Text-Based Coding Environments | Introduction to Programming | B9.4.1.1.2 | `Computing/Strand-4-Computational-Thinking/Grade9/Lesson-18-IDEs-Text-Based-Programming/` | [ ] Pending |
 | **19** | Algorithms — Flowchart Modeling, Structured Pseudocode & Bidirectional Translation | Algorithm | B9.4.2.1.1–2 | `Computing/Strand-4-Computational-Thinking/Grade9/Lesson-19-Flowcharts-Pseudocode-Translation/` | [ ] Pending |
 | **20** | Robotics — Physical Model Fabrication & Embedded Sensor-Actuator Programming | Robotics | B9.4.3.1.1 | `Computing/Strand-4-Computational-Thinking/Grade9/Lesson-20-Robot-Fabrication-Programming/` | [ ] Pending |
@@ -218,7 +218,7 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | Rotation Round | Focus Tier | Strand 1 *(Hardware/OS)* | Strand 2 *(Productivity Software)* | Strand 3 *(Networks & Security)* | Strand 4 *(Code, Algo, Robotics & AI)* |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Round 1** *(In Progress)* | **B9 Core I** | *(G9 S1 100% Built)* | [x] **G9 L06:** MS Word SmartArt & Multimedia (`B9.2.1.1.1–3`) | **G9 L12:** E-Commerce, MoMo & Cashless (`B9.3.1.1.1`) | **G9 L17:** Binary Representation Base 10 ↔ Base 2 (`B9.4.1.1.1`) |
+| **Round 1** *(Complete)* | **B9 Core I** | *(G9 S1 100% Built)* | [x] **G9 L06:** MS Word SmartArt & Multimedia (`B9.2.1.1.1–3`) | [x] **G9 L12:** E-Commerce, MoMo & Cashless (`B9.3.1.1.1`) | [x] **G9 L17:** Binary Representation Base 10 ↔ Base 2 (`B9.4.1.1.1`) |
 | **Round 2** | **B9 Core II** | *(G9 S1 100% Built)* | **G9 L09:** Excel Sorting, Filtering & Validation (`B9.2.4.1.1`) | **G9 L15:** Cyberbullying & 10 Hacking Techs (`B9.3.3.1.1–2`) | **G9 L19:** Flowcharts & Structured Pseudocode (`B9.4.2.1.1–2`) |
 | **Round 3** | **B9 Core III** | *(G9 S1 100% Built)* | **G9 L07:** PowerPoint Animations & Delivery (`B9.2.2.1.1–3`) | **G9 L13:** E-Learning & LMS Systems (`B9.3.1.1.2`) | **G9 L18:** IDEs & Text-Based Coding (`B9.4.1.1.2`) |
 | **Round 4** | **B9 Core IV** | *(G9 S1 100% Built)* | **G9 L08:** DTP Multi-Panel Brochures (`B9.2.3.1.1–3`) | **G9 L14:** Social Media Privacy & Cyber-Safety (`B9.3.2.1.1`) | **G9 L20:** Robot Fabrication & Sensor Coding (`B9.4.3.1.1`) |

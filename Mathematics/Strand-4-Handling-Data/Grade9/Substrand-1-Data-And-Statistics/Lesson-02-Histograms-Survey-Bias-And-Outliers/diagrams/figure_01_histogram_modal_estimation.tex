@@ -1,0 +1,74 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md, x=1.85cm, y=0.38cm]
+  % Horizontal gridlines (frequencies 0 to 16)
+  \foreach \y in {2,4,6,8,10,12,14,16} {
+    \draw[md grid] (0, \y) -- (6.15, \y);
+  }
+
+  % Histogram touching bars (class boundaries: 9.5, 19.5, 29.5, 39.5, 49.5, 59.5)
+  % Bar 1: 9.5 - 19.5, f = 4
+  \filldraw[fill=mdFill, draw=mdInk, line width=0.8pt] (0.8, 0) rectangle (1.8, 4);
+  % Bar 2: 19.5 - 29.5, f = 8
+  \filldraw[fill=mdFill, draw=mdInk, line width=0.8pt] (1.8, 0) rectangle (2.8, 8);
+  % Bar 3 (Modal Class): 29.5 - 39.5, f = 14
+  \filldraw[fill=mdAccentSoft, draw=mdAccent, line width=1.15pt] (2.8, 0) rectangle (3.8, 14);
+  % Bar 4: 39.5 - 49.5, f = 10
+  \filldraw[fill=mdFill, draw=mdInk, line width=0.8pt] (3.8, 0) rectangle (4.8, 10);
+  % Bar 5: 49.5 - 59.5, f = 4
+  \filldraw[fill=mdFill, draw=mdInk, line width=0.8pt] (4.8, 0) rectangle (5.8, 4);
+
+  % Frequency labels neatly above bars
+  \node[font=\sffamily\footnotesize, text=mdMuted] at (1.3, 4.7) {$4$};
+  \node[font=\sffamily\footnotesize, text=mdInk] at (2.3, 8.8) {$f_1 = 8$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (3.3, 14.85) {Modal bar ($f_m = 14$)};
+  \node[font=\sffamily\footnotesize, text=mdInk] at (4.3, 10.8) {$f_2 = 10$};
+  \node[font=\sffamily\footnotesize, text=mdMuted] at (5.3, 4.7) {$4$};
+
+  % Diagonal cross-lines for graphical modal estimation
+  % Top-left of modal bar (2.8, 14) to top of right neighbour on shared edge (3.8, 10)
+  % Top-right of modal bar (3.8, 14) to top of left neighbour on shared edge (2.8, 8)
+  % Intersection: x = 2.8 + (6/10)*1.0 = 3.4 (corresponds to 35.5), y = 11.6
+  \draw[md highlight, line width=1.15pt] (2.8, 14) -- (3.8, 10);
+  \draw[md highlight, line width=1.15pt] (3.8, 14) -- (2.8, 8);
+  \fill[mdRed] (3.4, 11.6) circle (2.4pt);
+
+  % Vertical dashed drop-line from intersection down to x-axis
+  \draw[md highlight, dashed, line width=1.05pt, ->, >={Stealth[length=5pt]}] (3.4, 11.6) -- (3.4, 0.15);
+
+  % Axes with broken-axis zigzag between 0 and 9.5
+  \draw[md axis] (0, 0) -- (0, 17.3) node[above=2pt, font=\sffamily\small\bfseries] {Frequency ($f$)};
+  \draw[md, color=mdInk] (0, 0) -- (0.24, 0) -- (0.31, 0.45) -- (0.43, -0.45) -- (0.52, 0.45) -- (0.60, 0);
+  \draw[md axis] (0.60, 0) -- (6.35, 0) node[right=2pt, font=\sffamily\small\bfseries] {Marks};
+
+  % Y-axis ticks & labels
+  \node[below left=2pt, font=\sffamily\footnotesize] at (0, 0) {0};
+  \foreach \y in {2,4,6,8,10,12,14,16} {
+    \draw[md tick] (-0.06, \y) -- (0.06, \y);
+    \node[left=4pt, font=\sffamily\footnotesize] at (0, \y) {\y};
+  }
+
+  % X-axis class boundary ticks & labels
+  \foreach \x/\lbl in {0.8/9.5, 1.8/19.5, 2.8/29.5, 3.8/39.5, 4.8/49.5, 5.8/59.5} {
+    \draw[md tick] (\x, -0.35) -- (\x, 0.35);
+    \node[below=4pt, font=\sffamily\footnotesize] at (\x, -0.25) {\lbl};
+  }
+
+  % Estimated mode callout clearly positioned below tick labels (no collision)
+  \draw[md highlight, line width=0.9pt] (3.4, -0.35) -- (3.4, 0.35);
+  \draw[md highlight, <-, >={Stealth[length=4pt]}, line width=0.8pt] (3.4, -0.55) -- (3.4, -2.15);
+  \node[draw=mdRed, fill=mdWhite, rounded corners=2pt, inner sep=2.5pt, font=\sffamily\footnotesize\bfseries, text=mdRed, below=0pt] at (3.4, -2.15) {Estimated Mode $= 35.5$};
+
+  % Compact formula callout box in clean upper-right space
+  \node[draw=mdGrid, fill=mdWhite, rounded corners=2pt, inner sep=4pt, align=left, font=\sffamily\scriptsize] at (5.15, 14.3) {%
+    \textbf{Modal Check ($c = 10$):}\\[1pt]
+    $L = 29.5,\; d_1 = 6,\; d_2 = 4$\\[1pt]
+    $M_o = 29.5 + \frac{6}{10}\times 10 = \mathbf{35.5}$
+  };
+
+  % Class boundaries subtitle
+  \node[font=\sffamily\scriptsize, text=mdMuted] at (3.3, -4.2) {Class Boundaries (continuous scale; bars touch with zero gaps)};
+\end{tikzpicture}
+\end{document}

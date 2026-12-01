@@ -1,0 +1,166 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    panel/.style={
+        rounded corners=4pt,
+        line width=0.9pt,
+        fill=white
+    },
+    badge/.style={
+        circle,
+        fill=mdRed,
+        text=white,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1.2pt,
+        minimum size=11pt
+    }
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 8.95)
+    {Converting Between Base 2 (Binary) and Base 10 (Decimal): Exact Inverse Methods};
+\node[font=\sffamily\footnotesize, text=mdMuted, anchor=west] at (0, 8.55)
+    {Left (A): 8-bit place-value table converting $00101101_2 \to 45_{10}$ \quad $\bullet$ \quad Right (B): Repeated division-by-2 converting $45_{10} \to 101101_2$};
+
+% ================= LEFT PANEL A: 8-BIT PLACE VALUE TABLE (x = 0.00 .. 9.05, y = 0.25 .. 8.15) =================
+\draw[panel, draw=mdAccent, fill=mdFill] (0.00, 0.25) rectangle (9.05, 8.15);
+\draw[fill=mdAccent, draw=mdAccent] (0.00, 7.58) rectangle (9.05, 8.15);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.20, 7.865)
+    {Method 1: Binary $\to$ Decimal (8-Bit Place-Value Table)};
+\node[badge] at (8.75, 7.865) {A};
+
+% MSB and LSB callouts above table (badges C and D)
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] (msblbl) at (1.72, 7.12) {MSB (Most Significant Bit)};
+\node[badge] at (1.42, 7.12) {C};
+\draw[->, line width=0.9pt, mdAccent] (2.05, 6.92) -- (2.05, 6.48);
+
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, anchor=east] (lsblbl) at (8.36, 7.12) {LSB (Least Significant Bit)};
+\node[badge] at (8.66, 7.12) {D};
+\draw[->, line width=0.9pt, mdGreen] (8.35, 6.92) -- (8.35, 6.48);
+
+% Table geometry: Label col x=0.22..1.60, then 8 bit cols of width 0.90 cm: 1.60..8.80
+% Rows:
+%   Row 1 (Power of 2): y = 5.82 .. 6.45
+%   Row 2 (Place Value): y = 5.14 .. 5.82
+%   Row 3 (Binary Bit):  y = 4.38 .. 5.14
+%   Row 4 (Contribution):y = 3.66 .. 4.38
+
+% Row label column
+\draw[fill=mdAccentSoft, draw=mdAccent, line width=0.7pt] (0.22, 5.82) rectangle (1.60, 6.45);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (0.91, 6.135) {Power of 2};
+\draw[fill=mdAccentSoft, draw=mdAccent, line width=0.7pt] (0.22, 5.14) rectangle (1.60, 5.82);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (0.91, 5.48) {Place Value};
+\draw[fill=mdWhite, draw=mdAccent, line width=0.7pt] (0.22, 4.38) rectangle (1.60, 5.14);
+\node[font=\sffamily\tiny\bfseries, text=mdInk] at (0.91, 4.76) {Binary Bit};
+\draw[fill=mdWhite, draw=mdAccent, line width=0.7pt] (0.22, 3.66) rectangle (1.60, 4.38);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen] at (0.91, 4.02) {Value Kept};
+
+% Loop over 8 bits of 00101101 (= 45)
+\foreach \idx/\pow/\val/\bit/\kept/\active in {
+    0/7/128/0/0/0,
+    1/6/64/0/0/0,
+    2/5/32/1/32/1,
+    3/4/16/0/0/0,
+    4/3/8/1/8/1,
+    5/2/4/1/4/1,
+    6/1/2/0/0/0,
+    7/0/1/1/1/1
+} {
+    \pgfmathsetmacro{\xL}{1.60 + \idx * 0.90}
+    \pgfmathsetmacro{\xR}{\xL + 0.90}
+    \pgfmathsetmacro{\xC}{\xL + 0.45}
+    % Power row
+    \draw[fill=mdAccentSoft!65, draw=mdAccent, line width=0.65pt] (\xL, 5.82) rectangle (\xR, 6.45);
+    \node[font=\sffamily\scriptsize, text=mdAccent] at (\xC, 6.135) {$2^{\pow}$};
+    % Place value row
+    \draw[fill=mdWhite, draw=mdAccent, line width=0.65pt] (\xL, 5.14) rectangle (\xR, 5.82);
+    \node[font=\sffamily\scriptsize\bfseries, text=mdInk] at (\xC, 5.48) {\val};
+    % Bit row (highlight 1s in soft green)
+    \ifnum\active=1
+        \draw[fill=mdGreen!18, draw=mdGreen, line width=0.9pt] (\xL, 4.38) rectangle (\xR, 5.14);
+        \node[font=\ttfamily\normalsize\bfseries, text=mdGreen] at (\xC, 4.76) {\bit};
+        \draw[fill=mdGreen!10, draw=mdGreen, line width=0.8pt] (\xL, 3.66) rectangle (\xR, 4.38);
+        \node[font=\sffamily\scriptsize\bfseries, text=mdGreen] at (\xC, 4.02) {+\kept};
+    \else
+        \draw[fill=mdWhite, draw=mdGrid, line width=0.65pt] (\xL, 4.38) rectangle (\xR, 5.14);
+        \node[font=\ttfamily\normalsize, text=mdMuted] at (\xC, 4.76) {\bit};
+        \draw[fill=mdFill, draw=mdGrid, line width=0.65pt] (\xL, 3.66) rectangle (\xR, 4.38);
+        \node[font=\sffamily\scriptsize, text=mdMuted] at (\xC, 4.02) {0};
+    \fi
+}
+
+% Under-table summation box
+\draw[rounded corners=3pt, fill=white, draw=mdGreen, line width=0.95pt] (0.22, 1.92) rectangle (8.80, 3.32);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent, anchor=west] at (0.42, 3.02)
+    {Step-by-Step Expansion (Add every place value whose bit is 1):};
+\node[font=\sffamily\footnotesize, text=mdInk, anchor=west] at (0.42, 2.58)
+    {$00101101_2 = (1\times 32) + (1\times 8) + (1\times 4) + (1\times 1) = \mathbf{45_{10}}$};
+\node[font=\sffamily\tiny, text=mdMuted, anchor=west] at (0.42, 2.16)
+    {Leading zeros (00) pad 6-bit $101101_2$ to a full 8-bit Byte without changing its value.};
+
+% Transistor OFF/ON reminder box
+\draw[rounded corners=2.5pt, fill=white, draw=mdGrid, line width=0.75pt] (0.22, 0.48) rectangle (8.80, 1.65);
+\node[font=\sffamily\tiny, align=left, text width=8.25cm, text=mdInk] at (4.51, 1.065) {
+    \textbf{\color{mdAccent}Why Base 2 (Binary)?} Digital computer chips contain billions of microscopic switches called \textbf{transistors}. Each switch has only two stable electrical states: \textbf{\color{mdMuted}0 = OFF} (low/no voltage) and \textbf{\color{mdGreen}1 = ON} (high voltage). Moving one place to the left always \textbf{doubles} the place value ($\times 2$).
+};
+
+% ================= RIGHT PANEL B: REPEATED DIVISION BY 2 (x = 9.35 .. 16.52, y = 0.25 .. 8.15) =================
+\draw[panel, draw=mdGreen, fill=mdGreen!4] (9.35, 0.25) rectangle (16.52, 8.15);
+\draw[fill=mdGreen, draw=mdGreen] (9.35, 7.58) rectangle (16.52, 8.15);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (9.55, 7.865)
+    {Method 2: Decimal $\to$ Binary (Division by 2)};
+\node[badge] at (16.22, 7.865) {B};
+
+\node[font=\sffamily\scriptsize\bfseries, text=mdInk, anchor=west] at (9.60, 7.22)
+    {Example: Convert $45_{10}$ to Base 2};
+
+% Division table header
+\draw[fill=mdAccentSoft, draw=mdAccent, line width=0.7pt] (9.60, 6.50) rectangle (10.45, 6.95);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (10.025, 6.725) {Base};
+\draw[fill=mdAccentSoft, draw=mdAccent, line width=0.7pt] (10.45, 6.50) rectangle (12.85, 6.95);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (11.65, 6.725) {Quotient ($\div 2$)};
+\draw[fill=mdAccentSoft, draw=mdAccent, line width=0.7pt] (12.85, 6.50) rectangle (14.55, 6.95);
+\node[font=\sffamily\tiny\bfseries, text=mdRed] at (13.70, 6.725) {Remainder};
+
+% 6 division steps + final 0 row (each row height 0.62 cm)
+\foreach \step/\div/\quot/\rem/\tag in {
+    0/2/45 $\to$ 22/1/LSB,
+    1/2/22 $\to$ 11/0/,
+    2/2/11 $\to$ 5/1/,
+    3/2/5 $\to$ 2/1/,
+    4/2/2 $\to$ 1/0/,
+    5/2/1 $\to$ 0/1/MSB
+} {
+    \pgfmathsetmacro{\yT}{6.50 - \step * 0.62}
+    \pgfmathsetmacro{\yB}{\yT - 0.62}
+    \pgfmathsetmacro{\yM}{\yT - 0.31}
+    \draw[fill=white, draw=mdGrid, line width=0.65pt] (9.60, \yB) rectangle (10.45, \yT);
+    \node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (10.025, \yM) {\div};
+    \draw[fill=white, draw=mdGrid, line width=0.65pt] (10.45, \yB) rectangle (12.85, \yT);
+    \node[font=\sffamily\scriptsize, text=mdInk] at (11.65, \yM) {\quot};
+    \draw[fill=mdRed!10, draw=mdRed!70, line width=0.75pt] (12.85, \yB) rectangle (14.55, \yT);
+    \node[font=\ttfamily\small\bfseries, text=mdRed] at (13.38, \yM) {\rem};
+    \node[font=\sffamily\tiny\bfseries, text=mdMuted, anchor=east] at (14.48, \yM) {\tag};
+}
+
+% Final stop row
+\draw[fill=mdFill, draw=mdGrid, line width=0.65pt] (9.60, 2.22) rectangle (14.55, 2.78);
+\node[font=\sffamily\tiny\bfseries, text=mdMuted] at (12.075, 2.50) {Stop when Quotient reaches 0};
+
+% BOLD UPWARD ARROW: Read remainders bottom-to-top
+\draw[->, line width=2.2pt, mdRed] (15.10, 2.88) -- (15.10, 6.45);
+\node[font=\sffamily\tiny\bfseries, text=mdRed, align=center, rotate=90] at (15.72, 4.66)
+    {Read remainders\\bottom-to-top};
+
+% Final answer box on right
+\draw[rounded corners=3pt, fill=white, draw=mdRed, line width=0.95pt] (9.60, 0.48) rectangle (16.25, 1.98);
+\node[font=\sffamily\scriptsize\bfseries, text=mdRed] at (12.925, 1.66) {Reading Bottom $\to$ Top (MSB first):};
+\node[font=\ttfamily\normalsize\bfseries, text=mdInk] at (12.925, 1.18) {45\textsubscript{10} = 101101\textsubscript{2}};
+\node[font=\sffamily\tiny, text=mdMuted] at (12.925, 0.72) {(As an 8-bit byte: \texttt{00101101\textsubscript{2}})};
+
+\end{tikzpicture}
+\end{document}

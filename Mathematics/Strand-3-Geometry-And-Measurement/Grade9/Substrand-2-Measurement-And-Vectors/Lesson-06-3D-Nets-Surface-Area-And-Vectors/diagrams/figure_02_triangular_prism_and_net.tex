@@ -1,0 +1,124 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+% figure_02_triangular_prism_and_net — 3D right triangular prism
+% (right triangle base 6 cm, 8 cm, 10 cm; length L = 12 cm) alongside its 2D net.
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % =========================================================================
+  % LEFT PANEL: 3D Right Triangular Prism (legs 6 cm, 8 cm; hyp 10 cm; L = 12 cm)
+  % =========================================================================
+  \coordinate (A)  at (0.75, 1.35);
+  \coordinate (B)  at (3.55, 1.35);  % base = 8 -> 2.80 cm
+  \coordinate (C)  at (0.75, 3.45);  % height = 6 -> 2.10 cm
+
+  % Prism length L = 12 cm depth shift
+  \coordinate (A2) at (2.85, 2.70);
+  \coordinate (B2) at (5.65, 2.70);
+  \coordinate (C2) at (2.85, 4.80);
+
+  % Face fills
+  \fill[mdAccentSoft!75] (A) -- (B) -- (C) -- cycle;         % Front right triangle
+  \fill[mdFill]          (B) -- (B2) -- (C2) -- (C) -- cycle; % Slanted rectangular face (10 x 12)
+
+  % Hidden back edges
+  \draw[md dashed, color=mdMuted] (A) -- (A2);
+  \draw[md dashed, color=mdMuted] (A2) -- (B2);
+  \draw[md dashed, color=mdMuted] (A2) -- (C2);
+
+  % Visible solid edges
+  \draw[md, line width=0.95pt] (A) -- (B) -- (C) -- cycle;
+  \draw[md, line width=0.95pt] (B) -- (B2) -- (C2) -- (C);
+
+  % Right-angle mark at A on front triangle
+  \draw[md right angle] ($(A)+(0.26,0)$) -- ($(A)+(0.26,0.26)$) -- ($(A)+(0,0.26)$);
+
+  % Dimension labels (placed well clear of all solid and dashed strokes)
+  \node[font=\sffamily\small\bfseries, text=mdAccent] at (2.15, 1.02) {$8\text{ cm}$};
+  \node[font=\sffamily\small\bfseries, text=mdAccent, anchor=east] at (0.58, 2.40) {$6\text{ cm}$};
+  \node[font=\sffamily\small\bfseries, text=mdRed, rotate=-37] at (1.92, 2.86) {$10\text{ cm}$};
+  \node[font=\sffamily\small\bfseries, text=mdAccent, anchor=west] at (4.72, 1.78) {$L = 12\text{ cm}$};
+
+  % Panel heading & properties (aligned at y = 6.52 with right panel)
+  \node[font=\sffamily\normalsize\bfseries, text=mdInk] at (3.15, 6.52) {3D Right Triangular Prism};
+  \node[font=\sffamily\footnotesize, text=mdMuted] at (3.15, 0.25) {5 faces (2 triangles + 3 rectangles), 9 edges, 6 vertices};
+
+  % =========================================================================
+  % UNFOLD ARROW
+  % =========================================================================
+  \draw[md accent, line width=1.4pt, ->, >={Stealth[length=5pt]}] (6.05, 3.05) -- (6.95, 3.05);
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (6.50, 3.38) {Unfold};
+
+  % =========================================================================
+  % RIGHT PANEL: 2D Net of Right Triangular Prism (scale 0.27 cm per 1 cm)
+  % Horizontal: Left rect (6) + Middle base rect (8) + Slant rect (10) = 24 -> 6.48 cm
+  % Vertical:   Bottom tri (6) + Length L (12) + Top tri (6) = 24 -> 6.48 cm (wait: use 0.23!)
+  % At scale 0.24: width = 5.76 cm, height = 5.76 cm (super balanced!)
+  % =========================================================================
+  \begin{scope}[xshift=7.45cm, yshift=0.32cm]
+    \def\s{0.24}
+    \pgfmathsetmacro{\wSix}{6*\s}      % 1.44
+    \pgfmathsetmacro{\wEight}{8*\s}    % 1.92
+    \pgfmathsetmacro{\wTen}{10*\s}     % 2.40
+    \pgfmathsetmacro{\hLen}{12*\s}     % 2.88
+
+    \pgfmathsetmacro{\xA}{\wSix}                   % 1.44
+    \pgfmathsetmacro{\xB}{\wSix+\wEight}           % 3.36
+    \pgfmathsetmacro{\xC}{\wSix+\wEight+\wTen}     % 5.76
+
+    \pgfmathsetmacro{\yBot}{\wSix}                 % 1.44
+    \pgfmathsetmacro{\yTop}{\wSix+\hLen}           % 4.32
+    \pgfmathsetmacro{\yPeak}{\wSix+\hLen+\wSix}    % 5.76
+
+    % Fill 3 rectangles
+    \fill[mdGreen!14] (0,    \yBot) rectangle (\xA, \yTop);  % 6 x 12
+    \fill[mdFill]     (\xA,  \yBot) rectangle (\xB, \yTop);  % 8 x 12
+    \fill[mdFill]     (\xB,  \yBot) rectangle (\xC, \yTop);  % 10 x 12
+
+    % Fill 2 congruent right-angled triangles (right angle at x = \xA so 6 cm leg meets 6 cm rect)
+    \fill[mdAccentSoft!75] (\xA, \yTop) -- (\xB, \yTop) -- (\xA, \yPeak) -- cycle;
+    \fill[mdAccentSoft!75] (\xA, \yBot) -- (\xB, \yBot) -- (\xA, 0) -- cycle;
+
+    % Dashed fold edges
+    \draw[md dashed, color=mdMuted] (\xA, \yBot) -- (\xA, \yTop);
+    \draw[md dashed, color=mdMuted] (\xB, \yBot) -- (\xB, \yTop);
+    \draw[md dashed, color=mdMuted] (\xA, \yTop) -- (\xB, \yTop);
+    \draw[md dashed, color=mdMuted] (\xA, \yBot) -- (\xB, \yBot);
+
+    % Outer solid boundary
+    \draw[md, line width=0.95pt]
+      (0, \yBot) -- (\xA, \yBot) -- (\xA, 0) -- (\xB, \yBot)
+      -- (\xC, \yBot) -- (\xC, \yTop) -- (\xB, \yTop)
+      -- (\xA, \yPeak) -- (\xA, \yTop) -- (0, \yTop) -- cycle;
+
+    % Right-angle marks on both triangles
+    \draw[md right angle] (\xA+0.20, \yTop) -- (\xA+0.20, \yTop+0.20) -- (\xA, \yTop+0.20);
+    \draw[md right angle] (\xA+0.20, \yBot) -- (\xA+0.20, \yBot-0.20) -- (\xA, \yBot-0.20);
+
+    % Face labels inside the 3 rectangles
+    \node[font=\sffamily\footnotesize\bfseries, text=mdInk, align=center] at ({0.5*\xA}, {0.5*(\yBot+\yTop)}) {Side\\[-1pt]\normalfont\scriptsize$6\times 12$};
+    \node[font=\sffamily\footnotesize\bfseries, text=mdInk, align=center] at ({0.5*(\xA+\xB)}, {0.5*(\yBot+\yTop)}) {Base\\[-1pt]\normalfont\scriptsize$8\times 12$};
+    \node[font=\sffamily\footnotesize\bfseries, text=mdInk, align=center] at ({0.5*(\xB+\xC)}, {0.5*(\yBot+\yTop)}) {Slant\\[-1pt]\normalfont\scriptsize$10\times 12$};
+
+    % Triangle labels (placed carefully inside lower-left area of triangles)
+    \node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at ({\xA+0.55}, {\yTop+0.44}) {$T_1$};
+    \node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at ({\xA+0.55}, {\yBot-0.44}) {$T_2$};
+
+    % Dimension labels outside the net
+    \node[font=\sffamily\scriptsize, text=mdAccent] at ({0.5*\xA}, {\yTop+0.22}) {$6\text{ cm}$};
+    \node[font=\sffamily\scriptsize, text=mdAccent] at ({0.5*(\xA+\xB)}, {\yTop-0.22}) {$8\text{ cm}$};
+    \node[font=\sffamily\scriptsize, text=mdAccent] at ({0.5*(\xB+\xC)}, {\yTop+0.22}) {$10\text{ cm}$};
+    \node[font=\sffamily\scriptsize, text=mdAccent, anchor=west] at ({\xC+0.12}, {0.5*(\yBot+\yTop)}) {$12\text{ cm}$};
+
+    % Legs and hypotenuse on top/bottom triangles
+    \node[font=\sffamily\scriptsize, text=mdAccent, anchor=east] at ({\xA-0.08}, {\yTop+0.78}) {$6\text{ cm}$};
+    \node[font=\sffamily\scriptsize, text=mdRed, anchor=south west] at ({0.5*(\xA+\xB)+0.06}, {\yTop+0.68}) {$10\text{ cm}$};
+    \node[font=\sffamily\scriptsize, text=mdAccent, anchor=east] at ({\xA-0.08}, {0.65}) {$6\text{ cm}$};
+
+    % Heading & TSA footer
+    \node[font=\sffamily\normalsize\bfseries, text=mdInk] at (2.88, 6.20) {Unfolded 2D Net};
+    \node[font=\sffamily\footnotesize, text=mdMuted] at (2.88, -0.35) {$\text{TSA} = 2(24) + (6+8+10)\times 12 = 336\text{ cm}^2$};
+  \end{scope}
+
+\end{tikzpicture}
+\end{document}

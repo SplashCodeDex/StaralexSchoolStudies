@@ -1,0 +1,200 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0.10, 11.20)
+    {Stage Plot and Blocking Plan for a Socio-Cultural One-Act Play};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0.10, 10.80)
+    {Nine stage zones (actor's perspective facing audience), backdrop, wings, apron and sample blocking routes (NaCCA B9.2.2.3.7)};
+
+% ================= SCENERY BACKDROP (Rear Wall) =================
+% x = 3.10..13.50, y = 9.70..10.43
+\draw[fill=mdAccentSoft, draw=mdAccent, line width=0.95pt] (3.10, 9.70) rectangle (13.50, 10.43);
+\node[font=\sffamily\bfseries\footnotesize, text=mdAccent] at (8.30, 10.19)
+    {SCENERY BACKDROP (Upstage Wall / Cyclorama)};
+\node[font=\sffamily\scriptsize, text=mdInk] at (8.30, 9.89)
+    {Painted Ghanaian Community Square, Market Stalls \& Energy / SSNIT Signboards};
+
+% ================= LEFT WING: DRUMMER & MUSICIAN WING (Stage Right) =================
+% x = 0.10..3.10, y = 4.75..9.70
+\draw[fill=mdFill, draw=mdAmber, line width=0.9pt] (0.10, 4.75) rectangle (3.10, 9.70);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAmber, align=center] at (1.60, 9.27)
+    {DRUMMER / MUSICIAN\\WING (Stage Right)};
+
+% Drum & Bell station box
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdAmber, line width=0.75pt] (0.30, 6.75) rectangle (2.90, 8.70);
+\node[font=\sffamily\bfseries\scriptsize, text=mdInk] at (1.60, 8.45) {Live Ensemble};
+\draw[fill=mdAmber!25, draw=mdAmber, line width=0.7pt] (0.85, 7.77) circle (0.30);
+\node[font=\sffamily\tiny\bfseries] at (0.85, 7.77) {Drum};
+\draw[fill=mdAmber!25, draw=mdAmber, line width=0.7pt] (1.65, 7.77) circle (0.26);
+\node[font=\sffamily\tiny\bfseries] at (1.65, 7.77) {Drum};
+\draw[fill=mdAccentSoft, draw=mdAccent, line width=0.7pt] (2.40, 7.77) circle (0.22);
+\node[font=\sffamily\tiny\bfseries] at (2.40, 7.77) {Bell};
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (1.60, 7.10) {Atumpan, djembe, gankogui\\\& chorus singers};
+
+% Stage Right Actor Waiting Zone
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdGrid, line width=0.7pt] (0.30, 5.00) rectangle (2.90, 6.43);
+\node[font=\sffamily\bfseries\scriptsize, text=mdMuted, align=center] at (1.60, 6.03) {Masked Entry Wing\\(Stage Right)};
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (1.60, 5.41) {Dancers wait unseen\\for UR / CR cue};
+
+% ================= RIGHT WING: PROP TABLE & ENTRY WING (Stage Left) =================
+% x = 13.50..16.50, y = 4.75..9.70
+\draw[fill=mdFill, draw=mdGreen, line width=0.9pt] (13.50, 4.75) rectangle (16.50, 9.70);
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen, align=center] at (15.00, 9.27)
+    {PROP TABLE \& ENTRY\\WING (Stage Left)};
+
+% Actor Ready Box at top (for UL entry)
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdAccent, line width=0.75pt] (13.70, 7.70) rectangle (16.30, 8.75);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent, align=center] at (15.00, 8.41) {Protagonist Ready};
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (15.00, 7.97) {Stage Manager cue\\for UL entrance};
+
+% Labelled Prop Table
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdGreen, line width=0.8pt] (13.70, 5.00) rectangle (16.30, 7.35);
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen] at (15.00, 7.07) {PROP TABLE};
+\draw[mdGreen!40, line width=0.5pt] (13.85, 6.89) -- (16.15, 6.89);
+\node[font=\sffamily\tiny, text=mdInk, align=left, text width=2.25cm] at (15.00, 5.97) {%
+    $\bullet$ Brooms \& waste bins\\
+    $\bullet$ SSNIT pension cards\\
+    $\bullet$ LED bulbs / placards\\
+    $\bullet$ Stools \& calabashes\\
+    $\bullet$ Handkerchiefs%
+};
+
+% ================= MAIN STAGE: 9 STAGE ZONES =================
+% x = 3.10..13.50 (width=10.40 -> cols: 3.10..6.567, 6.567..10.033, 10.033..13.50)
+% y = 4.75..9.70  (height=4.95 -> rows: 4.75..6.40, 6.40..8.05, 8.05..9.70)
+\draw[fill=mdWhite, draw=mdAccent, line width=1.1pt] (3.10, 4.75) rectangle (13.50, 9.70);
+
+% Soft highlight on Centre Stage (C)
+\fill[mdFill] (6.567, 6.40) rectangle (10.033, 8.05);
+
+% 3x3 dashed grid lines
+\draw[dashed, mdGrid, line width=0.8pt] (6.567, 4.75) -- (6.567, 9.70);
+\draw[dashed, mdGrid, line width=0.8pt] (10.033, 4.75) -- (10.033, 9.70);
+\draw[dashed, mdGrid, line width=0.8pt] (3.10, 6.40) -- (13.50, 6.40);
+\draw[dashed, mdGrid, line width=0.8pt] (3.10, 8.05) -- (13.50, 8.05);
+
+% Audio cue arrow from Musician Wing onto stage (drawn AFTER Main Stage fill!)
+\draw[->, dashed, line width=1.05pt, mdAmber] (2.88, 7.50) -- (3.55, 7.50);
+
+% Corner zone labels (placed cleanly at top-left of every cell)
+\tikzset{ztag/.style={font=\sffamily\bfseries\scriptsize, text=mdAccent, fill=mdWhite, fill opacity=0.9, text opacity=1, inner sep=1.5pt, anchor=north west}}
+\tikzset{zsub/.style={font=\sffamily\tiny, text=mdMuted, anchor=north west}}
+
+% Row 1: Upstage (y top = 9.65)
+\node[ztag] at (3.20, 9.61) {UR}; \node[zsub] at (3.72, 9.58) {Upstage Right};
+\node[ztag] at (6.67, 9.61) {UC}; \node[zsub] at (7.19, 9.58) {Upstage Centre};
+\node[ztag] at (10.13, 9.61) {UL}; \node[zsub] at (10.65, 9.58) {Upstage Left};
+
+% Row 2: Centre (y top = 8.00)
+\node[ztag] at (3.20, 7.96) {CR}; \node[zsub] at (3.72, 7.93) {Centre Right};
+\node[ztag] at (6.67, 7.96) {C};  \node[zsub] at (7.02, 7.93) {Centre Stage};
+\node[ztag] at (10.13, 7.96) {CL}; \node[zsub] at (10.65, 7.93) {Centre Left};
+
+% Row 3: Downstage (y top = 6.35)
+\node[ztag] at (3.20, 6.31) {DR}; \node[zsub] at (3.72, 6.28) {Downstage Right};
+\node[ztag] at (6.67, 6.31) {DC}; \node[zsub] at (7.19, 6.28) {Downstage Centre};
+\node[ztag] at (10.13, 6.31) {DL}; \node[zsub] at (10.65, 6.28) {Downstage Left};
+
+% ================= PROSCENIUM ARCH, CURTAIN & APRON (Drawn BEFORE Path C so Path C stays on top!) =================
+\draw[fill=mdInk!80, draw=mdInk, line width=0.8pt] (0.10, 4.39) rectangle (3.10, 4.75);
+\draw[fill=mdInk!80, draw=mdInk, line width=0.8pt] (13.50, 4.39) rectangle (16.50, 4.75);
+\draw[line width=1.6pt, mdRed, dash pattern=on 5pt off 3pt] (3.10, 4.57) -- (13.50, 4.57);
+\node[font=\sffamily\tiny\bfseries, text=mdRed, fill=mdWhite, inner sep=1.5pt] at (6.00, 4.57) {MAIN CURTAIN / PROSCENIUM LINE};
+
+\draw[fill=mdAccentSoft!65, draw=mdAccent, line width=0.95pt]
+    (3.50, 4.39) -- (13.10, 4.39)
+    .. controls (12.65, 3.27) and (10.80, 3.07) .. (8.30, 3.07)
+    .. controls (5.80, 3.07) and (3.95, 3.27) .. (3.50, 4.39) -- cycle;
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent] at (6.55, 3.80) {APRON (Forestage)};
+\node[font=\sffamily\tiny, text=mdInk] at (6.55, 3.48) {Narration \& direct asides to audience};
+
+% ================= SAMPLE BLOCKING PATHS & PERFORMER MARKERS (ON TOP OF ALL FILLS) =================
+% Path A (Blue Solid): Protagonist enters SL Wing -> UL (12.45, 8.45) -> sweeps cleanly below CL label to C (9.10, 6.82) -> drops vertically to DC (9.10, 5.25), completely clear of "Downstage Centre" label!
+\fill[mdAccent] (12.45, 8.45) circle (0.15);
+\node[font=\sffamily\tiny\bfseries, text=mdWhite] at (12.45, 8.45) {P};
+\draw[->, line width=1.6pt, mdAccent] (13.68, 8.45) -- (12.66, 8.45);
+\draw[->, line width=1.6pt, mdAccent] (12.32, 8.34) .. controls (11.55, 7.20) and (10.30, 6.86) .. (9.30, 6.84);
+\fill[mdAccent] (9.10, 6.82) circle (0.15);
+\node[font=\sffamily\tiny\bfseries, text=mdWhite] at (9.10, 6.82) {P};
+\draw[->, line width=1.6pt, mdAccent] (9.10, 6.64) -- (9.10, 5.45);
+\fill[mdAccent] (9.10, 5.25) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=mdWhite] at (9.10, 5.25) {P};
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, fill=mdWhite, inner sep=1.5pt]
+    at (12.30, 7.26) {Path A (Diagonal)};
+
+% Path B (Green Solid): Dancers enter UR -> curved open arc CR -> C -> CL (staggered)
+\fill[mdGreen] (4.90, 8.65) circle (0.15);
+\node[font=\sffamily\tiny\bfseries, text=mdWhite] at (4.90, 8.65) {D1};
+\draw[->, line width=1.5pt, mdGreen] (4.90, 8.46) .. controls (4.90, 7.30) and (5.15, 6.95) .. (5.60, 6.85);
+\fill[mdGreen] (5.78, 6.82) circle (0.15);
+\node[font=\sffamily\tiny\bfseries, text=mdWhite] at (5.78, 6.82) {D1};
+\draw[->, line width=1.5pt, mdGreen] (5.96, 6.90) .. controls (7.25, 7.50) and (9.65, 7.50) .. (10.92, 6.92);
+\fill[mdGreen] (11.10, 6.82) circle (0.15);
+\node[font=\sffamily\tiny\bfseries, text=mdWhite] at (11.10, 6.82) {D2};
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, fill=mdWhite, inner sep=1.5pt]
+    at (5.05, 5.45) {Path B (Open Arc)};
+\draw[->, line width=0.8pt, mdGreen] (5.05, 5.63) -- (5.64, 6.65);
+
+% Set Prop marker at DR (Stool)
+\draw[rounded corners=1.5pt, fill=mdAmber!20, draw=mdAmber, line width=0.7pt] (3.35, 4.96) rectangle (4.22, 5.42);
+\node[font=\sffamily\tiny\bfseries, text=mdAmber] at (3.785, 5.19) {Stool};
+
+% Path C (Red Dashed): Narrator steps DL -> Apron for Aside (now rendered cleanly ON TOP of Apron!)
+\fill[mdRed] (11.65, 5.40) circle (0.15);
+\node[font=\sffamily\tiny\bfseries, text=mdWhite] at (11.65, 5.40) {N};
+\draw[->, dashed, line width=1.55pt, mdRed] (11.54, 5.22) .. controls (11.05, 4.35) and (10.45, 3.85) .. (9.78, 3.74);
+\fill[mdRed] (9.58, 3.72) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=mdWhite] at (9.58, 3.72) {N};
+\node[font=\sffamily\tiny\bfseries, text=mdRed, fill=mdWhite, inner sep=1.5pt]
+    at (12.42, 5.02) {Path C (Aside)};
+
+% Side callout badges beside Apron
+\draw[rounded corners=3pt, fill=mdFill, draw=mdAccent, line width=0.7pt] (0.10, 3.10) rectangle (3.25, 4.23);
+\node[font=\sffamily\tiny, text=mdInk, align=left, text width=2.92cm] at (1.68, 3.67) {%
+    \textbf{\color{mdAccent}Actor's Perspective:}\\
+    Face audience ($\downarrow$):\\
+    $\bullet$ Actor's right = \textbf{SR} (left)\\
+    $\bullet$ Actor's left = \textbf{SL} (right)%
+};
+
+\draw[rounded corners=3pt, fill=mdFill, draw=mdGreen, line width=0.7pt] (13.35, 3.10) rectangle (16.50, 4.23);
+\node[font=\sffamily\tiny, text=mdInk, align=left, text width=2.92cm] at (14.93, 3.67) {%
+    \textbf{\color{mdGreen}Sightline \& Masking:}\\
+    Stagger cast in open arcs\\
+    \& angle $45^\circ$ out so no\\
+    actor masks another.%
+};
+
+% ================= AUDIENCE / AUDITORIUM =================
+\draw[rounded corners=4pt, fill=mdFill, draw=mdInk!60, line width=0.85pt] (0.10, 1.88) rectangle (16.50, 2.90);
+\node[font=\sffamily\bfseries\footnotesize, text=mdInk] at (8.30, 2.58)
+    {AUDIENCE / AUDITORIUM (Seated Viewers Look UP Towards Stage $\uparrow$)};
+\foreach \ry in {2.04, 2.22} {
+    \draw[mdGrid, line width=0.75pt] (1.40, \ry) .. controls (4.60, \ry+0.12) and (12.00, \ry+0.12) .. (15.20, \ry);
+}
+
+% ================= CLEAN STACKED BLOCKING LEGEND =================
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdGrid, line width=0.75pt] (0.10, 0.12) rectangle (16.50, 1.68);
+\node[font=\sffamily\bfseries\scriptsize, text=mdInk, anchor=west] at (0.30, 1.44) {Sample Blocking Routes Legend:};
+
+% Row 1: Path A
+\draw[->, line width=1.5pt, mdAccent] (0.30, 1.08) -- (1.15, 1.08);
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=west] at (1.30, 1.08)
+    {\textbf{Path A (Protagonist P):} Enters Stage Left wing $\to$ crosses diagonally \textbf{UL $\to$ C $\to$ DC} for the main socio-cultural appeal.};
+
+% Row 2: Path B
+\draw[->, line width=1.5pt, mdGreen] (0.30, 0.72) -- (1.15, 0.72);
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=west] at (1.30, 0.72)
+    {\textbf{Path B (Dancers D1/D2):} Enter \textbf{UR} $\to$ sweep into a staggered open arc across \textbf{CR -- C -- CL} (shows unity \& avoids masking).};
+
+% Row 3: Path C
+\draw[->, dashed, line width=1.5pt, mdRed] (0.30, 0.36) -- (1.15, 0.36);
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=west] at (1.30, 0.36)
+    {\textbf{Path C (Narrator N):} Steps forward from \textbf{DL $\to$ Apron} to deliver a direct aside or moral comment to the audience.};
+
+\end{tikzpicture}
+\end{document}

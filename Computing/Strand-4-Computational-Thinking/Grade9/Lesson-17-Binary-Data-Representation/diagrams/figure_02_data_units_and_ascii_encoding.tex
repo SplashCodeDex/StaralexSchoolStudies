@@ -1,0 +1,181 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    panel/.style={
+        rounded corners=4pt,
+        line width=0.9pt,
+        fill=white
+    },
+    badge/.style={
+        circle,
+        fill=mdRed,
+        draw=white,
+        line width=0.7pt,
+        text=white,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1.2pt,
+        minimum size=11pt
+    }
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 9.45)
+    {Data Storage Units Hierarchy, ASCII Character Encoding and 4-Bit Hexadecimal Nibble Map};
+\node[font=\sffamily\footnotesize, text=mdMuted, anchor=west] at (0, 9.05)
+    {How bits scale into terabytes (A), encode keyboard letters in ASCII (B), and group into 4-bit nibbles for Base 16 (C)};
+
+% ================= LEFT PANEL A: DATA UNITS LADDER (x = 0.00 .. 5.25, y = 0.25 .. 8.68) =================
+\draw[panel, draw=mdAccent, fill=mdFill] (0.00, 0.25) rectangle (5.25, 8.68);
+\draw[fill=mdAccent, draw=mdAccent] (0.00, 8.12) rectangle (5.25, 8.68);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.18, 8.40) {Data Units Ladder (Small $\to$ Large)};
+\node[badge] at (4.96, 8.40) {A};
+
+% 7 stacked unit rungs from bottom (Bit) to top (TB)
+% y positions: 0.72, 1.80, 2.88, 3.96, 5.04, 6.12, 7.20 (step 1.08, box height 0.72)
+\foreach \idx/\uname/\desc/\col in {%
+    0/Bit (b)/{Single 0 or 1 (OFF or ON)}/mdMuted,
+    1/Nibble/{4 bits (= 1 Hex digit)}/mdAmber,
+    2/Byte (B)/{8 bits (= 1 ASCII char)}/mdGreen,
+    3/Kilobyte (KB)/{1,024 B ($\approx$ 1,000 B)}/mdAccent,
+    4/Megabyte (MB)/{1,024 KB ($\approx$ 1,000 KB)}/mdAccent,
+    5/Gigabyte (GB)/{1,024 MB ($\approx$ 1,000 MB)}/mdAccent!85!black,
+    6/Terabyte (TB)/{1,024 GB ($\approx$ 1,000 GB)}/mdRed%
+} {
+    \pgfmathsetmacro{\yB}{0.52 + \idx * 1.07}
+    \pgfmathsetmacro{\yT}{\yB + 0.74}
+    \pgfmathsetmacro{\yM}{\yB + 0.37}
+    \draw[rounded corners=2.5pt, fill=white, draw=\col, line width=0.85pt] (0.24, \yB) rectangle (3.82, \yT);
+    \node[font=\sffamily\scriptsize\bfseries, text=\col, anchor=west] at (0.36, \yM+0.13) {\uname};
+    \node[font=\sffamily\tiny, text=mdInk, anchor=west] at (0.36, \yM-0.15) {\desc};
+}
+
+% Upward step-multiplier arrows on right side of ladder
+\foreach \idx/\mult in {
+    0/$\times 4$,
+    1/$\times 2$,
+    2/$\times 1024$,
+    3/$\times 1024$,
+    4/$\times 1024$,
+    5/$\times 1024$
+} {
+    \pgfmathsetmacro{\yS}{0.89 + \idx * 1.07}
+    \pgfmathsetmacro{\yE}{\yS + 1.07}
+    \pgfmathsetmacro{\yMid}{0.5*(\yS+\yE)}
+    \draw[->, line width=0.85pt, mdAccent] (3.92, \yS+0.10) -- (4.16, \yS+0.10) -- (4.16, \yE-0.10) -- (3.92, \yE-0.10);
+    \node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] at (4.22, \yMid) {\mult};
+}
+
+% ================= TOP-RIGHT PANEL B: ASCII ENCODING STRIP (x = 5.55 .. 16.52, y = 4.78 .. 8.68) =================
+\draw[panel, draw=mdGreen, fill=mdGreen!4] (5.55, 4.78) rectangle (16.52, 8.68);
+\draw[fill=mdGreen, draw=mdGreen] (5.55, 8.12) rectangle (16.52, 8.68);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (5.75, 8.40)
+    {Character Encoding: 8-Bit ASCII Binary Strips (Text $\to$ Binary Bytes)};
+\node[badge] at (16.22, 8.40) {B};
+
+% Place value header above ASCII strips (x = 8.15 .. 13.75, 8 cells of 0.70 cm)
+\foreach \idx/\pv in {0/128, 1/64, 2/32, 3/16, 4/8, 5/4, 6/2, 7/1} {
+    \pgfmathsetmacro{\xL}{8.15 + \idx * 0.70}
+    \node[font=\sffamily\tiny\bfseries, text=mdMuted] at (\xL+0.35, 7.86) {\pv};
+}
+
+% Row 1: Character 'A' = 65 = 01000001
+\draw[rounded corners=2pt, fill=white, draw=mdAccent, line width=0.8pt] (5.80, 7.05) rectangle (7.92, 7.66);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (6.86, 7.355) {Char \texttt{'A'} = 65};
+\foreach \idx/\b/\act in {0/0/0, 1/1/1, 2/0/0, 3/0/0, 4/0/0, 5/0/0, 6/0/0, 7/1/1} {
+    \pgfmathsetmacro{\xL}{8.15 + \idx * 0.70}
+    \ifnum\act=1
+        \draw[fill=mdAccentSoft, draw=mdAccent, line width=0.8pt] (\xL, 7.05) rectangle (\xL+0.70, 7.66);
+        \node[font=\ttfamily\footnotesize\bfseries, text=mdAccent] at (\xL+0.35, 7.355) {\b};
+    \else
+        \draw[fill=white, draw=mdGrid, line width=0.65pt] (\xL, 7.05) rectangle (\xL+0.70, 7.66);
+        \node[font=\ttfamily\footnotesize, text=mdMuted] at (\xL+0.35, 7.355) {\b};
+    \fi
+}
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] at (13.92, 7.355) {$64 + 1 = 65_{10}$};
+
+% Row 2: Character 'a' = 97 = 01100001
+\draw[rounded corners=2pt, fill=white, draw=mdGreen, line width=0.8pt] (5.80, 6.22) rectangle (7.92, 6.83);
+\node[font=\sffamily\scriptsize\bfseries, text=mdGreen] at (6.86, 6.525) {Char \texttt{'a'} = 97};
+\foreach \idx/\b/\act in {0/0/0, 1/1/1, 2/1/1, 3/0/0, 4/0/0, 5/0/0, 6/0/0, 7/1/1} {
+    \pgfmathsetmacro{\xL}{8.15 + \idx * 0.70}
+    \ifnum\act=1
+        \draw[fill=mdGreen!18, draw=mdGreen, line width=0.8pt] (\xL, 6.22) rectangle (\xL+0.70, 6.83);
+        \node[font=\ttfamily\footnotesize\bfseries, text=mdGreen] at (\xL+0.35, 6.525) {\b};
+    \else
+        \draw[fill=white, draw=mdGrid, line width=0.65pt] (\xL, 6.22) rectangle (\xL+0.70, 6.83);
+        \node[font=\ttfamily\footnotesize, text=mdMuted] at (\xL+0.35, 6.525) {\b};
+    \fi
+}
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, anchor=west] at (13.92, 6.525) {$64 + 32 + 1 = 97_{10}$};
+
+% ASCII vs Unicode summary box
+\draw[rounded corners=2.5pt, fill=white, draw=mdGrid, line width=0.7pt] (5.80, 4.98) rectangle (16.28, 6.00);
+\node[font=\sffamily\tiny, align=left, text width=10.2cm, text=mdInk] at (11.04, 5.49) {
+    $\bullet$ \textbf{ASCII (7-bit / 8-bit):} Encodes English letters (\texttt{'A'}=65, \texttt{'a'}=97), digits (\texttt{'0'}=48=\texttt{00110000}), punctuation \& control keys (128--256 characters). Notice uppercase vs.\ lowercase differs by exactly \textbf{32} (the $2^5$ bit).\\[2pt]
+    $\bullet$ \textbf{Unicode (UTF-8):} Universal 1--4 byte standard encoding 149,000+ global symbols, including Ghana's Cedi sign, Twi/Ewe/Ga special letters, Arabic, Chinese and technical maths symbols.
+};
+
+% ================= BOTTOM-RIGHT PANEL C: 4-BIT BINARY-HEX NIBBLE MAP (x = 5.55 .. 16.52, y = 0.25 .. 4.48) =================
+\draw[panel, draw=mdAmber, fill=mdAmber!5] (5.55, 0.25) rectangle (16.52, 4.48);
+\draw[fill=mdAmber, draw=mdAmber] (5.55, 3.92) rectangle (16.52, 4.48);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (5.75, 4.20)
+    {4-Bit Binary--Hexadecimal (Base 16) Nibble Map (1 Hex Digit = 1 Nibble)};
+\node[badge] at (16.22, 4.20) {C};
+
+% 2 rows x 8 cols lookup table (x = 5.78 .. 16.26, cell width = 1.31 cm)
+% Row 1: 0..7 (y = 2.90 .. 3.70)
+\foreach \i/\hx/\bin in {
+    0/0/0000, 1/1/0001, 2/2/0010, 3/3/0011,
+    4/4/0100, 5/5/0101, 6/6/0110, 7/7/0111
+} {
+    \pgfmathsetmacro{\xL}{5.78 + \i * 1.31}
+    \draw[fill=white, draw=mdGrid, line width=0.65pt] (\xL, 2.92) rectangle (\xL+1.31, 3.72);
+    \node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (\xL+0.655, 3.50) {\hx};
+    \node[font=\ttfamily\tiny, text=mdInk] at (\xL+0.655, 3.14) {\bin};
+}
+
+% Row 2: 8..F (y = 2.02 .. 2.82)
+\foreach \i/\hx/\bin/\hi in {
+    0/8/1000/0, 1/9/1001/0, 2/A (10)/1010/1, 3/B (11)/1011/1,
+    4/C (12)/1100/1, 5/D (13)/1101/1, 6/E (14)/1110/1, 7/F (15)/1111/1
+} {
+    \pgfmathsetmacro{\xL}{5.78 + \i * 1.31}
+    \ifnum\hi=1
+        \draw[fill=mdAmber!15, draw=mdAmber!80, line width=0.7pt] (\xL, 2.04) rectangle (\xL+1.31, 2.84);
+        \node[font=\sffamily\scriptsize\bfseries, text=mdRed] at (\xL+0.655, 2.62) {\hx};
+    \else
+        \draw[fill=white, draw=mdGrid, line width=0.65pt] (\xL, 2.04) rectangle (\xL+1.31, 2.84);
+        \node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (\xL+0.655, 2.62) {\hx};
+    \fi
+    \node[font=\ttfamily\tiny\bfseries, text=mdInk] at (\xL+0.655, 2.26) {\bin};
+}
+
+% Worked BECE Hex -> Binary conversion bar: A2_16 -> 10100010_2
+\draw[rounded corners=3pt, fill=white, draw=mdAccent, line width=0.9pt] (5.78, 0.45) rectangle (16.26, 1.80);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] at (5.96, 1.54)
+    {Worked BECE Example --- Convert Hexadecimal $A2_{16}$ to Binary (split into two 4-bit nibbles):};
+
+\draw[rounded corners=2pt, fill=mdRed!12, draw=mdRed, line width=0.75pt] (6.10, 0.65) rectangle (7.45, 1.25);
+\node[font=\sffamily\scriptsize\bfseries, text=mdRed] at (6.775, 0.95) {Hex \texttt{A} (10)};
+\draw[->, line width=1.0pt, mdRed] (7.50, 0.95) -- (8.05, 0.95);
+\draw[rounded corners=2pt, fill=mdFill, draw=mdRed, line width=0.75pt] (8.10, 0.65) rectangle (9.45, 1.25);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdRed] at (8.775, 0.95) {1010};
+
+\node[font=\sffamily\scriptsize\bfseries, text=mdMuted] at (9.80, 0.95) {and};
+
+\draw[rounded corners=2pt, fill=mdAccentSoft, draw=mdAccent, line width=0.75pt] (10.15, 0.65) rectangle (11.45, 1.25);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (10.80, 0.95) {Hex \texttt{2}};
+\draw[->, line width=1.0pt, mdAccent] (11.50, 0.95) -- (12.05, 0.95);
+\draw[rounded corners=2pt, fill=mdFill, draw=mdAccent, line width=0.75pt] (12.10, 0.65) rectangle (13.40, 1.25);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdAccent] at (12.75, 0.95) {0010};
+
+\draw[->, line width=1.1pt, mdGreen] (13.48, 0.95) -- (14.00, 0.95);
+\draw[rounded corners=2pt, fill=mdGreen!14, draw=mdGreen, line width=0.9pt] (14.05, 0.65) rectangle (16.08, 1.25);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdGreen] at (15.065, 0.95) {10100010\textsubscript{2}};
+
+\end{tikzpicture}
+\end{document}
