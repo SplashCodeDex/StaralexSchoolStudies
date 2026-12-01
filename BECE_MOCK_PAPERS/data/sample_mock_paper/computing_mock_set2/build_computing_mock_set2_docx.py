@@ -22,6 +22,7 @@ who cannot read small text?') so students are never confused.
 from __future__ import annotations
 
 import random
+import shutil
 import sys
 from collections import Counter
 from pathlib import Path
@@ -36,8 +37,10 @@ if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
 from waec_mock_docx import (  # noqa: E402
+    DEFAULT_CANDIDATE_LABELS,
     add_paper1_rubric,
     add_runs,
+    add_staralex_letterhead,
     centered,
     dotted_rows as _dotted_rows,
     footer_code,
@@ -52,10 +55,16 @@ from waec_mock_docx import (  # noqa: E402
     render_marking_scheme_sections,
     right_marks,
     set_cols,
+    shaded_heading,
 )
 
 HERE = Path(__file__).resolve().parent
 FIQ = HERE / "diagrams"
+LOGO = HERE / "assets" / "logo_staralex.png"
+if not LOGO.exists():
+    src_logo = HERE.parent / "creative_arts_and_design" / "assets" / "logo_staralex.png"
+    LOGO.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(src_logo, LOGO)
 OUT = HERE / "Staralex_Computing_Mock2_2027_Paper1_and_2.docx"
 OUT_CANDIDATES = HERE / "Staralex_Computing_Mock2_2027_Candidates_Paper1_and_2.docx"
 OUT_MARKING_SCHEME = HERE / "Staralex_Computing_Mock2_2027_Marking_Scheme.docx"
@@ -543,37 +552,17 @@ p1_key: list[tuple[int, str]] = []
 doc = new_waec_doc()
 
 # ------------------------------------------------------------------ cover
-box = doc.add_table(rows=1, cols=2)
-box.alignment = WD_TABLE_ALIGNMENT.CENTER
-box.style = "Table Grid"
-c_code, c_fields = box.rows[0].cells
-c_code.width, c_fields.width = Cm(8.4), Cm(10.6)
-nil_borders(c_fields)
+add_staralex_letterhead(
+    doc,
+    LOGO,
+    badge_text="NOVEMBER 2026  ·  MOCK 2",
+    candidate_labels=DEFAULT_CANDIDATE_LABELS,
+)
+shaded_heading(doc, "Basic Education Certificate Mock Examination — Second Mock", space_before=10, space_after=2)
+centered(doc, "COMPUTING  2&1", space_after=2)
+centered(doc, "Essay and Objective: 2 hours", bold=False, space_after=8)
 
-code_lines = [
-    ("1001027 / 2&1  ·  BECE", False),
-    ("NOVEMBER 2026  ·  STARALEX SECOND MOCK", True),
-    ("COMPUTING  2&1", True),
-    ("Essay and Objective", False),
-    ("2 hours", False),
-]
-for t, bold in code_lines:
-    p = c_code.paragraphs[0] if t == code_lines[0][0] else c_code.add_paragraph()
-    p.paragraph_format.space_after = Pt(0)
-    r = p.add_run(t)
-    r.bold = bold
-
-for i, label in enumerate(["Full Name:", "Index Number:", "Signature:", "Date of Examination:"]):
-    p = c_fields.paragraphs[0] if i == 0 else c_fields.add_paragraph()
-    p.paragraph_format.space_after = Pt(8)
-    r = p.add_run(label + "  " + "." * (34 - len(label)))
-    r.font.size = Pt(11)
-
-line(doc, "", space_after=6)
-centered(doc, "STARALEX SCHOOL COMPLEX", space_after=2)
-centered(doc, "Basic Education Certificate Mock Examination — Second Mock", space_after=10)
-
-centered(doc, "INSTRUCTIONS TO CANDIDATES", space_before=18, space_after=4)
+centered(doc, "INSTRUCTIONS TO CANDIDATES", space_before=10, space_after=4)
 line(
     doc,
     "**Do not** open this booklet until you are told to do so. While you are waiting, read and "
@@ -627,7 +616,8 @@ for row in ex.rows:
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
 # ------------------------------------------------------------------ PAPER 2
-centered(doc, "PAPER 2", space_before=20, space_after=0, size=13)
+page_break(doc)
+centered(doc, "PAPER 2", space_before=4, space_after=0, size=13)
 centered(doc, "ESSAY  ·  [60 MARKS]  ·  1 HOUR 15 MINUTES", space_after=8)
 line(doc, "**SECTION A  [24 MARKS]**", space_after=2)
 line(doc, "Answer **Question 1** [Compulsory].", italic=True, space_after=8)
@@ -853,7 +843,7 @@ print("key counts:", dict(counts))
 assert dict(counts) == {"A": 10, "B": 10, "C": 10, "D": 10}
 inline_shapes = sum(1 for r in doc.part.rels.values() if "image" in r.reltype)
 print("embedded images:", inline_shapes)
-assert inline_shapes == 1, f"expected 1 embedded image (Figure 1 e-reader A-E), got {inline_shapes}"
+assert inline_shapes == 2, f"expected 2 embedded images (logo + Figure 1 e-reader A-E), got {inline_shapes}"
 
 # Also export companion Markdown file with identical shuffled options and key
 rng_md = random.Random(20271125)

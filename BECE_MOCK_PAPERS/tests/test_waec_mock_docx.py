@@ -94,25 +94,14 @@ def test_render_balanced_objectives_and_docx_roundtrip(tmp_path: Path):
     assert reloaded.sections[0].footer.paragraphs[0].text == "26/TEST/bece"
 
 
-def test_mock_set2_mathematics_and_computing_docx_exist_and_valid():
-    maths_docx = (
-        REPO_ROOT
-        / "BECE_MOCK_PAPERS"
-        / "data"
-        / "sample_mock_paper"
-        / "maths_topic_mock_set2"
-        / "Staralex_Mathematics_Mock2_2027_Paper1_and_2.docx"
-    )
-    comp_docx = (
-        REPO_ROOT
-        / "BECE_MOCK_PAPERS"
-        / "data"
-        / "sample_mock_paper"
-        / "computing_mock_set2"
-        / "Staralex_Computing_Mock2_2027_Paper1_and_2.docx"
-    )
-    assert maths_docx.exists() and maths_docx.stat().st_size > 0
-    assert comp_docx.exists() and comp_docx.stat().st_size > 0
+def test_mock_set2_all_three_subjects_docx_exist_and_valid():
+    sample_root = REPO_ROOT / "BECE_MOCK_PAPERS" / "data" / "sample_mock_paper"
+    maths_docx = sample_root / "maths_topic_mock_set2" / "Staralex_Mathematics_Mock2_2027_Paper1_and_2.docx"
+    comp_docx = sample_root / "computing_mock_set2" / "Staralex_Computing_Mock2_2027_Paper1_and_2.docx"
+    cad_docx = sample_root / "cad_mock_set2" / "Staralex_CAD_Mock2_2027_Paper1_and_2.docx"
+
+    for p in (maths_docx, comp_docx, cad_docx):
+        assert p.exists() and p.stat().st_size > 0
 
     m_doc = Document(maths_docx)
     m_text = "\n".join(p.text for p in m_doc.paragraphs)
@@ -120,23 +109,39 @@ def test_mock_set2_mathematics_and_computing_docx_exist_and_valid():
     assert "END OF ESSAY TEST" in m_text
     assert "END OF PAPER" in m_text
     assert sum(1 for r in m_doc.part.rels.values() if "image" in r.reltype) == 10
-    # Verify vertical stacked Office Math (<m:f>) fractions exist and no slash fractions remain
     m_xml = m_doc.element.xml
     assert "<m:oMath>" in m_xml and "<m:f>" in m_xml
+    assert 'w:ascii="Algeria"' in m_xml
 
     c_doc = Document(comp_docx)
     c_text = "\n".join(p.text for p in c_doc.paragraphs)
+    assert "COMPUTING  2&1" in c_text
     assert "What is a qubit?" in c_text
     assert "Which part of the e-reader in Figure 1 supports a learner who cannot read small text" in c_text
     assert "device driver" not in c_text.lower()
     assert "plug-and-play" not in c_text.lower()
-    assert sum(1 for r in c_doc.part.rels.values() if "image" in r.reltype) == 1
+    assert sum(1 for r in c_doc.part.rels.values() if "image" in r.reltype) >= 3
+    assert 'w:ascii="Algeria"' in c_doc.element.xml
 
-    # Verify Candidate-Only booklets omit the teacher marking scheme
-    m_cand = Document(maths_docx.with_name("Staralex_Mathematics_Mock2_2027_Candidates_Paper1_and_2.docx"))
-    c_cand = Document(comp_docx.with_name("Staralex_Computing_Mock2_2027_Candidates_Paper1_and_2.docx"))
-    assert "MARKING SCHEME" not in "\n".join(p.text for p in m_cand.paragraphs)
-    assert "MARKING SCHEME" not in "\n".join(p.text for p in c_cand.paragraphs)
-    assert maths_docx.with_name("Staralex_Mathematics_Mock2_2027_Marking_Scheme.docx").exists()
-    assert comp_docx.with_name("Staralex_Computing_Mock2_2027_Marking_Scheme.docx").exists()
+    cad_doc = Document(cad_docx)
+    cad_text = "\n".join(p.text for p in cad_doc.paragraphs)
+    assert "CREATIVE ARTS AND DESIGN  2&1" in cad_text
+    assert "SECTION A — VISUAL ART" in cad_text
+    assert "SECTION B — MUSIC" in cad_text
+    assert "SECTION C — DANCE AND DRAMA" in cad_text
+    assert "END OF PAPER 2" in cad_text
+    assert "END OF PAPER" in cad_text
+    assert sum(1 for r in cad_doc.part.rels.values() if "image" in r.reltype) == 3
+    assert 'w:ascii="Algeria"' in cad_doc.element.xml
+
+    # Verify Candidate-Only booklets omit the teacher marking scheme and share the Algeria header
+    for master, cand_name, ms_name in (
+        (maths_docx, "Staralex_Mathematics_Mock2_2027_Candidates_Paper1_and_2.docx", "Staralex_Mathematics_Mock2_2027_Marking_Scheme.docx"),
+        (comp_docx, "Staralex_Computing_Mock2_2027_Candidates_Paper1_and_2.docx", "Staralex_Computing_Mock2_2027_Marking_Scheme.docx"),
+        (cad_docx, "Staralex_CAD_Mock2_2027_Candidates_Paper1_and_2.docx", "Staralex_CAD_Mock2_2027_Marking_Scheme.docx"),
+    ):
+        cand_doc = Document(master.with_name(cand_name))
+        assert "MARKING SCHEME" not in "\n".join(p.text for p in cand_doc.paragraphs)
+        assert 'w:ascii="Algeria"' in cand_doc.element.xml
+        assert master.with_name(ms_name).exists()
 

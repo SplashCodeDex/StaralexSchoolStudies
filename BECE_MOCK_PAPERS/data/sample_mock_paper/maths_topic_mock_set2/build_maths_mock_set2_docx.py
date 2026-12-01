@@ -39,7 +39,7 @@ if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
 from waec_mock_docx import (  # noqa: E402
-    add_candidate_fields,
+    DEFAULT_CANDIDATE_LABELS,
     add_paper1_rubric,
     add_runs,
     add_staralex_letterhead,
@@ -71,8 +71,12 @@ p1_key: list[tuple[int, str]] = []
 doc = new_waec_doc()
 
 # ------------------------------------------------------------------ cover
-add_staralex_letterhead(doc, LOGO, badge_text="NOVEMBER 2026  ·  MOCK 2")
-add_candidate_fields(doc)
+add_staralex_letterhead(
+    doc,
+    LOGO,
+    badge_text="NOVEMBER 2026  ·  MOCK 2",
+    candidate_labels=DEFAULT_CANDIDATE_LABELS,
+)
 
 centered(
     doc,

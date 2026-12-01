@@ -32,6 +32,9 @@ HARVESTED_SUBJ_MAP = {
 }
 
 MOCK_DOCX_SOURCES = [
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/cad_mock_set2/Staralex_CAD_Mock2_2027_Candidates_Paper1_and_2.docx",
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/cad_mock_set2/Staralex_CAD_Mock2_2027_Marking_Scheme.docx",
+    "BECE_MOCK_PAPERS/data/sample_mock_paper/cad_mock_set2/Staralex_CAD_Mock2_2027_Paper1_and_2.docx",
     "BECE_MOCK_PAPERS/data/sample_mock_paper/computing/Staralex_Computing_Mock_2027_Paper1_and_2.docx",
     "BECE_MOCK_PAPERS/data/sample_mock_paper/computing_mock_set2/Staralex_Computing_Mock2_2027_Candidates_Paper1_and_2.docx",
     "BECE_MOCK_PAPERS/data/sample_mock_paper/computing_mock_set2/Staralex_Computing_Mock2_2027_Marking_Scheme.docx",

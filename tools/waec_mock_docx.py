@@ -16,7 +16,7 @@ from typing import Iterable, Sequence
 from docx import Document
 from docx.enum.section import WD_SECTION
 from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK, WD_TAB_ALIGNMENT, WD_TAB_LEADER
 from docx.oxml import OxmlElement
 from docx.oxml.ns import nsmap, qn
 from docx.shared import Cm, Pt
@@ -376,6 +376,43 @@ def drawing_box(doc: Document, label: str, width_cm: float = 8.0, height_cm: flo
     lab.font.size = Pt(10)
 
 
+def _set_cell_margins(cell, top: int = 60, bottom: int = 60, left: int = 80, right: int = 80) -> None:
+    """Set explicit cell padding in dxa (1 pt = 20 dxa) for exact rectangular alignment."""
+    tcPr = cell._tc.get_or_add_tcPr()
+    for old in tcPr.findall(qn("w:tcMar")):
+        tcPr.remove(old)
+    tcMar = OxmlElement("w:tcMar")
+    for side, val in (("top", top), ("bottom", bottom), ("left", left), ("right", right)):
+        node = OxmlElement(f"w:{side}")
+        node.set(qn("w:w"), str(val))
+        node.set(qn("w:type"), "dxa")
+        tcMar.append(node)
+    tcPr.append(tcMar)
+
+
+def _set_cell_valign(cell, val: str = "top") -> None:
+    tcPr = cell._tc.get_or_add_tcPr()
+    for old in tcPr.findall(qn("w:vAlign")):
+        tcPr.remove(old)
+    v = OxmlElement("w:vAlign")
+    v.set(qn("w:val"), val)
+    tcPr.append(v)
+
+
+def _set_run_font(run, font_name: str, size_pt: float, bold: bool = False) -> None:
+    run.font.name = font_name
+    run.font.size = Pt(size_pt)
+    run.bold = bold
+    rPr = run._r.get_or_add_rPr()
+    rFonts = rPr.find(qn("w:rFonts"))
+    if rFonts is None:
+        rFonts = OxmlElement("w:rFonts")
+        rPr.insert(0, rFonts)
+    rFonts.set(qn("w:ascii"), font_name)
+    rFonts.set(qn("w:hAnsi"), font_name)
+    rFonts.set(qn("w:cs"), font_name)
+
+
 def add_staralex_letterhead(
     doc: Document,
     logo_path: Path | None,
@@ -383,34 +420,93 @@ def add_staralex_letterhead(
     school_name: str = "STARALEX SCHOOL COMPLEX",
     motto: str = "MOTTO: Education is Power. Slogan: Happy Parents Our Pride.",
     contact: str = "For more info. About the school, please call: 026-2535-502/054-8028-300",
+    candidate_labels: Sequence[str] | None = None,
+    title_font: str = "Algeria",
+    title_size_pt: float = 22.0,
+    meta_size_pt: float = 8.5,
+    logo_width_cm: float = 3.85,
 ) -> None:
-    """Render the standard Staralex logo + letterhead header block."""
+    """Render the rectangular Staralex logo + letterhead (+ optional inline candidate fields)."""
     if logo_path and Path(logo_path).exists():
         head = doc.add_table(rows=1, cols=2)
         head.alignment = WD_TABLE_ALIGNMENT.CENTER
+        head.autofit = False
+        tblPr = head._tbl.tblPr
+        tblLayout = OxmlElement("w:tblLayout")
+        tblLayout.set(qn("w:type"), "fixed")
+        tblPr.append(tblLayout)
+
         c_logo, c_school = head.rows[0].cells
-        c_logo.width, c_school.width = Cm(6.2), Cm(10.8)
-        nil_borders(c_school)
+        logo_col_cm, school_col_cm = 5.0, 12.0
+        c_logo.width, c_school.width = Cm(logo_col_cm), Cm(school_col_cm)
+        for cell, w_cm in ((c_logo, logo_col_cm), (c_school, school_col_cm)):
+            tcPr = cell._tc.get_or_add_tcPr()
+            for old in tcPr.findall(qn("w:tcW")):
+                tcPr.remove(old)
+            tcW = OxmlElement("w:tcW")
+            tcW.set(qn("w:w"), str(int(round(w_cm * 566.929))))
+            tcW.set(qn("w:type"), "dxa")
+            tcPr.append(tcW)
+
         box_borders(c_logo)
+        nil_borders(c_school)
+        _set_cell_margins(c_logo, top=60, bottom=60, left=80, right=80)
+        _set_cell_margins(c_school, top=40, bottom=60, left=220, right=0)
+        _set_cell_valign(c_logo, "center")
+        _set_cell_valign(c_school, "top")
+
         pl = c_logo.paragraphs[0]
         pl.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        pl.add_run().add_picture(str(logo_path), width=Cm(4.6))
+        pl.paragraph_format.space_before = Pt(0)
+        pl.paragraph_format.space_after = Pt(0)
+        pl.paragraph_format.line_spacing = 1.0
+        pl.add_run().add_picture(str(logo_path), width=Cm(logo_width_cm))
+
         pb = c_logo.add_paragraph()
         pb.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        pb.paragraph_format.space_before = Pt(2)
+        pb.paragraph_format.space_after = Pt(0)
+        pb.paragraph_format.line_spacing = 1.0
         rb = pb.add_run(badge_text)
-        rb.bold = True
-        rb.font.size = Pt(10)
+        _set_run_font(rb, "Times New Roman", 9.0, bold=True)
+
+        # School title — Algeria font, zero before/after spacing
         t1 = c_school.paragraphs[0]
+        t1.paragraph_format.space_before = Pt(0)
+        t1.paragraph_format.space_after = Pt(0)
+        t1.paragraph_format.line_spacing = 1.0
         r1 = t1.add_run(school_name)
-        r1.bold = True
-        r1.font.size = Pt(20)
-        r1.font.name = "Old English Text MT"
+        _set_run_font(r1, title_font, title_size_pt, bold=False)
+
+        # Motto & Contact — smaller font, zero before/after spacing
         for text in (motto, contact):
             p_ = c_school.add_paragraph()
+            p_.paragraph_format.space_before = Pt(0)
+            p_.paragraph_format.space_after = Pt(0)
+            p_.paragraph_format.line_spacing = 1.0
             rr = p_.add_run(text)
-            rr.font.size = Pt(10.5)
+            _set_run_font(rr, "Times New Roman", meta_size_pt, bold=False)
+
+        # Optional inline candidate particulars closing the gap level with the logo base
+        if candidate_labels:
+            right_tab_cm = school_col_cm - (220 / 566.929)
+            n_labels = len(candidate_labels)
+            for idx, label in enumerate(candidate_labels):
+                pc = c_school.add_paragraph()
+                pc.paragraph_format.space_before = Pt(11 if idx == 0 else 8.5)
+                pc.paragraph_format.space_after = Pt(0 if idx == n_labels - 1 else 3)
+                pc.paragraph_format.line_spacing = 1.0
+                pc.paragraph_format.tab_stops.add_tab_stop(
+                    Cm(right_tab_cm),
+                    WD_TAB_ALIGNMENT.RIGHT,
+                    WD_TAB_LEADER.DOTS,
+                )
+                rl = pc.add_run(f"{label} \t")
+                _set_run_font(rl, "Times New Roman", 10.5, bold=False)
     else:
-        centered(doc, school_name, size=20)
+        centered(doc, school_name, size=title_size_pt)
+        if candidate_labels:
+            add_candidate_fields(doc, labels=candidate_labels)
 
 
 def add_candidate_fields(

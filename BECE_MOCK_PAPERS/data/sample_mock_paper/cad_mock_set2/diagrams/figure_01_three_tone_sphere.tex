@@ -1,0 +1,93 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,shadings,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    callout/.style={
+        circle, draw=black, fill=white, line width=0.95pt,
+        minimum size=6.2mm, inner sep=0pt, font=\sffamily\bfseries\normalsize
+    },
+    leader/.style={line width=0.85pt, black}
+]
+
+% Subtle tabletop ground line (horizon)
+\draw[line width=0.85pt, black!75] (-5.2, -1.78) -- (6.0, -1.78);
+
+% Cast shadow on the tabletop (opposite light source, extending right)
+\fill[black!22] (1.65, -2.02) ellipse (2.65 and 0.56);
+\fill[black!42] (1.08, -2.04) ellipse (1.82 and 0.42);
+\fill[black!68] (0.55, -2.05) ellipse (1.05 and 0.28);
+
+% Sphere with clear 3-tone shading (Highlight -> Mid-tone -> Core Shadow + subtle reflected light)
+\begin{scope}
+    \clip (0, 0) circle (2.15);
+    % Base mid-tone fill
+    \fill[black!34] (0, 0) circle (2.15);
+    % Smooth radial spherical gradient (photocopy-safe grayscale)
+    \shade[ball color=white!96!black] (0, 0) circle (2.15);
+    % Reinforce distinct dark core shadow crescent on lower-right so 3 tones stay unmistakable in B&W print
+    \fill[black!70, opacity=0.72]
+        (1.65, 1.55)
+        .. controls (1.15, -0.35) and (-0.25, -1.48) .. (-1.65, -1.52)
+        -- (-2.4, -2.4) -- (2.5, -2.4) -- (2.5, 2.2) -- cycle;
+    % Reinforce clean mid-tone band between highlight and core shadow
+    \fill[black!28, opacity=0.35]
+        (-0.85, 2.25)
+        .. controls (-0.15, 0.85) and (-1.15, -0.45) .. (-2.35, -0.85)
+        -- (-2.35, -2.2) -- (2.3, -2.2) -- (2.3, 2.25) -- cycle;
+    % Clean bright highlight spot facing light source (upper-left)
+    \fill[white, opacity=0.92] (-0.95, 0.92) ellipse (0.52 and 0.38);
+    \fill[white!98!black, opacity=0.65] (-0.82, 0.82) ellipse (0.86 and 0.64);
+    % Subtle reflected light sliver near bottom-right rim
+    \draw[white!85!black, line width=2.4pt, opacity=0.55]
+        (1.94, -0.68) .. controls (1.58, -1.52) and (0.88, -1.94) .. (0.08, -2.02);
+\end{scope}
+
+% Crisp outer contour of sphere
+\draw[line width=0.95pt, black!90] (0, 0) circle (2.15);
+
+% Light source icon (upper-left) and three parallel light-ray arrows
+\begin{scope}[shift={(-3.95, 2.55)}]
+    \fill[white] (0,0) circle (0.34);
+    \draw[line width=1.1pt, black] (0,0) circle (0.34);
+    \foreach \ang in {0,45,90,135,180,225,270,315} {
+        \draw[line width=0.95pt, black] (\ang:0.43) -- (\ang:0.62);
+    }
+\end{scope}
+
+% Three parallel light rays towards the sphere
+\draw[->, line width=0.95pt, black] (-3.25, 2.28) -- (-1.92, 1.48);
+\draw[->, line width=0.95pt, black] (-3.48, 1.88) -- (-2.18, 1.10);
+\draw[->, line width=0.95pt, black] (-3.00, 2.66) -- (-1.66, 1.86);
+
+% ================= CALLOUTS A, B, C, D, E =================
+% A -> Light source
+\node[callout] (A) at (-4.85, 3.35) {A};
+\draw[leader] (A) -- (-4.28, 2.86);
+
+% B -> Highlight (light tone)
+\node[callout] (B) at (-0.65, 3.05) {B};
+\draw[leader] (B) -- (-0.95, 1.05);
+\fill[black] (-0.95, 1.05) circle (1.6pt);
+
+% C -> Mid-tone (halftone)
+\node[callout] (C) at (2.85, 2.35) {C};
+\draw[leader] (C) -- (0.35, 0.35);
+\fill[black] (0.35, 0.35) circle (1.6pt);
+
+% D -> Core shadow (dark tone)
+\node[callout] (D) at (3.75, 0.25) {D};
+\draw[leader] (D) -- (1.18, -0.78);
+\fill[white] (1.18, -0.78) circle (2.2pt);
+\fill[black] (1.18, -0.78) circle (1.4pt);
+
+% E -> Cast shadow
+\node[callout] (E) at (4.85, -1.15) {E};
+\draw[leader] (E) -- (2.95, -2.02);
+\fill[black] (2.95, -2.02) circle (1.6pt);
+
+\end{tikzpicture}
+\end{document}
