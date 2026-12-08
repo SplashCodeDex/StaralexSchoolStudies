@@ -15,8 +15,8 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Grade 7** | Basic 7 / JHS 1 | 71 | 16 | 4 | 12 | 25.0% |
 | **Grade 8** | Basic 8 / JHS 2 | 58 | 20 | 0 | 20 | 0.0% |
-| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 24 | 6 | 80.0% |
-| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **28** | **38** | **42.4%** |
+| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 25 | 5 | 83.3% |
+| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **29** | **37** | **43.9%** |
 
 *Note:* Grade 9 counts include 24 core B9 lesson modules plus 6 prerequisite/mock bridge packages delivered inside `Mathematics/Strand-*/Grade9/` (covering essential B7/B8 foundations in Triangles, Constructions, Perimeter/Area, Polygon Area, and Circle Measures).
 
@@ -24,11 +24,11 @@
 
 | Main Strand | B7 | B8 | B9 | Total | Delivered | BECE Tagged | Share | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Strand 1: Number** | 4 | 7 | 9 | 20 | 12 | 1,769 | 51.9% | 60.0% (B7 100%; B9 Surds complete; SSNIT pending) |
+| **Strand 1: Number** | 4 | 7 | 9 | 20 | 13 | 1,769 | 51.9% | 65.0% (B7 100%; B9 100% complete incl. Surds & SSNIT) |
 | **Strand 2: Algebra** | 3 | 4 | 5 | 12 | 3 | 560 | 16.4% | 25.0% (Simultaneous graphs & Formula/Factorisation pending) |
 | **Strand 3: Geometry & Measurement** | 6 | 6 | 13 | 25 | 11 | 719 | 21.1% | 44.0% (3D Nets/Vectors II & Enlargement pending) |
 | **Strand 4: Handling Data** | 3 | 3 | 3 | 9 | 2 | 362 | 10.6% | 22.2% (Histograms/Bias/Outliers pending) |
-| **Curriculum Total** | **16** | **20** | **30** | **66** | **28** | **3,410** | **100.0%** | **42.4%** |
+| **Curriculum Total** | **16** | **20** | **30** | **66** | **29** | **3,410** | **100.0%** | **43.9%** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -46,7 +46,7 @@
 | **S3.3** Position & Transformation | 56 | 11 | 32 | 99 | 2.9% | Standard (Obj heavy) |
 | **S4.1** Data | 110 | 30 | 87 | 227 | 6.7% | High |
 | **S4.2** Chance or Probability | 86 | 24 | 25 | 135 | 4.0% | Standard |
-| **Total Tagged Mathematics Bank** | **1,744** | **451** | **1,215** | **3,410** | **100.0%** | **42.4% Lessons Built** |
+| **Total Tagged Mathematics Bank** | **1,744** | **451** | **1,215** | **3,410** | **100.0%** | **43.9% Lessons Built** |
 
 ---
 
@@ -168,7 +168,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 | **06** | T1 | **Surds (Simple/Compound, Identities, Simplification, Rationalisation & Non-Perfect Roots)** — *SS2 Number Operations* | B9.1.2.4.1–4 *(incl. B9.1.2.3.4)* | 1,039 (30.5%) | `Mathematics/.../Grade9/Substrand-2-Number-Operations/Lesson-04-Surds-And-Irrational-Roots/` — **[x] Delivered** (PDF + 15 worked + 8×5 + 3 PNGs) |
 | **07** | T1 | **Fraction Arithmetic, Order of Operations (BODMAS/PEMDAS) & Percentages** — *SS3 FDP* | B9.1.3.1.1–3 | 164 (4.8%) | `Mathematics/.../Grade9/Substrand-3-Fractions-Decimals-Percentages/Lesson-01-Fractions-Decimals-And-Percentages/` — **[x] Delivered** (PDF + 20 worked + 8×5) |
 | **08** | T1 | **Ratio, Proportion, Rates, Wages & Commercial Financial Maths** — *SS4 Ratios & Proportions* | B9.1.4.1.1–2 *(partial)* | 280 (8.2%) | `Mathematics/.../Grade9/Substrand-4-Ratios-And-Proportions/Lesson-01-Ratios-Proportion-And-Financial-Maths/` — **[x] Delivered** (PDF + 20 worked + 8×5) |
-| **09** | T1 | **Taxes (VAT/NHIL), Asset Depreciation, Insurance & SSNIT Contributions/Benefits (Act 766 & PNDCL 247)** — *SS4 Ratios & Proportions* | B9.1.4.1.2–3 | 280 (8.2%) | `Mathematics/.../Grade9/Substrand-4-Ratios-And-Proportions/Lesson-02-Taxes-Depreciation-And-SSNIT/` — **[ ] Pending (Gap: NHIL, Depreciation & SSNIT)** |
+| **09** | T1 | **Taxes (VAT/NHIL), Asset Depreciation, Insurance & SSNIT Contributions/Benefits (Act 766 & PNDCL 247)** — *SS4 Ratios & Proportions* | B9.1.4.1.2–3 | 280 (8.2%) | `Mathematics/.../Grade9/Substrand-4-Ratios-And-Proportions/Lesson-02-Taxes-Depreciation-And-SSNIT/` — **[x] Delivered** (PDF + 17 worked + 8×5 + 4 PNGs) |
 
 ## Strand 2: Algebra *(Term 2 — 16.4% BECE Bank Weight)*
 
@@ -225,7 +225,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 
 | Rotation Round | Focus Tier | Strand 1: Number | Strand 2: Algebra | Strand 3: Geometry & Measurement | Strand 4: Handling Data |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Round 1** | **B9 Closure I** | **G9 L09:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
+| **Round 1** | **B9 Closure I** | **G9 L09 [x]:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
 | **Round 2** | **B9 Closure II + B7 I** | *(G9 & G7 S1 100% Built)* | **G9 L11:** Simultaneous Linear Graphs (`B9.2.1.1.2–3`) | **G9 L27:** Geometric Enlargement & Similarity (`B9.3.3.1.1–3`) | **G7 L14:** Questionnaires, Tally Tables & Bar Charts (`B7.4.1.1.1–3`) |
 | **Round 3** | **B7 Rotation I** | *(G7 S1 100% Built)* | **G7 L05:** Patterns, Mappings & Tables (`B7.2.1.1.1–4`) | **G7 L08 & L10:** Angle Theorems & Circle Circumference (`B7.3.1.1`, `B7.3.2.1`) | **G7 L15:** Mean & Median of Ungrouped Data (`B7.4.1.2.1–2`) |
 | **Round 4** | **B7 Rotation II** | *(G7 S1 100% Built)* | **G7 L06–L07:** Algebraic Expressions & Linear Equations (`B7.2.2–3`) | **G7 L09, L11–L13:** Bisectors, Triangle/Quad Areas, Bearings/Vectors & Reflection (`B7.3.1–3`) | **G7 L16:** Single-Event Probability (`B7.4.2.1.1–3`) |
