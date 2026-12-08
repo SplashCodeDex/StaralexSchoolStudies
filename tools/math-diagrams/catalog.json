@@ -447,6 +447,34 @@
       "out": "Mathematics/Strand-1-Number/Grade9/Substrand-4-Ratios-And-Proportions/Lesson-02-Taxes-Depreciation-And-SSNIT/diagrams/ssnit_act766_three_tier_flow.png",
       "caption": "Ghana SSNIT Act 766 three-tier mandatory contribution split (13.0% + 5.5% = 18.5%) and PNDCL 247 comparison",
       "lesson": "Mathematics/Grade9 Lesson-02-Taxes-Depreciation-And-SSNIT"
+    },
+    {
+      "id": "change_of_subject_inverse_ladder",
+      "tex": "templates/change_of_subject_inverse_ladder.tex",
+      "out": "Mathematics/Strand-2-Algebra/Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/diagrams/change_of_subject_inverse_ladder.png",
+      "caption": "Wrap-and-unwrap inverse-operations flowchart for making x the subject of h = (3x + 1)/2",
+      "lesson": "Mathematics/Grade9 Lesson-02-Change-Of-Subject-And-Factorisation"
+    },
+    {
+      "id": "formula_rearrangement_geometry_shapes",
+      "tex": "templates/formula_rearrangement_geometry_shapes.tex",
+      "out": "Mathematics/Strand-2-Algebra/Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/diagrams/formula_rearrangement_geometry_shapes.png",
+      "caption": "Triangle (Area = 54 cm^2, base = 18 cm) and cylinder (Volume = 330 cm^3, diameter = 10 cm) for finding unknown height h by change of subject",
+      "lesson": "Mathematics/Grade9 Lesson-02-Change-Of-Subject-And-Factorisation"
+    },
+    {
+      "id": "difference_of_squares_area_proof",
+      "tex": "templates/difference_of_squares_area_proof.tex",
+      "out": "Mathematics/Strand-2-Algebra/Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/diagrams/difference_of_squares_area_proof.png",
+      "caption": "Geometric area proof showing why a^2 - b^2 equals (a + b)(a - b)",
+      "lesson": "Mathematics/Grade9 Lesson-02-Change-Of-Subject-And-Factorisation"
+    },
+    {
+      "id": "quadratic_trinomial_area_box",
+      "tex": "templates/quadratic_trinomial_area_box.tex",
+      "out": "Mathematics/Strand-2-Algebra/Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/diagrams/quadratic_trinomial_area_box.png",
+      "caption": "Algebraic area box models for factorising monic x^2 + 5x + 6 and non-monic 5x^2 - 18x - 8",
+      "lesson": "Mathematics/Grade9 Lesson-02-Change-Of-Subject-And-Factorisation"
     }
   ]
 }

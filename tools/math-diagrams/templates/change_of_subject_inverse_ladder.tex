@@ -1,0 +1,65 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (6.6, 3.35)
+    {Change of Subject as ``Wrap and Unwrap'' — Making $x$ the Subject of $h = \dfrac{3x + 1}{2}$};
+
+  % Row labels
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, anchor=east] at (-0.25, 2.05) {Wrap ($x \rightarrow h$):};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdGreen, anchor=east] at (-0.25, 0.35) {Unwrap ($h \rightarrow x$):};
+
+  % Top Row (Forward Wrap: x -> 3x -> 3x+1 -> (3x+1)/2 = h)
+  \draw[md accent fill, rounded corners=3pt, line width=1pt] (0.0, 1.65) rectangle (2.1, 2.45);
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (1.05, 2.05) {$x$};
+
+  \draw[md shape fill, rounded corners=3pt, line width=0.9pt] (3.4, 1.65) rectangle (5.6, 2.45);
+  \node[font=\sffamily\normalsize, color=mdInk] at (4.50, 2.05) {$3x$};
+
+  \draw[md shape fill, rounded corners=3pt, line width=0.9pt] (6.9, 1.65) rectangle (9.3, 2.45);
+  \node[font=\sffamily\normalsize, color=mdInk] at (8.10, 2.05) {$3x + 1$};
+
+  \draw[draw=mdRed, fill=mdRed!12, rounded corners=3pt, line width=1pt] (10.6, 1.65) rectangle (13.2, 2.45);
+  \node[font=\sffamily\small\bfseries, color=mdRed] at (11.90, 2.05) {$\dfrac{3x + 1}{2} = h$};
+
+  % Forward arrows
+  \draw[md arrow, line width=1.1pt, color=mdAccent] (2.1, 2.05) -- (3.4, 2.05)
+    node[midway, above=3pt, font=\sffamily\footnotesize\bfseries, color=mdAccent] {$\times\,3$};
+  \draw[md arrow, line width=1.1pt, color=mdAccent] (5.6, 2.05) -- (6.9, 2.05)
+    node[midway, above=3pt, font=\sffamily\footnotesize\bfseries, color=mdAccent] {$+\,1$};
+  \draw[md arrow, line width=1.1pt, color=mdAccent] (9.3, 2.05) -- (10.6, 2.05)
+    node[midway, above=3pt, font=\sffamily\footnotesize\bfseries, color=mdAccent] {$\div\,2$};
+
+  % Vertical turn-around arrow on the right
+  \draw[md arrow, line width=1pt, color=mdMuted, dashed] (11.90, 1.65) -- (11.90, 0.75)
+    node[midway, right=4pt, font=\sffamily\scriptsize\itshape, color=mdMuted] {Reverse order};
+
+  % Bottom Row (Reverse Unwrap: h -> 2h -> 2h-1 -> (2h-1)/3 = x)
+  \draw[draw=mdGreen, fill=mdGreen!14, rounded corners=3pt, line width=1.1pt] (0.0, -0.05) rectangle (2.3, 0.75);
+  \node[font=\sffamily\small\bfseries, color=mdGreen] at (1.15, 0.35) {$x = \dfrac{2h - 1}{3}$};
+
+  \draw[md shape fill, rounded corners=3pt, line width=0.9pt] (3.6, -0.05) rectangle (5.8, 0.75);
+  \node[font=\sffamily\normalsize, color=mdInk] at (4.70, 0.35) {$2h - 1$};
+
+  \draw[md shape fill, rounded corners=3pt, line width=0.9pt] (7.1, -0.05) rectangle (9.3, 0.75);
+  \node[font=\sffamily\normalsize, color=mdInk] at (8.20, 0.35) {$2h$};
+
+  \draw[draw=mdRed, fill=mdRed!12, rounded corners=3pt, line width=1pt] (10.6, -0.05) rectangle (13.2, 0.75);
+  \node[font=\sffamily\normalsize\bfseries, color=mdRed] at (11.90, 0.35) {$h$};
+
+  % Reverse arrows (right to left)
+  \draw[md arrow, line width=1.1pt, color=mdGreen] (10.6, 0.35) -- (9.3, 0.35)
+    node[midway, below=3pt, font=\sffamily\footnotesize\bfseries, color=mdGreen] {$\times\,2$};
+  \draw[md arrow, line width=1.1pt, color=mdGreen] (7.1, 0.35) -- (5.8, 0.35)
+    node[midway, below=3pt, font=\sffamily\footnotesize\bfseries, color=mdGreen] {$-\,1$};
+  \draw[md arrow, line width=1.1pt, color=mdGreen] (3.6, 0.35) -- (2.3, 0.35)
+    node[midway, below=3pt, font=\sffamily\footnotesize\bfseries, color=mdGreen] {$\div\,3$};
+
+  % Golden rule footer
+  \node[font=\sffamily\footnotesize\itshape, color=mdMuted] at (6.6, -0.68)
+    {Golden Rule: Always undo the \textbf{LAST} operation performed on the target letter \textbf{FIRST} (reverse BODMAS).};
+
+\end{tikzpicture}
+\end{document}

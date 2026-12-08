@@ -15,8 +15,8 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Grade 7** | Basic 7 / JHS 1 | 71 | 16 | 4 | 12 | 25.0% |
 | **Grade 8** | Basic 8 / JHS 2 | 58 | 20 | 0 | 20 | 0.0% |
-| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 25 | 5 | 83.3% |
-| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **29** | **37** | **43.9%** |
+| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 26 | 4 | 86.7% |
+| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **30** | **36** | **45.5%** |
 
 *Note:* Grade 9 counts include 24 core B9 lesson modules plus 6 prerequisite/mock bridge packages delivered inside `Mathematics/Strand-*/Grade9/` (covering essential B7/B8 foundations in Triangles, Constructions, Perimeter/Area, Polygon Area, and Circle Measures).
 
@@ -25,10 +25,10 @@
 | Main Strand | B7 | B8 | B9 | Total | Delivered | BECE Tagged | Share | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Strand 1: Number** | 4 | 7 | 9 | 20 | 13 | 1,769 | 51.9% | 65.0% (B7 100%; B9 100% complete incl. Surds & SSNIT) |
-| **Strand 2: Algebra** | 3 | 4 | 5 | 12 | 3 | 560 | 16.4% | 25.0% (Simultaneous graphs & Formula/Factorisation pending) |
+| **Strand 2: Algebra** | 3 | 4 | 5 | 12 | 4 | 560 | 16.4% | 33.3% (B9 Formula/Factorisation complete; Simultaneous graphs pending) |
 | **Strand 3: Geometry & Measurement** | 6 | 6 | 13 | 25 | 11 | 719 | 21.1% | 44.0% (3D Nets/Vectors II & Enlargement pending) |
 | **Strand 4: Handling Data** | 3 | 3 | 3 | 9 | 2 | 362 | 10.6% | 22.2% (Histograms/Bias/Outliers pending) |
-| **Curriculum Total** | **16** | **20** | **30** | **66** | **29** | **3,410** | **100.0%** | **43.9%** |
+| **Curriculum Total** | **16** | **20** | **30** | **66** | **30** | **3,410** | **100.0%** | **45.5%** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -46,7 +46,7 @@
 | **S3.3** Position & Transformation | 56 | 11 | 32 | 99 | 2.9% | Standard (Obj heavy) |
 | **S4.1** Data | 110 | 30 | 87 | 227 | 6.7% | High |
 | **S4.2** Chance or Probability | 86 | 24 | 25 | 135 | 4.0% | Standard |
-| **Total Tagged Mathematics Bank** | **1,744** | **451** | **1,215** | **3,410** | **100.0%** | **43.9% Lessons Built** |
+| **Total Tagged Mathematics Bank** | **1,744** | **451** | **1,215** | **3,410** | **100.0%** | **45.5% Lessons Built** |
 
 ---
 
@@ -177,7 +177,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 | **10** | T2 | **Linear Relations, Gradient & Unit Rate as Slope** — *SS1 Patterns & Relations* | B9.1.4.1.4, B9.2.1.1.1 | 141 (4.1%) | `Mathematics/.../Grade9/Substrand-1-Patterns-And-Relations/Lesson-01-Linear-Relations-And-Gradient/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 1 PNG) |
 | **11** | T2 | **Simultaneous Linear Relations & Graphical Solution by Intersection** — *SS1 Patterns & Relations* | B9.2.1.1.2–3 | 141 (4.1%) | `Mathematics/.../Grade9/Substrand-1-Patterns-And-Relations/Lesson-02-Simultaneous-Linear-Graphs/` — **[ ] Pending (Gap: Simultaneous Graphs)** |
 | **12** | T2 | **Substitution, Simplification & Real-Life Algebraic Modelling** — *SS2 Algebraic Expressions* | B9.2.2.1.2, B9.2.2.1.4 | 261 (7.7%) | `Mathematics/.../Grade9/Substrand-2-Algebraic-Expressions/Lesson-01-Algebraic-Expressions-And-Modelling/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 2 PNGs) |
-| **13** | T2 | **Change of Subject of Formulae & Quadratic Factorisation (Difference of Squares & Trinomials)** — *SS2 Algebraic Expressions* | B9.2.2.1.1, B9.2.2.1.3 | 261 (7.7%) | `Mathematics/.../Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/` — **[ ] Pending (Gap: Change of Subject & Quadratics)** |
+| **13** | T2 | **Change of Subject of Formulae & Quadratic Factorisation (Difference of Squares & Trinomials)** — *SS2 Algebraic Expressions* | B9.2.2.1.1, B9.2.2.1.3 | 261 (7.7%) | `Mathematics/.../Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/` — **[x] Delivered** (PDF + 16 worked + 8×5 + 4 PNGs) |
 | **14** | T2 | **Linear Equations, Rational-Coefficient Inequalities & Number-Line Solutions** — *SS3 Variables & Equations* | B9.2.3.1.1–3 | 158 (4.6%) | `Mathematics/.../Grade9/Substrand-3-Variables-And-Equations/Lesson-01-Equations-And-Inequalities/` — **[x] Delivered** (PDF + 21 worked + 8×5 + 4 PNGs) |
 
 ## Strand 3: Geometry and Measurement *(Terms 2–3 — 21.1% BECE Bank Weight)*
@@ -225,7 +225,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 
 | Rotation Round | Focus Tier | Strand 1: Number | Strand 2: Algebra | Strand 3: Geometry & Measurement | Strand 4: Handling Data |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Round 1** | **B9 Closure I** | **G9 L09 [x]:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
+| **Round 1** | **B9 Closure I** | **G9 L09 [x]:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13 [x]:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
 | **Round 2** | **B9 Closure II + B7 I** | *(G9 & G7 S1 100% Built)* | **G9 L11:** Simultaneous Linear Graphs (`B9.2.1.1.2–3`) | **G9 L27:** Geometric Enlargement & Similarity (`B9.3.3.1.1–3`) | **G7 L14:** Questionnaires, Tally Tables & Bar Charts (`B7.4.1.1.1–3`) |
 | **Round 3** | **B7 Rotation I** | *(G7 S1 100% Built)* | **G7 L05:** Patterns, Mappings & Tables (`B7.2.1.1.1–4`) | **G7 L08 & L10:** Angle Theorems & Circle Circumference (`B7.3.1.1`, `B7.3.2.1`) | **G7 L15:** Mean & Median of Ungrouped Data (`B7.4.1.2.1–2`) |
 | **Round 4** | **B7 Rotation II** | *(G7 S1 100% Built)* | **G7 L06–L07:** Algebraic Expressions & Linear Equations (`B7.2.2–3`) | **G7 L09, L11–L13:** Bisectors, Triangle/Quad Areas, Bearings/Vectors & Reflection (`B7.3.1–3`) | **G7 L16:** Single-Event Probability (`B7.4.2.1.1–3`) |
