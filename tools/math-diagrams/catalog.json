@@ -169,6 +169,13 @@
       "lesson": "Mathematics/Strand-2-Algebra/Grade9/Substrand-1-Patterns-And-Relations/Lesson-01-Linear-Relations-And-Gradient"
     },
     {
+      "id": "walker_trail_gradient_graph",
+      "tex": "templates/walker_trail_gradient_graph.tex",
+      "out": "Mathematics/Strand-2-Algebra/Grade9/Substrand-1-Patterns-And-Relations/Lesson-01-Linear-Relations-And-Gradient/diagrams/walker_trail_gradient_graph.png",
+      "caption": "Walker trail height graph showing sections A to H (Mock P1 Q35–Q37)",
+      "lesson": "Mathematics/Strand-2-Algebra/Grade9/Substrand-1-Patterns-And-Relations/Lesson-01-Linear-Relations-And-Gradient"
+    },
+    {
       "id": "algebra_shaded_region",
       "tex": "templates/algebra_shaded_region.tex",
       "out": "Mathematics/Strand-2-Algebra/Grade9/Substrand-2-Algebraic-Expressions/Lesson-01-Algebraic-Expressions-And-Modelling/diagrams/algebra_shaded_region.png",

@@ -69,11 +69,12 @@ On a distance–time or height–time graph:
 - **Zero gradient** = flat section (height not changing).
 - **Negative** section = going down.
 
-**Mock P1 Q35–37:** On a walker's height graph, you must compare sections A–H.  
-- Steepest positive → the section with the biggest height gain over the shortest horizontal run.  
-- Shallowest positive → small gain over a long run.  
-- Zero gradient → a flat horizontal piece.  
-*(Always read the actual diagram in the paper; the letters A–H identify segments of the path.)*
+**Mock P1 Q35–37:** On the walker's height graph below *(see Figure 2)*, compare sections A–H:
+- **Steepest positive (Q35):** **Section A** climbs steeply upward among choices A, B, H, F → **A**.
+- **Shallowest positive (Q36):** **Section G** climbs gently upward (Section B is zero and Section F slopes downward) → **D**.
+- **Zero gradient (Q37):** **Section B** is a flat horizontal piece (height unchanged) → **B**.
+
+![Figure 2: Walker trail height graph showing sections A to H (Mock P1 Q35–Q37)](diagrams/walker_trail_gradient_graph.png)
 
 ### 4.3 Example calculation
 Line through (1, 2) and (4, −4).  
@@ -312,9 +313,9 @@ Line $y = 4x + 1$; parallel through (0, 9): $y = 4x + 9$.
 5. $\mathbf{\frac{25}{42}}$.
 
 ### Solutions to Exercise 4
-1. Compare rise/run of each section in the mock diagram → **B** (Section B in the mock key).  
-2. Smallest positive rise/run → **C** (Section F).  
-3. Flat horizontal piece → **C** (Section D).  
+1. Compare rise/run of each section in Figure 2 → **A** (Section A climbs steeply upward; B is flat, F and H slope downward).  
+2. Smallest positive rise/run → **D** (Section G climbs gently upward; Section F slopes downward).  
+3. Flat horizontal piece → **B** (Section B has zero gradient).  
 4. **Speed** (km/h).  
 5. $154 \div 1.75 = \mathbf{88}$ km/h.
 
@@ -354,9 +355,9 @@ Line $y = 4x + 1$; parallel through (0, 9): $y = 4x + 9$.
 | :--- | :--- | :--- |
 | P2 Q4(b) | $m=7$ through $(−2,−3)$; $R(k,4)$ | $y = 7x + 11$; $k = -1$ |
 | P1 Q20 | $(1,2)$ and $(4,y)$, $m = -2$ | D — $y = -4$ |
-| P1 Q35 | Steepest positive gradient section | B (Section B in key) |
-| P1 Q36 | Shallowest positive gradient section | C (Section F) |
-| P1 Q37 | Zero gradient section | C (Section D) |
+| P1 Q35 | Steepest positive gradient section | A — Section A |
+| P1 Q36 | Shallowest positive gradient section | D — Section G |
+| P1 Q37 | Zero gradient section | B — Section B |
 
 ---
 

@@ -349,7 +349,9 @@ Work through these in order. Questions marked **[Mock 2026]** come from the BECE
 
 3. Solve $2x > -4$ and write the truth set on a number line.
 
-4. **Spiral review:** Simplify $\frac{25x^{-4}}{5^{-3} \times 10x \times t^{-8}}$.
+4. **Spiral review:** Simplify:
+
+$$\frac{25 \times t^{-4}}{5^{-3} \times 10 \times t^{-8}}$$
 
 5. **Spiral review:** Find the gradient of the line through $(1, 2)$ and $(4, y)$ if the gradient is $-2$.
 
@@ -410,7 +412,7 @@ Work through these in order. Questions marked **[Mock 2026]** come from the BECE
 1. LHS $= 105$, RHS $= 105$ (correct).  
 2. $x = 3$ or $x = -3$.  
 3. $x > -2$.  
-4. $\mathbf{\frac{625 t^8}{2 x^5}}$.  
+4. $\mathbf{\frac{625 t^4}{2}}$ (or $312.5\,t^4$).  
 5. $y = \mathbf{-4}$.
 
 ---
