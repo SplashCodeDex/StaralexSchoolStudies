@@ -1,0 +1,124 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{helvet}
+\usepackage{amssymb}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+
+\definecolor{mdInk}{HTML}{1A1A1A}
+\definecolor{mdAccent}{HTML}{1F4E79}
+\definecolor{mdAccentSoft}{HTML}{D6E3F0}
+\definecolor{mdGreen}{HTML}{1E6B3E}
+\definecolor{mdGreenSoft}{HTML}{E6F4EC}
+\definecolor{mdAmber}{HTML}{9A6700}
+\definecolor{mdAmberSoft}{HTML}{FFF6DF}
+\definecolor{mdFill}{HTML}{F4F7FB}
+\definecolor{mdGrid}{HTML}{B8C4D4}
+\definecolor{mdMuted}{HTML}{4A5568}
+
+\begin{document}
+\begin{tikzpicture}[
+    line width=0.75pt,
+    font=\sffamily\small,
+    >=Stealth,
+    grpbox/.style={draw=mdGrid, fill=white, rounded corners=3pt, line width=0.8pt},
+    btn/.style={draw=mdAccent!60, fill=mdFill, rounded corners=2pt, minimum height=0.85cm, align=center, font=\sffamily\scriptsize, text=mdInk},
+    pill/.style={draw=mdInk!60, fill=white, rounded corners=2pt, minimum height=0.68cm, align=center, font=\sffamily\scriptsize, text=mdInk}
+]
+
+% ============================================================================
+% PANEL A: MS WORD INSERT RIBBON GROUPS
+% ============================================================================
+\draw[draw=mdAccent, fill=mdFill, rounded corners=4pt, line width=1pt] (0,5.8) rectangle (16.4,10.5);
+\node[anchor=west, font=\sffamily\small\bfseries, text=mdAccent] at (0.25,10.12) {PART 1: Microsoft Word \textbf{Insert} Tab Ribbon (Key Graphics, Multimedia \& Link Groups)};
+
+% Ribbon tab strip
+\draw[fill=mdAccentSoft, draw=mdGrid] (0.25,9.15) rectangle (16.15,9.72);
+\node[font=\sffamily\scriptsize, text=mdMuted] at (1.0,9.43) {File};
+\node[font=\sffamily\scriptsize, text=mdMuted] at (2.1,9.43) {Home};
+\draw[fill=mdAccent, draw=mdAccent, rounded corners=2pt] (2.75,9.18) rectangle (4.05,9.69);
+\node[font=\sffamily\scriptsize\bfseries, text=white] at (3.4,9.43) {Insert};
+\node[font=\sffamily\scriptsize, text=mdMuted] at (4.85,9.43) {Design};
+\node[font=\sffamily\scriptsize, text=mdMuted] at (5.95,9.43) {Layout};
+\node[font=\sffamily\scriptsize, text=mdMuted] at (7.3,9.43) {References};
+\node[font=\sffamily\scriptsize, text=mdMuted] at (8.6,9.43) {View};
+
+% Group A: Illustrations (0.25 .. 7.55)
+\draw[grpbox] (0.25,6.05) rectangle (7.55,9.02);
+\node[draw=mdAccent, fill=mdAccent, text=white, font=\sffamily\tiny\bfseries, rounded corners=1.5pt, inner sep=2pt] at (0.6,8.82) {A};
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (3.9,6.28) {Illustrations Group};
+
+\node[btn, text width=1.12cm] at (1.02,8.02) {\textbf{Pictures}\\{\tiny Device/Web}};
+\node[btn, text width=0.92cm] at (2.22,8.02) {\textbf{Shapes}\\{\tiny Rect/Line}};
+\node[btn, text width=1.12cm] at (3.42,8.02) {\textbf{SmartArt}\\{\tiny Diagrams}};
+\node[btn, text width=0.92cm] at (4.62,8.02) {\textbf{Chart}\\{\tiny Bar/Pie}};
+\node[btn, text width=1.52cm, draw=mdGreen, fill=mdGreenSoft] at (6.32,8.02) {\textbf{Screenshot}\\{\tiny $\blacktriangledown$ Clipping}};
+
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (6.32,7.1) {Available Windows\\or \textbf{Screen Clipping}};
+\draw[->, mdGreen, line width=0.6pt] (6.32,7.55) -- (6.32,7.38);
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (2.5,7.05) {Add local/online photos, legacy Clip Art,\\vector shapes, SmartArt \& live Charts};
+
+% Group B: Media (7.75 .. 9.75)
+\draw[grpbox] (7.75,6.05) rectangle (9.75,9.02);
+\node[draw=mdAccent, fill=mdAccent, text=white, font=\sffamily\tiny\bfseries, rounded corners=1.5pt, inner sep=2pt] at (8.1,8.82) {B};
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (8.75,6.28) {Media Group};
+\node[btn, text width=1.55cm] at (8.75,8.02) {\textbf{Online Video}\\{\tiny URL / Embed}};
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (8.75,7.05) {YouTube, Vimeo,\\TED, SharePoint};
+
+% Group C: Links (9.95 .. 12.95)
+\draw[grpbox] (9.95,6.05) rectangle (12.95,9.02);
+\node[draw=mdAccent, fill=mdAccent, text=white, font=\sffamily\tiny\bfseries, rounded corners=1.5pt, inner sep=2pt] at (10.3,8.82) {C};
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (11.45,6.28) {Links Group};
+\node[btn, text width=1.15cm] at (10.75,8.02) {\textbf{Link}\\{\tiny Ctrl + K}};
+\node[btn, text width=1.22cm] at (12.15,8.02) {\textbf{Bookmark}\\{\tiny Anchor}};
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (11.45,7.05) {Web URLs, internal\\markers \& Cross-refs};
+
+% Group D: Text (13.15 .. 16.15)
+\draw[grpbox] (13.15,6.05) rectangle (16.15,9.02);
+\node[draw=mdAccent, fill=mdAccent, text=white, font=\sffamily\tiny\bfseries, rounded corners=1.5pt, inner sep=2pt] at (13.5,8.82) {D};
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (14.65,6.28) {Text Group};
+\node[btn, text width=1.18cm] at (13.95,8.02) {\textbf{WordArt}\\{\tiny Styled Text}};
+\node[btn, text width=1.22cm] at (15.35,8.02) {\textbf{Object}\\{\tiny Embed/Link}};
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (14.65,7.05) {Text Boxes, audio/video\\\& OLE Excel files};
+
+% ============================================================================
+% PANEL B: SCREEN CAPTURE DECISION WORKFLOW
+% ============================================================================
+\draw[draw=mdInk!70, fill=white, rounded corners=4pt, line width=0.9pt] (0,0) rectangle (16.4,5.35);
+\node[anchor=west, font=\sffamily\small\bfseries, text=mdAccent] at (0.25,4.98) {PART 2: Screen Capture Decision Path (Keyboard Shortcuts vs Word Screen Clipping)};
+
+% Column Headers
+\node[font=\sffamily\scriptsize\bfseries, text=mdMuted] at (2.15,4.48) {Trigger / Command};
+\node[font=\sffamily\scriptsize\bfseries, text=mdMuted] at (7.35,4.48) {What Is Captured};
+\node[font=\sffamily\scriptsize\bfseries, text=mdMuted] at (13.15,4.48) {Where It Goes \& Next Step};
+\draw[mdGrid, line width=0.5pt] (0.3,4.28) -- (16.1,4.28);
+
+% Row 1: PrtScn
+\node[pill, fill=mdFill, text width=3.5cm] (t1) at (2.15,3.68) {\textbf{PrtScn} key};
+\node[pill, text width=4.8cm] (s1) at (7.35,3.68) {Entire screen (all monitors \& taskbar)};
+\node[pill, fill=mdAmberSoft, draw=mdAmber, text width=4.8cm] (d1) at (13.15,3.68) {Copied to \textbf{Clipboard} $\rightarrow$ Press \textbf{Ctrl+V}};
+\draw[->] (t1) -- (s1);
+\draw[->] (s1) -- (d1);
+
+% Row 2: Alt + PrtScn
+\node[pill, fill=mdFill, text width=3.5cm] (t2) at (2.15,2.75) {\textbf{Alt + PrtScn}};
+\node[pill, text width=4.8cm] (s2) at (7.35,2.75) {Active window only (no desktop clutter)};
+\node[pill, fill=mdAmberSoft, draw=mdAmber, text width=4.8cm] (d2) at (13.15,2.75) {Copied to \textbf{Clipboard} $\rightarrow$ Press \textbf{Ctrl+V}};
+\draw[->] (t2) -- (s2);
+\draw[->] (s2) -- (d2);
+
+% Row 3: Win + Shift + S
+\node[pill, fill=mdFill, text width=3.5cm] (t3) at (2.15,1.82) {\textbf{Win + Shift + S}};
+\node[pill, text width=4.8cm] (s3) at (7.35,1.82) {Snipping Tool (Rect, Freeform, Window)};
+\node[pill, fill=mdAmberSoft, draw=mdAmber, text width=4.8cm] (d3) at (13.15,1.82) {Copied to \textbf{Clipboard} $\rightarrow$ Press \textbf{Ctrl+V}};
+\draw[->] (t3) -- (s3);
+\draw[->] (s3) -- (d3);
+
+% Row 4: Insert -> Screenshot -> Screen Clipping
+\node[pill, fill=mdAccentSoft, draw=mdAccent, text width=3.5cm] (t4) at (2.15,0.75) {\textbf{Insert $\rightarrow$ Screenshot}\\{\tiny $\rightarrow$ Screen Clipping}};
+\node[pill, text width=4.8cm] (s4) at (7.35,0.75) {Crosshair drag over dimmed background window};
+\node[pill, fill=mdGreenSoft, draw=mdGreen, text width=4.8cm] (d4) at (13.15,0.75) {\textbf{Inserted directly} at Word cursor!};
+\draw[->, mdAccent] (t4) -- (s4);
+\draw[->, mdGreen] (s4) -- (d4);
+
+\end{tikzpicture}
+\end{document}

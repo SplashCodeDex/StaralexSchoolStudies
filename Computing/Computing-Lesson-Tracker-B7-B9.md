@@ -15,18 +15,18 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Grade 7** | Basic 7 / JHS 1 | 50 | 20 | 3 | 17 | 15.0% |
 | **Grade 8** | Basic 8 / JHS 2 | 38 | 19 | 0 | 19 | 0.0% |
-| **Grade 9** | Basic 9 / JHS 3 | 37 | 21 | 5 | 16 | 23.8% |
-| **Total** | **JHS 1–3 Cycle** | **125** | **60** | **8** | **52** | **13.3%** |
+| **Grade 9** | Basic 9 / JHS 3 | 37 | 21 | 6 | 15 | 28.6% |
+| **Total** | **JHS 1–3 Cycle** | **125** | **60** | **9** | **51** | **15.0%** |
 
 ### Rollup by Main Strand & BECE Bank Weighting
 
 | Main Strand | B7 | B8 | B9 | Total | Delivered | BECE Tagged | Share | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Strand 1: Introduction to Computing** | 3 | 4 | 5 | 12 | 8 | 452 | 36.4% | 66.7% Active (G7 & G9 100% Complete) |
-| **Strand 2: Productivity Software** | 7 | 7 | 6 | 20 | 0 | 354 | 28.5% | 0.0% Pending (Word & Excel #2–#3 in Bank) |
+| **Strand 2: Productivity Software** | 7 | 7 | 6 | 20 | 1 | 354 | 28.5% | 5.0% In Progress (G9 Word Multimedia complete) |
 | **Strand 3: Communication Networks** | 5 | 4 | 5 | 14 | 0 | 271 | 21.8% | 0.0% Pending |
 | **Strand 4: Computational Thinking** | 5 | 4 | 5 | 14 | 0 | 166 | 13.4% | 0.0% Pending |
-| **Curriculum Total** | **20** | **19** | **21** | **60** | **8** | **1,243** | **100.0%** | **13.3% Complete** |
+| **Curriculum Total** | **20** | **19** | **21** | **60** | **9** | **1,243** | **100.0%** | **15.0% Complete** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -172,7 +172,7 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 |---|--------------|------------|------------|---------------------|--------|
-| **06** | Word Processing — SmartArt Diagrams, Multimedia & Comprehensive Project Reports | Introduction to Word Processing | B9.2.1.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-06-Word-Processing-SmartArt-Multimedia/` | [ ] Pending |
+| **06** | Word Processing — SmartArt Diagrams, Multimedia & Comprehensive Project Reports | Introduction to Word Processing | B9.2.1.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-06-Word-Processing-SmartArt-Multimedia/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
 | **07** | Presentation — Slide Animations, Transition Choreography & Delivery Techniques | Introduction to Presentation | B9.2.2.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-07-Presentation-Animations-Delivery/` | [ ] Pending |
 | **08** | Desktop Publishing — Multi-Panel Brochures, Newsletters & Commercial Critique | Introduction to Desktop Publishing | B9.2.3.1.1–3 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-08-Desktop-Publishing-Brochures-Critique/` | [ ] Pending |
 | **09** | Electronic Spreadsheet I — Multi-Level Sorting, Auto-Filtering & Data Validation | Introduction to Electronic Spreadsheet | B9.2.4.1.1 | `Computing/Strand-2-Productivity-Software/Grade9/Lesson-09-Spreadsheet-Sorting-Filtering-Validation/` | [ ] Pending |
@@ -218,7 +218,7 @@ Paced at **3–4 periods × 50 minutes/week** (~12 instructional weeks/term) fro
 
 | Rotation Round | Focus Tier | Strand 1 *(Hardware/OS)* | Strand 2 *(Productivity Software)* | Strand 3 *(Networks & Security)* | Strand 4 *(Code, Algo, Robotics & AI)* |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Round 1** | **B9 Core I** | *(G9 S1 100% Built)* | **G9 L06:** MS Word SmartArt & Multimedia (`B9.2.1.1.1–3`) | **G9 L12:** E-Commerce, MoMo & Cashless (`B9.3.1.1.1`) | **G9 L17:** Binary Representation Base 10 ↔ Base 2 (`B9.4.1.1.1`) |
+| **Round 1** | **B9 Core I** | *(G9 S1 100% Built)* | [x] **G9 L06:** MS Word SmartArt & Multimedia (`B9.2.1.1.1–3`) | **G9 L12:** E-Commerce, MoMo & Cashless (`B9.3.1.1.1`) | **G9 L17:** Binary Representation Base 10 ↔ Base 2 (`B9.4.1.1.1`) |
 | **Round 2** | **B9 Core II** | *(G9 S1 100% Built)* | **G9 L09:** Excel Sorting, Filtering & Validation (`B9.2.4.1.1`) | **G9 L15:** Cyberbullying & 10 Hacking Techs (`B9.3.3.1.1–2`) | **G9 L19:** Flowcharts & Structured Pseudocode (`B9.4.2.1.1–2`) |
 | **Round 3** | **B9 Core III** | *(G9 S1 100% Built)* | **G9 L07:** PowerPoint Animations & Delivery (`B9.2.2.1.1–3`) | **G9 L13:** E-Learning & LMS Systems (`B9.3.1.1.2`) | **G9 L18:** IDEs & Text-Based Coding (`B9.4.1.1.2`) |
 | **Round 4** | **B9 Core IV** | *(G9 S1 100% Built)* | **G9 L08:** DTP Multi-Panel Brochures (`B9.2.3.1.1–3`) | **G9 L14:** Social Media Privacy & Cyber-Safety (`B9.3.2.1.1`) | **G9 L20:** Robot Fabrication & Sensor Coding (`B9.4.3.1.1`) |

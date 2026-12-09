@@ -15,8 +15,8 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Grade 7** | Basic 7 / JHS 1 | 71 | 16 | 4 | 12 | 25.0% |
 | **Grade 8** | Basic 8 / JHS 2 | 58 | 20 | 0 | 20 | 0.0% |
-| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 26 | 4 | 86.7% |
-| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **30** | **36** | **45.5%** |
+| **Grade 9** | Basic 9 / JHS 3 | 52 (+bridges) | 30 | 28 | 2 | 93.3% |
+| **Total** | **JHS 1–3 Cycle** | **181** | **66** | **32** | **34** | **48.5%** |
 
 *Note:* Grade 9 counts include 24 core B9 lesson modules plus 6 prerequisite/mock bridge packages delivered inside `Mathematics/Strand-*/Grade9/` (covering essential B7/B8 foundations in Triangles, Constructions, Perimeter/Area, Polygon Area, and Circle Measures).
 
@@ -26,9 +26,9 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Strand 1: Number** | 4 | 7 | 9 | 20 | 13 | 1,769 | 51.9% | 65.0% (B7 100%; B9 100% complete incl. Surds & SSNIT) |
 | **Strand 2: Algebra** | 3 | 4 | 5 | 12 | 4 | 560 | 16.4% | 33.3% (B9 Formula/Factorisation complete; Simultaneous graphs pending) |
-| **Strand 3: Geometry & Measurement** | 6 | 6 | 13 | 25 | 11 | 719 | 21.1% | 44.0% (3D Nets/Vectors II & Enlargement pending) |
-| **Strand 4: Handling Data** | 3 | 3 | 3 | 9 | 2 | 362 | 10.6% | 22.2% (Histograms/Bias/Outliers pending) |
-| **Curriculum Total** | **16** | **20** | **30** | **66** | **30** | **3,410** | **100.0%** | **45.5%** |
+| **Strand 3: Geometry & Measurement** | 6 | 6 | 13 | 25 | 12 | 719 | 21.1% | 48.0% (Enlargement pending) |
+| **Strand 4: Handling Data** | 3 | 3 | 3 | 9 | 3 | 362 | 10.6% | 33.3% (B9 100% complete) |
+| **Curriculum Total** | **16** | **20** | **30** | **66** | **32** | **3,410** | **100.0%** | **48.5%** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -195,7 +195,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 | **23** | T3 | **[Bridge A] Perimeter & Area Basics — Squares, Rectangles & Rectilinear Shapes** — *SS2 Measurement & Vectors* | B7.3.2.1.1, B7.3.2.1.3 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-03-Perimeter-And-Area-Basics/` — **[x] Delivered** (PDF + 15 worked + 5×5 + 3 PNGs) |
 | **24** | T3 | **[Bridge C] Area of Polygons — Parallelogram, Triangle, Trapezium, Rhombus & Kite** — *SS2 Measurement & Vectors* | B7.3.2.2.1–2, B8.3.2.1.4 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-04-Area-Of-Polygons/` — **[x] Delivered** (PDF + 15 worked + 5×5 + 3 PNGs) |
 | **25** | T3 | **[Bridge D] Circle Parts, Circumference & Area Measures** — *SS2 Measurement & Vectors* | B7.3.2.1.2, B8.3.2.1.1 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-05-Circle-Parts-And-Measures/` — **[x] Delivered** (PDF + 15 worked + 5×5 + 6 PNGs) |
-| **26** | T3 | **3D Nets & Surface Area (Cuboids & Triangular Prisms), Parallel/Perpendicular Vectors & Parallelogram Law** — *SS2 Measurement & Vectors* | B9.3.2.1.1–3, B9.3.2.2.1–2 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/` — **[ ] Pending (Gap: 3D Nets/Surface Area & Orthogonal Vectors)** |
+| **26** | T3 | **3D Nets & Surface Area (Cuboids & Triangular Prisms), Parallel/Perpendicular Vectors & Parallelogram Law** — *SS2 Measurement & Vectors* | B9.3.2.1.1–3, B9.3.2.2.1–2 | 342 (10.0%) | `Mathematics/.../Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/` — **[x] Delivered** (PDF + 16 worked + 8×5 + 7 PNGs) |
 | **27** | T3 | **Geometric Enlargement, Scale Factors ($k > 0, 0 < k < 1, k < 0$), Area Scale ($k^2$) & Similarity** — *SS3 Position & Transformation* | B9.3.3.1.1–3 | 99 (2.9%) | `Mathematics/.../Grade9/Substrand-3-Position-And-Transformation/Lesson-01-Enlargement-And-Similarity/` — **[ ] Pending (Gap: Entire B9 Enlargement unit)** |
 
 ## Strand 4: Handling Data *(Term 3 — 10.6% BECE Bank Weight)*
@@ -203,7 +203,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 | # | Term | Lesson Title & Sub-strand | Indicators | BECE Weight | Folder & Status |
 | :---: | :---: | :--- | :--- | :---: | :--- |
 | **28** | T3 | **Data Types, Frequency Tables, Stem-and-Leaf & Descriptive Statistics** — *SS1 Data & Statistics* | B9.4.1.1.1–2, B9.4.1.2.2 | 227 (6.7%) | `Mathematics/.../Grade9/Substrand-1-Data-And-Statistics/Lesson-01-Data-Statistics-And-Representations/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 2 PNGs) |
-| **29** | T3 | **Survey Bias & Ethics, Continuous Grouped Histograms, Modal Estimation & Outlier Effects** — *SS1 Data & Statistics* | B9.4.1.1.3, B9.4.1.2.1, B9.4.1.2.3 | 227 (6.7%) | `Mathematics/.../Grade9/Substrand-1-Data-And-Statistics/Lesson-02-Histograms-Survey-Bias-And-Outliers/` — **[ ] Pending (Gap: Histograms, Survey Ethics & Outliers)** |
+| **29** | T3 | **Survey Bias & Ethics, Continuous Grouped Histograms, Modal Estimation & Outlier Effects** — *SS1 Data & Statistics* | B9.4.1.1.3, B9.4.1.2.1, B9.4.1.2.3 | 227 (6.7%) | `Mathematics/.../Grade9/Substrand-1-Data-And-Statistics/Lesson-02-Histograms-Survey-Bias-And-Outliers/` — **[x] Delivered** (PDF + 16 worked + 8×5 + 4 PNGs) |
 | **30** | T3 | **Probability, Sample Spaces & Dependent Two-Stage Events** — *SS2 Chance & Probability* | B9.4.2.1.1–2 | 135 (4.0%) | `Mathematics/.../Grade9/Substrand-2-Chance-And-Probability/Lesson-01-Probability/` — **[x] Delivered** (PDF + 20 worked + 8×5 + 1 PNG) |
 
 ---
@@ -225,7 +225,7 @@ Paced at **4 periods × 50 minutes/week** (~12 instructional weeks per term = 48
 
 | Rotation Round | Focus Tier | Strand 1: Number | Strand 2: Algebra | Strand 3: Geometry & Measurement | Strand 4: Handling Data |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **Round 1** | **B9 Closure I** | **G9 L09 [x]:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13 [x]:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
+| **Round 1** *(Complete)* | **B9 Closure I** | **G9 L09 [x]:** Taxes (VAT/NHIL), Depreciation & SSNIT (`B9.1.4.1.2–3`) | **G9 L13 [x]:** Change of Subject & Quadratic Factorisation (`B9.2.2.1.1/3`) | **G9 L26 [x]:** 3D Nets/Surface Area & Orthogonal Vectors (`B9.3.2.1–2`) | **G9 L29 [x]:** Histograms, Survey Bias & Outliers (`B9.4.1.1–2`) |
 | **Round 2** | **B9 Closure II + B7 I** | *(G9 & G7 S1 100% Built)* | **G9 L11:** Simultaneous Linear Graphs (`B9.2.1.1.2–3`) | **G9 L27:** Geometric Enlargement & Similarity (`B9.3.3.1.1–3`) | **G7 L14:** Questionnaires, Tally Tables & Bar Charts (`B7.4.1.1.1–3`) |
 | **Round 3** | **B7 Rotation I** | *(G7 S1 100% Built)* | **G7 L05:** Patterns, Mappings & Tables (`B7.2.1.1.1–4`) | **G7 L08 & L10:** Angle Theorems & Circle Circumference (`B7.3.1.1`, `B7.3.2.1`) | **G7 L15:** Mean & Median of Ungrouped Data (`B7.4.1.2.1–2`) |
 | **Round 4** | **B7 Rotation II** | *(G7 S1 100% Built)* | **G7 L06–L07:** Algebraic Expressions & Linear Equations (`B7.2.2–3`) | **G7 L09, L11–L13:** Bisectors, Triangle/Quad Areas, Bearings/Vectors & Reflection (`B7.3.1–3`) | **G7 L16:** Single-Event Probability (`B7.4.2.1.1–3`) |

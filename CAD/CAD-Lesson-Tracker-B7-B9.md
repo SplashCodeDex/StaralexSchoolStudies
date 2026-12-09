@@ -15,8 +15,8 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Grade 7** | Basic 7 / JHS 1 | 33 | 33 | 18 | 15 | 54.5% |
 | **Grade 8** | Basic 8 / JHS 2 | 34 | 33 | 18 | 15 | 54.5% |
-| **Grade 9** | Basic 9 / JHS 3 | 34 | 33 | 20 | 13 | 60.6% |
-| **Total** | **JHS 1–3 Cycle** | **101** | **99** | **56** | **43** | **56.6%** |
+| **Grade 9** | Basic 9 / JHS 3 | 34 | 33 | 21 | 12 | 63.6% |
+| **Total** | **JHS 1–3 Cycle** | **101** | **99** | **57** | **42** | **57.6%** |
 
 ### Rollup by Discipline Group, Sub-strand & BECE Bank Weighting
 
@@ -30,14 +30,14 @@
 | **1B. Visual Arts — SS3: Connections in Local & Global Cultures** | 2 | 2 | 2 | 6 | 6 | 18 | 2.0% | 100.0% Complete |
 | *Subtotal — Visual Arts (incl. Design) [Lessons 01–18]* | *18* | *18* | *18* | *54* | *54* | *432* | *47.6%* | *100.0% Complete* |
 | **2. Music — SS1: Media and Techniques** | 3 | 3 | 2 | 8 | 1 | 112 | 12.3% | 12.5% In Progress |
-| **2. Music — SS2: Creative & Aesthetic Expression** | 3 | 3 | 3 | 9 | 0 | 65 | 7.2% | 0.0% Pending |
+| **2. Music — SS2: Creative & Aesthetic Expression** | 3 | 3 | 3 | 9 | 1 | 65 | 7.2% | 11.1% In Progress |
 | **2. Music — SS3: Connections in Local & Global Cultures** | 2 | 2 | 3 | 7 | 0 | 67 | 7.4% | 0.0% Pending |
-| *Subtotal — Music [Lessons 19–26]* | *8* | *8* | *8* | *24* | *1* | *244* | *26.9%* | *4.2% In Progress* |
+| *Subtotal — Music [Lessons 19–26]* | *8* | *8* | *8* | *24* | *2* | *244* | *26.9%* | *8.3% In Progress* |
 | **3. Dance Drama — SS1: Media and Techniques** | 2 | 2 | 3 | 7 | 1 | 173 | 19.1% | 14.3% In Progress |
 | **3. Dance Drama — SS2: Creative & Aesthetic Expression** | 3 | 3 | 2 | 8 | 0 | 32 | 3.5% | 0.0% Pending |
 | **3. Dance Drama — SS3: Connections in Local & Global Cultures** | 2 | 2 | 2 | 6 | 0 | 26 | 2.9% | 0.0% Pending |
 | *Subtotal — Dance Drama [Lessons 27–33]* | *7* | *7* | *7* | *21* | *1* | *231* | *25.5%* | *4.8% In Progress* |
-| **Curriculum Total** | **33** | **33** | **33** | **99** | **56** | **907** | **100.0%** | **56.6% Complete** |
+| **Curriculum Total** | **33** | **33** | **33** | **99** | **57** | **907** | **100.0%** | **57.6% Complete** |
 
 ### Sub-strand BECE Exam Weighting Breakdown (`BECE_MOCK_PAPERS`)
 
@@ -233,7 +233,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 | :---: | :--- | :--- | :---: | :--- | :--- |
 | **19** | Singing Triads on All Seven Degrees of the Scale (Horizontally as Arpeggios and Vertically in Harmony) | Media and Techniques | B9.2.1.2.5 | `CAD/Music/Grade9/Lesson-19-Triads-Arpeggios-Harmony/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
 | **20** | Creating and Improvising a Melody Over the I, VI, IV and V Ostinato Bass Line | Media and Techniques | B9.2.1.2.6 | `CAD/Music/Grade9/Lesson-20-Melody-Ostinato-Bass/` | [ ] Pending |
-| **21** | Designing and Producing Own Musical Work on Emerging Topical Issues Across Africa | Creative and Aesthetic Expression | B9.2.2.2.4 | `CAD/Music/Grade9/Lesson-21-African-Topical-Music/` | [ ] Pending |
+| **21** | Designing and Producing Own Musical Work on Emerging Topical Issues Across Africa | Creative and Aesthetic Expression | B9.2.2.2.4 | `CAD/Music/Grade9/Lesson-21-African-Topical-Music/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
 | **22** | Planning and Displaying Musical Works — Concert on Topical Issues (Climate Change, Sanitation, Pension) | Creative and Aesthetic Expression | B9.2.2.2.5 | `CAD/Music/Grade9/Lesson-22-Topical-Concert-Display/` | [ ] Pending |
 | **23** | Appreciation and Appraisal of Own and Others' Musical Works Across Africa | Creative and Aesthetic Expression | B9.2.2.2.6 | `CAD/Music/Grade9/Lesson-23-African-Music-Appraisal/` | [ ] Pending |
 | **24** | Distinguishing How Musical Works of African Art Composers Reflect History and Culture (Akin Euba & J. H. K. Nketia) | Connections in Local and Global Cultures | B9.2.3.2.3 | `CAD/Music/Grade9/Lesson-24-African-Art-Composers/` | [ ] Pending |
@@ -271,7 +271,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 | Rotation Round | Focus Tier | Section B: Music *[15-mark BECE Schema]* | Section C: Dance & Drama *[15-mark BECE Schema]* |
 | :---: | :--- | :--- | :--- |
 | **Round 1** *(Complete)* | **B9 Core I** *(SS1 Media & Tech)* | [x] **G9 L19:** Scale Triads & Arpeggios (`B9.2.1.2.5`) | [x] **G9 L27:** Topical One-Act Play & Dance Drama (`B9.2.1.3.7`) |
-| **Round 2** | **B9 Core II** *(SS2 Expression)* | **G9 L21:** African Topical Music (`B9.2.2.2.4`) | **G9 L30:** Socio-Cultural Play Performance (`B9.2.2.3.7`) |
+| **Round 2** | **B9 Core II** *(SS2 Expression)* | [x] **G9 L21:** African Topical Music (`B9.2.2.2.4`) | **G9 L30:** Socio-Cultural Play Performance (`B9.2.2.3.7`) |
 | **Round 3** | **B9 Core III** *(SS3 Connections)* | **G9 L24:** African Art Composers — Akin Euba & Nketia (`B9.2.3.2.3`) | **G9 L32:** African Creative Work Ideas (`B9.2.3.3.5`) |
 | **Round 4** | **B9 Core IV** *(SS1 Media & Tech)* | **G9 L20:** Melody Over I–VI–IV–V Ostinato (`B9.2.1.2.6`) | **G9 L28:** Improvisation, Balance & Stage Blocking (`B9.2.1.3.8`) |
 | **Round 5** | **B9 Core V** *(SS1/SS2/SS3)* | **G9 L22 & L25:** Topical Concert & African Genres (`B9.2.2.2.5`, `B9.2.3.2.4`) | **G9 L29:** Stage Movements (DR/UL/DC) & Positions 1st–4th (`B9.2.1.3.9`) |

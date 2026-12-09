@@ -475,6 +475,83 @@
       "out": "Mathematics/Strand-2-Algebra/Grade9/Substrand-2-Algebraic-Expressions/Lesson-02-Change-Of-Subject-And-Factorisation/diagrams/quadratic_trinomial_area_box.png",
       "caption": "Algebraic area box models for factorising monic x^2 + 5x + 6 and non-monic 5x^2 - 18x - 8",
       "lesson": "Mathematics/Grade9 Lesson-02-Change-Of-Subject-And-Factorisation"
+    },
+    {
+      "id": "g9_l26_bece_cube_nets_mcq",
+      "tex": "templates/g9_l26_bece_cube_nets_mcq.tex",
+      "out": "Mathematics/Strand-3-Geometry-And-Measurement/Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/diagrams/g9_l26_bece_cube_nets_mcq.png",
+      "caption": "Grade 9 Lesson 06 figure: bece cube nets mcq",
+      "lesson": "Mathematics/Grade9 Lesson-06-3D-Nets-Surface-Area-And-Vectors"
+    },
+    {
+      "id": "g9_l26_bece_cuboid_pqrv",
+      "tex": "templates/g9_l26_bece_cuboid_pqrv.tex",
+      "out": "Mathematics/Strand-3-Geometry-And-Measurement/Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/diagrams/g9_l26_bece_cuboid_pqrv.png",
+      "caption": "Grade 9 Lesson 06 figure: bece cuboid pqrv",
+      "lesson": "Mathematics/Grade9 Lesson-06-3D-Nets-Surface-Area-And-Vectors"
+    },
+    {
+      "id": "g9_l26_bece_nets_identification",
+      "tex": "templates/g9_l26_bece_nets_identification.tex",
+      "out": "Mathematics/Strand-3-Geometry-And-Measurement/Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/diagrams/g9_l26_bece_nets_identification.png",
+      "caption": "Grade 9 Lesson 06 figure: bece nets identification",
+      "lesson": "Mathematics/Grade9 Lesson-06-3D-Nets-Surface-Area-And-Vectors"
+    },
+    {
+      "id": "g9_l26_cuboid_net_surface",
+      "tex": "templates/g9_l26_cuboid_net_surface.tex",
+      "out": "Mathematics/Strand-3-Geometry-And-Measurement/Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/diagrams/g9_l26_cuboid_net_surface.png",
+      "caption": "Grade 9 Lesson 06 figure: cuboid net surface",
+      "lesson": "Mathematics/Grade9 Lesson-06-3D-Nets-Surface-Area-And-Vectors"
+    },
+    {
+      "id": "g9_l26_parallel_perp_vectors",
+      "tex": "templates/g9_l26_parallel_perp_vectors.tex",
+      "out": "Mathematics/Strand-3-Geometry-And-Measurement/Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/diagrams/g9_l26_parallel_perp_vectors.png",
+      "caption": "Grade 9 Lesson 06 figure: parallel perp vectors",
+      "lesson": "Mathematics/Grade9 Lesson-06-3D-Nets-Surface-Area-And-Vectors"
+    },
+    {
+      "id": "g9_l26_parallelogram_vector_law",
+      "tex": "templates/g9_l26_parallelogram_vector_law.tex",
+      "out": "Mathematics/Strand-3-Geometry-And-Measurement/Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/diagrams/g9_l26_parallelogram_vector_law.png",
+      "caption": "Grade 9 Lesson 06 figure: parallelogram vector law",
+      "lesson": "Mathematics/Grade9 Lesson-06-3D-Nets-Surface-Area-And-Vectors"
+    },
+    {
+      "id": "g9_l26_triangular_prism_net",
+      "tex": "templates/g9_l26_triangular_prism_net.tex",
+      "out": "Mathematics/Strand-3-Geometry-And-Measurement/Grade9/Substrand-2-Measurement-And-Vectors/Lesson-06-3D-Nets-Surface-Area-And-Vectors/diagrams/g9_l26_triangular_prism_net.png",
+      "caption": "Grade 9 Lesson 06 figure: triangular prism net",
+      "lesson": "Mathematics/Grade9 Lesson-06-3D-Nets-Surface-Area-And-Vectors"
+    },
+    {
+      "id": "g9_l29_survey_bias_sampling_tree",
+      "tex": "templates/g9_l29_survey_bias_sampling_tree.tex",
+      "out": "Mathematics/Strand-4-Handling-Data/Grade9/Substrand-1-Data-And-Statistics/Lesson-02-Histograms-Survey-Bias-And-Outliers/diagrams/g9_l29_survey_bias_sampling_tree.png",
+      "caption": "Biased convenience sampling vs unbiased stratified sampling and six survey quality checkpoints",
+      "lesson": "Mathematics/Grade9 Lesson-02-Histograms-Survey-Bias-And-Outliers"
+    },
+    {
+      "id": "g9_l29_bar_chart_vs_histogram",
+      "tex": "templates/g9_l29_bar_chart_vs_histogram.tex",
+      "out": "Mathematics/Strand-4-Handling-Data/Grade9/Substrand-1-Data-And-Statistics/Lesson-02-Histograms-Survey-Bias-And-Outliers/diagrams/g9_l29_bar_chart_vs_histogram.png",
+      "caption": "Side-by-side comparison of a categorical bar chart with gaps and a continuous histogram with touching bars along class boundaries",
+      "lesson": "Mathematics/Grade9 Lesson-02-Histograms-Survey-Bias-And-Outliers"
+    },
+    {
+      "id": "g9_l29_histogram_modal_construction",
+      "tex": "templates/g9_l29_histogram_modal_construction.tex",
+      "out": "Mathematics/Strand-4-Handling-Data/Grade9/Substrand-1-Data-And-Statistics/Lesson-02-Histograms-Survey-Bias-And-Outliers/diagrams/g9_l29_histogram_modal_construction.png",
+      "caption": "Clinic waiting times histogram for 60 patients showing diagonal intersection construction and exact modal estimation of 26.5 minutes",
+      "lesson": "Mathematics/Grade9 Lesson-02-Histograms-Survey-Bias-And-Outliers"
+    },
+    {
+      "id": "g9_l29_outlier_mean_median_shift",
+      "tex": "templates/g9_l29_outlier_mean_median_shift.tex",
+      "out": "Mathematics/Strand-4-Handling-Data/Grade9/Substrand-1-Data-And-Statistics/Lesson-02-Histograms-Survey-Bias-And-Outliers/diagrams/g9_l29_outlier_mean_median_shift.png",
+      "caption": "Three-track dot plot comparing balanced bulb lifespans against adding a high outlier (300 h) and a low outlier (70 h)",
+      "lesson": "Mathematics/Grade9 Lesson-02-Histograms-Survey-Bias-And-Outliers"
     }
   ]
 }

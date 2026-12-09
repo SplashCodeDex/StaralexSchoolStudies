@@ -1,0 +1,45 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  \def\s{0.55}
+
+  % ================= OPTION A: 5-SQUARE CROSS (INVALID) =================
+  \begin{scope}[shift={(0,0)}]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (-0.35, 1.35) {A};
+    \foreach \cx/\cy in {0/0, 1/0, 2/0, 1/1, 1/-1} {
+      \fill[mdFill] (\cx*\s, \cy*\s) rectangle ++(\s, \s);
+      \draw[md, line width=0.95pt] (\cx*\s, \cy*\s) rectangle ++(\s, \s);
+    }
+  \end{scope}
+
+  % ================= OPTION B: 6-SQUARE 1-4-1 CROSS (VALID CUBE NET) =================
+  \begin{scope}[shift={(3.2,0)}]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (-0.35, 1.35) {B};
+    \foreach \cx/\cy in {0/0, 1/0, 2/0, 3/0, 1/1, 1/-1} {
+      \fill[mdFill] (\cx*\s, \cy*\s) rectangle ++(\s, \s);
+      \draw[md, line width=0.95pt] (\cx*\s, \cy*\s) rectangle ++(\s, \s);
+    }
+  \end{scope}
+
+  % ================= OPTION C: 7-SQUARE 1-5-1 STRIP (INVALID) =================
+  \begin{scope}[shift={(6.9,0)}]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (-0.35, 1.35) {C};
+    \foreach \cx/\cy in {0/0, 1/0, 2/0, 3/0, 4/0, 3/1, 2/-1} {
+      \fill[mdFill] (\cx*\s, \cy*\s) rectangle ++(\s, \s);
+      \draw[md, line width=0.95pt] (\cx*\s, \cy*\s) rectangle ++(\s, \s);
+    }
+  \end{scope}
+
+  % ================= OPTION D: 5-SQUARE U-SHAPE (INVALID) =================
+  \begin{scope}[shift={(11.0,0)}]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (-0.35, 1.35) {D};
+    \foreach \cx/\cy in {0/0, 1/0, 2/0, 0/1, 2/1} {
+      \fill[mdFill] (\cx*\s, \cy*\s) rectangle ++(\s, \s);
+      \draw[md, line width=0.95pt] (\cx*\s, \cy*\s) rectangle ++(\s, \s);
+    }
+  \end{scope}
+
+\end{tikzpicture}
+\end{document}

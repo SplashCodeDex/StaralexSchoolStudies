@@ -1,0 +1,63 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % ================= LEFT PANEL: PARALLEL VECTORS =================
+  \begin{scope}[scale=0.58]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (1.0, 6.2) {(a) Parallel Vectors ($\mathbf{a} = k\mathbf{b}$)};
+
+    % Grid & axes
+    \draw[md grid] (-3,-2) grid (5,4.5);
+    \draw[md axis] (-3.2,0) -- (5.3,0) node[below right=1pt, font=\sffamily\scriptsize] {$x$};
+    \draw[md axis] (0,-2.2) -- (0,4.8) node[above left=1pt, font=\sffamily\scriptsize] {$y$};
+    \foreach \x in {-2,2,4} {\draw[md tick] (\x,0.12) -- (\x,-0.12) node[below=2pt, font=\sffamily\scriptsize] {$\x$};}
+    \foreach \y in {-1,2,4} {\draw[md tick] (0.12,\y) -- (-0.12,\y) node[left=2pt, font=\sffamily\scriptsize] {$\y$};}
+    \node[font=\sffamily\scriptsize, below left=1pt] at (0,0) {$O$};
+
+    % Vector u = (2, 1) from (0,0)
+    \draw[md accent, line width=1.4pt, ->] (0,0) -- (2,1);
+    \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, fill=white, inner sep=1.5pt, rounded corners=1pt] at (1.7, 0.35) {$\mathbf{u}=\binom{2}{1}$};
+
+    % Vector 2u = (4, 2) from (0, 1.5) to (4, 3.5)
+    \draw[md, color=mdGreen, line width=1.4pt, ->] (0,1.5) -- (4,3.5);
+    \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, fill=white, inner sep=1.5pt, rounded corners=1pt] at (1.85, 3.30) {$2\mathbf{u}=\binom{4}{2}$};
+
+    % Vector -u = (-2, -1) from (0,0)
+    \draw[md highlight, line width=1.4pt, ->] (0,0) -- (-2,-1);
+    \node[font=\sffamily\scriptsize\bfseries, color=mdRed, fill=white, inner sep=1.5pt, rounded corners=1pt] at (-1.55, -1.55) {$-\mathbf{u}=\binom{-2}{-1}$};
+
+    \node[font=\sffamily\footnotesize\bfseries, color=mdInk] at (1.0, -2.85) {$x_1 y_2 = x_2 y_1$};
+  \end{scope}
+
+  % ================= RIGHT PANEL: PERPENDICULAR VECTORS =================
+  \begin{scope}[xshift=7.0cm, scale=0.58]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (-0.5, 6.2) {(b) Perpendicular Vectors ($90^\circ$)};
+
+    % Grid & axes
+    \draw[md grid] (-5,-1) grid (4,5);
+    \draw[md axis] (-5.2,0) -- (4.3,0) node[below right=1pt, font=\sffamily\scriptsize] {$x$};
+    \draw[md axis] (0,-1.2) -- (0,5.3) node[above left=1pt, font=\sffamily\scriptsize] {$y$};
+    \foreach \x in {-4,-2,2,4} {\draw[md tick] (\x,0.12) -- (\x,-0.12) node[below=2pt, font=\sffamily\scriptsize] {$\x$};}
+    \foreach \y in {2,4} {\draw[md tick] (0.12,\y) -- (-0.12,\y) node[left=2pt, font=\sffamily\scriptsize] {$\y$};}
+    \node[font=\sffamily\scriptsize, below left=1pt] at (0,0) {$O$};
+
+    \coordinate (O) at (0,0);
+    \coordinate (P) at (3,4);
+    \coordinate (Q) at (-4,3);
+
+    % Right-angle marker at O
+    \pic[draw=mdInk, line width=0.9pt, angle radius=0.45cm] {right angle=P--O--Q};
+
+    % Vectors p and q
+    \draw[md accent, line width=1.4pt, ->] (O) -- (P);
+    \draw[md highlight, line width=1.4pt, ->] (O) -- (Q);
+
+    \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, fill=white, inner sep=1.5pt, rounded corners=1pt] at (2.8, 2.15) {$\mathbf{p}=\binom{3}{4}$};
+    \node[font=\sffamily\scriptsize\bfseries, color=mdRed, fill=white, inner sep=1.5pt, rounded corners=1pt] at (-2.9, 1.35) {$\mathbf{q}=\binom{-4}{3}$};
+
+    \node[font=\sffamily\footnotesize\bfseries, color=mdInk] at (-0.5, -2.0) {$x_1 x_2+y_1 y_2=0$};
+  \end{scope}
+
+\end{tikzpicture}
+\end{document}

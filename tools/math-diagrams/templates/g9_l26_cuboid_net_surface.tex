@@ -1,0 +1,101 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % ================= LEFT PANEL: 3D CUBOID (6 x 4 x 3 cm) =================
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (2.05, 4.45) {3D Cuboid ($l\times w\times h$)};
+
+  % Front face: 6 cm -> 2.7, 3 cm -> 1.35; Depth w=4 cm -> (1.15, 0.92) so hidden vertex clears 'Front'
+  \coordinate (A) at (0.2, 0.7);
+  \coordinate (B) at (2.9, 0.7);
+  \coordinate (C) at (2.9, 2.05);
+  \coordinate (D) at (0.2, 2.05);
+
+  \coordinate (E) at (1.35, 1.62);
+  \coordinate (F) at (4.05, 1.62);
+  \coordinate (G) at (4.05, 2.97);
+  \coordinate (H) at (1.35, 2.97);
+
+  % Shading visible faces
+  \fill[mdGreen!18] (A) -- (B) -- (C) -- (D) -- cycle;
+  \fill[mdAccentSoft] (D) -- (C) -- (G) -- (H) -- cycle;
+  \fill[mdAmber!18] (B) -- (F) -- (G) -- (C) -- cycle;
+
+  % Hidden edges dashed
+  \draw[md dashed, color=mdMuted] (A) -- (E) -- (F);
+  \draw[md dashed, color=mdMuted] (E) -- (H);
+
+  % Visible edges solid
+  \draw[md, line width=1.05pt] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[md, line width=1.05pt] (D) -- (H) -- (G) -- (C);
+  \draw[md, line width=1.05pt] (B) -- (F) -- (G);
+
+  % Dimension labels
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk, below=3pt] at (1.55, 0.7) {$l = 6\text{ cm}$};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk, below right=1pt and 2pt] at (3.48, 1.16) {$w = 4\text{ cm}$};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk, left=3pt] at (0.2, 1.375) {$h = 3\text{ cm}$};
+
+  % Face tags (white/soft pill clears dashed edges cleanly)
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, fill=mdGreen!18, inner sep=1.5pt, rounded corners=1pt] at (1.55, 1.18) {Front};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent] at (2.12, 2.51) {Top};
+
+  % ================= UNFOLD ARROW =================
+  \draw[md arrow, line width=1.35pt, color=mdAccent] (4.45, 1.85) -- (5.45, 1.85);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, above=3pt] at (4.95, 1.90) {Unfold};
+
+  % ================= RIGHT PANEL: FLATTENED 2D NET =================
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (8.35, 4.45) {Flattened 2D Net (6 Faces)};
+
+  \def\xL{6.67}
+  \def\xA{7.51}
+  \def\xB{9.19}
+  \def\xR{10.03}
+
+  \def\yZero{-0.15}
+  \def\yOne{0.69}
+  \def\yTwo{1.81}
+  \def\yThree{2.65}
+  \def\yFour{3.77}
+
+  % Fills
+  \fill[mdGreen!18] (\xA, \yZero) rectangle (\xB, \yOne);
+  \fill[mdAccentSoft] (\xA, \yOne) rectangle (\xB, \yTwo);
+  \fill[mdGreen!18] (\xA, \yTwo) rectangle (\xB, \yThree);
+  \fill[mdAccentSoft] (\xA, \yThree) rectangle (\xB, \yFour);
+  \fill[mdAmber!18] (\xL, \yOne) rectangle (\xA, \yTwo);
+  \fill[mdAmber!18] (\xB, \yOne) rectangle (\xR, \yTwo);
+
+  % Outer boundary
+  \draw[md, line width=1.05pt]
+    (\xA, \yZero) -- (\xB, \yZero) -- (\xB, \yOne) -- (\xR, \yOne) -- (\xR, \yTwo) -- (\xB, \yTwo)
+    -- (\xB, \yFour) -- (\xA, \yFour) -- (\xA, \yTwo) -- (\xL, \yTwo) -- (\xL, \yOne) -- (\xA, \yOne) -- cycle;
+
+  % Fold lines (dashed)
+  \draw[md dashed, color=mdMuted] (\xA, \yOne) -- (\xB, \yOne);
+  \draw[md dashed, color=mdMuted] (\xA, \yTwo) -- (\xB, \yTwo);
+  \draw[md dashed, color=mdMuted] (\xA, \yThree) -- (\xB, \yThree);
+  \draw[md dashed, color=mdMuted] (\xA, \yOne) -- (\xA, \yTwo);
+  \draw[md dashed, color=mdMuted] (\xB, \yOne) -- (\xB, \yTwo);
+
+  % Face labels inside net
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, align=center] at (8.35, 0.27) {Front ($lh$)\\$18\text{ cm}^2$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, align=center] at (8.35, 1.25) {Bottom ($lw$)\\$24\text{ cm}^2$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, align=center] at (8.35, 2.23) {Back ($lh$)\\$18\text{ cm}^2$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, align=center] at (8.35, 3.21) {Top ($lw$)\\$24\text{ cm}^2$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdInk, align=center] at (7.09, 1.25) {Left\\$12$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdInk, align=center] at (9.61, 1.25) {Right\\$12$};
+
+  % Net edge measurements (clear of panel heading at 4.45)
+  \node[font=\sffamily\scriptsize\bfseries, color=mdInk, above=2pt] at (8.35, \yFour) {$l = 6\text{ cm}$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdInk, left=2pt] at (\xL, 1.25) {$w = 4$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdInk, below=2pt] at (7.09, \yOne) {$h = 3$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdInk, right=2pt] at (\xB, 3.21) {$w = 4$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdInk, right=2pt] at (\xB, 2.23) {$h = 3$};
+
+  % Formula tag below
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (5.1, -0.85)
+    {$SA=2(lw+lh+wh)=108\,\text{cm}^2$};
+
+\end{tikzpicture}
+\end{document}
