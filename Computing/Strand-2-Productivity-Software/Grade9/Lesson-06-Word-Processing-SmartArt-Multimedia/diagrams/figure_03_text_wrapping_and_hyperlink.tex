@@ -1,0 +1,185 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{helvet}
+\usepackage{amssymb}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+
+\definecolor{mdInk}{HTML}{1A1A1A}
+\definecolor{mdAccent}{HTML}{1F4E79}
+\definecolor{mdAccentSoft}{HTML}{D6E3F0}
+\definecolor{mdGreen}{HTML}{1E6B3E}
+\definecolor{mdGreenSoft}{HTML}{E6F4EC}
+\definecolor{mdRed}{HTML}{B33A3A}
+\definecolor{mdAmber}{HTML}{9A6700}
+\definecolor{mdAmberSoft}{HTML}{FFF6DF}
+\definecolor{mdFill}{HTML}{F4F7FB}
+\definecolor{mdGrid}{HTML}{B8C4D4}
+\definecolor{mdMuted}{HTML}{4A5568}
+
+\begin{document}
+\begin{tikzpicture}[
+    line width=0.75pt,
+    font=\sffamily\small,
+    >=Stealth,
+    badge/.style={draw=mdAccent, fill=mdAccent, text=white, font=\sffamily\tiny\bfseries, rounded corners=1.5pt, inner sep=2pt}
+]
+
+% ============================================================================
+% LEFT TOP: TEXT WRAPPING MODES
+% ============================================================================
+\draw[draw=mdAccent, fill=mdFill, rounded corners=4pt, line width=1pt] (0,3.6) rectangle (7.85,10.2);
+\node[anchor=west, font=\sffamily\small\bfseries, text=mdAccent] at (0.25,9.82) {PART 1: Picture Text-Wrapping Modes};
+
+% Mini Page 1: In Line with Text
+\draw[fill=white, draw=mdGrid] (0.3,6.9) rectangle (2.6,9.3);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (1.45,9.05) {In Line with Text};
+\draw[mdInk!60] (0.45,8.7) -- (2.45,8.7);
+\draw[mdInk!60] (0.45,7.95) -- (0.95,7.95);
+\draw[fill=mdAccentSoft, draw=mdAccent] (1.02,7.85) rectangle (1.88,8.45);
+\node[font=\sffamily\tiny] at (1.45,8.15) {IMG};
+\draw[mdInk!60] (1.95,7.95) -- (2.45,7.95);
+\draw[mdInk!60] (0.45,7.55) -- (2.45,7.55);
+\draw[mdInk!60] (0.45,7.3) -- (2.45,7.3);
+\node[font=\sffamily\tiny, text=mdMuted] at (1.45,7.05) {Moves like text};
+
+% Mini Page 2: Square
+\draw[fill=white, draw=mdGrid] (2.8,6.9) rectangle (5.1,9.3);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (3.95,9.05) {Square};
+\draw[mdInk!60] (2.95,8.7) -- (4.95,8.7);
+\foreach \y in {8.4, 8.15, 7.9, 7.65} {
+    \draw[mdInk!60] (2.95,\y) -- (3.42,\y);
+    \draw[mdInk!60] (4.48,\y) -- (4.95,\y);
+}
+\draw[fill=mdAccentSoft, draw=mdAccent] (3.5,7.6) rectangle (4.4,8.48);
+\node[font=\sffamily\tiny] at (3.95,8.04) {IMG};
+\draw[mdInk!60] (2.95,7.35) -- (4.95,7.35);
+\node[font=\sffamily\tiny, text=mdMuted] at (3.95,7.05) {Box margin wrap};
+
+% Mini Page 3: Tight
+\draw[fill=white, draw=mdGrid] (5.3,6.9) rectangle (7.6,9.3);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (6.45,9.05) {Tight};
+\draw[mdInk!60] (5.45,8.7) -- (7.45,8.7);
+\draw[mdInk!60] (5.45,8.42) -- (6.15,8.42); \draw[mdInk!60] (6.75,8.42) -- (7.45,8.42);
+\draw[mdInk!60] (5.45,8.12) -- (5.92,8.12); \draw[mdInk!60] (6.98,8.12) -- (7.45,8.12);
+\draw[mdInk!60] (5.45,7.82) -- (6.15,7.82); \draw[mdInk!60] (6.75,7.82) -- (7.45,7.82);
+\node[diamond, draw=mdAccent, fill=mdAccentSoft, inner sep=1pt, minimum size=0.98cm, font=\sffamily\tiny] at (6.45,8.12) {IMG};
+\draw[mdInk!60] (5.45,7.45) -- (7.45,7.45);
+\node[font=\sffamily\tiny, text=mdMuted] at (6.45,7.05) {Hugs shape edge};
+
+% Mini Page 4: Top and Bottom
+\draw[fill=white, draw=mdGrid] (1.3,4.0) rectangle (3.8,6.55);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (2.55,6.32) {Top and Bottom};
+\draw[mdInk!60] (1.5,5.98) -- (3.6,5.98);
+\draw[mdInk!60] (1.5,5.75) -- (3.6,5.75);
+\draw[fill=mdAccentSoft, draw=mdAccent] (2.05,4.95) rectangle (3.05,5.55);
+\node[font=\sffamily\tiny] at (2.55,5.25) {IMG};
+\draw[mdInk!60] (1.5,4.72) -- (3.6,4.72);
+\draw[mdInk!60] (1.5,4.48) -- (3.6,4.48);
+\node[font=\sffamily\tiny, text=mdMuted] at (2.55,4.18) {Clear sides};
+
+% Mini Page 5: Behind / In Front of Text
+\draw[fill=white, draw=mdGrid] (4.15,4.0) rectangle (6.65,6.55);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (5.4,6.32) {Behind / In Front};
+\draw[fill=mdAmberSoft, draw=mdAmber!70] (4.85,4.78) rectangle (5.95,5.72);
+\node[font=\sffamily\tiny, text=mdAmber!75] at (5.4,5.25) {IMG};
+\foreach \y in {5.95, 5.65, 5.35, 5.05, 4.75, 4.48} {
+    \draw[mdInk!80] (4.35,\y) -- (6.45,\y);
+}
+\node[font=\sffamily\tiny, text=mdMuted] at (5.4,4.18) {Layered over/under};
+
+% ============================================================================
+% LEFT BOTTOM: PICTURE CROPPING HANDLES
+% ============================================================================
+\draw[draw=mdInk!70, fill=white, rounded corners=4pt, line width=0.9pt] (0,0) rectangle (7.85,3.3);
+\node[anchor=west, font=\sffamily\small\bfseries, text=mdAccent] at (0.25,2.95) {PART 2: Picture Cropping Handles};
+
+\draw[fill=mdAccentSoft!60, draw=mdGrid] (0.5,0.45) rectangle (3.5,2.45);
+\node[font=\sffamily\tiny, text=mdMuted] at (2.0,1.45) {Picture Area};
+
+% Side Crop T-handles
+\draw[mdInk, line width=1.8pt] (1.75,2.45) -- (2.25,2.45); % top
+\draw[mdInk, line width=1.8pt] (1.75,0.45) -- (2.25,0.45); % bottom
+\draw[mdInk, line width=1.8pt] (0.5,1.25) -- (0.5,1.65);   % left
+\draw[mdInk, line width=1.8pt] (3.5,1.25) -- (3.5,1.65);   % right
+
+% Corner Crop L-handles
+\draw[mdRed, line width=2pt] (0.5,2.15) -- (0.5,2.45) -- (0.85,2.45);
+\draw[mdRed, line width=2pt] (3.15,2.45) -- (3.5,2.45) -- (3.5,2.15);
+\draw[mdRed, line width=2pt] (0.5,0.75) -- (0.5,0.45) -- (0.85,0.45);
+\draw[mdRed, line width=2pt] (3.15,0.45) -- (3.5,0.45) -- (3.5,0.75);
+
+\node[anchor=west, font=\sffamily\tiny, text=mdInk, align=left] at (3.85,2.1) {\textbf{Side handle (black):}\\Drag = 1 side; \textbf{Ctrl+drag} =\\2 opposite sides equally};
+\node[anchor=west, font=\sffamily\tiny, text=mdRed, align=left] at (3.85,1.0) {\textbf{Corner handle (red L):}\\Drag = 2 adjacent sides;\\\textbf{Ctrl+drag} = all 4 sides equally};
+
+% ============================================================================
+% RIGHT TOP: INSERT HYPERLINK DIALOGUE BOX (CTRL+K)
+% ============================================================================
+\draw[draw=mdAccent, fill=white, rounded corners=4pt, line width=1pt] (8.2,3.6) rectangle (16.4,10.2);
+\draw[fill=mdAccent, draw=mdAccent] (8.2,9.62) rectangle (16.4,10.2);
+\node[anchor=west, font=\sffamily\small\bfseries, text=white] at (8.45,9.91) {PART 3: Insert Hyperlink Dialogue Box (Ctrl + K)};
+
+% Left column: Link to (Label I)
+\node[anchor=west, font=\sffamily\scriptsize\bfseries, text=mdInk] at (8.45,9.25) {Link to:};
+\draw[draw=mdGrid, fill=mdFill, rounded corners=2pt] (8.45,5.15) rectangle (11.15,9.0);
+\draw[fill=mdAccentSoft, draw=mdAccent, rounded corners=1.5pt] (8.55,8.25) rectangle (11.05,8.88);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, align=center] at (9.8,8.56) {Existing File or\\Web Page};
+\node[draw=mdGrid, fill=white, rounded corners=1.5pt, font=\sffamily\tiny, text width=2.25cm, align=center, minimum height=0.65cm] at (9.8,7.62) {Place in This\\Document};
+\node[draw=mdGrid, fill=white, rounded corners=1.5pt, font=\sffamily\tiny, text width=2.25cm, align=center, minimum height=0.65cm] at (9.8,6.72) {Create New\\Document};
+\node[draw=mdGrid, fill=white, rounded corners=1.5pt, font=\sffamily\tiny, text width=2.25cm, align=center, minimum height=0.58cm] at (9.8,5.88) {E-mail Address};
+\node[badge] (lbl1) at (10.95,9.15) {I};
+
+% Right fields: Text to display (II), ScreenTip (IV), Address (III)
+\node[anchor=west, font=\sffamily\scriptsize\bfseries, text=mdInk] at (11.4,9.2) {Text to display:};
+\draw[draw=mdAccent, fill=white, rounded corners=2pt] (11.4,8.48) rectangle (14.45,8.98);
+\node[anchor=west, font=\sffamily\tiny, text=mdInk] at (11.5,8.73) {Computing Portal};
+\node[badge] (lbl2) at (14.25,9.15) {II};
+
+\draw[draw=mdInk!70, fill=mdAmberSoft, rounded corners=2pt] (14.65,8.48) rectangle (16.15,8.98);
+\node[font=\sffamily\tiny\bfseries, text=mdAmber] at (15.4,8.73) {ScreenTip...};
+\node[badge] (lbl4) at (16.05,9.15) {IV};
+
+% Bookmarks preview box inside dialog
+\draw[draw=mdGrid, fill=mdFill, rounded corners=2pt] (11.4,6.4) rectangle (16.15,8.18);
+\node[anchor=north west, font=\sffamily\tiny\bfseries, text=mdMuted] at (11.55,8.05) {Bookmarks / Current Folder:};
+\node[anchor=west, font=\sffamily\tiny, text=mdInk] at (11.65,7.48) {-- Section\_1\_Intro (Bookmark)};
+\node[anchor=west, font=\sffamily\tiny, text=mdInk] at (11.65,7.05) {-- Table\_Results.xlsx};
+\node[anchor=west, font=\sffamily\tiny, text=mdInk] at (11.65,6.65) {-- Report\_Draft.docx};
+
+% Address bar (III)
+\node[anchor=west, font=\sffamily\scriptsize\bfseries, text=mdInk] at (11.4,6.0) {Address:};
+\draw[draw=mdAccent, fill=white, rounded corners=2pt] (11.4,5.22) rectangle (16.15,5.74);
+\node[anchor=west, font=\sffamily\tiny, text=mdAccent] at (11.5,5.48) {https://www.waecgh.org};
+\node[badge] (lbl3) at (16.05,5.92) {III};
+
+% OK / Cancel buttons & Ctrl+Click tip
+\draw[fill=mdAccent, draw=mdAccent, rounded corners=2pt] (13.3,4.42) rectangle (14.65,4.88);
+\node[font=\sffamily\scriptsize\bfseries, text=white] at (13.97,4.65) {OK};
+\draw[fill=mdFill, draw=mdGrid, rounded corners=2pt] (14.8,4.42) rectangle (16.15,4.88);
+\node[font=\sffamily\scriptsize, text=mdInk] at (15.47,4.65) {Cancel};
+\node[anchor=west, font=\sffamily\tiny, text=mdGreen] at (8.45,3.92) {\textbf{Tip:} Hold \textbf{Ctrl + Click} in Word to follow a hyperlink; hover to see its \textbf{ScreenTip}.};
+
+% ============================================================================
+% RIGHT BOTTOM: EMBEDDED VS LINKED OBJECT
+% ============================================================================
+\draw[draw=mdInk!70, fill=mdFill, rounded corners=4pt, line width=0.9pt] (8.2,0) rectangle (16.4,3.3);
+\node[anchor=west, font=\sffamily\small\bfseries, text=mdAccent] at (8.45,2.95) {PART 4: Embedded vs Linked Object (OLE)};
+
+% Embedded Box
+\draw[fill=white, draw=mdAccent, rounded corners=2pt] (8.45,0.35) rectangle (12.15,2.55);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (10.3,2.32) {Embedded Object};
+\draw[fill=mdAccentSoft, draw=mdAccent, rounded corners=1.5pt] (9.1,1.35) rectangle (11.5,2.05);
+\node[font=\sffamily\tiny\bfseries, text=mdInk] at (10.3,1.7) {Chart stored inside .docx};
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (10.3,0.82) {Larger file; works offline;\\does \textbf{not} auto-update};
+
+% Linked Box
+\draw[fill=white, draw=mdGreen, rounded corners=2pt] (12.45,0.35) rectangle (16.15,2.55);
+\node[font=\sffamily\scriptsize\bfseries, text=mdGreen] at (14.3,2.32) {Linked (Link to file $\checkmark$)};
+\draw[fill=mdGreenSoft, draw=mdGreen, rounded corners=1.5pt] (12.6,1.42) rectangle (13.85,1.98);
+\node[font=\sffamily\tiny\bfseries] at (13.22,1.7) {.docx};
+\draw[fill=mdAmberSoft, draw=mdAmber, rounded corners=1.5pt] (14.65,1.42) rectangle (16.0,1.98);
+\node[font=\sffamily\tiny\bfseries] at (15.32,1.7) {Data.xlsx};
+\draw[->, mdGreen, line width=0.9pt] (13.88,1.7) -- (14.62,1.7);
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (14.3,0.82) {Smaller .docx; auto-updates;\\breaks if source moves};
+
+\end{tikzpicture}
+\end{document}

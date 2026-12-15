@@ -1,0 +1,95 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (7.0, 6.25)
+    {Survey Sampling: Biased vs Unbiased};
+
+  % Left Branch Header: Biased Convenience Sample (Ama Mereku Example)
+  \draw[draw=mdRed, fill=mdRed!10, rounded corners=3pt, line width=1.1pt]
+    (0.0, 4.90) rectangle (6.30, 5.70);
+  \node[font=\sffamily\small\bfseries, color=mdRed] at (3.15, 5.42)
+    {Biased Convenience Sample};
+  \node[font=\sffamily\scriptsize, color=mdMuted] at (3.15, 5.10)
+    {Sports Injury Magazine Survey};
+
+  \draw[md arrow, color=mdRed, line width=1pt] (3.15, 4.90) -- (3.15, 4.45);
+
+  \draw[draw=mdRed!70, fill=mdWhite, rounded corners=2pt, line width=0.9pt]
+    (0.15, 3.65) rectangle (6.15, 4.45);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk] at (3.15, 4.18)
+    {Sample: School Football Team Only};
+  \node[font=\sffamily\scriptsize, color=mdMuted] at (3.15, 3.85)
+    {Rushed; contact sport only};
+
+  \draw[md arrow, color=mdRed, line width=1pt] (3.15, 3.65) -- (3.15, 3.20);
+
+  \draw[draw=mdRed, fill=mdRed!14, rounded corners=2pt, line width=1pt]
+    (0.15, 2.35) rectangle (6.15, 3.20);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed] at (3.15, 2.90)
+    {Skewed High Injury Rate};
+  \node[font=\sffamily\scriptsize, color=mdInk] at (3.15, 2.55)
+    {Unrepresentative of whole school};
+
+  % Right Branch Header: Unbiased Stratified Sample
+  \draw[draw=mdGreen, fill=mdGreen!10, rounded corners=3pt, line width=1.1pt]
+    (7.70, 4.90) rectangle (14.00, 5.70);
+  \node[font=\sffamily\small\bfseries, color=mdGreen] at (10.85, 5.42)
+    {Unbiased Stratified Sample};
+  \node[font=\sffamily\scriptsize, color=mdMuted] at (10.85, 5.10)
+    {Improved Magazine Survey};
+
+  \draw[md arrow, color=mdGreen, line width=1pt] (10.85, 4.90) -- (10.85, 4.45);
+
+  \draw[draw=mdGreen!70, fill=mdWhite, rounded corners=2pt, line width=0.9pt]
+    (7.85, 3.65) rectangle (13.85, 4.45);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk] at (10.85, 4.18)
+    {Sample: Contact and Non-Contact Sports};
+  \node[font=\sffamily\scriptsize, color=mdMuted] at (10.85, 3.85)
+    {Football, athletics, tennis, volleyball};
+
+  \draw[md arrow, color=mdGreen, line width=1pt] (10.85, 3.65) -- (10.85, 3.20);
+
+  \draw[draw=mdGreen, fill=mdGreen!14, rounded corners=2pt, line width=1pt]
+    (7.85, 2.35) rectangle (13.85, 3.20);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdGreen] at (10.85, 2.90)
+    {Balanced True Injury Rate};
+  \node[font=\sffamily\scriptsize, color=mdInk] at (10.85, 2.55)
+    {Fair, accurate report};
+
+  % Bottom Band: Six Survey Bias & Ethics Checkpoints
+  \draw[draw=mdAccent, fill=mdFill, rounded corners=3pt, line width=1pt]
+    (0.0, -0.05) rectangle (14.00, 1.95);
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (7.0, 1.68)
+    {Six Survey Quality Checkpoints};
+  \draw[md thin, color=mdGrid] (0.25, 1.45) -- (13.75, 1.45);
+
+  % 6 concise pills (2 rows x 3 columns)
+  \draw[draw=mdGrid, fill=mdWhite, rounded corners=2pt, line width=0.7pt] (0.30, 0.78) rectangle (4.55, 1.32);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, anchor=west] at (0.42, 1.13) {1. Neutral Language};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (0.42, 0.90) {Avoid leading phrasing};
+
+  \draw[draw=mdGrid, fill=mdWhite, rounded corners=2pt, line width=0.7pt] (4.87, 0.78) rectangle (9.13, 1.32);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, anchor=west] at (4.99, 1.13) {2. Time and Timing};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (4.99, 0.90) {Sample varied times};
+
+  \draw[draw=mdGrid, fill=mdWhite, rounded corners=2pt, line width=0.7pt] (9.45, 0.78) rectangle (13.70, 1.32);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, anchor=west] at (9.57, 1.13) {3. Cost Efficiency};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (9.57, 0.90) {Random sample vs census};
+
+  \draw[draw=mdGrid, fill=mdWhite, rounded corners=2pt, line width=0.7pt] (0.30, 0.10) rectangle (4.55, 0.64);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, anchor=west] at (0.42, 0.45) {4. Privacy Protection};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (0.42, 0.22) {Keep personal data anonymous};
+
+  \draw[draw=mdGrid, fill=mdWhite, rounded corners=2pt, line width=0.7pt] (4.87, 0.10) rectangle (9.13, 0.64);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, anchor=west] at (4.99, 0.45) {5. Honest Ethics};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (4.99, 0.22) {Keep promised survey purpose};
+
+  \draw[draw=mdGrid, fill=mdWhite, rounded corners=2pt, line width=0.7pt] (9.45, 0.10) rectangle (13.70, 0.64);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent, anchor=west] at (9.57, 0.45) {6. Cultural Sensitivity};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (9.57, 0.22) {Respect beliefs and diets};
+
+\end{tikzpicture}
+\end{document}

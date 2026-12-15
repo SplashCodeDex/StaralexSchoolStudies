@@ -1,0 +1,99 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF5E6}
+\definecolor{cadGreen}{HTML}{1E6B3E}
+\definecolor{cadGreenSoft}{HTML}{E8F5ED}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadBorder}{HTML}{C5CDD8}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    stagebox/.style={
+        rectangle,
+        rounded corners=5pt,
+        line width=1.0pt,
+        text width=4.35cm,
+        minimum height=2.25cm,
+        align=center,
+        inner sep=6pt
+    }
+]
+
+% Title banner
+\node[font=\sffamily\bfseries\large, text=cadInk, anchor=west] at (-0.2, 7.65)
+    {Design \& Production Cycle for a Topical African Musical Work (NaCCA B9.2.2.2.4)};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (-0.2, 7.22)
+    {Six sequential stages from researching an urgent social issue to rehearsing, performing and refining the work.};
+
+% Stage Coordinates (2 rows x 3 cols)
+\node[stagebox, draw=cadBlue, fill=cadBlueSoft] (s1) at (2.3, 5.55) {%
+    {\footnotesize\bfseries\textcolor{cadBlue}{STAGE 1}}\\[2pt]
+    {\small\bfseries\textcolor{cadInk}{Research Topical Issue}}\\[3pt]
+    {\scriptsize\textcolor{cadMuted}{Identify urgent social problems:\\ \textit{galamsey}, sanitation, climate,\\ water/energy waste, pension, health}}%
+};
+
+\node[stagebox, draw=cadBlue, fill=cadBlueSoft] (s2) at (8.0, 5.55) {%
+    {\footnotesize\bfseries\textcolor{cadBlue}{STAGE 2}}\\[2pt]
+    {\small\bfseries\textcolor{cadInk}{Select African Models}}\\[3pt]
+    {\scriptsize\textcolor{cadMuted}{Study own \& African works across:\\ \textbf{Indigenous}, \textbf{Art Music} \& \textbf{Pop}\\ (highlife, choral, Afropop, folk)}}%
+};
+
+\node[stagebox, draw=cadTeal, fill=cadTealSoft] (s3) at (13.7, 5.55) {%
+    {\footnotesize\bfseries\textcolor{cadTeal}{STAGE 3}}\\[2pt]
+    {\small\bfseries\textcolor{cadInk}{Write Lyrics \& Song Form}}\\[3pt]
+    {\scriptsize\textcolor{cadMuted}{Draft clear sensitising message;\\ choose \textbf{Call-and-Response},\\ Verse--Chorus, AB, ABA or Ballad}}%
+};
+
+\node[stagebox, draw=cadTeal, fill=cadTealSoft] (s4) at (13.7, 1.35) {%
+    {\footnotesize\bfseries\textcolor{cadTeal}{STAGE 4}}\\[2pt]
+    {\small\bfseries\textcolor{cadInk}{Arrange Music Elements}}\\[3pt]
+    {\scriptsize\textcolor{cadMuted}{Compose melody, triads (I--IV--V),\\ ostinato, drum rhythm (2/4, 4/4),\\ tempo (\textit{Allegro/Largo}) \& dynamics}}%
+};
+
+\node[stagebox, draw=cadAmber, fill=cadAmberSoft] (s5) at (8.0, 1.35) {%
+    {\footnotesize\bfseries\textcolor{cadAmber}{STAGE 5}}\\[2pt]
+    {\small\bfseries\textcolor{cadInk}{Build Rehearsal Plan}}\\[3pt]
+    {\scriptsize\textcolor{cadMuted}{Allocate exact time \& roles for:\\ singing, drumming, dancing,\\ costume, props, lighting \& venue}}%
+};
+
+\node[stagebox, draw=cadGreen, fill=cadGreenSoft] (s6) at (2.3, 1.35) {%
+    {\footnotesize\bfseries\textcolor{cadGreen}{STAGE 6}}\\[2pt]
+    {\small\bfseries\textcolor{cadInk}{Perform \& Appraise}}\\[3pt]
+    {\scriptsize\textcolor{cadMuted}{Present live sensitising concert;\\ video-record, gather audience\\ feedback \& write appraisal report}}%
+};
+
+% Central Hub Strip (wide enough for crisp inner margin)
+\draw[rounded corners=4pt, draw=cadBorder, fill=white, line width=0.8pt]
+    (3.95, 2.98) rectangle (12.05, 3.92);
+\node[font=\sffamily\footnotesize\bfseries, text=cadBlue] at (8.0, 3.62)
+    {Goal: Promote Awareness \& Sensitise the Public};
+\node[font=\sffamily\scriptsize, text=cadMuted] at (8.0, 3.24)
+    {Indigenous Heritage \quad$\bullet$\quad Art Composition \quad$\bullet$\quad Popular Appeal};
+
+% Arrows connecting clockwise cycle
+\draw[->, line width=1.4pt, cadBlue] (s1.east) -- (s2.west);
+\draw[->, line width=1.4pt, cadBlue] (s2.east) -- (s3.west);
+\draw[->, line width=1.4pt, cadTeal] (s3.south) -- (s4.north)
+    node[midway, right=4pt, font=\sffamily\scriptsize\bfseries, text=cadTeal, text width=1.4cm, align=left] {Set to\\music};
+\draw[->, line width=1.4pt, cadAmber] (s4.west) -- (s5.east);
+\draw[->, line width=1.4pt, cadGreen] (s5.west) -- (s6.east);
+\draw[->, dashed, line width=1.3pt, cadGreen!85!black] (s6.north) -- (s1.south)
+    node[midway, left=4pt, font=\sffamily\scriptsize\bfseries, text=cadGreen!85!black, text width=1.4cm, align=right] {Reflect\\\& refine};
+
+% Subtle connectors to central hub
+\draw[dotted, line width=0.8pt, cadMuted] (8.0, 4.38) -- (8.0, 3.92);
+\draw[dotted, line width=0.8pt, cadMuted] (8.0, 2.52) -- (8.0, 2.98);
+
+\end{tikzpicture}
+\end{document}

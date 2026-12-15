@@ -1,0 +1,132 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{helvet}
+\usepackage{amssymb}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+
+\definecolor{mdInk}{HTML}{1A1A1A}
+\definecolor{mdAccent}{HTML}{1F4E79}
+\definecolor{mdAccentSoft}{HTML}{D6E3F0}
+\definecolor{mdGreen}{HTML}{1E6B3E}
+\definecolor{mdGreenSoft}{HTML}{E6F4EC}
+\definecolor{mdAmber}{HTML}{9A6700}
+\definecolor{mdAmberSoft}{HTML}{FFF6DF}
+\definecolor{mdFill}{HTML}{F4F7FB}
+\definecolor{mdGrid}{HTML}{B8C4D4}
+\definecolor{mdMuted}{HTML}{4A5568}
+
+\begin{document}
+\begin{tikzpicture}[
+    line width=0.75pt,
+    font=\sffamily\small,
+    >=Stealth,
+    snode/.style={draw=mdAccent, fill=mdAccentSoft, rounded corners=2.5pt, minimum width=1.75cm, minimum height=0.68cm, align=center, font=\sffamily\scriptsize\bfseries, text=mdInk},
+    cbox/.style={draw=mdGrid, fill=white, rounded corners=3pt, line width=0.8pt}
+]
+
+% ============================================================================
+% LEFT PANEL: SMARTART TEXT PANE <-> LIVE DIAGRAM SYNC
+% ============================================================================
+\draw[draw=mdAccent, fill=mdFill, rounded corners=4pt, line width=1pt] (0,2.55) rectangle (9.2,9.8);
+\node[anchor=west, font=\sffamily\small\bfseries, text=mdAccent] at (0.25,9.42) {PART 1: SmartArt Text Pane \& Live Hierarchy Sync};
+
+% Text Pane Window
+\draw[draw=mdInk!70, fill=white, rounded corners=2pt] (0.3,3.65) rectangle (4.05,8.85);
+\draw[fill=mdAccentSoft, draw=mdInk!40] (0.3,8.32) rectangle (4.05,8.85);
+\node[anchor=west, font=\sffamily\scriptsize\bfseries, text=mdAccent] at (0.45,8.58) {Type your text here};
+\node[draw=mdAccent, fill=white, rounded corners=1.5pt, font=\sffamily\scriptsize\bfseries, text=mdAccent, inner sep=2pt] (tog) at (3.8,8.58) {$<$};
+
+% Bulleted Outline inside Text Pane
+\node[anchor=west, font=\sffamily\scriptsize\bfseries, text=mdInk] at (0.45,7.75) {$\bullet$ Head Teacher};
+\node[anchor=west, font=\sffamily\scriptsize, text=mdInk] at (0.85,7.05) {$\bullet$ Assistant Head};
+\node[anchor=west, font=\sffamily\scriptsize, text=mdMuted] at (1.30,6.35) {$\bullet$ Computing Dept.};
+\node[anchor=west, font=\sffamily\scriptsize, text=mdMuted] at (1.30,5.65) {$\bullet$ Science Dept.};
+
+% Promote / Demote callouts inside Text Pane
+\draw[fill=mdAmberSoft, draw=mdAmber, rounded corners=2pt] (0.48,3.85) rectangle (3.88,5.12);
+\node[font=\sffamily\tiny\bfseries, text=mdAmber, align=left] at (2.18,4.78) {Outline Level Shortcuts:};
+\node[font=\sffamily\tiny, text=mdInk, align=left] at (2.18,4.38) {\textbf{Tab} = Demote (indent 1 level lower)};
+\node[font=\sffamily\tiny, text=mdInk, align=left] at (2.18,4.05) {\textbf{Shift+Tab} = Promote (move 1 level up)};
+
+% Bidirectional Sync Arrows
+\draw[<->, mdGreen, line width=1.2pt] (4.18,6.7) -- (5.05,6.7);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, align=center] at (4.62,7.15) {Live\\Sync};
+
+% Rendered SmartArt Hierarchy Graphic
+\draw[draw=mdGrid, fill=white, rounded corners=2pt] (5.15,3.65) rectangle (8.95,8.85);
+\node[font=\sffamily\tiny\bfseries, text=mdMuted] at (7.05,8.6) {Rendered Hierarchy Graphic};
+
+\node[snode, fill=mdAccent, text=white] (ht) at (7.05,7.8) {Head Teacher};
+\node[snode] (ah) at (7.05,6.5) {Assistant Head};
+\node[snode, fill=mdGreenSoft, draw=mdGreen, minimum width=1.6cm] (cd) at (6.08,4.9) {Computing\\Dept.};
+\node[snode, fill=mdGreenSoft, draw=mdGreen, minimum width=1.6cm] (sd) at (8.02,4.9) {Science\\Dept.};
+
+\draw[mdInk, line width=0.8pt] (ht.south) -- (ah.north);
+\draw[mdInk, line width=0.8pt] (ah.south) -- (7.05,5.75);
+\draw[mdInk, line width=0.8pt] (6.08,5.75) -- (8.02,5.75);
+\draw[mdInk, line width=0.8pt] (6.08,5.75) -- (cd.north);
+\draw[mdInk, line width=0.8pt] (8.02,5.75) -- (sd.north);
+
+\node[font=\sffamily\tiny, text=mdMuted] at (4.6,3.05) {Click the \textbf{Text Pane} arrow ($<$) on the graphic's left border if the pane is hidden.};
+
+% ============================================================================
+% RIGHT PANEL: FOUR CORE SMARTART CATEGORIES
+% ============================================================================
+\draw[draw=mdInk!70, fill=mdFill, rounded corners=4pt, line width=0.9pt] (9.5,2.55) rectangle (16.4,9.8);
+\node[anchor=west, font=\sffamily\small\bfseries, text=mdAccent] at (9.75,9.42) {PART 2: Core SmartArt Categories};
+
+% Card 1: List
+\draw[cbox] (9.75,6.15) rectangle (12.85,8.95);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (11.3,8.68) {1. List};
+\draw[fill=mdAccentSoft, draw=mdAccent, rounded corners=1.5pt] (10.2,7.95) rectangle (12.4,8.3);
+\draw[fill=mdAccentSoft, draw=mdAccent, rounded corners=1.5pt] (10.2,7.45) rectangle (12.4,7.8);
+\draw[fill=mdAccentSoft, draw=mdAccent, rounded corners=1.5pt] (10.2,6.95) rectangle (12.4,7.3);
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (11.3,6.48) {Non-sequential items\\(e.g. Lab Safety Rules)};
+
+% Card 2: Process
+\draw[cbox] (13.05,6.15) rectangle (16.15,8.95);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (14.6,8.68) {2. Process};
+\draw[fill=mdGreenSoft, draw=mdGreen, rounded corners=1.5pt] (13.25,7.45) rectangle (13.95,7.95);
+\node[font=\sffamily\tiny\bfseries] at (13.6,7.7) {1};
+\draw[fill=mdGreenSoft, draw=mdGreen, rounded corners=1.5pt] (14.25,7.45) rectangle (14.95,7.95);
+\node[font=\sffamily\tiny\bfseries] at (14.6,7.7) {2};
+\draw[fill=mdGreenSoft, draw=mdGreen, rounded corners=1.5pt] (15.25,7.45) rectangle (15.95,7.95);
+\node[font=\sffamily\tiny\bfseries] at (15.6,7.7) {3};
+\draw[->, mdGreen, line width=0.8pt] (13.97,7.7) -- (14.23,7.7);
+\draw[->, mdGreen, line width=0.8pt] (14.97,7.7) -- (15.23,7.7);
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (14.6,6.48) {Ordered step-by-step\\workflow ($1 \rightarrow 2 \rightarrow 3$)};
+
+% Card 3: Cycle
+\draw[cbox] (9.75,3.0) rectangle (12.85,5.9);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (11.3,5.62) {3. Cycle};
+\node[circle, draw=mdAmber, fill=mdAmberSoft, minimum size=0.52cm, font=\sffamily\tiny\bfseries] (c1) at (11.3,5.0) {A};
+\node[circle, draw=mdAmber, fill=mdAmberSoft, minimum size=0.52cm, font=\sffamily\tiny\bfseries] (c2) at (12.05,4.05) {B};
+\node[circle, draw=mdAmber, fill=mdAmberSoft, minimum size=0.52cm, font=\sffamily\tiny\bfseries] (c3) at (10.55,4.05) {C};
+\draw[->, mdAmber, line width=0.8pt] (c1) to[bend left=22] (c2);
+\draw[->, mdAmber, line width=0.8pt] (c2) to[bend left=22] (c3);
+\draw[->, mdAmber, line width=0.8pt] (c3) to[bend left=22] (c1);
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (11.3,3.32) {Continuous repeating\\loop (e.g. Water Cycle)};
+
+% Card 4: Hierarchy
+\draw[cbox] (13.05,3.0) rectangle (16.15,5.9);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (14.6,5.62) {4. Hierarchy};
+\draw[fill=mdAccentSoft, draw=mdAccent, rounded corners=1.5pt] (14.1,4.82) rectangle (15.1,5.2);
+\draw[fill=mdAccentSoft, draw=mdAccent, rounded corners=1.5pt] (13.4,3.88) rectangle (14.3,4.25);
+\draw[fill=mdAccentSoft, draw=mdAccent, rounded corners=1.5pt] (14.9,3.88) rectangle (15.8,4.25);
+\draw[mdInk] (14.6,4.82) -- (14.6,4.55);
+\draw[mdInk] (13.85,4.55) -- (15.35,4.55);
+\draw[mdInk] (13.85,4.55) -- (13.85,4.25);
+\draw[mdInk] (15.35,4.55) -- (15.35,4.25);
+\node[font=\sffamily\tiny, text=mdMuted, align=center] at (14.6,3.32) {Reporting tree /\\organisation chart};
+
+% ============================================================================
+% BOTTOM STRIP: ALL 8 CATEGORIES + CONTEXTUAL TABS
+% ============================================================================
+\draw[draw=mdGrid, fill=white, rounded corners=3pt, line width=0.8pt] (0,0) rectangle (16.4,2.25);
+\node[anchor=west, font=\sffamily\scriptsize\bfseries, text=mdAccent] at (0.3,1.88) {Complete SmartArt Gallery Categories \& Contextual Ribbon Tabs:};
+\node[anchor=west, font=\sffamily\scriptsize, text=mdInk] at (0.3,1.32) {\textbf{8 Categories:}  List  $\bullet$  Process  $\bullet$  Cycle  $\bullet$  Hierarchy  $\bullet$  Relationship  $\bullet$  Matrix  $\bullet$  Pyramid  $\bullet$  Picture};
+\node[anchor=west, font=\sffamily\scriptsize, text=mdInk] at (0.3,0.78) {\textbf{When selected, two contextual tabs appear:}  \textbf{SmartArt Design} (Add Shape, Promote/Demote, Change Colours, Layouts)  \&  \textbf{Format}};
+\node[anchor=west, font=\sffamily\tiny, text=mdMuted] at (0.3,0.3) {Matrix = parts to a whole in quadrants  |  Pyramid = proportional layers from base to top  |  Relationship = connections (e.g. Venn)};
+
+\end{tikzpicture}
+\end{document}

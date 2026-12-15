@@ -1,0 +1,46 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\newcommand{\ghc}{\textsf{GH\ooalign{C\cr\hfil\rule[-0.18ex]{0.065em}{1.68ex}\hfil\cr}}}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (5.9, 3.08)
+    {Simple Interest Timeline Model ($P = \text{\ghc}\,4{,}500,\; R = 3\%\text{ p.a.},\; T = 5\text{ years}$)};
+
+  % Principal block
+  \draw[md accent fill, line width=1pt] (0, 0.5) rectangle (4.5, 1.8);
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (2.25, 1.35) {Principal ($P$)};
+  \node[font=\sffamily\small, color=mdInk] at (2.25, 0.88) {\text{\ghc}\,4{,}500.00};
+
+  % 5 equal yearly interest blocks (width 1.46 each: 4.5 to 11.8)
+  \foreach \i/\x in {1/4.50, 2/5.96, 3/7.42, 4/8.88, 5/10.34} {
+    \draw[draw=mdGreen, fill=mdGreen!14, line width=0.9pt] (\x, 0.5) rectangle (\x+1.46, 1.8);
+    \node[font=\sffamily\scriptsize\bfseries, color=mdGreen] at (\x+0.73, 1.38) {Year \i};
+    \node[font=\sffamily\footnotesize, color=mdInk] at (\x+0.73, 0.90) {$+135$};
+  }
+
+  % Top brace: 3-year simple interest
+  \draw[decorate, decoration={brace, amplitude=5pt, raise=4pt}, color=mdGreen, line width=0.9pt]
+    (4.50, 1.8) -- (8.88, 1.8)
+    node[midway, above=10pt, font=\sffamily\footnotesize\bfseries, color=mdGreen]
+    {3-Year Interest $= 3 \times 135 = \text{\ghc}\,405.00$};
+
+  % Bottom brace 1: 5-year simple interest
+  \draw[decorate, decoration={brace, amplitude=5pt, mirror, raise=4pt}, color=mdGreen, line width=0.9pt]
+    (4.50, 0.5) -- (11.80, 0.5)
+    node[midway, below=10pt, font=\sffamily\footnotesize\bfseries, color=mdGreen]
+    {5-Year Simple Interest ($I$) $= 5 \times 135 = \text{\ghc}\,675.00$};
+
+  % Formula strip cleanly under Principal with generous clearance
+  \node[font=\sffamily\scriptsize\itshape, color=mdMuted] at (2.10, -0.08)
+    {Yearly interest $= \dfrac{4500 \times 3}{100} = \text{\ghc}\,135$};
+
+  % Bottom brace 2: Total Amount A = P + I
+  \draw[decorate, decoration={brace, amplitude=6pt, mirror, raise=38pt}, color=mdAccent, line width=1pt]
+    (0, 0.5) -- (11.80, 0.5)
+    node[midway, below=46pt, font=\sffamily\small\bfseries, color=mdAccent]
+    {Total Amount after 5 Years ($A = P + I$) $= \text{\ghc}\,4{,}500 + \text{\ghc}\,675 = \text{\ghc}\,5{,}175.00$};
+
+\end{tikzpicture}
+\end{document}

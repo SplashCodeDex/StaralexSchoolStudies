@@ -1,0 +1,74 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (6.0, 4.15)
+    {Geometry Applications of Change of Subject (NaCCA B9.2.2.1.1 E.g.2)};
+
+  % ================= LEFT: TRIANGLE =================
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (2.7, 3.45) {(a) Triangle ($\text{Area} = 54\text{ cm}^2$)};
+
+  \coordinate (A) at (0.3, 0.7);
+  \coordinate (B) at (5.1, 0.7);
+  \coordinate (C) at (3.3, 2.9);
+  \coordinate (H) at (3.3, 0.7);
+
+  \draw[md shape fill, line width=1pt] (A) -- (B) -- (C) -- cycle;
+  % Altitude h
+  \draw[md accent, dashed, line width=1pt] (C) -- (H);
+  % Right-angle marker at H
+  \draw[md right angle] (3.3, 0.96) -- (3.56, 0.96) -- (3.56, 0.7);
+  % Height label
+  \node[font=\sffamily\normalsize\bfseries, color=mdRed, left=3pt] at (3.3, 1.80) {$h = ?$};
+
+  % Base dimension line
+  \draw[md thin, <->, >={Stealth[length=4pt]}] (0.3, 0.25) -- (5.1, 0.25);
+  \draw[md thin] (0.3, 0.40) -- (0.3, 0.12);
+  \draw[md thin] (5.1, 0.40) -- (5.1, 0.12);
+  \node[font=\sffamily\small\bfseries, color=mdInk, fill=white, inner sep=2pt] at (2.7, 0.25) {$b = 18\text{ cm}$};
+
+  % Formula note
+  \node[font=\sffamily\footnotesize, color=mdMuted] at (2.7, -0.35)
+    {$A = \frac{1}{2}bh \;\Longrightarrow\; h = \frac{2A}{b}$};
+
+  % Vertical divider
+  \draw[md thin, dashed, color=mdGrid] (6.2, -0.55) -- (6.2, 3.65);
+
+  % ================= RIGHT: CYLINDER =================
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (9.5, 3.45) {(b) Cylinder ($\text{Volume} = 330\text{ cm}^3,\; \pi = \frac{22}{7}$)};
+
+  % Cylinder body (center x=9.2, rx=1.35, ry=0.35, bottom y=0.85, top y=2.75)
+  \fill[mdFill] (7.85, 0.85) rectangle (10.55, 2.75);
+  % Bottom ellipse (back dashed, front solid)
+  \draw[md dashed, color=mdMuted] (10.55, 0.85) arc[start angle=0, end angle=180, x radius=1.35, y radius=0.35];
+  \draw[md, line width=1pt] (7.85, 0.85) arc[start angle=180, end angle=360, x radius=1.35, y radius=0.35];
+  % Sides
+  \draw[md, line width=1pt] (7.85, 0.85) -- (7.85, 2.75);
+  \draw[md, line width=1pt] (10.55, 0.85) -- (10.55, 2.75);
+  % Top ellipse
+  \draw[md, fill=mdAccentSoft!45, line width=1pt] (9.2, 2.75) ellipse [x radius=1.35, y radius=0.35];
+  % Central vertical axis
+  \draw[md dashed, color=mdAccent, line width=0.8pt] (9.2, 0.85) -- (9.2, 2.75);
+  % Right-angle mark at base center
+  \draw[md right angle] (9.2, 1.07) -- (9.42, 1.07) -- (9.42, 0.85);
+  % Base diameter dashed chord
+  \draw[md thin, color=mdInk] (7.85, 0.85) -- (10.55, 0.85);
+
+  % Height dimension arrow on right
+  \draw[md thin, <->, >={Stealth[length=4pt]}, color=mdRed] (11.05, 0.85) -- (11.05, 2.75);
+  \node[font=\sffamily\normalsize\bfseries, color=mdRed, right=3pt] at (11.05, 1.80) {$h = ?$};
+
+  % Diameter dimension arrow below
+  \draw[md thin, <->, >={Stealth[length=4pt]}] (7.85, 0.25) -- (10.55, 0.25);
+  \draw[md thin] (7.85, 0.40) -- (7.85, 0.12);
+  \draw[md thin] (10.55, 0.40) -- (10.55, 0.12);
+  \node[font=\sffamily\small\bfseries, color=mdInk, fill=white, inner sep=2pt] at (9.2, 0.25) {$d = 10\text{ cm}$};
+
+  % Formula note
+  \node[font=\sffamily\footnotesize, color=mdMuted] at (9.5, -0.35)
+    {$V = \pi r^2 h \;\Longrightarrow\; h = \frac{V}{\pi r^2}$ \;(with $r = 5\text{ cm}$)};
+
+\end{tikzpicture}
+\end{document}

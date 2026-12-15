@@ -1,0 +1,103 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (6.4, 5.75)
+    {Outlier Effect: Bulb Lifespans ($n=5$)};
+
+  % Coordinate mapping: h in [60, 310] -> x = (h - 60) / 25.0 (0 to 10.0 cm)
+  % Key positions:
+  % 70 -> 0.40, 100 -> 1.60, 150 -> 3.60, 176 -> 4.64, 190 -> 5.20
+  % 200 -> 5.60, 210 -> 6.00, 218 -> 6.32, 250 -> 7.60, 300 -> 9.60
+
+  % =========================================================================
+  % TRACK 1 (Top, y = 4.20): Original Balanced Set (190, 200, 200, 200, 210)
+  % =========================================================================
+  \draw[draw=mdGrid, fill=mdFill, rounded corners=2pt, line width=0.6pt]
+    (-0.20, 3.68) rectangle (13.45, 5.25);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, anchor=west]
+    at (0.00, 5.00) {Case A: Original Balanced Data};
+  \draw[md thin, color=mdMuted] (0.0, 4.14) -- (10.0, 4.14);
+
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.20, 4.32) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 4.32) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 4.55) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 4.78) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (6.00, 4.32) {};
+
+  % Mean & Median pin at 200
+  \draw[color=mdGreen, line width=1.1pt] (5.60, 4.02) -- (5.60, 4.14);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen] at (5.60, 3.88) {Mean = Median = 200};
+
+  % Summary on right
+  \node[font=\sffamily\scriptsize\bfseries, color=mdInk, anchor=west] at (10.30, 4.80) {Mean: 200 h};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, anchor=west] at (10.30, 4.48) {Median: 200 h};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (10.30, 4.16) {Mode 200 h, Range 20};
+
+  % =========================================================================
+  % TRACK 2 (Middle, y = 2.40): High Outlier Added (190, 200, 200, 200, 300)
+  % =========================================================================
+  \draw[draw=mdGrid, fill=mdFill, rounded corners=2pt, line width=0.6pt]
+    (-0.20, 1.88) rectangle (13.45, 3.45);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed, anchor=west]
+    at (0.00, 3.20) {Case B: High Outlier (300 h)};
+  \draw[md thin, color=mdMuted] (0.0, 2.34) -- (10.0, 2.34);
+
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.20, 2.52) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 2.52) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 2.75) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 2.98) {};
+  \node[circle, fill=mdRed, inner sep=0pt, minimum size=6pt] at (9.60, 2.52) {};
+  \node[above=4pt, font=\sffamily\scriptsize\bfseries, color=mdRed] at (9.60, 2.52) {300 h};
+
+  % Mean shift arrow 200 -> 218
+  \draw[md arrow, color=mdRed, line width=1.1pt] (5.60, 2.13) -- (6.32, 2.13);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdRed, anchor=west] at (6.42, 2.13) {Mean = 218 (+18)};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, anchor=east] at (5.50, 2.13) {Median = 200};
+
+  % Summary on right
+  \node[font=\sffamily\scriptsize\bfseries, color=mdRed, anchor=west] at (10.30, 3.00) {Mean: 218 h (+18)};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, anchor=west] at (10.30, 2.68) {Median: 200 h (same)};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (10.30, 2.36) {Mode 200 h, Range 110};
+
+  % =========================================================================
+  % TRACK 3 (Bottom, y = 0.60): Low Outlier Added (70, 200, 200, 200, 210)
+  % =========================================================================
+  \draw[draw=mdGrid, fill=mdFill, rounded corners=2pt, line width=0.6pt]
+    (-0.20, 0.08) rectangle (13.45, 1.65);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed, anchor=west]
+    at (0.00, 1.40) {Case C: Low Outlier (70 h)};
+  \draw[md thin, color=mdMuted] (0.0, 0.54) -- (10.0, 0.54);
+
+  \node[circle, fill=mdRed, inner sep=0pt, minimum size=6pt] at (0.40, 0.72) {};
+  \node[above=4pt, font=\sffamily\scriptsize\bfseries, color=mdRed] at (0.40, 0.72) {70 h};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 0.72) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 0.95) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (5.60, 1.18) {};
+  \node[circle, fill=mdAccent, inner sep=0pt, minimum size=5pt] at (6.00, 0.72) {};
+
+  % Mean shift arrow 200 -> 176
+  \draw[md arrow, color=mdRed, line width=1.1pt] (5.60, 0.33) -- (4.64, 0.33);
+  \node[font=\sffamily\scriptsize\bfseries, color=mdRed, anchor=east] at (4.54, 0.33) {Mean = 176 (-24)};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, anchor=west] at (5.70, 0.33) {Median = 200};
+
+  % Summary on right
+  \node[font=\sffamily\scriptsize\bfseries, color=mdRed, anchor=west] at (10.30, 1.20) {Mean: 176 h (-24)};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen, anchor=west] at (10.30, 0.88) {Median: 200 h (same)};
+  \node[font=\sffamily\scriptsize, color=mdMuted, anchor=west] at (10.30, 0.56) {Mode 200 h, Range 140};
+
+  % =========================================================================
+  % SHARED HORIZONTAL NUMBER LINE AXIS AT BOTTOM
+  % =========================================================================
+  \draw[md axis, line width=0.9pt] (-0.15, -0.35) -- (10.35, -0.35);
+  \foreach \h/\x in {70/0.40, 100/1.60, 150/3.60, 200/5.60, 250/7.60, 300/9.60} {
+    \draw[md tick] (\x, -0.27) -- (\x, -0.43);
+    \node[below=3pt, font=\sffamily\footnotesize, color=mdInk] at (\x, -0.43) {\h};
+  }
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk] at (5.00, -1.05)
+    {Bulb Lifespan (hours)};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,67 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % ================= (i) SQUARE PYRAMID NET (BECE 2008/2011) =================
+  \begin{scope}[shift={(0,0)}]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (0, 2.35) {(i) Net A};
+    \def\s{0.68}
+    \def\h{0.98}
+    \fill[mdAccentSoft!65] (-\s,-\s) rectangle (\s,\s);
+    \fill[mdFill] (-\s,\s) -- (0,\s+\h) -- (\s,\s) -- cycle;
+    \fill[mdFill] (-\s,-\s) -- (0,-\s-\h) -- (\s,-\s) -- cycle;
+    \fill[mdFill] (\s,-\s) -- (\s+\h,0) -- (\s,\s) -- cycle;
+    \fill[mdFill] (-\s,-\s) -- (-\s-\h,0) -- (-\s,\s) -- cycle;
+
+    \draw[md, line width=1pt] (-\s,-\s) rectangle (\s,\s);
+    \draw[md, line width=1pt] (-\s,\s) -- (0,\s+\h) -- (\s,\s);
+    \draw[md, line width=1pt] (-\s,-\s) -- (0,-\s-\h) -- (\s,-\s);
+    \draw[md, line width=1pt] (\s,-\s) -- (\s+\h,0) -- (\s,\s);
+    \draw[md, line width=1pt] (-\s,-\s) -- (-\s-\h,0) -- (-\s,\s);
+  \end{scope}
+
+  % ================= (ii) TRIANGULAR PYRAMID NET (BECE 1997 Q6) =================
+  \begin{scope}[shift={(3.9,0)}]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (0, 2.35) {(ii) Net B};
+    % Large inverted triangle with 4 congruent equilateral triangles
+    \coordinate (TL) at (-1.45, 1.05);
+    \coordinate (TR) at (1.45, 1.05);
+    \coordinate (BOT) at (0, -1.46);
+    \coordinate (M1) at (0, 1.05);
+    \coordinate (M2) at (-0.725, -0.205);
+    \coordinate (M3) at (0.725, -0.205);
+
+    \fill[mdFill] (TL) -- (TR) -- (BOT) -- cycle;
+    \fill[mdAccentSoft!65] (M1) -- (M2) -- (M3) -- cycle;
+
+    \draw[md, line width=1pt] (TL) -- (TR) -- (BOT) -- cycle;
+    \draw[md, line width=1pt] (M1) -- (M2) -- (M3) -- cycle;
+  \end{scope}
+
+  % ================= (iii) CONE SECTOR NET (BECE 1996 Q39) =================
+  \begin{scope}[shift={(7.7,0)}]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (0, 2.35) {(iii) Net C};
+    \coordinate (Apex) at (0, 1.25);
+    \fill[mdFill] (Apex) -- (-1.35, -0.35) arc[start angle=229.8, end angle=310.2, radius=2.09] -- cycle;
+    \draw[md, line width=1pt] (Apex) -- (-1.35, -0.35) arc[start angle=229.8, end angle=310.2, radius=2.09] -- cycle;
+  \end{scope}
+
+  % ================= (iv) TRIANGULAR PRISM NET (NaCCA E.g.2) =================
+  \begin{scope}[shift={(11.5,0)}]
+    \node[font=\sffamily\small\bfseries, color=mdAccent] at (0, 2.35) {(iv) Net D};
+    % 3 congruent rectangles horizontally: x in [-1.35,-0.45], [-0.45,0.45], [0.45,1.35], y in [-0.75, 0.75]
+    % Equilateral triangles on middle rectangle top & bottom (side 0.9, height 0.78)
+    \fill[mdFill] (-1.35, -0.75) rectangle (1.35, 0.75);
+    \fill[mdAccentSoft!65] (-0.45, 0.75) -- (0, 1.53) -- (0.45, 0.75) -- cycle;
+    \fill[mdAccentSoft!65] (-0.45, -0.75) -- (0, -1.53) -- (0.45, -0.75) -- cycle;
+
+    \draw[md, line width=1pt] (-1.35, -0.75) rectangle (1.35, 0.75);
+    \draw[md dashed, color=mdMuted] (-0.45, -0.75) -- (-0.45, 0.75);
+    \draw[md dashed, color=mdMuted] (0.45, -0.75) -- (0.45, 0.75);
+    \draw[md, line width=1pt] (-0.45, 0.75) -- (0, 1.53) -- (0.45, 0.75);
+    \draw[md, line width=1pt] (-0.45, -0.75) -- (0, -1.53) -- (0.45, -0.75);
+  \end{scope}
+
+\end{tikzpicture}
+\end{document}

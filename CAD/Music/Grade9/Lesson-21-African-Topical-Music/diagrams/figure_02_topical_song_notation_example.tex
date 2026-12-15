@@ -1,0 +1,184 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadMuted}{HTML}{555555}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth
+]
+
+% Notehead macros (staff line spacing dy = 0.34, half-step = 0.17)
+% Crotchet stem up (below 3rd line)
+\newcommand{\crotchetUp}[2]{%
+    \fill[cadInk, rotate around={20:(#1,#2)}] (#1,#2) ellipse (0.15 and 0.10);
+    \draw[line width=1.05pt, cadInk] (#1+0.135, #2+0.02) -- (#1+0.135, #2+0.96);
+}
+% Crotchet stem down (on or above 3rd line)
+\newcommand{\crotchetDown}[2]{%
+    \fill[cadInk, rotate around={20:(#1,#2)}] (#1,#2) ellipse (0.15 and 0.10);
+    \draw[line width=1.05pt, cadInk] (#1-0.135, #2-0.02) -- (#1-0.135, #2-0.96);
+}
+% Minim stem up
+\newcommand{\minimUp}[2]{%
+    \fill[white, rotate around={20:(#1,#2)}] (#1,#2) ellipse (0.15 and 0.10);
+    \draw[line width=1.2pt, cadInk, rotate around={20:(#1,#2)}] (#1,#2) ellipse (0.15 and 0.10);
+    \draw[line width=1.05pt, cadInk] (#1+0.135, #2+0.02) -- (#1+0.135, #2+0.96);
+}
+% Minim stem down
+\newcommand{\minimDown}[2]{%
+    \fill[white, rotate around={20:(#1,#2)}] (#1,#2) ellipse (0.15 and 0.10);
+    \draw[line width=1.2pt, cadInk, rotate around={20:(#1,#2)}] (#1,#2) ellipse (0.15 and 0.10);
+    \draw[line width=1.05pt, cadInk] (#1-0.135, #2-0.02) -- (#1-0.135, #2-0.96);
+}
+% Quaver notehead only (for custom beaming)
+\newcommand{\noteHead}[2]{%
+    \fill[cadInk, rotate around={20:(#1,#2)}] (#1,#2) ellipse (0.145 and 0.095);
+}
+
+% Title & Subtitle
+\node[font=\sffamily\bfseries\large, text=cadInk, anchor=west] at (0, 3.65)
+    {Topical Song Notation Example: ``Save Our Rivers'' (C Major, Call-and-Response)};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 3.22)
+    {4-bar sensitisation chorus combining a Lead Vocal Call (Bars 1--2) and Group Chorus Response (Bars 3--4) over triads I--IV--V--I.};
+
+% Background subtle shading for Lead Call (Bars 1-2) and Chorus Response (Bars 3-4)
+\fill[cadBlueSoft, rounded corners=3pt] (2.40, -1.75) rectangle (9.65, 2.38);
+\fill[cadTealSoft, rounded corners=3pt] (9.75, -1.75) rectangle (17.20, 2.38);
+
+% Section brackets above staff
+\draw[decorate, decoration={brace, amplitude=5pt}, line width=0.9pt, cadBlue]
+    (2.55, 2.15) -- (9.50, 2.15)
+    node[midway, above=5pt, font=\sffamily\footnotesize\bfseries, text=cadBlue]
+    {LEAD CALL (Soloist --- Bars 1--2)};
+
+\draw[decorate, decoration={brace, amplitude=5pt}, line width=0.9pt, cadTeal]
+    (9.90, 2.15) -- (17.05, 2.15)
+    node[midway, above=5pt, font=\sffamily\footnotesize\bfseries, text=cadTeal]
+    {CHORUS RESPONSE (All Voices --- Bars 3--4)};
+
+% Tempo marking above bar 1
+\node[font=\sffamily\bfseries\small\itshape, text=cadInk, anchor=west] at (2.45, 1.78) {Moderato};
+
+% Staff lines at y = 0, 0.34, 0.68, 1.02, 1.36 (E4, G4, B4, D5, F5)
+\def\staffL{0.0}
+\def\staffR{17.20}
+\foreach \k in {0,1,2,3,4} {
+    \draw[line width=0.65pt, cadInk!85] (\staffL, \k*0.34) -- (\staffR, \k*0.34);
+}
+% Opening barline & Barlines at x = 6.00, 9.70, 13.45, and Final Double Barline at 17.20
+\draw[line width=0.95pt, cadInk] (0, 0) -- (0, 1.36);
+\draw[line width=0.8pt, cadInk] (6.00, 0) -- (6.00, 1.36);
+\draw[line width=0.8pt, cadInk] (9.70, 0) -- (9.70, 1.36);
+\draw[line width=0.8pt, cadInk] (13.45, 0) -- (13.45, 1.36);
+\draw[line width=0.7pt, cadInk] (17.06, 0) -- (17.06, 1.36);
+\draw[line width=2.2pt, cadInk] (17.20, 0) -- (17.20, 1.36);
+
+% Treble Clef (G-clef) centred on line 2 (G4 = 0.34)
+\begin{scope}[shift={(0.65, 0.34)}, scale=0.94]
+    \draw[line width=1.45pt, cadInk, line cap=round, line join=round]
+        (0.05, -0.02)
+        .. controls (0.24, 0.02) and (0.28, 0.25) .. (0.04, 0.34)
+        .. controls (-0.24, 0.42) and (-0.36, 0.14) .. (-0.28, -0.10)
+        .. controls (-0.18, -0.34) and (0.24, -0.36) .. (0.34, -0.08)
+        .. controls (0.44, 0.24) and (0.14, 0.62) .. (-0.06, 0.92)
+        .. controls (-0.20, 1.14) and (-0.14, 1.42) .. (0.02, 1.46)
+        .. controls (0.16, 1.48) and (0.20, 1.18) .. (0.04, 0.88)
+        -- (-0.06, -0.64)
+        .. controls (-0.09, -0.78) and (-0.24, -0.82) .. (-0.28, -0.70);
+    \fill[cadInk] (-0.27, -0.68) circle (0.075);
+\end{scope}
+
+% Time Signature 4/4
+\node[font=\rmfamily\bfseries\Large, text=cadInk] at (1.58, 1.02) {4};
+\node[font=\rmfamily\bfseries\Large, text=cadInk] at (1.58, 0.34) {4};
+
+% ---------------- BAR 1 (I: C-E-G): E4(1) E4(1) G4(1) G4(1) ----------------
+\crotchetUp{2.75}{0.00}
+\crotchetUp{3.58}{0.00}
+\crotchetUp{4.41}{0.34}
+\crotchetUp{5.24}{0.34}
+
+% ---------------- BAR 2 (IV: F-A-C): A4(1) A4(1) F4(2) ----------------
+\crotchetUp{6.65}{0.51}
+\crotchetUp{7.65}{0.51}
+\minimUp{8.70}{0.17}
+
+% ---------------- BAR 3 (V: G-B-D): G4(1) [A4(1/2) B4(1/2)] D5(1) B4(1) ----------------
+\crotchetUp{10.30}{0.34}
+% Beamed pair A4 (0.51) and B4 (0.68) with stems DOWN for clean beam below/above?
+% Note A4 is space 2, B4 is line 3 -> beamed pair with B4 takes stems DOWN (or UP if A4 leads).
+% Drawing both stems UP to a clear rising beam above keeps stem direction neat & readable!
+\noteHead{11.02}{0.51}
+\noteHead{11.58}{0.68}
+\draw[line width=1.0pt, cadInk] (11.02+0.13, 0.53) -- (11.02+0.13, 1.46);
+\draw[line width=1.0pt, cadInk] (11.58+0.13, 0.70) -- (11.58+0.13, 1.62);
+\draw[line width=2.8pt, cadInk] (11.02+0.125, 1.46) -- (11.58+0.135, 1.62);
+
+\crotchetDown{12.22}{1.02}
+\crotchetDown{12.90}{0.68}
+
+% ---------------- BAR 4 (I: C-E-G): C5(1) G4(1) C5(2) ----------------
+\crotchetDown{14.10}{0.85}
+\crotchetUp{14.95}{0.34}
+\minimDown{15.95}{0.85}
+
+% Fermata over final C5 minim
+\draw[line width=1.1pt, cadRed] (15.70, 1.50) arc[start angle=180, end angle=0, radius=0.25];
+\fill[cadRed] (15.95, 1.58) circle (0.045);
+
+% ---------------- ROW LABELS BELOW STAFF ----------------
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=cadMuted] at (2.25, -0.45) {Dynamics:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=cadMuted] at (2.25, -0.82) {Lyrics:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=cadMuted] at (2.25, -1.16) {Solfa:};
+\node[font=\sffamily\bfseries\scriptsize, anchor=east, text=cadMuted] at (2.25, -1.52) {Harmony:};
+
+% Dynamics row (y = -0.45)
+\node[font=\rmfamily\bfseries\itshape\small, text=cadBlue] at (2.75, -0.45) {mf};
+% Crescendo hairpin across Bar 3
+\draw[line width=0.9pt, cadRed] (10.20, -0.45) -- (13.10, -0.35);
+\draw[line width=0.9pt, cadRed] (10.20, -0.45) -- (13.10, -0.55);
+\node[font=\sffamily\tiny\itshape, text=cadRed] at (11.65, -0.25) {cresc.};
+\node[font=\rmfamily\bfseries\itshape\small, text=cadRed] at (14.10, -0.45) {f};
+
+% Lyrics row (y = -0.82)
+\foreach \x/\w in {
+    2.75/{Save}, 3.58/{our}, 4.41/{riv-}, 5.24/{ers,},
+    6.65/{keep}, 7.65/{them}, 8.70/{clean!},
+    10.30/{Stop}, 11.02/{ga-}, 11.58/{lam-}, 12.22/{sey}, 12.90/{now,},
+    14.10/{save}, 14.95/{our}, 15.95/{land!}
+} {
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (\x, -0.82) {\w};
+}
+
+% Solfa row (y = -1.16)
+\foreach \x/\s in {
+    2.75/{m}, 3.58/{m}, 4.41/{s}, 5.24/{s},
+    6.65/{l}, 7.65/{l}, 8.70/{f},
+    10.30/{s}, 11.02/{l}, 11.58/{t}, 12.22/{r'}, 12.90/{t},
+    14.10/{d'}, 14.95/{s}, 15.95/{d'}
+} {
+    \node[font=\sffamily\scriptsize, text=cadBlue!85!black] at (\x, -1.16) {\s};
+}
+
+% Harmony row (y = -1.52)
+\node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (4.15, -1.52) {Chord I (C--E--G)};
+\node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (7.80, -1.52) {Chord IV (F--A--C)};
+\node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (11.58, -1.52) {Chord V (G--B--D)};
+\node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (15.30, -1.52) {Chord I (C--E--G)};
+
+% Bottom legend bar
+\node[font=\sffamily\scriptsize, text=cadMuted, anchor=west] at (0, -2.12)
+    {\textbf{Legend:} \ \textbf{mf} = moderately loud \quad|\quad \textbf{cresc.} = gradually louder \quad|\quad \textbf{f} = loud (\textit{forte}) \quad|\quad \textbf{Fermata} = hold final tonic note longer};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,74 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (6.4, 4.35)
+    {Area Box Models for Quadratic Factorisation (Monic and Non-Monic Trinomials)};
+
+  % ================= LEFT BOX: x^2 + 5x + 6 = (x + 3)(x + 2) =================
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (2.8, 3.65) {(a) $x^2 + 5x + 6 = (x + 3)(x + 2)$};
+
+  % Grid from (0.8, 0.6) to (4.8, 3.0) -> 2x2 cells of 2.0 x 1.2
+  \fill[mdAccentSoft] (0.8, 1.8) rectangle (2.8, 3.0);
+  \fill[mdFill] (2.8, 1.8) rectangle (4.8, 3.0);
+  \fill[mdFill] (0.8, 0.6) rectangle (2.8, 1.8);
+  \fill[mdGreen!16] (2.8, 0.6) rectangle (4.8, 1.8);
+  \draw[md, line width=1pt] (0.8, 0.6) rectangle (4.8, 3.0);
+  \draw[md, line width=0.8pt] (2.8, 0.6) -- (2.8, 3.0);
+  \draw[md, line width=0.8pt] (0.8, 1.8) -- (4.8, 1.8);
+
+  % Outer factor labels (top and left)
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent, above=3pt] at (1.8, 3.0) {$x$};
+  \node[font=\sffamily\normalsize\bfseries, color=mdGreen, above=3pt] at (3.8, 3.0) {$+3$};
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent, left=5pt] at (0.8, 2.4) {$x$};
+  \node[font=\sffamily\normalsize\bfseries, color=mdGreen, left=5pt] at (0.8, 1.2) {$+2$};
+
+  % Cell contents
+  \node[font=\sffamily\normalsize\bfseries, color=mdInk] at (1.8, 2.4) {$x^2$};
+  \node[font=\sffamily\normalsize, color=mdAccent] at (3.8, 2.4) {$+3x$};
+  \node[font=\sffamily\normalsize, color=mdAccent] at (1.8, 1.2) {$+2x$};
+  \node[font=\sffamily\normalsize\bfseries, color=mdGreen] at (3.8, 1.2) {$+6$};
+
+  % Sum/Product check beneath
+  \node[font=\sffamily\footnotesize, color=mdInk, align=center] at (2.8, 0.05)
+    {Diagonal sum: $3x + 2x = \mathbf{+5x}$};
+  \node[font=\sffamily\scriptsize, color=mdMuted, align=center] at (2.8, -0.38)
+    {Product: $(+3)(+2) = +6$};
+
+  % Vertical divider
+  \draw[md thin, dashed, color=mdGrid] (6.1, -0.55) -- (6.1, 3.85);
+
+  % ================= RIGHT BOX: 5x^2 - 18x - 8 = (5x + 2)(x - 4) =================
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (9.6, 3.65) {(b) $5x^2 - 18x - 8 = (5x + 2)(x - 4)$};
+
+  % Grid from (7.6, 0.6) to (11.6, 3.0)
+  \fill[mdAccentSoft] (7.6, 1.8) rectangle (9.6, 3.0);
+  \fill[mdRed!10] (9.6, 1.8) rectangle (11.6, 3.0);
+  \fill[mdFill] (7.6, 0.6) rectangle (9.6, 1.8);
+  \fill[mdRed!16] (9.6, 0.6) rectangle (11.6, 1.8);
+  \draw[md, line width=1pt] (7.6, 0.6) rectangle (11.6, 3.0);
+  \draw[md, line width=0.8pt] (9.6, 0.6) -- (9.6, 3.0);
+  \draw[md, line width=0.8pt] (7.6, 1.8) -- (11.6, 1.8);
+
+  % Outer factor labels (top and left)
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent, above=3pt] at (8.6, 3.0) {$5x$};
+  \node[font=\sffamily\normalsize\bfseries, color=mdGreen, above=3pt] at (10.6, 3.0) {$+2$};
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent, left=5pt] at (7.6, 2.4) {$x$};
+  \node[font=\sffamily\normalsize\bfseries, color=mdRed, left=5pt] at (7.6, 1.2) {$-4$};
+
+  % Cell contents
+  \node[font=\sffamily\normalsize\bfseries, color=mdInk] at (8.6, 2.4) {$5x^2$};
+  \node[font=\sffamily\normalsize, color=mdGreen] at (10.6, 2.4) {$+2x$};
+  \node[font=\sffamily\normalsize, color=mdRed] at (8.6, 1.2) {$-20x$};
+  \node[font=\sffamily\normalsize\bfseries, color=mdRed] at (10.6, 1.2) {$-8$};
+
+  % Sum/Product check beneath
+  \node[font=\sffamily\footnotesize, color=mdInk, align=center] at (9.6, 0.05)
+    {Diagonal sum: $+2x - 20x = \mathbf{-18x}$};
+  \node[font=\sffamily\scriptsize, color=mdMuted, align=center] at (9.6, -0.38)
+    {AC split: $ac = 5(-8) = -40 = (-20)(+2)$};
+
+\end{tikzpicture}
+\end{document}

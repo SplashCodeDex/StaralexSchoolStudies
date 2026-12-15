@@ -80,7 +80,7 @@ When a transversal cuts two parallel lines:
 
 ![Figure 2: Alternate angles in the Z-configuration (Mock P1 Q30)](diagrams/parallel_lines_alternate_mon_pmo.png)
 
-**Mock P1 Q31:** Find $\angle MON$. Using alternate / co-interior with the given $57^\circ$ and $105^\circ$ in the diagram, $\angle MON = 52^\circ$. **Answer: B.** *(Always reconstruct from the printed diagram: the numbers $57^\circ$ and $105^\circ$ fix the answer.)*
+**Mock P1 Q31:** Find $\angle MON$. In the diagram, the exterior angle at $N$ is $105^\circ$, so the interior angle $\angle MNO = 180^\circ - 105^\circ = 75^\circ$. Using angles in $\triangle MNO$: $\angle MON = 180^\circ - (57^\circ + 75^\circ) = 48^\circ$ (or directly by the Exterior Angle Theorem: $105^\circ - 57^\circ = 48^\circ$). **Answer: A — $48^\circ$.**
 
 ![Figure 3: Find ∠MON from the given 57° and 105° (Mock P1 Q31)](diagrams/parallel_lines_find_mon_57_105.png)
 
@@ -137,7 +137,7 @@ $XY = YZ$, vertex $42^\circ$ → base angles $69^\circ$. **D.**
 $MON$ and $PMO$ in Z-configuration → alternate → **B**.
 
 ### Example 3 — Find angle (Mock P1 Q31)
-From the diagram's $57^\circ$ and $105^\circ$: $\angle MON = 52^\circ$. **B.**
+Exterior angle at $N$ is $105^\circ$, so interior $\angle MNO = 180^\circ - 105^\circ = 75^\circ$; then $\angle MON = 180^\circ - (57^\circ + 75^\circ) = 48^\circ$ (or $105^\circ - 57^\circ = 48^\circ$). **A.**
 
 ### Example 4 — Right triangle hypotenuse (Mock P2 Q3b i)
 $PQ = \sqrt{6^2 + 8^2} = 10$ cm.
@@ -310,7 +310,7 @@ $2x + x + 3x = 180 \Rightarrow x = 30$ → angles $60^\circ, 30^\circ, 90^\circ$
 
 ### Solutions to Exercise 2
 1. Z-configuration → **B (alternate)**.  
-2. From the diagram's $57^\circ$ and $105^\circ$ → $\mathbf{52^\circ}$ → **B**.  
+2. Exterior angle $105^\circ - 57^\circ = \mathbf{48^\circ}$ → **A** (or interior $\angle MNO = 75^\circ$, then $180^\circ - 57^\circ - 75^\circ = 48^\circ$).  
 3. $\mathbf{120^\circ}$.  
 4. $\mathbf{180^\circ}$.  
 5. $x = \mathbf{9}$.
@@ -365,7 +365,7 @@ $2x + x + 3x = 180 \Rightarrow x = 30$ → angles $60^\circ, 30^\circ, 90^\circ$
 | :--- | :--- | :--- |
 | P1 Q27 | Isosceles $XY=YZ$, vertex $42^\circ$ | D — $69^\circ$ |
 | P1 Q30 | $MON$ and $PMO$ | B — alternate |
-| P1 Q31 | Find $\angle MON$ | B — $52^\circ$ |
+| P1 Q31 | Find $\angle MON$ | A — $48^\circ$ |
 | P1 Q11 | Locus from a fixed point | B — a circle |
 | P2 Q3(b) | $QR=6$, $PR=8$ right triangle | $PQ = 10$ cm; $\tan\theta = 4/3$ |
 

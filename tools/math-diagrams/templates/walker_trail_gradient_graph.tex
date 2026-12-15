@@ -1,0 +1,27 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+% walker_trail_gradient_graph — Mock 0201026/27 P1 Q35–Q37 walker trail height graph
+% Sections A–H: A steep+, B horizontal (0), C moderate+, D negative, E steep+, F gentle-, G shallow+, H steep-
+\begin{document}
+\begin{tikzpicture}[md, x=1.0cm, y=0.9cm]
+  \draw[md thick] (0,0) -- (0,2.35);
+  \node[above=2pt, font=\sffamily\footnotesize, text=mdMuted] at (0,2.35) {Height};
+
+  % Trail segments
+  \draw[md accent, line width=1.25pt] (0,0) -- (0.9,1.15);
+  \draw[md, draw=mdGreen, line width=1.35pt] (0.9,1.15) -- (1.85,1.15);
+  \draw[md thick] (1.85,1.15) -- (3.85,2.15) -- (5.5,0.65) -- (6.45,2.15) -- (8.2,1.55);
+  \draw[md, draw=mdAmber, line width=1.35pt] (8.2,1.55) -- (9.95,2.10);
+  \draw[md thick] (9.95,2.10) -- (11.55,0.05);
+
+  % Section labels
+  \node[below right=1pt, font=\sffamily\small\bfseries, text=mdAccent] at (0.45,0.55) {A};
+  \node[below=4pt, font=\sffamily\small\bfseries, text=mdGreen] at (1.38,1.12) {B};
+  \node[below=4pt, font=\sffamily\small\bfseries, text=mdInk] at (2.85,1.62) {C};
+  \node[below left=1pt, font=\sffamily\small\bfseries, text=mdInk] at (4.65,1.35) {D};
+  \node[below right=1pt, font=\sffamily\small\bfseries, text=mdInk] at (6.05,1.30) {E};
+  \node[below=4pt, font=\sffamily\small\bfseries, text=mdInk] at (7.3,1.82) {F};
+  \node[below=4pt, font=\sffamily\small\bfseries, text=mdAmber] at (9.1,1.80) {G};
+  \node[below left=1pt, font=\sffamily\small\bfseries, text=mdInk] at (10.75,1.05) {H};
+\end{tikzpicture}
+\end{document}

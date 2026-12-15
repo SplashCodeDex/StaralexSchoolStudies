@@ -55,21 +55,19 @@ $$20xy - 5xy = 15xy$$
 **Answer: A — 15xy.**
 
 ### 4.4 Indices in expressions
-$$\frac{25x^{-4}}{5^{-3} \times 10x \times t^{-8}}$$
+$$\frac{25 \times t^{-4}}{5^{-3} \times 10 \times t^{-8}}$$
 
 Work with numbers and letters separately.
 
-**Mock P2 Q6(c):** Simplify $\frac{25x^{-4}}{5^{-3} \times 10x \times t^{-8}}$.
+**Mock P2 Q6(c):** Simplify the expression above, $(25 \times t^{-4}) \div (5^{-3} \times 10 \times t^{-8})$.
 
-**Numbers:** $25 \div (5^{-3} \times 10)$.  
-$5^{-3} = \frac{1}{125}$, so $5^{-3} \times 10 = \frac{10}{125} = \frac{2}{25}$.  
-$25 \div \frac{2}{25} = 25 \times \frac{25}{2} = \frac{625}{2}$.
+**Numbers:** Rewrite $25 = 5^2$ and $10 = 2 \times 5^1$.  
+Denominator powers of $5$: $5^{-3} \times 5^1 = 5^{-2}$.  
+Dividing powers of $5$: $5^{2 - (-2)} = 5^4 = 625$, leaving $\frac{625}{2} = 312.5$.
 
-**x terms:** $x^{-4} \div x = x^{-4-1} = x^{-5} = \frac{1}{x^5}$.
+**$t$ terms:** $t^{-4} \div t^{-8} = t^{-4 - (-8)} = t^{-4 + 8} = t^4$.
 
-**t terms:** dividing by $t^{-8}$ = multiplying by $t^{8}$.
-
-$$\text{Answer: } \frac{625\, t^{8}}{2\, x^{5}} = \frac{625 t^8}{2 x^5}$$
+$$\text{Answer: } \frac{625\, t^{4}}{2} = 312.5\,t^{4}$$
 
 ---
 
@@ -158,7 +156,8 @@ $(5x+8)(6x+2) - (x+6)(5x) = 25x^2 + 28x + 16$.
 $x = 9.7 - 2.1 - 3.4 = 4.2$. **A.**
 
 ### Example 9 — Simplify indices (Mock P2 Q6c)
-$\frac{25x^{-4}}{5^{-3} \cdot 10x \cdot t^{-8}} = \frac{625 t^8}{2 x^5}$.
+
+$$\frac{25 \times t^{-4}}{5^{-3} \times 10 \times t^{-8}} = \frac{625 t^4}{2} = 312.5\,t^4$$
 
 ### Example 10 — Collect like terms
 $3a + 5b - a + 2b = 2a + 7b$.
@@ -269,7 +268,9 @@ A box holds $5x - 3$ sweets. 4 boxes hold $4(5x - 3) = 20x - 12$ sweets.
 
 ### Exercise 6 — Indices in expressions (includes mock)
 
-1. **[Mock 2026 P2 Q6(c)]** Simplify $\frac{25x^{-4}}{5^{-3} \times 10x \times t^{-8}}$.
+1. **[Mock 2026 P2 Q6(c)]** Simplify:
+
+$$\frac{25 \times t^{-4}}{5^{-3} \times 10 \times t^{-8}}$$
 
 2. Simplify $x^3 \times x^4$.
 
@@ -343,7 +344,7 @@ A box holds $5x - 3$ sweets. 4 boxes hold $4(5x - 3) = 20x - 12$ sweets.
 5. **ℤ, ℚ**.
 
 ### Solutions to Exercise 6
-1. $\mathbf{\frac{625 t^8}{2 x^5}}$.  
+1. $\mathbf{\frac{625 t^4}{2}}$ (or $312.5\,t^4$).  
 2. $x^7$.  
 3. $a^5$.  
 4. $8x^6$.  
@@ -376,7 +377,7 @@ A box holds $5x - 3$ sweets. 4 boxes hold $4(5x - 3) = 20x - 12$ sweets.
 | P1 Q29 | $5(2(4) - 3)$ pigs | B — 25 |
 | P2 Q4(d) | Perimeter 48, $(x+2)$ and $(2x+1)$ | $x = 7$ |
 | P2 Q6(a) | Shaded area | $25x^2 + 28x + 16$ |
-| P2 Q6(c) | Simplify index expression | $\frac{625 t^8}{2 x^5}$ |
+| P2 Q6(c) | Simplify index expression | $\frac{625 t^4}{2} = 312.5\,t^4$ |
 
 ---
 

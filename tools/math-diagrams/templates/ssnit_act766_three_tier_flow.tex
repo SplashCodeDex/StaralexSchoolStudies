@@ -1,0 +1,60 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (7.15, 4.45)
+    {Ghana SSNIT Mandatory Contributions — National Pensions Act, 2008 (Act 766)};
+
+  % Left Input 1: Employer
+  \draw[md accent fill, rounded corners=3pt, line width=1pt] (0, 2.35) rectangle (3.50, 3.75);
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (1.75, 3.30) {Employer};
+  \node[font=\sffamily\normalsize\bfseries, color=mdInk] at (1.75, 2.86) {$13.0\%$};
+  \node[font=\sffamily\scriptsize, color=mdMuted] at (1.75, 2.54) {of basic monthly salary};
+
+  % Left Input 2: Employee
+  \draw[draw=mdGreen, fill=mdGreen!14, rounded corners=3pt, line width=1pt] (0, 0.40) rectangle (3.50, 1.80);
+  \node[font=\sffamily\small\bfseries, color=mdGreen] at (1.75, 1.35) {Employee (Worker)};
+  \node[font=\sffamily\normalsize\bfseries, color=mdInk] at (1.75, 0.91) {$5.5\%$};
+  \node[font=\sffamily\scriptsize, color=mdMuted] at (1.75, 0.59) {of basic monthly salary};
+
+  % Centre Hub: Total Mandatory 18.5%
+  \draw[draw=mdAccent, fill=mdFill, rounded corners=4pt, line width=1.3pt] (4.45, 1.25) rectangle (7.45, 2.90);
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (5.95, 2.52) {Total Mandatory};
+  \node[font=\sffamily\large\bfseries, color=mdInk] at (5.95, 2.02) {$18.5\%$};
+  \node[font=\sffamily\scriptsize, color=mdMuted, align=center] at (5.95, 1.54) {($13.0\% + 5.5\%$)};
+
+  % Arrows: Left -> Centre
+  \draw[md arrow, line width=1.1pt, color=mdAccent] (3.50, 3.05) -- (4.45, 2.45);
+  \draw[md arrow, line width=1.1pt, color=mdGreen] (3.50, 1.10) -- (4.45, 1.70);
+
+  % Right Output 1: Tier 1 (13.5%) — widened cleanly to 14.3
+  \draw[md accent fill, rounded corners=3pt, line width=1pt] (8.45, 2.15) rectangle (14.30, 3.90);
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (11.375, 3.55) {Tier 1 — Basic SSNIT ($13.5\%$)};
+  \draw[md thin, color=mdAccent!60] (8.70, 3.28) -- (14.05, 3.28);
+  \node[font=\sffamily\footnotesize, color=mdInk, anchor=west] at (8.70, 2.95)
+    {$\bullet\;\mathbf{11.0\%}\rightarrow\text{SSNIT Monthly Pension}$};
+  \node[font=\sffamily\footnotesize, color=mdInk, anchor=west] at (8.70, 2.50)
+    {$\bullet\;\mathbf{2.5\%}\;\rightarrow\text{NHIA (Health Insurance)}$};
+
+  % Right Output 2: Tier 2 (5.0%) — widened to match Tier 1
+  \draw[draw=mdAmber, fill=mdAmber!15, rounded corners=3pt, line width=1pt] (8.45, 0.30) rectangle (14.30, 1.75);
+  \node[font=\sffamily\small\bfseries, color=mdAmber] at (11.375, 1.40) {Tier 2 — Private Trustee ($5.0\%$)};
+  \node[font=\sffamily\footnotesize, color=mdInk, align=center] at (11.375, 0.96)
+    {Mandatory Occupational Scheme};
+  \node[font=\sffamily\scriptsize, color=mdMuted, align=center] at (11.375, 0.58)
+    {(Paid as retirement lump sum)};
+
+  % Arrows: Centre -> Right
+  \draw[md arrow, line width=1.1pt, color=mdAccent] (7.45, 2.45) -- (8.45, 3.00);
+  \draw[md arrow, line width=1.1pt, color=mdAmber] (7.45, 1.70) -- (8.45, 1.05);
+
+  % Bottom Comparison Strip: PNDC Law 247 — cleanly contained inside dashed border
+  \draw[draw=mdMuted, dashed, fill=mdFill, rounded corners=2pt, line width=0.8pt]
+    (0, -0.82) rectangle (14.30, -0.02);
+  \node[font=\sffamily\scriptsize, color=mdInk] at (7.15, -0.42)
+    {\textbf{Legacy PNDC Law 247:} \;Employer $\mathbf{12.5\%}$ $+$ Employee $\mathbf{5.0\%}$ $=$ $\mathbf{17.5\%}$ Total \;(Min. 20 yrs $\rightarrow 50.0\%$–$80.0\%$ pension right)};
+
+\end{tikzpicture}
+\end{document}

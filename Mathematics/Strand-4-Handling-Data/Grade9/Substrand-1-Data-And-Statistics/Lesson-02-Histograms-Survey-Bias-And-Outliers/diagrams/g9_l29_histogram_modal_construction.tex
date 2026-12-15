@@ -1,0 +1,99 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (5.6, 6.70)
+    {Clinic Waiting Times Histogram (Mode Estimation)};
+
+  % Coordinate mapping:
+  % x: 0.5 -> 0.50, 10.5 -> 2.50, 20.5 -> 4.50, 30.5 -> 6.50, 40.5 -> 8.50, 50.5 -> 10.50 (width 2.0 cm per 10 min)
+  % y: 1 freq = 0.24 cm (f=25 -> 6.00 cm; f=22 -> 5.28 cm)
+
+  % Horizontal grid lines
+  \foreach \f in {5, 10, 15, 20, 25} {
+    \draw[md grid] (0, {\f * 0.24}) -- (11.0, {\f * 0.24});
+  }
+  % Vertical grid lines at class boundaries
+  \foreach \x in {0.5, 2.5, 4.5, 6.5, 8.5, 10.5} {
+    \draw[md grid] (\x, 0) -- (\x, 6.00);
+  }
+
+  % Bars (frequencies: 6, 10, 22, 14, 8; total N = 60)
+  % Bar 1: 0.5-10.5, f = 6 -> 1.44
+  \draw[draw=mdInk, fill=mdAccentSoft, line width=0.9pt] (0.5, 0) rectangle (2.5, 1.44);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent] at (1.5, 0.72) {$f = 6$};
+
+  % Bar 2: 10.5-20.5, f = 10 -> 2.40
+  \draw[draw=mdInk, fill=mdAccentSoft, line width=0.9pt] (2.5, 0) rectangle (4.5, 2.40);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent] at (3.5, 1.20) {$f_1 = 10$};
+
+  % Bar 3 (MODAL CLASS): 20.5-30.5, f = 22 -> 5.28
+  \draw[draw=mdAccent, fill=mdAccent!24, line width=1.3pt] (4.5, 0) rectangle (6.5, 5.28);
+  \node[above=3pt, font=\sffamily\footnotesize\bfseries, color=mdAccent] at (5.5, 5.28)
+    {Modal Class ($f_m = 22$)};
+
+  % Bar 4: 30.5-40.5, f = 14 -> 3.36
+  \draw[draw=mdInk, fill=mdAccentSoft, line width=0.9pt] (6.5, 0) rectangle (8.5, 3.36);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent] at (7.5, 1.68) {$f_2 = 14$};
+
+  % Bar 5: 40.5-50.5, f = 8 -> 1.92
+  \draw[draw=mdInk, fill=mdAccentSoft, line width=0.9pt] (8.5, 0) rectangle (10.5, 1.92);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent] at (9.5, 0.96) {$f = 8$};
+
+  % Diagonal construction lines inside modal bar
+  % (20.5, 22) -> (30.5, 14) AND (30.5, 22) -> (20.5, 10)
+  \draw[color=mdRed, line width=1.25pt] (4.5, 5.28) -- (6.5, 3.36);
+  \draw[color=mdRed, line width=1.25pt] (6.5, 5.28) -- (4.5, 2.40);
+
+  % Intersection point: t = 12/20 = 0.6 -> x = 4.5 + 1.2 = 5.70 (26.5 min), y = 17.2 * 0.24 = 4.128
+  \draw[color=mdRed, dashed, line width=1.15pt] (5.70, 4.128) -- (5.70, 0);
+  \node[circle, fill=mdRed, draw=mdWhite, line width=0.7pt, inner sep=0pt, minimum size=5.5pt]
+    at (5.70, 4.128) {};
+
+  % Delta annotations (left and right excess heights)
+  \draw[md arrow both, color=mdGreen, line width=0.8pt] (4.25, 2.40) -- (4.25, 5.28);
+  \node[left=2pt, font=\sffamily\scriptsize\bfseries, color=mdGreen, fill=white, inner sep=1pt]
+    at (4.25, 3.84) {$\Delta_1 = 12$};
+
+  \draw[md arrow both, color=mdGreen, line width=0.8pt] (6.75, 3.36) -- (6.75, 5.28);
+  \node[right=2pt, font=\sffamily\scriptsize\bfseries, color=mdGreen, fill=white, inner sep=1pt]
+    at (6.75, 4.32) {$\Delta_2 = 8$};
+
+  % Mode callout arrow and badge
+  \draw[md arrow, color=mdRed, line width=0.9pt] (8.65, 4.95) -- (5.84, 4.17);
+  \draw[draw=mdRed, fill=mdRed!10, rounded corners=2pt, line width=0.8pt]
+    (8.65, 4.52) rectangle (11.35, 5.38);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed] at (10.00, 5.08)
+    {Estimated Mode};
+  \node[font=\sffamily\small\bfseries, color=mdInk] at (10.00, 4.74)
+    {$\approx 26.5\text{ min}$};
+
+  % Axes drawn on top cleanly
+  \draw[md axis, line width=0.95pt] (0, 0) -- (11.35, 0);
+  \draw[md axis, line width=0.95pt] (0, 0) -- (0, 6.45);
+  \node[font=\sffamily\small\bfseries, color=mdInk, rotate=90] at (-0.95, 3.0)
+    {Number of Patients ($f$)};
+  \node[font=\sffamily\small\bfseries, color=mdInk] at (5.5, -0.95)
+    {Waiting Time Boundaries (minutes)};
+
+  % Y-axis ticks
+  \foreach \f in {0, 5, 10, 15, 20, 25} {
+    \draw[md tick] (0.09, {\f * 0.24}) -- (-0.09, {\f * 0.24});
+    \node[left=3pt, font=\sffamily\footnotesize, color=mdInk] at (-0.09, {\f * 0.24}) {\f};
+  }
+
+  % X-axis boundary ticks
+  \foreach \x/\lbl in {0.5/0.5, 2.5/10.5, 4.5/20.5, 6.5/30.5, 8.5/40.5, 10.5/50.5} {
+    \draw[md tick] (\x, 0.09) -- (\x, -0.09);
+    \node[below=3pt, font=\sffamily\footnotesize, color=mdInk] at (\x, -0.09) {\lbl};
+  }
+
+  % Mode value tick highlight on x-axis
+  \draw[draw=mdRed, line width=1.2pt] (5.70, 0.12) -- (5.70, -0.12);
+  \node[below=10pt, font=\sffamily\footnotesize\bfseries, color=mdRed, fill=white, inner sep=1pt]
+    at (5.70, -0.09) {$26.5$};
+
+\end{tikzpicture}
+\end{document}

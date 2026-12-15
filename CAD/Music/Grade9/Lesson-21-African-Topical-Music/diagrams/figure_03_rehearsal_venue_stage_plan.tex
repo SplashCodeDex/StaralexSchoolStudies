@@ -1,0 +1,148 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF5E6}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FBEAEA}
+\definecolor{cadGreen}{HTML}{1E6B3E}
+\definecolor{cadGreenSoft}{HTML}{E8F5ED}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadBorder}{HTML}{AEB8C4}
+\definecolor{cadBack}{HTML}{F4F6F9}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth
+]
+
+% Title banner
+\node[font=\sffamily\bfseries\large, text=cadInk, anchor=west] at (0, 9.95)
+    {Rehearsal Venue \& Stage Layout Plan for a Topical African Music Ensemble};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 9.52)
+    {Bird's-eye arrangement balancing vocal clarity, percussion, choreography, props, lighting and feedback-free PA sound.};
+
+% Backstage (top: y = 7.65..9.05)
+\fill[cadBack] (0, 7.65) rectangle (16.8, 9.05);
+\draw[line width=0.9pt, cadInk] (0, 7.65) rectangle (16.8, 9.05);
+\node[font=\sffamily\bfseries\small, text=cadInk] at (8.4, 8.72) {BACKSTAGE (Storage \& Preparation Zone)};
+\draw[rounded corners=3pt, draw=cadBorder, fill=white, line width=0.7pt] (0.50, 7.82) rectangle (5.35, 8.46);
+\node[font=\sffamily\scriptsize, text=cadMuted] at (2.92, 8.14) {\textbf{Costume Rack \& Changing Area}};
+\draw[rounded corners=3pt, draw=cadBorder, fill=white, line width=0.7pt] (5.90, 7.82) rectangle (10.90, 8.46);
+\node[font=\sffamily\scriptsize, text=cadMuted] at (8.40, 8.14) {\textbf{Props Table} (placards, calabashes, bins)};
+\draw[rounded corners=3pt, draw=cadBorder, fill=white, line width=0.7pt] (11.45, 7.82) rectangle (16.30, 8.46);
+\node[font=\sffamily\scriptsize, text=cadMuted] at (13.88, 8.14) {\textbf{Instrument Cases \& Spare Cables}};
+
+% Left Wing (Stage Right): x = 0..2.55, y = 2.65..7.65
+\fill[cadBack] (0, 2.65) rectangle (2.55, 7.65);
+\draw[line width=0.9pt, cadInk] (0, 2.65) rectangle (2.55, 7.65);
+\node[font=\sffamily\bfseries\footnotesize, text=cadInk, text width=2.3cm, align=center] at (1.275, 7.12)
+    {LEFT WING\\{\scriptsize\textcolor{cadMuted}{(Stage Right)}}};
+\draw[rounded corners=3pt, draw=cadAmber, fill=cadAmberSoft, line width=0.75pt] (0.20, 4.95) rectangle (2.35, 6.45);
+\node[font=\sffamily\scriptsize, text=cadInk, text width=2.0cm, align=center] at (1.275, 5.70)
+    {\textbf{Stage Manager}\\[2pt]Cue Sheet \&\\Prop Hand-off};
+\draw[->, line width=1.15pt, cadBlue] (1.85, 4.25) -- (2.95, 4.25);
+\node[font=\sffamily\scriptsize\bfseries, text=cadBlue, text width=2.2cm, align=center] at (1.275, 3.60)
+    {Performers'\\Entrance Cue};
+
+% Right Wing (Stage Left): x = 14.25..16.80, y = 2.65..7.65
+\fill[cadBack] (14.25, 2.65) rectangle (16.80, 7.65);
+\draw[line width=0.9pt, cadInk] (14.25, 2.65) rectangle (16.80, 7.65);
+\node[font=\sffamily\bfseries\footnotesize, text=cadInk, text width=2.3cm, align=center] at (15.525, 7.12)
+    {RIGHT WING\\{\scriptsize\textcolor{cadMuted}{(Stage Left)}}};
+\draw[rounded corners=3pt, draw=cadRed, fill=cadRedSoft, line width=0.75pt] (14.45, 4.85) rectangle (16.60, 6.55);
+\node[font=\sffamily\scriptsize, text=cadInk, text width=2.0cm, align=center] at (15.525, 5.70)
+    {\textbf{Sound \& PA Desk}\\[2pt]Mixer, Mic Levels,\\Lighting Switches};
+\draw[->, line width=1.15pt, cadTeal] (13.85, 4.25) -- (14.95, 4.25);
+\node[font=\sffamily\scriptsize\bfseries, text=cadTeal, text width=2.2cm, align=center] at (15.525, 3.60)
+    {Exit \&\\Prop Clear};
+
+% Main Stage (x = 2.55..14.25, width = 11.70; y = 2.65..7.65)
+\fill[white] (2.55, 2.65) rectangle (14.25, 7.65);
+\draw[line width=1.1pt, cadInk] (2.55, 2.65) rectangle (14.25, 7.65);
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (8.40, 7.45) {MAIN STAGE (PERFORMING AREA)};
+
+% Upstage Left (UL) / Stage Right: Soprano & Alto Chorus Risers (x = 2.75..5.10)
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadBlueSoft, line width=0.9pt] (2.75, 5.20) rectangle (5.10, 7.20);
+\node[font=\sffamily\bfseries\scriptsize, text=cadBlue, text width=2.15cm, align=center] at (3.925, 6.72)
+    {CHORUS (High)\\\textbf{Soprano \& Alto}};
+\foreach \y/\p in {6.05/{Soprano Row}, 5.55/{Alto Row}} {
+    \draw[draw=cadBlue!60, fill=white, rounded corners=2pt] (2.95, \y-0.17) rectangle (4.90, \y+0.17);
+    \node[font=\sffamily\tiny\bfseries, text=cadInk] at (3.925, \y) {\p};
+}
+
+% Upstage Centre (UC): Drummers & Traditional Percussion (x = 5.30..11.50, width = 6.20)
+\draw[rounded corners=5pt, draw=cadAmber, fill=cadAmberSoft, line width=1.0pt] (5.30, 5.25) rectangle (11.50, 7.20);
+\node[font=\sffamily\bfseries\scriptsize, text=cadAmber] at (8.40, 6.92) {UPSTAGE CENTRE (UC): DRUMS \& PERCUSSION};
+\foreach \x/\lbl in {6.00/{Bell}, 7.20/{Atumpan}, 8.40/{Master}, 9.60/{Kpanlogo}, 10.80/{Rattle}} {
+    \fill[white] (\x, 6.02) circle (0.45);
+    \draw[line width=0.9pt, cadAmber!90!black] (\x, 6.02) circle (0.45);
+    \node[font=\sffamily\tiny\bfseries, text=cadInk] at (\x, 6.02) {\lbl};
+}
+
+% Upstage Right (UR) / Stage Left: Tenor & Bass Chorus Risers (x = 11.70..14.05)
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadBlueSoft, line width=0.9pt] (11.70, 5.20) rectangle (14.05, 7.20);
+\node[font=\sffamily\bfseries\scriptsize, text=cadBlue, text width=2.15cm, align=center] at (12.875, 6.72)
+    {CHORUS (Low)\\\textbf{Tenor \& Bass}};
+\foreach \y/\p in {6.05/{Tenor Row}, 5.55/{Bass Row}} {
+    \draw[draw=cadBlue!60, fill=white, rounded corners=2pt] (11.90, \y-0.17) rectangle (13.85, \y+0.17);
+    \node[font=\sffamily\tiny\bfseries, text=cadInk] at (12.875, \y) {\p};
+}
+
+% Downstage Centre (DC): Lead Vocalist & Dancers Zone (x = 3.70..13.10)
+\draw[rounded corners=5pt, draw=cadTeal, fill=cadTealSoft, line width=1.0pt] (3.70, 3.05) rectangle (13.10, 4.95);
+\node[font=\sffamily\bfseries\footnotesize, text=cadTeal] at (8.40, 4.66)
+    {DOWNSTAGE CENTRE (DC): LEAD VOCALIST \& DANCERS};
+\draw[draw=cadTeal, fill=white, rounded corners=3pt, line width=0.8pt] (7.30, 3.72) rectangle (9.50, 4.30);
+\node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (8.40, 4.01) {Lead Call Mic};
+\foreach \x in {4.60, 5.75, 11.05, 12.20} {
+    \fill[white] (\x, 3.98) circle (0.38);
+    \draw[line width=0.85pt, cadTeal] (\x, 3.98) circle (0.38);
+    \node[font=\sffamily\tiny\bfseries, text=cadInk] at (\x, 3.98) {Dancer};
+}
+\node[font=\sffamily\tiny, text=cadMuted] at (8.40, 3.28)
+    {Open choreography space --- clear 2 m movement lane in front of chorus \& drums};
+
+% Lighting Bar Symbols on front edge of stage
+\draw[dashed, line width=0.85pt, cadAmber] (3.45, 2.83) -- (13.35, 2.83);
+\node[font=\sffamily\tiny\bfseries, text=cadAmber, fill=white, inner sep=2pt] at (5.45, 2.83)
+    {Overhead Front Lighting Truss (Spotlights)};
+
+% Apron / Conductor Cue Point (drawn BEFORE PA arrows so arrows stay visible on top)
+\fill[cadGreenSoft] (2.55, 1.92) rectangle (14.25, 2.65);
+\draw[line width=0.9pt, cadInk] (2.55, 1.92) rectangle (14.25, 2.65);
+\node[font=\sffamily\scriptsize\bfseries, text=cadGreen] at (8.40, 2.24)
+    {APRON / CONDUCTOR CUE POINT --- Guides Tempo, Dynamics, Entrances \& Cues};
+\draw[->, line width=1.0pt, cadGreen] (8.40, 2.48) -- (8.40, 2.98);
+
+% Auditorium / Audience Zone (y = 0.42..1.92)
+\fill[cadBlueSoft!55] (0, 0.42) rectangle (16.80, 1.92);
+\draw[line width=0.9pt, cadInk] (0, 0.42) rectangle (16.80, 1.92);
+\node[font=\sffamily\bfseries\small, text=cadBlue] at (8.40, 1.48) {AUDITORIUM (Audience Seating \& Appraisal Panel)};
+\draw[rounded corners=3pt, draw=cadBlue, fill=white, line width=0.7pt] (4.05, 0.58) rectangle (12.75, 1.16);
+\node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (8.40, 0.87)
+    {Video Camera Tripod (Records Concert for B9.2.2.2.6 Appraisal)};
+
+% PA Speakers at Front Corners pointing OUTWARD into Auditorium (drawn last so red arrows sit clearly on top!)
+\fill[cadInk] (2.72, 2.74) rectangle (3.38, 3.24);
+\node[font=\sffamily\tiny\bfseries, text=white] at (3.05, 2.99) {PA-L};
+\draw[->, line width=1.35pt, cadRed] (3.05, 2.74) -- (3.05, 1.55);
+
+\fill[cadInk] (13.42, 2.74) rectangle (14.08, 3.24);
+\node[font=\sffamily\tiny\bfseries, text=white] at (13.75, 2.99) {PA-R};
+\draw[->, line width=1.35pt, cadRed] (13.75, 2.74) -- (13.75, 1.55);
+
+% Bottom Caption Notes
+\node[font=\sffamily\scriptsize, text=cadMuted, anchor=west] at (0, 0.14)
+    {\textbf{Acoustic \& Sightline Rule:} Drums sit upstage behind dancers/chorus for clear vocals; PA speakers face auditorium to avoid microphone feedback.};
+
+\end{tikzpicture}
+\end{document}

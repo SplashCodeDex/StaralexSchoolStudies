@@ -1,0 +1,90 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\newcommand{\ghc}{\textsf{GH\ooalign{C\cr\hfil\rule[-0.18ex]{0.065em}{1.68ex}\hfil\cr}}}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title placed cleanly above y-axis label
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (4.7, 7.65)
+    {Asset Depreciation Comparison (\text{\ghc}\,10{,}000 at $20\%$ per Year)};
+
+  % Grid: x = 0..8 (2 cm per year, 0..4 yrs), y = 0..6 (0.6 cm per 1,000, 0..10,000)
+  \foreach \x in {2,4,6,8} {
+    \draw[md grid] (\x, 0) -- (\x, 6.3);
+  }
+  \foreach \y in {1.2, 2.4, 3.6, 4.8, 6.0} {
+    \draw[md grid] (0, \y) -- (8.4, \y);
+  }
+
+  % Axes
+  \draw[md axis, line width=0.9pt] (0, 0) -- (8.75, 0);
+  \node[font=\sffamily\small\bfseries, color=mdInk] at (4.0, -0.82) {Time (Years)};
+  \draw[md axis, line width=0.9pt] (0, 0) -- (0, 6.65)
+    node[above=4pt, font=\sffamily\small\bfseries, color=mdInk] {Asset Value (\text{\ghc})};
+
+  % X-axis ticks
+  \foreach \yr/\x in {0/0, 1/2, 2/4, 3/6, 4/8} {
+    \draw[md tick] (\x, 0.08) -- (\x, -0.08);
+    \node[below=3pt, font=\sffamily\small, color=mdInk] at (\x, -0.08) {\yr};
+  }
+
+  % Y-axis ticks
+  \foreach \val/\y in {{2{,}000}/1.2, {4{,}000}/2.4, {6{,}000}/3.6, {8{,}000}/4.8, {10{,}000}/6.0} {
+    \draw[md tick] (0.08, \y) -- (-0.08, \y);
+    \node[left=3pt, font=\sffamily\footnotesize, color=mdInk] at (-0.08, \y) {$\val$};
+  }
+
+  % Straight-line depreciation: 10000 -> 8000 -> 6000 -> 4000 -> 2000
+  \draw[md accent, line width=1.4pt]
+    (0, 6.0) -- (2, 4.8) -- (4, 3.6) -- (6, 2.4) -- (8, 1.2);
+
+  % Reducing-balance depreciation: 10000 -> 8000 -> 6400 -> 5120 -> 4096
+  \draw[md highlight, line width=1.4pt]
+    plot[smooth, tension=0.4] coordinates {(0,6.0) (2,4.8) (4,3.84) (6,3.072) (8,2.4576)};
+
+  % Plot markers — Straight-line (blue filled)
+  \foreach \pt in {(0,6.0), (2,4.8), (4,3.6), (6,2.4), (8,1.2)} {
+    \node[circle, fill=mdAccent, draw=mdWhite, line width=0.6pt, inner sep=0pt, minimum size=5pt] at \pt {};
+  }
+
+  % Plot markers — Reducing-balance (red filled)
+  \foreach \pt in {(4,3.84), (6,3.072), (8,2.4576)} {
+    \node[circle, fill=mdRed, draw=mdWhite, line width=0.6pt, inner sep=0pt, minimum size=5pt] at \pt {};
+  }
+  % Shared point at Year 1
+  \node[circle, fill=mdRed, draw=mdAccent, line width=1pt, inner sep=0pt, minimum size=5.5pt] at (2,4.8) {};
+
+  % Data labels — carefully positioned with zero overlap
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk, fill=white, inner sep=1.5pt, right=4pt]
+    at (0.08, 6.18) {10{,}000};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk, fill=white, inner sep=1.5pt, above right=2pt and 3pt]
+    at (2, 4.84) {8{,}000 (equal in Yr 1)};
+
+  % Reducing-balance labels (above curve)
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed, fill=white, inner sep=1.5pt, above=5pt]
+    at (4.12, 3.88) {6{,}400};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed, fill=white, inner sep=1.5pt, above=5pt]
+    at (6.12, 3.11) {5{,}120};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed, fill=white, inner sep=1.5pt, above=5pt]
+    at (8.0, 2.50) {4{,}096};
+
+  % Straight-line labels (below line)
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, fill=white, inner sep=1.5pt, below left=3pt and 2pt]
+    at (4, 3.55) {6{,}000};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, fill=white, inner sep=1.5pt, below left=3pt and 2pt]
+    at (6, 2.35) {4{,}000};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, fill=white, inner sep=1.5pt, below left=3pt and 2pt]
+    at (8, 1.15) {2{,}000};
+
+  % Legend box widened so all text fits comfortably inside
+  \draw[draw=mdGrid, fill=mdFill, rounded corners=2pt, line width=0.7pt]
+    (4.15, 5.25) rectangle (9.85, 6.45);
+  \draw[md highlight, line width=1.4pt] (4.35, 6.10) -- (4.95, 6.10);
+  \node[right=3pt, font=\sffamily\scriptsize\bfseries, color=mdRed] at (4.95, 6.10)
+    {Reducing Balance (20\% of book value)};
+  \draw[md accent, line width=1.4pt] (4.35, 5.60) -- (4.95, 5.60);
+  \node[right=3pt, font=\sffamily\scriptsize\bfseries, color=mdAccent] at (4.95, 5.60)
+    {Straight-Line (20\% of original value)};
+
+\end{tikzpicture}
+\end{document}

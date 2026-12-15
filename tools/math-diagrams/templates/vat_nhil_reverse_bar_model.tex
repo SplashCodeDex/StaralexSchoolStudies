@@ -1,0 +1,50 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\newcommand{\ghc}{\textsf{GH\ooalign{C\cr\hfil\rule[-0.18ex]{0.065em}{1.68ex}\hfil\cr}}}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (6.4, 2.55)
+    {VAT-Inclusive Price Model (Standard Example: Rate $= 12.5\%$)};
+
+  % Stacked proportional bar (total width 12.8 cm)
+  \draw[md accent fill, line width=1pt] (0, 0.5) rectangle (9.3, 1.85);
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (4.65, 1.38)
+    {Basic Cost (VAT-Exclusive)};
+  \node[font=\sffamily\small, color=mdInk] at (4.65, 0.90)
+    {$100\% \;=\; \text{\ghc}\,4{,}000.00$};
+
+  \draw[draw=mdRed, fill=mdRed!14, line width=1pt] (9.3, 0.5) rectangle (12.8, 1.85);
+  \node[font=\sffamily\small\bfseries, color=mdRed] at (11.05, 1.38)
+    {VAT ($+12.5\%$)};
+  \node[font=\sffamily\small, color=mdInk] at (11.05, 0.90)
+    {$\text{\ghc}\,500.00$};
+
+  % Full bottom brace
+  \draw[decorate, decoration={brace, amplitude=6pt, mirror, raise=4pt}, color=mdInk, line width=0.9pt]
+    (0, 0.5) -- (12.8, 0.5)
+    node[midway, below=12pt, font=\sffamily\small\bfseries, color=mdInk]
+    {VAT-Inclusive Price $= 100\% + 12.5\% = 112.5\% \;=\; \text{\ghc}\,4{,}500.00$};
+
+  % Forward and Reverse method callout boxes (generous width: 6.15 cm each)
+  \draw[draw=mdGreen, fill=mdGreen!10, rounded corners=3pt, line width=0.9pt]
+    (0, -2.05) rectangle (6.15, -0.58);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdGreen, align=center] at (3.075, -0.92)
+    {Forward (Basic $\rightarrow$ Inclusive)};
+  \node[font=\sffamily\scriptsize, color=mdInk, align=center] at (3.075, -1.50)
+    {$\text{Inclusive} = \text{Basic} \times \dfrac{112.5}{100} = \text{Basic} \times 1.125$};
+
+  \draw[draw=mdAccent, fill=mdAccentSoft!55, rounded corners=3pt, line width=0.9pt]
+    (6.65, -2.05) rectangle (12.8, -0.58);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, align=center] at (9.725, -0.92)
+    {Reverse (Inclusive $\rightarrow$ Basic)};
+  \node[font=\sffamily\scriptsize, color=mdInk, align=center] at (9.725, -1.50)
+    {$\text{Basic} = \text{Inclusive} \times \dfrac{100}{112.5} = \text{Inclusive} \div 1.125$};
+
+  % Warning footnote
+  \node[font=\sffamily\footnotesize\itshape, color=mdRed] at (6.4, -2.45)
+    {Trap alert: NEVER find $12.5\%$ of \text{\ghc}\,4{,}500! Divide by $112.5\%$ first to recover the $100\%$ basic cost.};
+
+\end{tikzpicture}
+\end{document}

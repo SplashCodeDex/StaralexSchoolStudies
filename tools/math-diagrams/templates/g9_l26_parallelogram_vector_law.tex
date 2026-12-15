@@ -1,0 +1,89 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % ================= LEFT PANEL: TRIANGLE & PARALLELOGRAM LAWS =================
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (2.1, 3.45) {(a) Triangle \& Parallelogram Laws};
+
+  \coordinate (O) at (0.2, 0.4);
+  \coordinate (A) at (3.2, 0.6);
+  \coordinate (C) at (1.1, 2.6);
+  \coordinate (B) at ($(A)+(C)-(O)$);
+
+  % Parallelogram shading
+  \fill[mdFill] (O) -- (A) -- (B) -- (C) -- cycle;
+
+  % Dashed completion sides (head-to-tail routes)
+  \draw[md dashed, color=mdGreen, line width=1.05pt, ->] (A) -- (B);
+  \draw[md dashed, color=mdAccent, line width=1.05pt, ->] (C) -- (B);
+
+  % Primary vectors from O
+  \draw[md accent, line width=1.35pt, ->] (O) -- (A);
+  \draw[md, color=mdGreen, line width=1.35pt, ->] (O) -- (C);
+
+  % Resultant diagonal
+  \draw[md highlight, line width=1.45pt, ->] (O) -- (B);
+
+  % Vertices
+  \node[md point] at (O) {};
+  \node[md point] at (A) {};
+  \node[md point] at (B) {};
+  \node[md point] at (C) {};
+  \node[font=\sffamily\scriptsize\bfseries, below left=2pt] at (O) {$O$};
+  \node[font=\sffamily\scriptsize\bfseries, below right=2pt] at (A) {$A$};
+  \node[font=\sffamily\scriptsize\bfseries, above right=2pt] at (B) {$B$};
+  \node[font=\sffamily\scriptsize\bfseries, above left=2pt] at (C) {$C$};
+
+  % Vector labels (off the strokes)
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent] at (1.7, 0.15) {$\mathbf{a}$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen] at (0.38, 1.65) {$\mathbf{b}$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen] at (4.05, 1.65) {$\mathbf{b}$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent] at (2.55, 2.95) {$\mathbf{a}$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdRed] at (2.75, 1.25) {$\mathbf{a}+\mathbf{b}$};
+
+  % Equations below
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk] at (2.15, -0.35)
+    {$\overrightarrow{OA} + \overrightarrow{AB} = \overrightarrow{OB}$};
+
+  % ================= VERTICAL DIVIDER =================
+  \draw[md thin, dashed, color=mdGrid] (5.05, -0.55) -- (5.05, 3.6);
+
+  % ================= RIGHT PANEL: PARALLELOGRAM PQRS VERTICES =================
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (8.15, 3.45) {(b) Parallelogram $PQRS$ Rule};
+
+  \coordinate (P) at (6.0, 2.45);
+  \coordinate (Q) at (9.2, 2.75);
+  \coordinate (S) at (7.0, 0.55);
+  \coordinate (R) at (10.2, 0.85);
+
+  \fill[mdAccentSoft!45] (P) -- (Q) -- (R) -- (S) -- cycle;
+
+  % Equal opposite side vectors PQ = SR
+  \draw[md accent, line width=1.35pt, ->] (P) -- (Q);
+  \draw[md accent, line width=1.35pt, ->] (S) -- (R);
+
+  % Other opposite sides PS and QR (and RQ for length)
+  \draw[md, color=mdGreen, line width=1.15pt, ->] (R) -- (Q);
+  \draw[md, line width=1.0pt] (P) -- (S);
+
+  % Vertices
+  \node[md point] at (P) {};
+  \node[md point] at (Q) {};
+  \node[md point] at (R) {};
+  \node[md point] at (S) {};
+
+  \node[font=\sffamily\scriptsize\bfseries, above left=2pt] at (P) {$P(x, y)$};
+  \node[font=\sffamily\scriptsize\bfseries, above right=2pt] at (Q) {$Q(5, 7)$};
+  \node[font=\sffamily\scriptsize\bfseries, below right=2pt] at (R) {$R(2, 4)$};
+  \node[font=\sffamily\scriptsize\bfseries, below left=2pt] at (S) {$S(1, 3)$};
+
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent] at (7.6, 2.90) {$\overrightarrow{PQ}$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdAccent] at (8.6, 0.40) {$\overrightarrow{SR}$};
+  \node[font=\sffamily\scriptsize\bfseries, color=mdGreen] at (10.15, 1.80) {$\overrightarrow{RQ}$};
+
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk] at (8.15, -0.35)
+    {$\overrightarrow{PQ} = \overrightarrow{SR}$};
+
+\end{tikzpicture}
+\end{document}

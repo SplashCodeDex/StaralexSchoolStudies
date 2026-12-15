@@ -1,0 +1,79 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % Title
+  \node[font=\sffamily\normalsize\bfseries, color=mdAccent] at (6.3, 4.75)
+    {Geometric Proof of Difference of Two Squares: $a^2 - b^2 = (a + b)(a - b)$};
+
+  % ================= LEFT PANEL: a x a square minus b x b corner =================
+  % Full square: (0,0) to (3.8, 3.8); cut corner b = 1.4 at top-right: (2.4, 2.4) to (3.8, 3.8)
+  % Piece 1 (bottom rectangle: a x (a-b) = 3.8 x 2.4)
+  \fill[mdAccentSoft] (0, 0) rectangle (3.8, 2.4);
+  % Piece 2 (top-left rectangle: (a-b) x b = 2.4 x 1.4)
+  \fill[mdGreen!22] (0, 2.4) rectangle (2.4, 3.8);
+  % Removed b x b square at top-right
+  \fill[mdRed!10] (2.4, 2.4) rectangle (3.8, 3.8);
+
+  % Outer border of L-shape
+  \draw[md accent, line width=1.1pt] (0,0) -- (3.8,0) -- (3.8,2.4) -- (2.4,2.4) -- (2.4,3.8) -- (0,3.8) -- cycle;
+  % Dashed removed square outer edges
+  \draw[md dashed, color=mdRed, line width=0.9pt] (2.4,3.8) -- (3.8,3.8) -- (3.8,2.4);
+  % Dashed cut line between Piece 1 and Piece 2
+  \draw[md dashed, color=mdInk, line width=0.8pt] (0,2.4) -- (2.4,2.4);
+
+  % Labels inside pieces
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (1.9, 1.2) {Piece 1};
+  \node[font=\sffamily\footnotesize, color=mdInk] at (1.9, 0.72) {$a(a - b)$};
+  \node[font=\sffamily\small\bfseries, color=mdGreen] at (1.2, 3.22) {Piece 2};
+  \node[font=\sffamily\footnotesize, color=mdInk] at (1.2, 2.80) {$b(a - b)$};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed, align=center] at (3.1, 3.10) {Cut out\\$b^2$};
+
+  % Outer dimensions on left panel
+  \draw[md thin, <->, >={Stealth[length=4pt]}] (-0.38, 0) -- (-0.38, 3.8)
+    node[midway, left=3pt, font=\sffamily\small\bfseries, color=mdInk] {$a$};
+  \draw[md thin, <->, >={Stealth[length=4pt]}] (0, -0.35) -- (3.8, -0.35)
+    node[midway, below=2pt, font=\sffamily\small\bfseries, color=mdInk] {$a$};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed, above=2pt] at (3.1, 3.8) {$b$};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdRed, right=2pt] at (3.8, 3.1) {$b$};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, right=2pt] at (3.8, 1.2) {$a-b$};
+  \node[font=\sffamily\footnotesize\bfseries, color=mdGreen, above=2pt] at (1.2, 3.8) {$a-b$};
+
+  % Caption under left panel
+  \node[font=\sffamily\footnotesize\bfseries, color=mdInk] at (1.9, -1.05) {Shaded Area $= a^2 - b^2$};
+
+  % ================= MIDDLE ARROW =================
+  \draw[md arrow, line width=1.4pt, color=mdAccent] (4.85, 1.85) -- (6.35, 1.85);
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent, above=4pt, align=center] at (5.60, 1.90)
+    {Rotate Piece 2\\\& attach};
+
+  % ================= RIGHT PANEL: (a + b) x (a - b) rectangle =================
+  % Piece 1: (7.0, 0.6) to (10.8, 3.0) [width 3.8 = a, height 2.4 = a-b]
+  % Piece 2 rotated: (10.8, 0.6) to (12.2, 3.0) [width 1.4 = b, height 2.4 = a-b]
+  \fill[mdAccentSoft] (7.0, 0.6) rectangle (10.8, 3.0);
+  \fill[mdGreen!22] (10.8, 0.6) rectangle (12.2, 3.0);
+  \draw[md accent, line width=1.1pt] (7.0, 0.6) rectangle (12.2, 3.0);
+  \draw[md dashed, color=mdInk, line width=0.8pt] (10.8, 0.6) -- (10.8, 3.0);
+
+  \node[font=\sffamily\small\bfseries, color=mdAccent] at (8.9, 2.0) {Piece 1};
+  \node[font=\sffamily\footnotesize, color=mdInk] at (8.9, 1.50) {$a(a - b)$};
+  \node[font=\sffamily\small\bfseries, color=mdGreen] at (11.5, 2.0) {Piece 2};
+  \node[font=\sffamily\footnotesize, color=mdInk] at (11.5, 1.50) {$b(a-b)$};
+
+  % Top sub-lengths a and b
+  \node[font=\sffamily\small\bfseries, color=mdAccent, above=3pt] at (8.9, 3.0) {$a$};
+  \node[font=\sffamily\small\bfseries, color=mdGreen, above=3pt] at (11.5, 3.0) {$b$};
+  % Full bottom brace (a + b)
+  \draw[decorate, decoration={brace, amplitude=5pt, mirror, raise=4pt}, color=mdInk, line width=0.9pt]
+    (7.0, 0.6) -- (12.2, 0.6)
+    node[midway, below=10pt, font=\sffamily\small\bfseries, color=mdInk] {$a + b$};
+  % Right height (a - b)
+  \draw[md thin, <->, >={Stealth[length=4pt]}] (12.55, 0.6) -- (12.55, 3.0)
+    node[midway, right=3pt, font=\sffamily\small\bfseries, color=mdInk] {$a - b$};
+
+  % Caption under right panel
+  \node[font=\sffamily\footnotesize\bfseries, color=mdAccent] at (9.6, -1.05) {Rectangle Area $= (a + b)(a - b)$};
+
+\end{tikzpicture}
+\end{document}
