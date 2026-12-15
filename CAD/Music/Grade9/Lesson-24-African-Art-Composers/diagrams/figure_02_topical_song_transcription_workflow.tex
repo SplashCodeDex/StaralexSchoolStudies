@@ -1,0 +1,89 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% Hanging-indent bullet helper
+\newcommand{\bitem}[1]{\noindent\hangindent=0.85em\hangafter=1$\bullet$ #1\par}
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0.10, 8.20)
+    {Five-Stage Workflow for Transcribing an African Topical Song};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0.10, 7.80)
+    {Capturing lyrics, pitch, rhythm and cultural context accurately from an existing song (NaCCA B9.2.3.2.3 Exemplar 2)};
+
+% Card macro: \transstep{x0}{num}{title}{sub}{color}{bullets}
+% Width = 2.94, height = 4.30 (y = 3.05..7.35)
+\newcommand{\transstep}[6]{%
+    \draw[rounded corners=4pt, fill=mdWhite, draw=#5, line width=0.95pt] (#1, 3.05) rectangle (#1+2.94, 7.35);
+    \fill[#5, rounded corners=3pt] (#1, 6.48) rectangle (#1+2.94, 7.35);
+    \fill[#5] (#1, 6.48) rectangle (#1+2.94, 6.68);
+    \node[circle, fill=mdWhite, draw=#5, line width=0.6pt, font=\sffamily\bfseries\scriptsize, text=#5, inner sep=0pt, minimum size=0.46cm]
+        at (#1+0.34, 6.92) {#2};
+    \node[font=\sffamily\bfseries\scriptsize, text=mdWhite, anchor=west, align=left, text width=2.20cm]
+        at (#1+0.64, 6.92) {#3};
+    \node[font=\sffamily\tiny\bfseries, text=#5, anchor=west] at (#1+0.14, 6.25) {#4};
+    \draw[#5!35, line width=0.5pt] (#1+0.14, 6.09) -- (#1+2.80, 6.09);
+    \node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=2.66cm]
+        at (#1+0.14, 6.00) {#6};
+}
+
+% X positions: 0.10, 3.46, 6.82, 10.18, 13.54 (gap = 0.42; right edge = 16.48)
+\transstep{0.10}{1}{Select\\Topical Song}{Choose Source}{mdAccent}{%
+    \bitem{Pick an African song on climate, war, terrorism, sanitation or SSNIT pension.}\vspace{3pt}%
+    \bitem{Record title, artist \& country.}%
+}
+
+\transstep{3.46}{2}{Active Listening\\\& Structure}{Map Form \& Pulse}{mdGreen}{%
+    \bitem{Replay short phrases carefully.}\vspace{3pt}%
+    \bitem{Identify beat/metre (2/4, 3/4, 4/4), tempo \& form (AB, ABA, Chorus).}%
+}
+
+\transstep{6.82}{3}{Transcribe Lyrics\\\& Context}{Faithful Text}{mdAmber}{%
+    \bitem{Write exact lyrics line by line.}\vspace{3pt}%
+    \bitem{Keep local language plus English gloss.}\vspace{3pt}%
+    \bitem{Note proverbs and spoken calls.}%
+}
+
+\transstep{10.18}{4}{Notate Pitch,\\Rhythm \& Solfa}{Musical Score}{mdRed}{%
+    \bitem{Write tonic solfa (\textit{d r m f s l t d'}) or staff notation.}\vspace{3pt}%
+    \bitem{Mark bar lines, note values \& African bell/drum timeline.}%
+}
+
+\transstep{13.54}{5}{Verify \&\\Reflect}{Cultural Purpose}{mdInk}{%
+    \bitem{Play recording while reading score to fix missed words/notes.}\vspace{3pt}%
+    \bitem{Document historical, cultural \& topical impact.}%
+}
+
+% Forward arrows between cards (y = 5.20)
+\draw[->, line width=1.4pt, mdAccent] (3.08, 5.20) -- (3.42, 5.20);
+\draw[->, line width=1.4pt, mdGreen]  (6.44, 5.20) -- (6.78, 5.20);
+\draw[->, line width=1.4pt, mdAmber]  (9.80, 5.20) -- (10.14, 5.20);
+\draw[->, line width=1.4pt, mdRed]    (13.16, 5.20) -- (13.50, 5.20);
+
+% ================= BOTTOM TWO CALLOUT BANDS (y = 0.15..2.58) =================
+% Left box: Exam Warning (x = 0.10..8.00)
+\draw[rounded corners=4pt, fill=mdFill, draw=mdRed, line width=0.95pt] (0.10, 0.15) rectangle (8.00, 2.58);
+\fill[mdRed, rounded corners=2pt] (0.10, 2.12) rectangle (8.00, 2.58);
+\fill[mdRed] (0.10, 2.12) rectangle (8.00, 2.28);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite, anchor=west] at (0.28, 2.35)
+    {CRITICAL BECE RULE: WHAT TRANSCRIPTION IS NOT};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.48cm] at (0.26, 2.00) {%
+    \bitem{\textbf{Do NOT compose a new melody:} transcription preserves an \textbf{existing} song faithfully without changing the composer's tune.}\vspace{3pt}%
+    \bitem{\textbf{BECE 2025 Check:} Choosing a song, listening carefully and writing lyrics are valid steps; inventing a new tune is composition.}%
+};
+
+% Right box: Heritage & Sensitisation Value (x = 8.38..16.48)
+\draw[rounded corners=4pt, fill=mdAccentSoft, draw=mdAccent, line width=0.95pt] (8.38, 0.15) rectangle (16.48, 2.58);
+\fill[mdAccent, rounded corners=2pt] (8.38, 2.12) rectangle (16.48, 2.58);
+\fill[mdAccent] (8.38, 2.12) rectangle (16.48, 2.28);
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite, anchor=west] at (8.56, 2.35)
+    {WHY TRANSCRIBE AFRICAN TOPICAL SONGS?};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.66cm] at (8.54, 2.00) {%
+    \bitem{\textbf{Heritage Preservation:} saves oral African songs permanently in written notation so future generations can perform them accurately.}\vspace{3pt}%
+    \bitem{\textbf{Public Sensitisation:} equips choirs and ensembles to spread urgent messages on climate change, peace, sanitation and pension.}%
+};
+
+\end{tikzpicture}
+\end{document}

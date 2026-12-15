@@ -1,0 +1,117 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    quadcard/.style={
+        rounded corners=3.5pt,
+        line width=0.85pt,
+        fill=white
+    },
+    shield/.style={
+        rounded corners=2.5pt,
+        line width=0.8pt,
+        fill=white
+    },
+    badge/.style={
+        circle,
+        fill=mdRed,
+        draw=white,
+        line width=0.75pt,
+        text=white,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1.2pt,
+        minimum size=11.5pt
+    }
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 10.15)
+    {Interpersonal Cyber Harms \& Digital Identity Concepts (NaCCA B9.3.3.1.1)};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0, 9.75)
+    {Four online safety concepts (A--D) compared with Ghana's 4-step learner protection \& Cyber Security Authority (\texttt{292}) protocol};
+
+% ================= 2 x 2 QUADRANT GRID (y = 2.85 .. 9.35) =================
+% Left col: x = 0.00 .. 8.20 (w = 8.20), gap 0.40, Right col: x = 8.60 .. 16.80 (w = 8.20)
+% Top row: y = 6.22 .. 9.35 (h = 3.13)
+% Bottom row: y = 2.85 .. 5.98 (h = 3.13)
+
+% --- QUADRANT A: CYBERBULLYING ---
+\draw[quadcard, draw=mdRed, fill=mdRed!4] (0.00, 6.22) rectangle (8.20, 9.35);
+\draw[fill=mdRed, draw=mdRed] (0.00, 8.80) rectangle (8.20, 9.35);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.18, 9.075)
+    {Cyberbullying (Repeated Digital Harassment)};
+\node[badge] at (7.90, 9.075) {A};
+\node[font=\sffamily\tiny, align=left, text width=7.80cm, text=mdInk, anchor=north west] at (0.18, 8.66) {
+    \textbf{\color{mdRed}Definition:} Deliberate, repeated use of mobile phones, social media or messaging apps to insult, mock, threaten, spread rumours about or exclude another person online.\\[3pt]
+    \textbf{Real-Life Examples:} A classmate continuously sending threatening social-media messages; posting embarrassing edited photos in a class WhatsApp group; impersonation \& online trolling.\\[3pt]
+    \textbf{Effects on Learners:} Anxiety, depression, loss of self-esteem, poor classroom concentration, school absenteeism and emotional trauma.
+};
+
+% --- QUADRANT B: CYBERSTALKING ---
+\draw[quadcard, draw=mdAmber, fill=mdAmber!6] (8.60, 6.22) rectangle (16.80, 9.35);
+\draw[fill=mdAmber, draw=mdAmber] (8.60, 8.80) rectangle (16.80, 9.35);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (8.78, 9.075)
+    {Cyberstalking (Obsessive Online Surveillance \& Tracking)};
+\node[badge] at (16.50, 9.075) {B};
+\node[font=\sffamily\tiny, align=left, text width=7.80cm, text=mdInk, anchor=north west] at (8.78, 8.66) {
+    \textbf{\color{mdAmber!90!black}Definition:} Persistent, obsessive tracking, monitoring and unwanted contacting of a targeted victim across electronic platforms, causing credible fear for personal safety.\\[3pt]
+    \textbf{Real-Life Examples:} Secretly tracking someone's GPS location check-ins; creating new fake accounts to follow a victim after being blocked; monitoring friends' posts to find where a learner lives or goes.\\[3pt]
+    \textbf{Key Distinction:} Goes beyond peer teasing into sustained surveillance, privacy invasion and physical safety threats (a criminal offence).
+};
+
+% --- QUADRANT C: DIGITAL FOOTPRINT ---
+\draw[quadcard, draw=mdAccent, fill=mdFill] (0.00, 2.85) rectangle (8.20, 5.98);
+\draw[fill=mdAccent, draw=mdAccent] (0.00, 5.43) rectangle (8.20, 5.98);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.18, 5.705)
+    {Digital Footprint (Your Active \& Passive Online Trail)};
+\node[badge] at (7.90, 5.705) {C};
+\node[font=\sffamily\tiny, align=left, text width=7.80cm, text=mdInk, anchor=north west] at (0.18, 5.29) {
+    \textbf{\color{mdAccent}Definition:} The traceable trail of personal data and activity you leave behind whenever you browse, post, message or sign in on the Internet.\\[3pt]
+    $\bullet$ \textbf{Active Footprint (Intentional):} Content you deliberately create and share --- social-media posts, comments, emails, uploaded photos and online forms.\\[2pt]
+    $\bullet$ \textbf{Passive Footprint (Automatic):} Data collected silently without direct input --- IP addresses, browser cookies, search histories and automatic location logs.\\[3pt]
+    \textbf{Risk:} Employers, universities and scammers can search old posts years later.
+};
+
+% --- QUADRANT D: DIGITAL SHADOW ---
+\draw[quadcard, draw=mdGreen, fill=mdGreen!5] (8.60, 2.85) rectangle (16.80, 5.98);
+\draw[fill=mdGreen, draw=mdGreen] (8.60, 5.43) rectangle (16.80, 5.98);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (8.78, 5.705)
+    {Digital Shadow (Data About You Beyond Direct Control)};
+\node[badge] at (16.50, 5.705) {D};
+\node[font=\sffamily\tiny, align=left, text width=7.80cm, text=mdInk, anchor=north west] at (8.78, 5.29) {
+    \textbf{\color{mdGreen!85!black}Definition:} The total collection of online data existing about you --- especially information \textbf{created by other people} or assembled silently by third-party trackers beyond your control.\\[3pt]
+    \textbf{Real-Life Examples:} Friends uploading and tagging you in photos without asking; school prize lists or news articles mentioning your name; ad networks profiling your passive browsing logs.\\[3pt]
+    \textbf{Footprint vs Shadow:} You choose your \textit{active footprint}, whereas your \textit{digital shadow} expands even when others post about you or trackers profile you.
+};
+
+% ================= BOTTOM SHIELD STRIP: 4-STEP SAFEGUARD & GHANA CSA 292 =================
+\draw[rounded corners=4pt, draw=mdAccent, fill=mdAccentSoft!55, line width=0.95pt] (0.00, 0.20) rectangle (16.80, 2.52);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent, anchor=west] at (0.20, 2.26)
+    {Four-Step Learner Protection \& Reporting Protocol (Ghana Cyber Security Authority --- Short Code 292)};
+
+% 4 shield cards: w = 3.92 cm, gap 0.24 cm -> 0.20..4.12, 4.36..8.28, 8.52..12.44, 12.68..16.60
+\draw[shield, draw=mdRed] (0.20, 0.36) rectangle (4.12, 2.00);
+\node[font=\sffamily\tiny\bfseries, text=mdRed, anchor=west] at (0.34, 1.78) {S1. Stop \& Do Not Retaliate};
+\node[font=\sffamily\tiny, align=left, text width=3.62cm, text=mdInk, anchor=north west] at (0.32, 1.60)
+    {Stay calm and do \textbf{not} insult back or forward abusive posts; replying feeds cyberbullies and harms your own digital footprint.};
+
+\draw[shield, draw=mdAmber] (4.36, 0.36) rectangle (8.28, 2.00);
+\node[font=\sffamily\tiny\bfseries, text=mdAmber!90!black, anchor=west] at (4.50, 1.78) {S2. Preserve Digital Evidence};
+\node[font=\sffamily\tiny, align=left, text width=3.62cm, text=mdInk, anchor=north west] at (4.48, 1.60)
+    {Take clear \textbf{screenshots} of threats, usernames, timestamps and profile URLs before deleting anything so authorities can investigate.};
+
+\draw[shield, draw=mdAccent] (8.52, 0.36) rectangle (12.44, 2.00);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] at (8.66, 1.78) {S3. Block \& Tighten Privacy};
+\node[font=\sffamily\tiny, align=left, text width=3.62cm, text=mdInk, anchor=north west] at (8.64, 1.60)
+    {Block the offender, switch off live location tagging, hide activity status, restrict audiences and think before every post.};
+
+\draw[shield, draw=mdGreen] (12.68, 0.36) rectangle (16.60, 2.00);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen!85!black, anchor=west] at (12.82, 1.78) {S4. Tell Adults \& Call CSA 292};
+\node[font=\sffamily\tiny, align=left, text width=3.62cm, text=mdInk, anchor=north west] at (12.80, 1.60)
+    {Report to parents, teachers or school counsellors, and contact Ghana's \textbf{Cyber Security Authority (CSA)} toll-free on \textbf{\texttt{292}} (Child Online Protection).};
+
+\end{tikzpicture}
+\end{document}

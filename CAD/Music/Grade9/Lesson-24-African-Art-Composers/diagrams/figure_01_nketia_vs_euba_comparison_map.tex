@@ -1,0 +1,135 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0.10, 10.95)
+    {African Art Composers: J. H. K. Nketia (Ghana) vs Akin Euba (Nigeria)};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0.10, 10.55)
+    {Comparing origin, signature philosophy, iconic compositions, indigenous elements and shared Pan-African legacy (NaCCA B9.2.3.2.3)};
+
+% Hanging-indent bullet helper (ends with \par so last bullet indents cleanly too)
+\newcommand{\bitem}[1]{\noindent\hangindent=0.85em\hangafter=1$\bullet$ #1\par}
+
+% ================= LEFT CARD: J. H. K. NKETIA =================
+% x = 0.10..7.90, y = 2.25..10.15
+\draw[rounded corners=4pt, fill=mdWhite, draw=mdAccent, line width=1.05pt] (0.10, 2.25) rectangle (7.90, 10.15);
+\fill[mdAccent, rounded corners=3pt] (0.10, 9.22) rectangle (7.90, 10.15);
+\fill[mdAccent] (0.10, 9.22) rectangle (7.90, 9.42);
+
+\node[font=\sffamily\bfseries\small, text=mdWhite, anchor=west] at (0.30, 9.85)
+    {Prof. J. H. Kwabena Nketia};
+\node[font=\sffamily\scriptsize, text=mdAccentSoft, anchor=west] at (0.30, 9.45)
+    {Ghana (1921--2019) \;$\cdot$\; Asante Mampong (Akan Heritage)};
+
+% Left Section 1: Origin & Role (y = 7.62..9.12)
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent, anchor=west] at (0.28, 8.96)
+    {1. Era \& Institutional Leadership};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.34cm] at (0.28, 8.78) {%
+    \bitem{First African Director, Institute of African Studies (Univ.\ of Ghana, Legon).}%
+    \bitem{Premier composer, musicologist \& ethnomusicologist; author of the landmark text \textit{The Music of Africa} (1974).}%
+};
+\draw[mdGrid, dashed, line width=0.5pt] (0.28, 7.42) -- (7.72, 7.42);
+
+% Left Section 2: Signature Concept (y = 5.95..7.40)
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent, anchor=west] at (0.28, 7.22)
+    {2. Signature Compositional Concept};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.34cm] at (0.28, 7.04) {%
+    \bitem{\textbf{Speech-Melody \& African Choral/Chamber Art Idiom:} aligns melodic contours to Akan tonal speech inflections, proverbs and layered polyrhythm inside formal written scores.}%
+};
+\draw[mdGrid, dashed, line width=0.5pt] (0.28, 5.84) -- (7.72, 5.84);
+
+% Left Section 3: Iconic Works (y = 4.28..5.74)
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent, anchor=west] at (0.28, 5.62)
+    {3. Iconic Musical Works};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.34cm] at (0.28, 5.44) {%
+    \bitem{\textit{Volta Fantasy} (piano) \& \textit{Yaa Amponsa} (flute \& piano)}%
+    \bitem{\textit{Republic Suite} (band/orchestra) \& \textit{Monna N'ase} (choral)}%
+    \bitem{\textit{Adanse Kronkron}, \textit{Mmobomme} \& \textit{Owora} (vocal art)}%
+};
+\draw[mdGrid, dashed, line width=0.5pt] (0.28, 4.18) -- (7.72, 4.18);
+
+% Left Section 4: Indigenous Elements (y = 2.35..4.08)
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent, anchor=west] at (0.28, 3.96)
+    {4. Indigenous Elements \& Themes Reflected};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.34cm] at (0.28, 3.78) {%
+    \bitem{Instruments: \textit{atenteben} bamboo flute, \textit{seperewa} harp-lute, \textit{atumpan} talking drum patterns \& asymmetric bell timelines.}%
+    \bitem{Themes: Ghanaian nationhood, Volta heritage, Akan proverbs, court elegance and \textit{nnwonkoro}/\textit{adowa} oral folklore.}%
+};
+
+% ================= RIGHT CARD: AKIN EUBA =================
+% x = 8.70..16.50, y = 2.25..10.15
+\draw[rounded corners=4pt, fill=mdWhite, draw=mdGreen, line width=1.05pt] (8.70, 2.25) rectangle (16.50, 10.15);
+\fill[mdGreen, rounded corners=3pt] (8.70, 9.22) rectangle (16.50, 10.15);
+\fill[mdGreen] (8.70, 9.22) rectangle (16.50, 9.42);
+
+\node[font=\sffamily\bfseries\small, text=mdWhite, anchor=west] at (8.90, 9.85)
+    {Prof. Olatunji Akin Euba};
+\node[font=\sffamily\scriptsize, text=mdFill, anchor=west] at (8.90, 9.45)
+    {Nigeria (1935--2020) \;$\cdot$\; Lagos (Yoruba Heritage)};
+
+% Right Section 1: Origin & Role
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen, anchor=west] at (8.88, 8.96)
+    {1. Era \& Institutional Leadership};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.34cm] at (8.88, 8.78) {%
+    \bitem{Nigerian composer, pianist \& scholar (Univ.\ of Lagos, Univ.\ of Ife, Univ.\ of Pittsburgh); former NBC Head of Music.}%
+    \bitem{Founded the \textit{Centre for Intercultural Music Arts} (CIMA).}%
+};
+\draw[mdGrid, dashed, line width=0.5pt] (8.88, 7.42) -- (16.32, 7.42);
+
+% Right Section 2: Signature Concept
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen, anchor=west] at (8.88, 7.22)
+    {2. Signature Compositional Concept};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.34cm] at (8.88, 7.04) {%
+    \bitem{\textbf{African Pianism \& Intercultural Musicology:} treats the modern piano as an African percussion ensemble imitating talking drums, xylophones and cross-rhythms.}%
+};
+\draw[mdGrid, dashed, line width=0.5pt] (8.88, 5.84) -- (16.32, 5.84);
+
+% Right Section 3: Iconic Works
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen, anchor=west] at (8.88, 5.62)
+    {3. Iconic Musical Works};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.34cm] at (8.88, 5.44) {%
+    \bitem{\textit{Chaka} (dramatic African opera from L.\ S.\ Senghor's poem)}%
+    \bitem{\textit{Scenes from Traditional Life} (solo African Pianism suite)}%
+    \bitem{\textit{Four Pictures from Oyo Calabashes}; \textit{Igi Nla So} (piano+drums)}%
+};
+\draw[mdGrid, dashed, line width=0.5pt] (8.88, 4.18) -- (16.32, 4.18);
+
+% Right Section 4: Indigenous Elements
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen, anchor=west] at (8.88, 3.96)
+    {4. Indigenous Elements \& Themes Reflected};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.34cm] at (8.88, 3.78) {%
+    \bitem{Instruments: Yoruba \textit{d\`und\'un} talking drum, \textit{iya ilu} speech tones \& \textit{agogo} bells paired with piano and orchestra.}%
+    \bitem{Themes: \textit{Or\'ik\`i} praise poetry, Yoruba folk life, epic African history (Zulu King Shaka) and intercultural dialogue.}%
+};
+
+% ================= CENTRE VS CONNECTOR =================
+\draw[mdGrid, line width=0.7pt] (8.30, 2.55) -- (8.30, 9.30);
+\node[circle, fill=mdAmber, draw=mdWhite, line width=1pt, font=\sffamily\bfseries\scriptsize, text=mdWhite, minimum size=0.62cm, inner sep=0pt]
+    at (8.30, 9.68) {VS};
+\draw[<->, line width=0.9pt, mdMuted] (7.96, 6.66) -- (8.64, 6.66);
+\draw[<->, line width=0.9pt, mdMuted] (7.96, 5.02) -- (8.64, 5.02);
+\draw[<->, line width=0.9pt, mdMuted] (7.96, 3.22) -- (8.64, 3.22);
+
+% Downward arrows into shared legacy bridge
+\draw[->, line width=1.4pt, mdAccent] (4.00, 2.21) -- (4.00, 1.78);
+\draw[->, line width=1.4pt, mdGreen]  (12.60, 2.21) -- (12.60, 1.78);
+
+% ================= BOTTOM SHARED LEGACY BRIDGE =================
+\draw[rounded corners=4pt, fill=mdAccentSoft, draw=mdAccent, line width=0.95pt] (0.10, 0.12) rectangle (16.50, 1.72);
+\node[font=\sffamily\bfseries\footnotesize, text=mdAccent] at (8.30, 1.46)
+    {SHARED PAN-AFRICAN ART MUSIC LEGACY};
+\draw[mdAccent!40, line width=0.5pt] (0.35, 1.26) -- (16.25, 1.26);
+
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.70cm] at (0.30, 1.18) {%
+    \bitem{Preserve African history, tonal languages and indigenous rhythms in formal written staff scores instead of copying Western styles.}%
+};
+\draw[mdAccent!45, dashed, line width=0.55pt] (8.30, 0.24) -- (8.30, 1.18);
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=7.70cm] at (8.52, 1.18) {%
+    \bitem{Stand alongside African art pioneers \textbf{Ephraim Amu} (Ghana), \textbf{Fela Sowande}, \textbf{Ayo Bankole} (Nigeria) \& \textbf{Kenn Kafui} (Ghana).}%
+};
+
+\end{tikzpicture}
+\end{document}

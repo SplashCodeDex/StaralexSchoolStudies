@@ -1,0 +1,93 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+% figure_03_area_scale_k_squared_and_similarity
+% Top: Visual dissection of a 2 cm x 1 cm rectangle enlarged by k = 3
+%      into a 6 cm x 3 cm rectangle partitioned into k^2 = 9 congruent copies.
+% Bottom: Congruence (|k| = 1) vs Similarity (|k| != 1) summary strip.
+\begin{document}
+\begin{tikzpicture}[md]
+
+  % =========================================================================
+  % TOP PANEL: Area Scale Factor k^2 Dissection (2x1 -> 6x3, k = 3, k^2 = 9)
+  % =========================================================================
+  \node[font=\sffamily\normalsize\bfseries, text=mdInk] at (6.45, 4.35)
+    {Why Area Scales by $k^2$: Enlarging a $2\text{ cm} \times 1\text{ cm}$ Rectangle by $k = 3$};
+
+  % Object rectangle: 2 cm x 1 cm at (0.3, 1.1) .. (2.3, 2.1)
+  \fill[mdAccentSoft] (0.3, 1.1) rectangle (2.3, 2.1);
+  \draw[md accent, line width=1.35pt] (0.3, 1.1) rectangle (2.3, 2.1);
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (1.3, 1.6) {1 copy};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdInk] at (1.3, 2.52) {Object ($k = 1$)};
+  \node[font=\sffamily\footnotesize, text=mdInk] at (1.3, 0.78) {$2\text{ cm}$};
+  \node[font=\sffamily\footnotesize, text=mdInk, anchor=east] at (0.18, 1.6) {$1\text{ cm}$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (1.3, 0.25) {$\text{Area} = 2\text{ cm}^2$};
+
+  % Enlargement Arrow
+  \draw[md accent, line width=1.6pt, ->, >={Stealth[length=6.5pt]}] (2.85, 1.6) -- (5.15, 1.6);
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (4.00, 2.02) {Enlarge ($k = 3$)};
+  \node[font=\sffamily\scriptsize, text=mdMuted, align=center] at (4.00, 1.05) {Lengths $\times 3$\\Area $\times 3^2 = 9$};
+
+  % Enlarged rectangle: 6 cm x 3 cm at (5.7, 0.2) .. (11.7, 3.2)
+  \fill[mdFill] (5.7, 0.2) rectangle (11.7, 3.2);
+  \fill[mdAccentSoft] (5.7, 2.2) rectangle (7.7, 3.2);
+
+  % Internal partition lines (3 columns x 3 rows of 2x1 copies)
+  \draw[md dashed, color=mdAccent, line width=0.7pt] (7.7, 0.2) -- (7.7, 3.2);
+  \draw[md dashed, color=mdAccent, line width=0.7pt] (9.7, 0.2) -- (9.7, 3.2);
+  \draw[md dashed, color=mdAccent, line width=0.7pt] (5.7, 1.2) -- (11.7, 1.2);
+  \draw[md dashed, color=mdAccent, line width=0.7pt] (5.7, 2.2) -- (11.7, 2.2);
+
+  % Outer border of enlarged image
+  \draw[md accent, line width=1.4pt] (5.7, 0.2) rectangle (11.7, 3.2);
+
+  % Number all 9 congruent copies cleanly
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (6.7, 2.7) {1};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdMuted]  at (8.7, 2.7) {2};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdMuted]  at (10.7, 2.7) {3};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdMuted]  at (6.7, 1.7) {4};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdMuted]  at (8.7, 1.7) {5};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdMuted]  at (10.7, 1.7) {6};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdMuted]  at (6.7, 0.7) {7};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdMuted]  at (8.7, 0.7) {8};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdMuted]  at (10.7, 0.7) {9};
+
+  % Top label for Image
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent] at (8.7, 3.55)
+    {Image ($k = 3$): $3 \times 3 = 9$ congruent copies $\Rightarrow \text{Area} = 9 \times 2 = 18\text{ cm}^2$};
+
+  % Bottom brace: 3 x 2 cm = 6 cm
+  \draw[md brace, decoration={brace, amplitude=4pt, mirror, raise=2pt}] (5.7, 0.16) -- (11.7, 0.16)
+    node[midway, below=7pt, font=\sffamily\footnotesize, text=mdInk] {Width $= 3 \times 2\text{ cm} = 6\text{ cm}$};
+
+  % Right brace: 3 x 1 cm = 3 cm
+  \draw[md brace, decoration={brace, amplitude=4pt, mirror, raise=2pt}] (11.76, 0.2) -- (11.76, 3.2)
+    node[midway, right=7pt, font=\sffamily\footnotesize, text=mdInk, align=left] {Height\\$= 3 \times 1\text{ cm}$\\$= 3\text{ cm}$};
+
+  % =========================================================================
+  % BOTTOM SUMMARY STRIP: Auto-wrapped Cards — Congruence vs Similarity
+  % =========================================================================
+  \draw[md thin, color=mdGrid] (-0.50, -0.78) -- (13.45, -0.78);
+
+  % Left Card: Congruence (|k| = 1)
+  \node[draw=mdGreen, fill=mdGreen!8, line width=1.0pt, rounded corners=3pt, inner sep=7pt,
+        text width=6.15cm, minimum height=2.25cm, anchor=north west, align=left, font=\sffamily\scriptsize]
+    at (-0.50, -1.04) {%
+    {\small\bfseries\textcolor{mdGreen}{CONGRUENT ($\cong$) \;\textemdash\; $|k| = 1$}}\\[5pt]
+    \textbullet\ Same shape \textbf{AND} exact same size.\\[3pt]
+    \textbullet\ $k = +1$: identical copy;\; $k = -1$: inverted ($180^\circ$).\\[4pt]
+    \textcolor{mdGreen}{\textbf{\textbullet\ Lengths $\times 1$ \;\textbullet\; Area $\times 1$ \;\textbullet\; Volume $\times 1$}}%
+  };
+
+  % Right Card: Similarity (|k| != 1)
+  \node[draw=mdAccent, fill=mdFill, line width=1.0pt, rounded corners=3pt, inner sep=7pt,
+        text width=6.65cm, minimum height=2.25cm, anchor=north west, align=left, font=\sffamily\scriptsize]
+    at (6.40, -1.04) {%
+    \raggedright
+    {\small\bfseries\textcolor{mdAccent}{SIMILAR ($\sim$) \;\textemdash\; $|k| \neq 1$}}\\[5pt]
+    \textbullet\ Same shape, \textbf{different} size (\mbox{$|k|>1$} bigger; \mbox{$0<|k|<1$} smaller).\\[3pt]
+    \textbullet\ Corresponding angles \textbf{equal}; corresponding sides \textbf{parallel}.\\[4pt]
+    \textcolor{mdAccent}{\textbf{\textbullet\ Lengths $\times |k|$ \;\textbullet\; Area $\times k^2$ \;\textbullet\; Volume $\times |k|^3$}}%
+  };
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,170 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    panel/.style={rounded corners=4pt, line width=0.9pt, fill=white},
+    badge/.style={
+        circle,
+        fill=mdRed,
+        text=white,
+        font=\sffamily\scriptsize\bfseries,
+        inner sep=1.2pt,
+        minimum size=12pt
+    },
+    term/.style={
+        rounded corners=8pt,
+        draw=mdAccent,
+        fill=mdAccentSoft,
+        line width=0.95pt,
+        font=\ttfamily\scriptsize\bfseries,
+        text=mdAccent,
+        minimum width=1.9cm,
+        minimum height=0.52cm,
+        align=center
+    },
+    proc/.style={
+        rectangle,
+        draw=mdAccent,
+        fill=white,
+        line width=0.9pt,
+        font=\sffamily\scriptsize,
+        text=mdInk,
+        minimum height=0.54cm,
+        align=center
+    },
+    io/.style={
+        trapezium,
+        trapezium left angle=72,
+        trapezium right angle=108,
+        draw=mdGreen,
+        fill=mdGreen!10,
+        line width=0.9pt,
+        font=\ttfamily\scriptsize\bfseries,
+        text=mdGreen,
+        minimum height=0.52cm,
+        align=center
+    },
+    flow/.style={->, line width=0.9pt, mdInk}
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 8.78)
+    {The Three Algorithm Control Structures in Flowchart Form (B9.4.2.1.1)};
+\node[font=\sffamily\footnotesize, text=mdMuted, anchor=west] at (0, 8.40)
+    {Panel A: Sequence (Hand-Washing) \quad $\bullet$ \quad Panel B: Selection (Beverage Sugar Choice) \quad $\bullet$ \quad Panel C: Iteration (3-Attempt PIN Loop)};
+
+% ================= PANEL A: SEQUENCE (x = 0.00 .. 5.45) =================
+\draw[panel, draw=mdAccent, fill=mdFill] (0.00, 0.20) rectangle (5.45, 8.05);
+\draw[fill=mdAccent, draw=mdAccent] (0.00, 7.50) rectangle (5.45, 8.05);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.20, 7.775)
+    {1. Sequence (Linear Order)};
+\node[badge] at (5.16, 7.775) {A};
+
+% Nodes in Panel A (centre x = 2.725)
+\node[term] (a1) at (2.725, 6.95) {START};
+\node[proc, minimum width=4.35cm] (a2) at (2.725, 5.88) {Wet hands with clean water};
+\node[proc, minimum width=4.35cm] (a3) at (2.725, 4.78) {Apply soap \& lather for 20 s};
+\node[proc, minimum width=4.35cm] (a4) at (2.725, 3.68) {Rinse thoroughly with water};
+\node[proc, minimum width=4.35cm] (a5) at (2.725, 2.58) {Dry hands with clean towel};
+\node[term] (a6) at (2.725, 1.50) {STOP};
+
+\draw[flow] (a1) -- (a2);
+\draw[flow] (a2) -- (a3);
+\draw[flow] (a3) -- (a4);
+\draw[flow] (a4) -- (a5);
+\draw[flow] (a5) -- (a6);
+
+% Footer callout A
+\draw[rounded corners=2.5pt, fill=white, draw=mdGrid, line width=0.65pt] (0.22, 0.36) rectangle (5.23, 1.00);
+\node[font=\sffamily\tiny, text=mdInk, align=center, text width=4.8cm] at (2.725, 0.68)
+    {\textbf{\color{mdAccent}Sequence:} Every step executes once in exact top-to-bottom order with no skips or repeats.};
+
+% ================= PANEL B: SELECTION (x = 5.75 .. 11.65) =================
+\draw[panel, draw=mdGreen, fill=mdGreen!4] (5.75, 0.20) rectangle (11.65, 8.05);
+\draw[fill=mdGreen, draw=mdGreen] (5.75, 7.50) rectangle (11.65, 8.05);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (5.95, 7.775)
+    {2. Selection (IF...THEN...ELSE)};
+\node[badge] at (11.36, 7.775) {B};
+
+% Nodes in Panel B (centre x = 8.70)
+\node[term] (b1) at (8.70, 6.95) {START};
+% Parallelogram I/O manually drawn for crispness
+\draw[fill=mdGreen!12, draw=mdGreen, line width=0.95pt]
+    (6.95, 5.72) -- (10.15, 5.72) -- (10.45, 6.26) -- (7.25, 6.26) -- cycle;
+\node[font=\ttfamily\scriptsize\bfseries, text=mdGreen] at (8.70, 5.99) {INPUT WantSugar};
+\draw[flow] (b1.south) -- (8.70, 6.26);
+
+% Decision diamond
+\draw[fill=mdRed!10, draw=mdRed, line width=1.0pt]
+    (7.40, 4.72) -- (8.70, 5.30) -- (10.00, 4.72) -- (8.70, 4.14) -- cycle;
+\node[font=\sffamily\scriptsize\bfseries, text=mdRed, align=center] at (8.70, 4.72) {WantSugar\\= \texttt{"Yes"}?};
+\draw[flow] (8.70, 5.72) -- (8.70, 5.30);
+
+% Yes (left) and No (right) branches — single crisp 90-degree elbows
+\node[proc, minimum width=2.18cm, draw=mdGreen, fill=white, font=\sffamily\scriptsize] (bYes) at (7.05, 3.45) {Add 2 spoons\\sugar};
+\node[proc, minimum width=2.18cm, draw=mdRed, fill=white, font=\sffamily\scriptsize] (bNo) at (10.35, 3.45) {Skip sugar\\(0 spoons)};
+
+\draw[flow, mdGreen] (7.40, 4.72) -- (7.05, 4.72) -- (bYes.north);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen] at (6.72, 4.46) {Yes};
+
+\draw[flow, mdRed] (10.00, 4.72) -- (10.35, 4.72) -- (bNo.north);
+\node[font=\sffamily\tiny\bfseries, text=mdRed] at (10.68, 4.46) {No};
+
+% Merge to common process & STOP
+\node[proc, minimum width=3.45cm] (bMerge) at (8.70, 2.16) {Stir hot beverage \& serve};
+\draw[line width=0.9pt, mdInk] (bYes.south) -- (7.05, 2.84) -- (10.35, 2.84) -- (bNo.south);
+\draw[flow] (8.70, 2.84) -- (bMerge.north);
+
+\node[term] (bStop) at (8.70, 1.38) {STOP};
+\draw[flow] (bMerge.south) -- (bStop.north);
+
+% Footer callout B
+\draw[rounded corners=2.5pt, fill=white, draw=mdGrid, line width=0.65pt] (5.97, 0.36) rectangle (11.43, 1.00);
+\node[font=\sffamily\tiny, text=mdInk, align=center, text width=5.25cm] at (8.70, 0.68)
+    {\textbf{\color{mdGreen}Selection:} A diamond tests a condition and chooses exactly one of two branches (\textbf{Yes} or \textbf{No}).};
+
+% ================= PANEL C: ITERATION (x = 11.95 .. 17.40) =================
+\draw[panel, draw=mdAmber, fill=mdAmber!5] (11.95, 0.20) rectangle (17.40, 8.05);
+\draw[fill=mdAmber, draw=mdAmber] (11.95, 7.50) rectangle (17.40, 8.05);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (12.15, 7.775)
+    {3. Iteration (WHILE Loop)};
+\node[badge] at (17.11, 7.775) {C};
+
+% Nodes in Panel C (main column x = 14.55)
+\node[term] (c1) at (14.55, 7.00) {START};
+\node[proc, minimum width=2.95cm] (c2) at (14.55, 6.20) {\texttt{SET Count = 1}};
+\draw[flow] (c1.south) -- (c2.north);
+
+% Decision diamond: Count <= 3?
+\draw[fill=mdRed!10, draw=mdRed, line width=1.0pt]
+    (13.20, 4.72) -- (14.55, 5.28) -- (15.90, 4.72) -- (14.55, 4.16) -- cycle;
+\node[font=\ttfamily\scriptsize\bfseries, text=mdRed] at (14.55, 4.72) {Count <= 3?};
+\draw[flow] (c2.south) -- (14.55, 5.28);
+
+% Loop body (Yes downward)
+\node[proc, minimum width=3.15cm] (c3) at (14.55, 3.36) {Input \& check MoMo PIN};
+\node[proc, minimum width=3.15cm] (c4) at (14.55, 2.40) {\texttt{Count = Count + 1}};
+\draw[flow, mdGreen] (14.55, 4.16) -- (c3.north);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen, anchor=west] at (14.64, 3.89) {Yes};
+\draw[flow] (c3.south) -- (c4.north);
+
+% Loop-back arrow (left channel x = 12.42 back to y = 5.62 above diamond)
+\draw[->, line width=1.15pt, mdAccent]
+    (c4.west) -- (12.42, 2.40) -- (12.42, 5.62) -- (14.55, 5.62);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, rotate=90] at (12.18, 4.02) {Repeat loop};
+
+% Exit branch (No -> right channel x = 16.82 -> down to STOP)
+\node[term] (cStop) at (14.55, 1.38) {STOP};
+\draw[flow, mdRed] (15.90, 4.72) -- (16.82, 4.72) -- (16.82, 1.38) -- (cStop.east);
+\node[font=\sffamily\tiny\bfseries, text=mdRed] at (16.36, 4.92) {No};
+
+% Footer callout C
+\draw[rounded corners=2.5pt, fill=white, draw=mdGrid, line width=0.65pt] (12.17, 0.36) rectangle (17.18, 1.00);
+\node[font=\sffamily\tiny, text=mdInk, align=center, text width=4.8cm] at (14.675, 0.68)
+    {\textbf{\color{mdAmber}Iteration:} Repeats the loop body while \texttt{Count <= 3}, then exits cleanly when \texttt{Count = 4}.};
+
+\end{tikzpicture}
+\end{document}

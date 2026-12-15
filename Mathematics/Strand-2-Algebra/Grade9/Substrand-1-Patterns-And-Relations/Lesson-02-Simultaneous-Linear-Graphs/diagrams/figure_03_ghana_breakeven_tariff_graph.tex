@@ -1,0 +1,72 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md, x=1.05cm, y=0.075cm]
+  % Title (generous clearance above y-axis arrow)
+  \node[md label bold] at (4.0, 91.5) {Booklet Printing Cost Comparison: Plan A vs Plan B};
+
+  % Minor grid (x every 0.5, y every 5) and Major grid (x every 1, y every 10)
+  \draw[md grid, color=mdGrid!40, line width=0.25pt, xstep=0.5, ystep=5] (0,0) grid (8,80);
+  \draw[md grid, line width=0.5pt, xstep=1, ystep=10] (0,0) grid (8,80);
+
+  % Axes
+  \draw[md axis, line width=0.95pt] (0,0) -- (8.55,0)
+    node[md label bold, below=14pt, pos=0.5] {Number of Booklets ($x$)};
+  \draw[md axis, line width=0.95pt] (0,0) -- (0,85.5);
+  \node[md label bold, rotate=90] at (-1.05, 40) {Total Cost (GHS $y$)};
+
+  % X-axis ticks (0 to 8)
+  \foreach \x in {0,1,2,3,4,5,6,7,8} {
+    \draw[md tick] (\x, 1.0) -- (\x, -1.0);
+    \node[font=\sffamily\footnotesize, text=mdInk] at (\x, -4.0) {$\x$};
+  }
+  % Y-axis ticks (10 to 80)
+  \foreach \y in {10,20,30,40,50,60,70,80} {
+    \draw[md tick] (0.08, \y) -- (-0.08, \y);
+    \node[font=\sffamily\footnotesize, text=mdInk, anchor=east] at (-0.16, \y) {$\y$};
+  }
+
+  % Plan A: y = 10x  (Pay-as-you-go: GHS 10 per booklet)
+  \draw[md accent, line width=1.45pt] (0,0) -- (8,80);
+  % Plan B: y = 6x + 20  (Club Card: GHS 20 setup + GHS 6 per booklet)
+  \draw[md highlight, line width=1.45pt] (0,20) -- (8,68);
+
+  % Plotted table points on Plan A (blue)
+  \foreach \px/\py in {0/0, 1/10, 2/20, 3/30, 4/40, 6/60, 7/70, 8/80} {
+    \node[circle, fill=mdAccent, draw=white, line width=0.45pt, inner sep=0pt, minimum size=4pt] at (\px,\py) {};
+  }
+  % Plotted table points on Plan B (red)
+  \foreach \px/\py in {0/20, 1/26, 2/32, 3/38, 4/44, 6/56, 7/62, 8/68} {
+    \node[circle, fill=mdRed, draw=white, line width=0.45pt, inner sep=0pt, minimum size=4pt] at (\px,\py) {};
+  }
+
+  % Dashed drop-lines from Break-Even Point (5, 50)
+  \draw[md dashed, draw=mdGreen, line width=1.05pt] (5,50) -- (5,0);
+  \draw[md dashed, draw=mdGreen, line width=1.05pt] (5,50) -- (0,50);
+
+  % Highlighted Break-Even Point (5, 50)
+  \node[circle, draw=mdGreen, fill=white, line width=1.2pt, inner sep=0pt, minimum size=9pt] at (5,50) {};
+  \node[circle, fill=mdGreen, inner sep=0pt, minimum size=4.6pt] at (5,50) {};
+
+  % Clean non-overlapping callout labels in empty grid space
+  % Break-even callout (left-above at x=2.3, y=57 — completely clear!)
+  \node[md label bold, text=mdGreen, draw=mdGreen, line width=0.65pt, inner sep=2.5pt, fill=white, fill opacity=0.95]
+    (BE) at (2.25, 58) {Break-even $(5,\,50)$};
+  \draw[md arrow, draw=mdGreen, line width=0.8pt] (BE.east) -- (4.82, 50.6);
+
+  % Plan A callout (top-middle-left at x=4.4, y=73 — completely clear!)
+  \node[md label accent, draw=mdAccent, line width=0.55pt, inner sep=2.5pt, fill=white, fill opacity=0.95]
+    (PA) at (4.45, 74) {Plan A: $y = 10x$};
+  \draw[md arrow, draw=mdAccent, line width=0.75pt] (PA.east) -- (7.05, 71.2);
+
+  % Plan B callout (lower-right empty space at x=6.55, y=35 — huge empty area!)
+  \node[md label bold, text=mdRed, draw=mdRed, line width=0.55pt, inner sep=2.5pt, fill=white, fill opacity=0.95]
+    (PB) at (6.55, 35) {Plan B: $y = 6x + 20$};
+  \draw[md arrow, draw=mdRed, line width=0.75pt] (PB.north) -- (6.92, 60.5);
+
+  % Bottom decision bar below x-axis title (generous vertical clearance)
+  \node[md box, draw=mdAccent, fill=mdFill, inner sep=4.5pt, font=\sffamily\footnotesize]
+    at (4.0, -21.5)
+    {\textbf{Decision Rule:}\; $x < 5$: Plan A cheaper \quad\textbar\quad $x = 5$: Both cost GHS 50 \quad\textbar\quad $x > 5$: Plan B cheaper};
+\end{tikzpicture}
+\end{document}

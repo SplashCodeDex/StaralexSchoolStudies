@@ -1,0 +1,110 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+% figure_02_enlargement_negative_scale_factor
+% Cartesian plane showing object triangle PQR: P(1,1), Q(3,1), R(1,2)
+% enlarged by negative scale factor k = -2 from origin O(0,0)
+% to inverted image P'(-2,-2), Q'(-6,-2), R'(-2,-4).
+\begin{document}
+\begin{tikzpicture}[md, scale=0.88]
+
+  % Grid
+  \draw[md grid] (-7, -5) grid (4, 3);
+
+  % Axes
+  \draw[md axis] (-7.3, 0) -- (4.45, 0) node[right=2pt, font=\sffamily\small\itshape] {$x$};
+  \draw[md axis] (0, -5.3) -- (0, 3.45) node[right=3pt, font=\sffamily\small\itshape] {$y$};
+
+  % Smart tick placement into empty quadrants (Q-II and Q-IV) to prevent ray overlaps
+  \foreach \x in {1,2,3,4} {
+    \draw[md tick] (\x, 0.08) -- (\x, -0.08);
+    \node[font=\sffamily\footnotesize, text=mdInk] at (\x, -0.34) {$\x$};
+  }
+  \foreach \x in {-7,-6,-5,-4,-3,-2,-1} {
+    \draw[md tick] (\x, 0.08) -- (\x, -0.08);
+    \node[font=\sffamily\footnotesize, text=mdInk] at (\x, 0.34) {$\x$};
+  }
+  \foreach \y in {1,2,3} {
+    \draw[md tick] (0.08, \y) -- (-0.08, \y);
+    \node[font=\sffamily\footnotesize, text=mdInk] at (-0.34, \y) {$\y$};
+  }
+  \foreach \y in {-5,-4,-3,-2,-1} {
+    \draw[md tick] (0.08, \y) -- (-0.08, \y);
+    \node[font=\sffamily\footnotesize, text=mdInk] at (0.38, \y) {$\y$};
+  }
+
+  % Coordinates
+  \coordinate (O)  at (0, 0);
+  \coordinate (P)  at (1, 1);
+  \coordinate (Q)  at (3, 1);
+  \coordinate (R)  at (1, 2);
+  \coordinate (P1) at (-2, -2);
+  \coordinate (Q1) at (-6, -2);
+  \coordinate (R1) at (-2, -4);
+
+  % Dashed rays straight through O(0,0) connecting image <-> O <-> object
+  \draw[md dashed, color=mdMuted, line width=0.75pt] (P1) -- (P);
+  \draw[md dashed, color=mdMuted, line width=0.75pt] (Q1) -- (Q);
+  \draw[md dashed, color=mdMuted, line width=0.75pt] (R1) -- (R);
+
+  % Object triangle PQR (Quadrant I)
+  \fill[mdAccentSoft, fill opacity=0.82] (P) -- (Q) -- (R) -- cycle;
+  \draw[md accent, line width=1.3pt] (P) -- (Q) -- (R) -- cycle;
+  \draw[md right angle, draw=mdAccent] (1.24, 1) -- (1.24, 1.24) -- (1, 1.24);
+
+  % Inverted image triangle P'Q'R' (Quadrant III, k = -2)
+  \fill[mdRed!16, fill opacity=0.86] (P1) -- (Q1) -- (R1) -- cycle;
+  \draw[md highlight, line width=1.35pt] (P1) -- (Q1) -- (R1) -- cycle;
+  \draw[md right angle, draw=mdRed] (-2.34, -2) -- (-2.34, -2.34) -- (-2, -2.34);
+
+  % Points
+  \node[circle, fill=mdInk, draw=mdInk, inner sep=0pt, minimum size=4.4pt] at (O) {};
+  \foreach \p in {P,Q,R} {
+    \node[md accent point] at (\p) {};
+  }
+  \foreach \p in {P1,Q1,R1} {
+    \node[circle, fill=mdRed, inner sep=0pt, minimum size=3.4pt] at (\p) {};
+  }
+
+  % Origin label in clear Q-IV corner
+  \node[font=\sffamily\footnotesize\bfseries, text=mdInk, anchor=north west] at (0.14, -0.14) {$O$};
+
+  % Object labels (all strictly inside Quadrant I, clear of y-axis)
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent, fill=white, fill opacity=0.90, text opacity=1, inner sep=1pt, anchor=south] at (0.98, 2.12) {$R(1,2)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent, anchor=north west, inner sep=1.5pt] at (3.06, 0.96) {$Q(3,1)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent, fill=white, fill opacity=0.92, text opacity=1, inner sep=1pt, anchor=north] at (1.35, 0.88) {$P(1,1)$};
+  \node[font=\sffamily\scriptsize\bfseries, text=mdAccent] at (2.82, 2.38) {Object $\triangle PQR$};
+  \draw[md thin, color=mdAccent, ->, >={Stealth[length=3.5pt]}] (2.55, 2.18) -- (1.92, 1.56);
+
+  % Inverted image labels
+  \node[font=\sffamily\footnotesize\bfseries, text=mdRed, anchor=south east, inner sep=1.5pt] at (-5.95, -1.90) {$Q'(-6,-2)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdRed, anchor=north west, inner sep=1.5pt] at (-1.92, -4.06) {$R'(-2,-4)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdRed, fill=white, fill opacity=0.92, text opacity=1, inner sep=1.2pt, anchor=west] at (-1.84, -2.14) {$P'(-2,-2)$};
+  \node[font=\sffamily\scriptsize\bfseries, text=mdRed, align=center] at (-3.42, -2.58) {Inverted Image\\($k = -2$)};
+
+  % Auto-wrapped Note Box in empty Quadrant II (guaranteed inside bounds, no hyphenation)
+  \node[draw=mdGrid, fill=mdFill, rounded corners=2.5pt, inner sep=5pt, anchor=north west, text width=4.85cm, align=left, font=\sffamily\scriptsize] at (-6.82, 2.82) {%
+    \raggedright
+    \textbf{Key Property of $k < 0$:}\\[2pt]
+    \textcolor{mdMuted}{Centre $O$ lies \emph{between} each point and its image. Rays $PP'$, $QQ'$, $RR'$ all pass straight through $O(0,0)$.}%
+  };
+
+  % Auto-sized Rule & Mapping Summary Card in empty Quadrant IV
+  \node[draw=mdGrid, fill=white, fill opacity=0.96, text opacity=1, rounded corners=2.5pt, inner sep=5pt, anchor=north west, text width=3.00cm, align=left, font=\sffamily\scriptsize] at (0.82, -0.82) {%
+    \raggedright
+    \textbf{Rule ($k = -2$):}\\[2pt]
+    $(x,y) \mapsto (-2x, -2y)$\\[4pt]
+    \textcolor{mdMuted}{$P(1,1) \to P'(-2,-2)$}\\
+    \textcolor{mdMuted}{$Q(3,1) \to Q'(-6,-2)$}\\
+    \textcolor{mdMuted}{$R(1,2) \to R'(-2,-4)$}\\[4pt]
+    \textcolor{mdRed}{\textbf{$|OP'| = 2|OP|$} (opposite side)}\\[2pt]
+    $180^\circ$ inverted;\; sides $\times 2$;\; Area $\times 4$%
+  };
+
+  % Title & Footer (generous clearance above y-axis arrow)
+  \node[font=\sffamily\normalsize\bfseries, text=mdInk] at (-1.5, 4.12)
+    {Enlargement with Negative Scale Factor $k = -2$ from Centre $O(0,0)$};
+  \node[font=\sffamily\footnotesize, text=mdMuted] at (-1.5, -5.85)
+    {Opposite side of $O$ + $180^\circ$ inversion \;\textbullet\; $|P'Q'| = 4 = 2|PQ|$ \;\textbullet\; Area increases by $(-2)^2 = 4$};
+
+\end{tikzpicture}
+\end{document}

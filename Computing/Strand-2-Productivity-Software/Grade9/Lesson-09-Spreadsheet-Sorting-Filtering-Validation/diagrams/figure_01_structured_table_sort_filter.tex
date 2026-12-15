@@ -1,0 +1,228 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    badge/.style={
+        circle,
+        fill=mdRed,
+        draw=white,
+        line width=0.75pt,
+        text=white,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1.2pt,
+        minimum size=11.5pt
+    },
+    panel/.style={
+        rounded corners=3.5pt,
+        line width=0.85pt,
+        fill=white
+    }
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 9.75)
+    {MS Excel Structured Table, Auto-Filter Controls \& Multi-Level Sort Priority};
+\node[font=\sffamily\footnotesize, text=mdMuted, anchor=west] at (0, 9.35)
+    {Left: Structured JHS 3 Markbook showing Field (A), Record (B), Header Row with AutoFilter (C) \& Table Body (D) \quad $\bullet$ \quad Right: Multi-Level Sort Dialog};
+
+% ================= LEFT PANEL: EXCEL WORKSHEET MOCKUP =================
+% Outer Excel window frame: x = 0.00 .. 11.15, y = 2.05 .. 8.85
+\draw[panel, draw=mdAccent, fill=mdWhite] (0.00, 2.05) rectangle (11.15, 8.85);
+% Window top bar
+\draw[fill=mdGreen!85!black, draw=mdGreen!85!black] (0.00, 8.38) rectangle (11.15, 8.85);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.18, 8.615)
+    {Microsoft Excel --- JHS3\_Computing\_Markbook.xlsx};
+\node[font=\sffamily\tiny, text=white!90, anchor=east] at (10.95, 8.615)
+    {Table Tools \textbar{} AutoFilter Active (\texttt{Ctrl+Shift+L})};
+
+% Grid geometry:
+% Row-num column: x = 0.15 .. 0.65 (width 0.50)
+% Col A (Student ID): 0.65 .. 2.35 (1.70)
+% Col B (Full Name):  2.35 .. 5.45 (3.10)
+% Col C (Class):      5.45 .. 7.25 (1.80)
+% Col D (Gender):     7.25 .. 9.00 (1.75)
+% Col E (Score):      9.00 .. 10.95 (1.95)
+% Y rows:
+% Col letter bar: 7.78 .. 8.20 (h = 0.42)
+% Row 1 (Header): 7.12 .. 7.78 (h = 0.66)
+% Row 2: 6.50 .. 7.12 (h = 0.62)
+% Row 3: 5.88 .. 6.50 (h = 0.62)
+% Row 4: 5.26 .. 5.88 (h = 0.62)
+% Row 5: 4.64 .. 5.26 (h = 0.62)
+% Row 6: 4.02 .. 4.64 (h = 0.62)
+% Row 7: 3.40 .. 4.02 (h = 0.62)
+
+% Column letter header strip
+\fill[mdGrid!45] (0.15, 7.78) rectangle (10.95, 8.20);
+\foreach \cx/\clabel in {1.50/A, 3.90/B, 6.35/C, 8.125/D, 9.975/E} {
+    \node[font=\sffamily\tiny\bfseries, text=mdMuted] at (\cx, 7.99) {\clabel};
+}
+
+% Row number strip
+\fill[mdGrid!45] (0.15, 3.40) rectangle (0.65, 7.78);
+\foreach \ry/\rnum in {7.45/1, 6.81/2, 6.19/3, 5.57/4, 4.95/5, 4.33/6, 3.71/7} {
+    \node[font=\sffamily\tiny\bfseries, text=mdMuted] at (0.40, \ry) {\rnum};
+}
+
+% Banded data rows (Rows 2, 4, 6 white; Rows 3, 5, 7 mdFill)
+\fill[mdWhite] (0.65, 6.50) rectangle (10.95, 7.12);
+\fill[mdFill]  (0.65, 5.88) rectangle (10.95, 6.50);
+\fill[mdWhite] (0.65, 5.26) rectangle (10.95, 5.88);
+\fill[mdFill]  (0.65, 4.64) rectangle (10.95, 5.26);
+\fill[mdWhite] (0.65, 4.02) rectangle (10.95, 4.64);
+\fill[mdFill]  (0.65, 3.40) rectangle (10.95, 4.02);
+
+% Highlight Field (Column B: Full Name) with soft green tint
+\fill[mdGreen!12] (2.35, 3.40) rectangle (5.45, 7.12);
+% Highlight Record (Row 3) with soft amber tint
+\fill[mdAmber!18] (0.65, 5.88) rectangle (10.95, 6.50);
+
+% Row 1: Structured Table Header Row (dark mdAccent)
+\fill[mdAccent] (0.65, 7.12) rectangle (10.95, 7.78);
+
+% Grid lines
+\draw[mdGrid, line width=0.55pt] (0.15, 3.40) rectangle (10.95, 8.20);
+\foreach \x in {0.65, 2.35, 5.45, 7.25, 9.00} {
+    \draw[mdGrid, line width=0.55pt] (\x, 3.40) -- (\x, 8.20);
+}
+\foreach \y in {4.02, 4.64, 5.26, 5.88, 6.50, 7.12, 7.78} {
+    \draw[mdGrid, line width=0.55pt] (0.15, \y) -- (10.95, \y);
+}
+
+% Header labels + AutoFilter dropdown squares with crisp triangles
+\foreach \lx/\htext/\bx in {
+    0.76/Student ID/2.03,
+    2.46/Full Name/5.13,
+    5.56/Class/6.93,
+    7.36/Gender/8.68,
+    9.11/Score/10.63
+} {
+    \node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (\lx, 7.45) {\htext};
+    % Dropdown button box
+    \draw[fill=white, draw=mdAccent!60, rounded corners=1pt, line width=0.45pt]
+        (\bx, 7.31) rectangle (\bx+0.26, 7.59);
+    % Downward filter triangle
+    \fill[mdAccent] (\bx+0.06, 7.50) -- (\bx+0.20, 7.50) -- (\bx+0.13, 7.38) -- cycle;
+}
+% Active sort indicators beside C1 (up arrow) and E1 (down arrow)
+\draw[->, white, line width=0.8pt] (6.72, 7.34) -- (6.72, 7.57);
+\draw[->, white, line width=0.8pt] (10.42, 7.57) -- (10.42, 7.34);
+
+% Data rows content (sorted by Class A->Z, then Score Largest->Smallest)
+\foreach \ry/\cid/\cname/\ccls/\cgen/\csco in {
+    6.81/ST01/Ama Mensah/9A/F/92,
+    6.19/ST04/Kwame Boateng/9A/M/85,
+    5.57/ST06/Esi Owusu/9A/F/78,
+    4.95/ST02/Kofi Asante/9B/M/94,
+    4.33/ST05/Abena Osei/9B/F/81,
+    3.71/ST03/Yaw Adjei/9C/M/74
+} {
+    \node[font=\ttfamily\tiny, text=mdInk] at (1.50, \ry) {\cid};
+    \node[font=\sffamily\tiny, text=mdInk, anchor=west] at (2.46, \ry) {\cname};
+    \node[font=\sffamily\tiny\bfseries, text=mdAccent] at (6.35, \ry) {\ccls};
+    \node[font=\sffamily\tiny, text=mdInk] at (8.125, \ry) {\cgen};
+    \node[font=\sffamily\tiny\bfseries, text=mdGreen!85!black] at (9.975, \ry) {\csco};
+}
+
+% Highlight outlines (drawn cleanly over grid)
+% Field B outline
+\draw[mdGreen, line width=1.2pt, dashed] (2.35, 3.40) rectangle (5.45, 7.78);
+% Record 3 outline
+\draw[mdAmber!90!black, line width=1.25pt] (0.65, 5.88) rectangle (10.95, 6.50);
+
+% ================= ON-GRID REGION BADGES (A, B, C, D) =================
+% Badge A (Field) -> Column B top-right corner
+\node[badge] at (5.45, 7.78) {A};
+% Badge B (Record) -> Row 3 left gutter
+\node[badge] at (0.65, 6.19) {B};
+% Badge C (Header Row + AutoFilter) -> Row 1 top-right corner (clear of E1 dropdown)
+\node[badge] at (10.95, 7.78) {C};
+% Badge D (Structured Table Body) -> bottom-right corner of data range
+\node[badge] at (10.95, 3.40) {D};
+
+% ================= 4-COLUMN KEY STRIP BELOW GRID (y = 2.15 .. 3.22) =================
+% Clean key pills matching A, B, C, D on grid (zero colliding arrows!)
+\draw[rounded corners=2pt, fill=mdGreen!8, draw=mdGreen!70, line width=0.55pt] (0.15, 2.16) rectangle (2.75, 3.20);
+\node[badge] at (0.42, 2.95) {A};
+\node[font=\sffamily\tiny\bfseries, text=mdGreen!85!black, anchor=west] at (0.66, 2.95) {Field (Column)};
+\node[font=\sffamily\tiny, text=mdInk, align=left, text width=2.40cm, anchor=north west] at (0.24, 2.74)
+    {One vertical attribute across all rows (e.g.\ \textit{Full Name}).};
+
+\draw[rounded corners=2pt, fill=mdAmber!10, draw=mdAmber!80, line width=0.55pt] (2.88, 2.16) rectangle (5.48, 3.20);
+\node[badge] at (3.15, 2.95) {B};
+\node[font=\sffamily\tiny\bfseries, text=mdAmber!90!black, anchor=west] at (3.39, 2.95) {Record (Row)};
+\node[font=\sffamily\tiny, text=mdInk, align=left, text width=2.40cm, anchor=north west] at (2.97, 2.74)
+    {One complete student's fields kept aligned together.};
+
+\draw[rounded corners=2pt, fill=mdAccentSoft!65, draw=mdAccent!80, line width=0.55pt] (5.61, 2.16) rectangle (8.21, 3.20);
+\node[badge] at (5.88, 2.95) {C};
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] at (6.12, 2.95) {Header + Filter};
+\node[font=\sffamily\tiny, text=mdInk, align=left, text width=2.40cm, anchor=north west] at (5.70, 2.74)
+    {Distinct column titles with AutoFilter dropdown arrows.};
+
+\draw[rounded corners=2pt, fill=mdFill, draw=mdInk!55, line width=0.55pt] (8.34, 2.16) rectangle (10.95, 3.20);
+\node[badge] at (8.61, 2.95) {D};
+\node[font=\sffamily\tiny\bfseries, text=mdInk, anchor=west] at (8.85, 2.95) {Structured Table};
+\node[font=\sffamily\tiny, text=mdInk, align=left, text width=2.40cm, anchor=north west] at (8.43, 2.74)
+    {Created via \texttt{Ctrl+T}; banded rows, zero blank gaps.};
+
+% ================= RIGHT PANEL: MULTI-LEVEL SORT DIALOG =================
+% x = 11.45 .. 16.80, y = 2.05 .. 8.85
+\draw[panel, draw=mdAccent, fill=mdFill] (11.45, 2.05) rectangle (16.80, 8.85);
+\draw[fill=mdAccent, draw=mdAccent] (11.45, 8.38) rectangle (16.80, 8.85);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (11.63, 8.615)
+    {Multi-Level Sort (\texttt{Data $\rightarrow$ Sort})};
+
+% Dialog toolbar strip
+\draw[rounded corners=1.5pt, fill=white, draw=mdAccent, line width=0.6pt] (11.65, 7.86) rectangle (13.30, 8.24);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent] at (12.475, 8.05) {+ Add Level};
+% Checkbox: My data has headers
+\draw[fill=white, draw=mdInk, line width=0.6pt] (13.55, 7.94) rectangle (13.80, 8.18);
+\draw[mdGreen, line width=1.1pt] (13.59, 8.05) -- (13.66, 7.98) -- (13.77, 8.15);
+\node[font=\sffamily\tiny\bfseries, text=mdInk, anchor=west] at (13.88, 8.05) {My data has headers};
+
+% Level 1 Card (Primary Sort)
+\draw[rounded corners=2.5pt, draw=mdAccent, fill=white, line width=0.9pt] (11.65, 6.18) rectangle (16.60, 7.68);
+\fill[mdAccentSoft] (11.65, 7.30) rectangle (16.60, 7.68);
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, anchor=west] at (11.78, 7.49) {Level 1 --- Primary Key (Sort by)};
+\node[font=\sffamily\tiny, align=left, text width=4.65cm, text=mdInk, anchor=north west] at (11.78, 7.22) {
+    \textbf{Column:} \texttt{Class} \quad \textbf{Order:} \textbf{\color{mdAccent}A to Z (Ascending)}\\[2pt]
+    \textit{Groups all \textbf{9A} records first, then \textbf{9B}, then \textbf{9C}.}
+};
+
+% Connector arrow Level 1 -> Level 2
+\draw[->, line width=1.15pt, mdAccent] (14.125, 6.16) -- (14.125, 5.66);
+\node[font=\sffamily\tiny\itshape, text=mdMuted, fill=mdFill, inner sep=1.5pt] at (14.125, 5.91)
+    {Tie-break within same Class};
+
+% Level 2 Card (Secondary Sort)
+\draw[rounded corners=2.5pt, draw=mdGreen, fill=white, line width=0.9pt] (11.65, 4.14) rectangle (16.60, 5.64);
+\fill[mdGreen!14] (11.65, 5.26) rectangle (16.60, 5.64);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen!85!black, anchor=west] at (11.78, 5.45) {Level 2 --- Secondary Key (Then by)};
+\node[font=\sffamily\tiny, align=left, text width=4.65cm, text=mdInk, anchor=north west] at (11.78, 5.18) {
+    \textbf{Column:} \texttt{Score} \quad \textbf{Order:} \textbf{\color{mdGreen!85!black}Largest to Smallest}\\[2pt]
+    \textit{Ranks \textbf{9A}: 92 $\rightarrow$ 85 $\rightarrow$ 78 and \textbf{9B}: 94 $\rightarrow$ 81.}
+};
+
+% Critical warning box
+\draw[rounded corners=2.5pt, draw=mdRed, fill=mdRed!7, line width=0.85pt] (11.65, 2.25) rectangle (16.60, 3.88);
+\node[font=\sffamily\tiny\bfseries, text=mdRed, anchor=west] at (11.78, 3.65) {CRITICAL INTEGRITY RULE};
+\node[font=\sffamily\tiny, align=left, text width=4.65cm, text=mdInk, anchor=north west] at (11.78, 3.48) {
+    Never sort a single column in isolation!\\
+    Select the \textbf{entire table} (or click one cell inside a structured table) so every student's Name, Class and Score move together as one intact \textbf{Record}.
+};
+
+% ================= BOTTOM SUMMARY BAR =================
+\draw[rounded corners=3pt, draw=mdAccent, fill=mdAccentSoft!55, line width=0.85pt] (0.00, 0.25) rectangle (16.80, 1.72);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent, anchor=west] at (0.20, 1.44)
+    {Auto-Filter vs Deleting Data \& Key Excel Sorting Rules (BECE High-Frequency Checks)};
+\node[font=\sffamily\tiny, align=left, text width=16.35cm, text=mdInk, anchor=north west] at (0.20, 1.24) {
+    \textbf{1. Filtering hides, never deletes:} Auto-Filter (\texttt{Data $\rightarrow$ Filter} / \texttt{Ctrl+Shift+L}) temporarily hides rows that fail your criteria (e.g.\ \textit{Score $>$ 80} or \textit{Top 10}); click \texttt{Data $\rightarrow$ Clear} to restore every record.\\[2pt]
+    \textbf{2. Excel Sort Rules:} Blank cells always move to the \textbf{bottom}; manually hidden rows do \textbf{not} move; numbers stored as text (\texttt{'0}--\texttt{'9}) sort \textbf{before} letters (\texttt{A}--\texttt{Z}), not after.
+};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,161 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0.10, 10.10)
+    {Pan-African Drama and Dance Heritage Matrix};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0.10, 9.70)
+    {Selected African playwrights, choreographers, landmark creative works, embedded ideas and Ghanaian dance categories (NaCCA B9.2.3.3.5)};
+
+% ================= MATRIX TABLE HEADER (y = 8.80..9.34) =================
+% Cols: C1=[0.10..3.45] (w=3.35), C2=[3.45..7.10] (w=3.65), C3=[7.10..12.15] (w=5.05), C4=[12.15..16.50] (w=4.35)
+\fill[mdAccent, rounded corners=2pt] (0.10, 8.80) rectangle (16.50, 9.34);
+\fill[mdAccent] (0.10, 8.80) rectangle (16.50, 8.96);
+
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite, anchor=west] at (0.24, 9.07) {Creator \& Country};
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite, anchor=west] at (3.58, 9.07) {Landmark Work \& Style};
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite, anchor=west] at (7.24, 9.07) {Core Embedded Ideas \& Social Themes};
+\node[font=\sffamily\bfseries\scriptsize, text=mdWhite, anchor=west] at (12.28, 9.07) {Signature Craft / Cultural Device};
+
+% Outer table frame (y = 2.60..8.80; 5 rows of 1.24 cm each)
+\draw[draw=mdAccent, fill=mdWhite, line width=0.85pt] (0.10, 2.60) rectangle (16.50, 8.80);
+
+% Alternating subtle fill on even rows (R2: 6.32..7.56, R4: 3.84..5.08)
+\fill[mdFill] (0.11, 6.32) rectangle (16.49, 7.56);
+\fill[mdFill] (0.11, 3.84) rectangle (16.49, 5.08);
+
+% Horizontal dividers
+\foreach \ry in {3.84, 5.08, 6.32, 7.56} {
+    \draw[mdGrid, line width=0.55pt] (0.10, \ry) -- (16.50, \ry);
+}
+% Vertical column dividers
+\foreach \cx in {3.45, 7.10, 12.15} {
+    \draw[mdGrid, line width=0.55pt] (\cx, 2.60) -- (\cx, 8.80);
+    \draw[mdWhite!45, line width=0.5pt] (\cx, 8.84) -- (\cx, 9.30);
+}
+
+% Helper macro: \matrixrow{ytop}{color}{name}{country}{work}{ideas}{craft}
+\newcommand{\matrixrow}[7]{%
+    \fill[#2] (0.10, #1-1.24) rectangle (0.22, #1);
+    \node[font=\sffamily\bfseries\scriptsize, text=#2, anchor=north west, align=left, text width=3.08cm]
+        at (0.30, #1-0.14) {#3};
+    \node[font=\sffamily\tiny, text=mdMuted, anchor=north west, align=left, text width=3.08cm]
+        at (0.30, #1-0.78) {#4};
+    \node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=3.45cm]
+        at (3.56, #1-0.14) {#5};
+    \node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=4.82cm]
+        at (7.22, #1-0.14) {#6};
+    \node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=4.15cm]
+        at (12.26, #1-0.14) {#7};
+}
+
+% Row 1: Sutherland (ytop = 8.80)
+\matrixrow{8.80}{mdAccent}{Efua Theodora\\Sutherland}{Ghana (Playwright)}{%
+    \textit{The Marriage of Anansewa};\\
+    \textit{Edufa}; \textit{Foriwa}\\
+    (\textbf{Anansegoro})%
+}{%
+    Wit vs greed, parental duty, women's\\
+    dignity, moral wisdom and sharp\\
+    satire of materialism.%
+}{%
+    \textit{Anansegoro} storyteller,\\
+    \textit{Mboguo} musical interludes\\
+    \& live audience banter.%
+}
+
+% Row 2: Aidoo (ytop = 7.56)
+\matrixrow{7.56}{mdGreen}{Ama Ata Aidoo}{Ghana (Playwright)}{%
+    \textit{The Dilemma of a Ghost};\\
+    \textit{Anowa}\\
+    (Modern African Drama)%
+}{%
+    Cultural clash (diaspora return),\\
+    transatlantic slavery critique and\\
+    women's independence.%
+}{%
+    Oral chorus (1st \& 2nd Woman),\\
+    Akan proverbs and vivid\\
+    generational dialogue.%
+}
+
+% Row 3: Soyinka (ytop = 6.32)
+\matrixrow{6.32}{mdAmber}{Wole Soyinka}{Nigeria (Nobel Laureate)}{%
+    \textit{The Lion and the Jewel}\\
+    (Satirical African\\
+    Comedy-Drama)%
+}{%
+    Tradition vs shallow Westernisation,\\
+    cultural pride, village identity\\
+    and generational tension.%
+}{%
+    Yoruba drumming, mime\\
+    dance-within-play and witty\\
+    poetic dialogue.%
+}
+
+% Row 4: Abdallah (ytop = 5.08)
+\matrixrow{5.08}{mdRed}{Mohammed ben\\Abdallah}{Ghana (Playwright)}{%
+    \textit{The Trial of Mallam Ilya};\\
+    \textit{The Slaves}\\
+    (\textbf{Abibigoro})%
+}{%
+    Leadership accountability, justice,\\
+    historical memory and Pan-African\\
+    liberation struggles.%
+}{%
+    \textit{Abibigoro} (total African\\
+    theatre): drumming, mime,\\
+    proverbs \& dynamic staging.%
+}
+
+% Row 5: Nii Yartey (ytop = 3.84)
+\matrixrow{3.84}{mdInk}{Prof. Francis\\Nii Yartey}{Ghana (Choreographer)}{%
+    \textit{Musu}; \textit{Solma}\\
+    (Ghana Dance Ensemble /\\
+    Noyam Dance Institute)%
+}{%
+    Translating ancestral history,\\
+    colonial memory and social realities\\
+    into contemporary movement.%
+}{%
+    Contemporary African dance-\\
+    drama blending indigenous\\
+    steps with modern staging.%
+}
+
+% ================= BOTTOM STRIP: TRADITIONAL GHANAIAN DANCES =================
+\draw[rounded corners=4pt, fill=mdAccentSoft, draw=mdAccent, line width=0.9pt] (0.10, 0.14) rectangle (16.50, 2.26);
+\node[font=\sffamily\bfseries\footnotesize, text=mdAccent, anchor=west] at (0.28, 1.98)
+    {Traditional Ghanaian Storytelling Dances — Four BECE Section C Functional Categories:};
+
+% Four compact white category cards inside strip (y = 0.28..1.72)
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdAccent, line width=0.7pt] (0.24, 0.28) rectangle (4.09, 1.72);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAccent, anchor=north west] at (0.36, 1.62) {Royal / Solemn};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=3.60cm] at (0.36, 1.30) {%
+    \textbf{Adowa} (Akan: funerals, chiefs, graceful hands); \textbf{Takai} (Dagomba court rods).%
+};
+
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdRed, line width=0.7pt] (4.31, 0.28) rectangle (8.16, 1.72);
+\node[font=\sffamily\bfseries\scriptsize, text=mdRed, anchor=north west] at (4.43, 1.62) {War / Valour};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=3.60cm] at (4.43, 1.30) {%
+    \textbf{Asafo} (Fante/Akan martial bands); \textbf{Atsiagbeko} (Ewe bravery \& tactics).%
+};
+
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdAmber, line width=0.7pt] (8.38, 0.28) rectangle (12.23, 1.72);
+\node[font=\sffamily\bfseries\scriptsize, text=mdAmber, anchor=north west] at (8.50, 1.62) {Ritual / Sacred};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=3.60cm] at (8.50, 1.30) {%
+    \textbf{Klama} (Krobo \textit{Dipo} puberty rite); \textbf{Kple} (Ga shrine \& harvest rites).%
+};
+
+\draw[rounded corners=3pt, fill=mdWhite, draw=mdGreen, line width=0.7pt] (12.45, 0.28) rectangle (16.30, 1.72);
+\node[font=\sffamily\bfseries\scriptsize, text=mdGreen, anchor=north west] at (12.57, 1.62) {Recreational / Social};
+\node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=3.60cm] at (12.57, 1.30) {%
+    \textbf{Kpanlogo} (Ga youth joy); \textbf{\mbox{Boboobo}} \& \textbf{Agbadza} (Ewe social unity).%
+};
+
+\end{tikzpicture}
+\end{document}

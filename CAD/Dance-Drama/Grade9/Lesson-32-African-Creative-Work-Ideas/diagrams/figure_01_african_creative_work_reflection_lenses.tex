@@ -1,0 +1,78 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[md]
+
+% Hanging-indent bullet helper
+\newcommand{\bitem}[1]{\noindent\hangindent=0.85em\hangafter=1$\bullet$ #1\par}
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0.10, 9.75)
+    {Four Analytical Lenses for Reflecting on an African Creative Work};
+\node[font=\sffamily\scriptsize, text=mdMuted, anchor=west] at (0.10, 9.35)
+    {Uncovering and documenting embedded ideas beneath surface entertainment in African dance and drama (NaCCA B9.2.3.3.5)};
+
+% Lens card macro: \lenscard{x0}{y0}{num}{title}{color}{bullets}
+% Card size: width = 6.75, height = 2.45
+\newcommand{\lenscard}[6]{%
+    \draw[rounded corners=4pt, fill=mdWhite, draw=#5, line width=0.95pt] (#1, #2) rectangle (#1+6.75, #2+2.45);
+    \fill[#5, rounded corners=3pt] (#1, #2+1.84) rectangle (#1+6.75, #2+2.45);
+    \fill[#5] (#1, #2+1.84) rectangle (#1+6.75, #2+2.02);
+    \node[circle, fill=mdWhite, draw=#5, line width=0.6pt, font=\sffamily\bfseries\scriptsize, text=#5, inner sep=0pt, minimum size=0.46cm]
+        at (#1+0.36, #2+2.145) {#3};
+    \node[font=\sffamily\bfseries\footnotesize, text=mdWhite, anchor=west]
+        at (#1+0.68, #2+2.145) {#4};
+    \node[font=\sffamily\scriptsize, text=mdInk, anchor=north west, align=left, text width=6.36cm]
+        at (#1+0.20, #2+1.72) {#6};
+}
+
+% ================= TOP ROW QUADRANTS (y = 6.50..8.95) =================
+% Lens 1: Top-Left (x = 0.10..6.85)
+\lenscard{0.10}{6.50}{1}{Historical Context \& Origin}{mdAccent}{%
+    \bitem{Identify country, ethnic community and historical era (pre-colonial, independence or modern).}\vspace{3pt}%
+    \bitem{Research the playwright, choreographer or oral origin story behind the dance or play.}%
+}
+
+% Lens 2: Top-Right (x = 9.75..16.50)
+\lenscard{9.75}{6.50}{2}{Cultural Symbolism \& Values}{mdGreen}{%
+    \bitem{Decode proverbs, folktales (\textit{Ananse}), circular unity formations and kneeling respect gestures.}\vspace{3pt}%
+    \bitem{Examine costumes (\textit{Kente}, smock, white cloth), props, body paint and ancestral beliefs.}%
+}
+
+% ================= CENTRAL HUB (x = 5.30..11.30, y = 4.05..5.90) =================
+\draw[rounded corners=6pt, fill=mdAccentSoft, draw=mdAccent, line width=1.35pt] (5.30, 4.05) rectangle (11.30, 5.90);
+\node[font=\sffamily\bfseries\footnotesize, text=mdAccent, align=center] at (8.30, 5.52)
+    {SELECTED AFRICAN CREATIVE WORK};
+\node[font=\sffamily\scriptsize\bfseries, text=mdInk, align=center] at (8.30, 5.10)
+    {(Dance Piece, Traditional Dance or Drama Script)};
+\draw[mdAccent!45, line width=0.55pt] (5.65, 4.86) -- (10.95, 4.86);
+\node[font=\sffamily\scriptsize, text=mdInk, align=center, text width=5.65cm] at (8.30, 4.44)
+    {\textbf{Core Reflection Question:} What embedded ideas\\lie beneath surface entertainment?};
+
+% ================= BOTTOM ROW QUADRANTS (y = 1.15..3.60) =================
+% Lens 3: Bottom-Left (x = 0.10..6.85)
+\lenscard{0.10}{1.15}{3}{Topical \& Socio-Cultural Issues}{mdAmber}{%
+    \bitem{Spot social themes: tradition vs modernity, freedom, slavery, leadership, gender dignity and family duty.}\vspace{3pt}%
+    \bitem{Link to current issues: sanitation, climate change, corruption, energy saving and SSNIT pension.}%
+}
+
+% Lens 4: Bottom-Right (x = 9.75..16.50)
+\lenscard{9.75}{1.15}{4}{Artistic \& Performance Craft}{mdRed}{%
+    \bitem{\textbf{Drama:} plot, conflict, dialogue, characterisation, mood, setting, \textit{Mboguo} songs and stage blocking.}\vspace{3pt}%
+    \bitem{\textbf{Dance:} body, space, energy, drum timelines, formations and active audience participation.}%
+}
+
+% ================= CLEAN CONNECTING ARROWS =================
+\draw[<->, line width=1.35pt, mdAccent] (5.65, 6.46) -- (6.35, 5.94);
+\draw[<->, line width=1.35pt, mdGreen]  (10.95, 6.46) -- (10.25, 5.94);
+\draw[<->, line width=1.35pt, mdAmber]  (5.65, 3.64) -- (6.35, 4.01);
+\draw[<->, line width=1.35pt, mdRed]    (10.95, 3.64) -- (10.25, 4.01);
+
+% ================= BOTTOM DOCUMENTATION OUTPUT BAR =================
+\draw[rounded corners=3pt, fill=mdFill, draw=mdInk, line width=0.8pt] (0.10, 0.14) rectangle (16.50, 0.84);
+\node[font=\sffamily\scriptsize, text=mdInk, align=center] at (8.30, 0.49)
+    {\textbf{Documentation Flow (B9.2.3.3.5):}\; Observe / Read Work $\to$ Analyse via 4 Lenses $\to$ Group Discussion $\to$ \textbf{Written Reflection Report}};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,159 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    panel/.style={rounded corners=4pt, line width=0.9pt, fill=white},
+    badge/.style={
+        circle,
+        fill=mdRed,
+        text=white,
+        font=\sffamily\scriptsize\bfseries,
+        inner sep=1.2pt,
+        minimum size=12pt
+    },
+    stepnum/.style={
+        circle,
+        fill=mdAccent,
+        text=white,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1pt,
+        minimum size=11pt
+    },
+    term/.style={
+        rounded corners=8pt,
+        draw=mdAccent,
+        fill=mdAccentSoft,
+        line width=0.95pt,
+        font=\ttfamily\scriptsize\bfseries,
+        text=mdAccent,
+        minimum width=2.0cm,
+        minimum height=0.52cm,
+        align=center
+    },
+    flow/.style={->, line width=0.95pt, mdInk}
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 8.68)
+    {Bidirectional Translation: Flowchart $\leftrightarrow$ Structured Pseudocode (B9.4.2.1.2)};
+\node[font=\sffamily\footnotesize, text=mdMuted, anchor=west] at (0, 8.30)
+    {BECE Student Exam Pass/Fail Checker (\texttt{Score >= 50}) --- Six Matched Steps Linked Both Ways (1--6)};
+
+% ================= LEFT PANEL A: FLOWCHART (x = 0.00 .. 7.60) =================
+\draw[panel, draw=mdAccent, fill=mdFill] (0.00, 0.20) rectangle (7.60, 7.95);
+\draw[fill=mdAccent, draw=mdAccent] (0.00, 7.40) rectangle (7.60, 7.95);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (0.20, 7.675)
+    {Visual Flowchart Format (ANSI Symbols)};
+\node[badge] at (7.30, 7.675) {A};
+
+% Flowchart centre x = 3.80
+% Step 1: START (y = 6.80)
+\node[term] (f1) at (3.80, 6.80) {START};
+\node[stepnum] at (2.42, 6.80) {1};
+
+% Step 2: INPUT Score (y = 5.75)
+\draw[fill=mdGreen!12, draw=mdGreen, line width=0.95pt]
+    (2.35, 5.49) -- (4.95, 5.49) -- (5.25, 6.01) -- (2.65, 6.01) -- cycle;
+\node[font=\ttfamily\scriptsize\bfseries, text=mdGreen] at (3.80, 5.75) {INPUT Score};
+\node[stepnum] at (2.15, 5.75) {2};
+\draw[flow] (f1.south) -- (3.80, 6.01);
+
+% Step 3: Decision Score >= 50? (y = 4.45)
+\draw[fill=mdRed!10, draw=mdRed, line width=1.05pt]
+    (2.30, 4.45) -- (3.80, 5.05) -- (5.30, 4.45) -- (3.80, 3.85) -- cycle;
+\node[font=\ttfamily\scriptsize\bfseries, text=mdRed] at (3.80, 4.45) {Score >= 50?};
+\node[stepnum] at (1.92, 4.78) {3};
+\draw[flow] (3.80, 5.49) -- (3.80, 5.05);
+
+% Step 4 (Yes, Left): OUTPUT "PASS" (y = 3.00, centre x = 1.95)
+\draw[fill=mdGreen!14, draw=mdGreen, line width=0.95pt]
+    (0.45, 2.74) -- (3.15, 2.74) -- (3.45, 3.26) -- (0.75, 3.26) -- cycle;
+\node[font=\ttfamily\scriptsize\bfseries, text=mdGreen] at (1.95, 3.00) {OUTPUT "PASS"};
+\node[stepnum] at (0.44, 3.55) {4};
+\draw[flow, mdGreen] (2.30, 4.45) -- (1.95, 4.45) -- (1.95, 3.26);
+\node[font=\sffamily\tiny\bfseries, text=mdGreen] at (1.60, 4.20) {Yes};
+
+% Step 5 (No, Right): OUTPUT "FAIL" (y = 3.00, centre x = 5.65)
+\draw[fill=mdRed!10, draw=mdRed, line width=0.95pt]
+    (4.15, 2.74) -- (6.85, 2.74) -- (7.15, 3.26) -- (4.45, 3.26) -- cycle;
+\node[font=\ttfamily\scriptsize\bfseries, text=mdRed] at (5.65, 3.00) {OUTPUT "FAIL"};
+\node[stepnum] at (7.16, 3.55) {5};
+\draw[flow, mdRed] (5.30, 4.45) -- (5.65, 4.45) -- (5.65, 3.26);
+\node[font=\sffamily\tiny\bfseries, text=mdRed] at (6.00, 4.20) {No};
+
+% Merge & Step 6: STOP (y = 1.48)
+\draw[line width=0.95pt, mdInk] (1.95, 2.74) -- (1.95, 2.15) -- (5.65, 2.15) -- (5.65, 2.74);
+\node[term] (f6) at (3.80, 1.48) {STOP};
+\node[stepnum] at (2.42, 1.48) {6};
+\draw[flow] (3.80, 2.15) -- (f6.north);
+
+% Footer callout A
+\draw[rounded corners=2.5pt, fill=white, draw=mdGrid, line width=0.65pt] (0.25, 0.36) rectangle (7.35, 0.98);
+\node[font=\sffamily\tiny, text=mdInk, align=center, text width=6.9cm] at (3.80, 0.67)
+    {\textbf{\color{mdAccent}Flowchart $\to$ Pseudocode:} Follow arrows top-to-bottom; convert each symbol into its exact matching keyword line.};
+
+% ================= CENTRE BIDIRECTIONAL ARROWS (x = 7.75 .. 9.65) =================
+\node[font=\sffamily\tiny\bfseries, text=mdAccent, align=center] at (8.70, 7.68) {Bidirectional\\Match};
+\foreach \num/\y in {1/6.80, 2/5.75, 3/4.65, 4/3.80, 5/2.82, 6/1.48} {
+    \draw[<->, line width=1.1pt, mdAccent] (7.74, \y) -- (9.66, \y);
+    \node[stepnum] at (8.70, \y) {\num};
+}
+
+% ================= RIGHT PANEL B: STRUCTURED PSEUDOCODE (x = 9.80 .. 17.40) =================
+\draw[panel, draw=mdGreen, fill=mdGreen!4] (9.80, 0.20) rectangle (17.40, 7.95);
+\draw[fill=mdGreen, draw=mdGreen] (9.80, 7.40) rectangle (17.40, 7.95);
+\node[font=\sffamily\scriptsize\bfseries, text=white, anchor=west] at (10.00, 7.675)
+    {Structured Pseudocode Format (Indented)};
+\node[badge] at (17.10, 7.675) {B};
+
+% Pseudocode card background
+\draw[rounded corners=3pt, fill=white, draw=mdGrid, line width=0.8pt] (10.05, 1.15) rectangle (17.15, 7.18);
+
+% Row highlight strips matching steps 1..6
+% Row 1 (y = 6.80)
+\draw[fill=mdAccentSoft!75, draw=none] (10.12, 6.54) rectangle (17.08, 7.06);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdAccent, anchor=west] at (10.30, 6.80) {START};
+\node[font=\sffamily\tiny, text=mdMuted, anchor=east] at (16.95, 6.80) {Terminator};
+
+% Row 2 (y = 5.75)
+\draw[fill=mdGreen!10, draw=none] (10.12, 5.49) rectangle (17.08, 6.01);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdGreen, anchor=west] at (10.30, 5.75) {INPUT Score};
+\node[font=\sffamily\tiny, text=mdMuted, anchor=east] at (16.95, 5.75) {Input parallelogram};
+
+% Row 3 (y = 4.65)
+\draw[fill=mdRed!9, draw=none] (10.12, 4.39) rectangle (17.08, 4.91);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdRed, anchor=west] at (10.30, 4.65) {IF Score >= 50 THEN};
+\node[font=\sffamily\tiny, text=mdMuted, anchor=east] at (16.95, 4.65) {Decision diamond};
+
+% Row 4 (y = 3.80) - INDENTED
+\draw[fill=mdGreen!10, draw=none] (10.12, 3.54) rectangle (17.08, 4.06);
+\draw[mdGreen, line width=1.6pt] (10.55, 3.56) -- (10.55, 4.04);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdGreen, anchor=west] at (10.75, 3.80) {OUTPUT "PASS"};
+\node[font=\sffamily\tiny, text=mdMuted, anchor=east] at (16.95, 3.80) {Yes branch (indented)};
+
+% Row 5 (y = 2.82) - ELSE + INDENTED OUTPUT "FAIL"
+\draw[fill=mdRed!8, draw=none] (10.12, 2.40) rectangle (17.08, 3.26);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdRed, anchor=west] at (10.30, 3.04) {ELSE};
+\draw[mdRed, line width=1.6pt] (10.55, 2.44) -- (10.55, 2.84);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdRed, anchor=west] at (10.75, 2.64) {OUTPUT "FAIL"};
+\node[font=\sffamily\tiny, text=mdMuted, anchor=east] at (16.95, 2.64) {No branch (indented)};
+
+% Closing ENDIF (y = 2.10)
+\node[font=\ttfamily\footnotesize\bfseries, text=mdRed, anchor=west] at (10.30, 2.10) {ENDIF};
+\node[font=\sffamily\tiny, text=mdMuted, anchor=east] at (16.95, 2.10) {Closes IF block};
+
+% Row 6 (y = 1.48)
+\draw[fill=mdAccentSoft!75, draw=none] (10.12, 1.22) rectangle (17.08, 1.74);
+\node[font=\ttfamily\footnotesize\bfseries, text=mdAccent, anchor=west] at (10.30, 1.48) {STOP};
+\node[font=\sffamily\tiny, text=mdMuted, anchor=east] at (16.95, 1.48) {Terminator};
+
+% Footer callout B
+\draw[rounded corners=2.5pt, fill=white, draw=mdGrid, line width=0.65pt] (10.05, 0.36) rectangle (17.15, 0.98);
+\node[font=\sffamily\tiny, text=mdInk, align=center, text width=6.9cm] at (13.60, 0.67)
+    {\textbf{\color{mdGreen}Pseudocode $\to$ Flowchart:} Turn each keyword line into its matching ANSI shape; indenting maps to branch/loop paths.};
+
+\end{tikzpicture}
+\end{document}

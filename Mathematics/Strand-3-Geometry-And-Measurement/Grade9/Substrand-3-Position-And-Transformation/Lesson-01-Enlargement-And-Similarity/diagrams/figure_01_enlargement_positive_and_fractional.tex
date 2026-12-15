@@ -1,0 +1,106 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+% figure_01_enlargement_positive_and_fractional
+% Cartesian plane showing object triangle ABC: A(2,2), B(4,2), C(2,4),
+% enlarged image A'B'C' (k = 2) and reduced image A''B''C'' (k = 1/2)
+% from origin O(0,0) with dashed projection rays.
+\begin{document}
+\begin{tikzpicture}[md, scale=0.90]
+
+  % Grid
+  \draw[md grid] (0, 0) grid (10, 9);
+
+  % Axes
+  \draw[md axis] (-0.5, 0) -- (10.4, 0) node[right=2pt, font=\sffamily\small\itshape] {$x$};
+  \draw[md axis] (0, -0.5) -- (0, 9.4) node[right=3pt, font=\sffamily\small\itshape] {$y$};
+
+  % Ticks & numbers
+  \foreach \x in {1,2,3,4,5,6,7,8,9,10} {
+    \draw[md tick] (\x, 0.08) -- (\x, -0.08);
+    \node[font=\sffamily\footnotesize, text=mdInk] at (\x, -0.34) {$\x$};
+  }
+  \foreach \y in {1,2,3,4,5,6,7,8,9} {
+    \draw[md tick] (0.08, \y) -- (-0.08, \y);
+    \node[font=\sffamily\footnotesize, text=mdInk] at (-0.34, \y) {$\y$};
+  }
+
+  % Dashed rays from centre O(0,0)
+  \draw[md dashed, color=mdMuted, line width=0.7pt] (0, 0) -- (4.35, 8.70);
+  \draw[md dashed, color=mdMuted, line width=0.7pt] (0, 0) -- (4.00, 4.00);
+  \draw[md dashed, color=mdMuted, line width=0.7pt] (0, 0) -- (8.50, 4.25);
+
+  % Coordinates
+  \coordinate (O)   at (0, 0);
+  \coordinate (A2)  at (1, 1);
+  \coordinate (B2)  at (2, 1);
+  \coordinate (C2)  at (1, 2);
+  \coordinate (A)   at (2, 2);
+  \coordinate (B)   at (4, 2);
+  \coordinate (C)   at (2, 4);
+  \coordinate (A1)  at (4, 4);
+  \coordinate (B1)  at (8, 4);
+  \coordinate (C1)  at (4, 8);
+
+  % Reduced image A''B''C'' (k = 1/2)
+  \fill[mdGreen!18, fill opacity=0.85] (A2) -- (B2) -- (C2) -- cycle;
+  \draw[md, draw=mdGreen, line width=1.25pt] (A2) -- (B2) -- (C2) -- cycle;
+  \draw[md right angle, draw=mdGreen] (1.22, 1) -- (1.22, 1.22) -- (1, 1.22);
+
+  % Object triangle ABC (k = 1)
+  \fill[mdFill, fill opacity=0.9] (A) -- (B) -- (C) -- cycle;
+  \draw[md, draw=mdInk, line width=1.25pt] (A) -- (B) -- (C) -- cycle;
+  \draw[md right angle] (2.28, 2) -- (2.28, 2.28) -- (2, 2.28);
+
+  % Enlarged image A'B'C' (k = 2)
+  \fill[mdAccentSoft, fill opacity=0.78] (A1) -- (B1) -- (C1) -- cycle;
+  \draw[md accent, line width=1.35pt] (A1) -- (B1) -- (C1) -- cycle;
+  \draw[md right angle, draw=mdAccent] (4.36, 4) -- (4.36, 4.36) -- (4, 4.36);
+
+  % Vertex points
+  \node[circle, fill=mdRed, draw=mdRed, inner sep=0pt, minimum size=4.2pt] at (O) {};
+  \foreach \p in {A2,B2,C2} {
+    \node[circle, fill=mdGreen, inner sep=0pt, minimum size=3.2pt] at (\p) {};
+  }
+  \foreach \p in {A,B,C} {
+    \node[md point] at (\p) {};
+  }
+  \foreach \p in {A1,B1,C1} {
+    \node[md accent point] at (\p) {};
+  }
+
+  % Origin label
+  \node[font=\sffamily\footnotesize\bfseries, text=mdRed, anchor=north east] at (-0.10, -0.14) {$O(0,0)$};
+
+  % Vertex labels — placed cleanly in ray-free & axis-free zones
+  \node[font=\sffamily\footnotesize\bfseries, text=mdGreen, fill=white, fill opacity=0.90, text opacity=1, inner sep=1pt] at (0.68, 0.98) {$A''$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdGreen, anchor=north west, inner sep=1.5pt] at (2.06, 0.96) {$B''(2,1)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdGreen, fill=white, fill opacity=0.90, text opacity=1, inner sep=1.2pt, anchor=south] at (0.78, 2.16) {$C''(1,2)$};
+
+  \node[font=\sffamily\footnotesize\bfseries, text=mdInk, fill=white, fill opacity=0.90, text opacity=1, inner sep=1.2pt, anchor=north west] at (2.08, 1.88) {$A(2,2)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdInk, anchor=north west, inner sep=1.5pt] at (4.08, 1.92) {$B(4,2)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdInk, anchor=south east, inner sep=1.5pt] at (1.92, 4.08) {$C(2,4)$};
+
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent, fill=white, fill opacity=0.90, text opacity=1, inner sep=1.2pt, anchor=north west] at (4.10, 3.88) {$A'(4,4)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent, anchor=north, inner sep=2pt] at (8.00, 3.82) {$B'(8,4)$};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent, anchor=south east, inner sep=1.5pt] at (3.92, 8.08) {$C'(4,8)$};
+
+  % Interior shape tags
+  \node[font=\sffamily\scriptsize\bfseries, text=mdInk] at (2.68, 2.58) {Object};
+  \node[font=\sffamily\footnotesize\bfseries, text=mdAccent, align=center] at (5.35, 5.45) {Enlarged\\Image ($k = 2$)};
+
+  % Clean compact Legend Box in open top-right (strictly clear of x + y = 12 hypotenuse)
+  \node[draw=mdGrid, fill=white, fill opacity=0.96, text opacity=1, rounded corners=2.5pt, inner sep=4.5pt, anchor=north east, align=left, font=\sffamily\scriptsize] at (9.88, 8.90) {%
+    \textbf{Centre: $O(0,0)$}\\[3pt]
+    \textcolor{mdAccent}{\rule{6.5pt}{4.8pt}\; \textbf{$k = 2$:} $(x,y) \mapsto (2x, 2y)$}\\[2.5pt]
+    \textcolor{mdInk}{\rule{6.5pt}{4.8pt}\; \textbf{$k = 1$:} Object $\triangle ABC$}\\[2.5pt]
+    \textcolor{mdGreen}{\rule{6.5pt}{4.8pt}\; \textbf{$k = \tfrac{1}{2}$:} $(x,y) \mapsto (\tfrac{1}{2}x, \tfrac{1}{2}y)$}%
+  };
+
+  % Title & Footer (generous breathing room above y-axis arrow)
+  \node[font=\sffamily\normalsize\bfseries, text=mdInk] at (5.0, 10.10)
+    {Positive Enlargement ($k = 2$) and Fractional Reduction ($k = \tfrac{1}{2}$) from Origin $O$};
+  \node[font=\sffamily\footnotesize, text=mdMuted] at (5.0, -1.05)
+    {All projection rays meet at $O(0,0)$ \;\textbullet\; Corresponding sides remain parallel and angles remain $90^\circ, 45^\circ, 45^\circ$};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,109 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+\begin{document}
+\begin{tikzpicture}[md]
+  % =========================================================================
+  % Three side-by-side panels illustrating the 3 geometric outcomes of a
+  % 2x2 simultaneous linear system. Each panel uses local scale 0.66 cm/unit.
+  % =========================================================================
+
+  % -------------------------------------------------------------------------
+  % Panel (a): Unique Solution (Intersecting Lines, m1 != m2)
+  % -------------------------------------------------------------------------
+  \begin{scope}[xshift=0cm]
+    \node[md label bold, text=mdAccent] at (1.35, 3.85) {(a) Unique Solution};
+    \begin{scope}[x=0.66cm, y=0.66cm, shift={(0.75, 0.75)}]
+      \draw[md grid, color=mdGrid!65, line width=0.35pt] (-1,-1) grid (4,4);
+      \draw[md axis, line width=0.8pt] (-1.2,0) -- (4.35,0) node[right=1pt, font=\sffamily\footnotesize] {$x$};
+      \draw[md axis, line width=0.8pt] (0,-1.2) -- (0,4.25) node[left=2pt, font=\sffamily\footnotesize] {$y$};
+      \foreach \k in {1,2,3} {
+        \draw[md tick] (\k,0.08) -- (\k,-0.08);
+        \node[font=\sffamily\scriptsize, text=mdMuted] at (\k,-0.32) {$\k$};
+        \draw[md tick] (0.08,\k) -- (-0.08,\k);
+        \node[font=\sffamily\scriptsize, text=mdMuted] at (-0.32,\k) {$\k$};
+      }
+      % Line 1: y = x + 1  (m1 = 1)
+      \draw[md accent, line width=1.3pt] (-1,0) -- (3,4);
+      % Line 2: y = -x + 3 (m2 = -1)
+      \draw[md highlight, line width=1.3pt] (-1,4) -- (4,-1);
+      % Intersection (1, 2)
+      \draw[md dashed, draw=mdGreen, line width=0.8pt] (1,2) -- (1,0);
+      \draw[md dashed, draw=mdGreen, line width=0.8pt] (1,2) -- (0,2);
+      \node[circle, draw=mdGreen, fill=white, line width=1pt, inner sep=0pt, minimum size=7.5pt] at (1,2) {};
+      \node[circle, fill=mdGreen, inner sep=0pt, minimum size=3.8pt] at (1,2) {};
+      \node[font=\sffamily\scriptsize\bfseries, text=mdGreen, fill=white, fill opacity=0.92, text opacity=1, inner sep=1.2pt]
+        at (2.45, 2.15) {$P(1,2)$};
+      \node[font=\sffamily\scriptsize, text=mdAccent, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt]
+        at (3.22, 3.45) {$L_1$};
+      \node[font=\sffamily\scriptsize, text=mdRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt]
+        at (3.65, -0.32) {$L_2$};
+    \end{scope}
+    \node[md box, draw=mdAccent, fill=mdFill, align=center, font=\sffamily\footnotesize, text width=3.55cm, inner sep=4pt]
+      at (1.35, -0.85) {\textbf{Intersecting lines}\\$m_1 \neq m_2$\\Exactly \textbf{1 solution}};
+  \end{scope}
+
+  % -------------------------------------------------------------------------
+  % Panel (b): No Solution (Parallel Lines, m1 = m2, c1 != c2)
+  % -------------------------------------------------------------------------
+  \begin{scope}[xshift=4.65cm]
+    \node[md label bold, text=mdRed] at (1.35, 3.85) {(b) No Solution};
+    \begin{scope}[x=0.66cm, y=0.66cm, shift={(0.75, 0.75)}]
+      \draw[md grid, color=mdGrid!65, line width=0.35pt] (-1,-1) grid (4,4);
+      \draw[md axis, line width=0.8pt] (-1.2,0) -- (4.35,0) node[right=1pt, font=\sffamily\footnotesize] {$x$};
+      \draw[md axis, line width=0.8pt] (0,-1.2) -- (0,4.25) node[left=2pt, font=\sffamily\footnotesize] {$y$};
+      \foreach \k in {1,2,3} {
+        \draw[md tick] (\k,0.08) -- (\k,-0.08);
+        \node[font=\sffamily\scriptsize, text=mdMuted] at (\k,-0.32) {$\k$};
+        \draw[md tick] (0.08,\k) -- (-0.08,\k);
+        \node[font=\sffamily\scriptsize, text=mdMuted] at (-0.32,\k) {$\k$};
+      }
+      % Line 1: y = x + 2  (m1 = 1, c1 = 2)
+      \draw[md accent, line width=1.3pt] (-1,1) -- (2,4);
+      % Line 2: y = x - 1 (m2 = 1, c2 = -1)
+      \draw[md highlight, line width=1.3pt] (0,-1) -- (4,3);
+      % Parallel chevron markers at midpoints (0.5, 2.5) and (2.0, 1.0)
+      \draw[md accent, ->, >={Stealth[length=4.5pt]}] (0.3,2.3) -- (0.65,2.65);
+      \draw[md highlight, ->, >={Stealth[length=4.5pt]}] (1.8,0.8) -- (2.15,1.15);
+      \node[font=\sffamily\scriptsize, text=mdAccent, fill=white, fill opacity=0.92, text opacity=1, inner sep=1pt]
+        at (2.65, 3.45) {$y = x+2$};
+      \node[font=\sffamily\scriptsize, text=mdRed, fill=white, fill opacity=0.92, text opacity=1, inner sep=1pt]
+        at (3.25, 0.72) {$y = x-1$};
+    \end{scope}
+    \node[md box, draw=mdRed, fill=mdFill, align=center, font=\sffamily\footnotesize, text width=3.55cm, inner sep=4pt]
+      at (1.35, -0.85) {\textbf{Parallel lines}\\$m_1 = m_2,\; c_1 \neq c_2$\\\textbf{No solution} (never meet)};
+  \end{scope}
+
+  % -------------------------------------------------------------------------
+  % Panel (c): Infinitely Many Solutions (Coincident Lines, m1 = m2, c1 = c2)
+  % -------------------------------------------------------------------------
+  \begin{scope}[xshift=9.30cm]
+    \node[md label bold, text=mdGreen] at (1.35, 3.85) {(c) Infinitely Many};
+    \begin{scope}[x=0.66cm, y=0.66cm, shift={(0.75, 0.75)}]
+      \draw[md grid, color=mdGrid!65, line width=0.35pt] (-1,-1) grid (4,4);
+      \draw[md axis, line width=0.8pt] (-1.2,0) -- (4.35,0) node[right=1pt, font=\sffamily\footnotesize] {$x$};
+      \draw[md axis, line width=0.8pt] (0,-1.2) -- (0,4.25) node[left=2pt, font=\sffamily\footnotesize] {$y$};
+      \foreach \k in {1,2,3} {
+        \draw[md tick] (\k,0.08) -- (\k,-0.08);
+        \node[font=\sffamily\scriptsize, text=mdMuted] at (\k,-0.32) {$\k$};
+        \draw[md tick] (0.08,\k) -- (-0.08,\k);
+        \node[font=\sffamily\scriptsize, text=mdMuted] at (-0.32,\k) {$\k$};
+      }
+      % Coincident lines: y = x + 1 (solid thick blue) and 2y - 2x = 2 (dashed red overlaid)
+      \draw[md accent, line width=2.3pt] (-1,0) -- (3,4);
+      \draw[md highlight, dashed, dash pattern=on 4pt off 3pt, line width=1.15pt] (-1,0) -- (3,4);
+      % Highlight several shared points along the coincident line
+      \foreach \px/\py in {0/1, 1/2, 2/3} {
+        \node[circle, fill=mdGreen, draw=white, line width=0.45pt, inner sep=0pt, minimum size=4pt] at (\px,\py) {};
+      }
+      \node[font=\sffamily\scriptsize, text=mdAccent, fill=white, fill opacity=0.92, text opacity=1, inner sep=1pt]
+        (C1) at (0.65, 3.45) {$y = x+1$};
+      \draw[md arrow, draw=mdAccent, line width=0.6pt] (C1.south) -- (1.35, 2.45);
+      \node[font=\sffamily\scriptsize, text=mdRed, fill=white, fill opacity=0.92, text opacity=1, inner sep=1pt]
+        (C2) at (2.85, 1.35) {$2y-2x=2$};
+      \draw[md arrow, draw=mdRed, line width=0.6pt] (C2.north west) -- (1.75, 2.65);
+    \end{scope}
+    \node[md box, draw=mdGreen, fill=mdFill, align=center, font=\sffamily\footnotesize, text width=3.55cm, inner sep=4pt]
+      at (1.35, -0.85) {\textbf{Coincident (same) line}\\$m_1 = m_2,\; c_1 = c_2$\\\textbf{Infinitely many} solutions};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

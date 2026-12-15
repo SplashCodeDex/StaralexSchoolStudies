@@ -1,0 +1,151 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{mathdiagrams}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    >=Stealth,
+    hcard/.style={
+        rounded corners=3pt,
+        line width=0.85pt,
+        fill=white
+    },
+    numbadge/.style={
+        circle,
+        fill=white,
+        draw=mdInk!40,
+        line width=0.5pt,
+        font=\sffamily\tiny\bfseries,
+        inner sep=1pt,
+        minimum size=11pt
+    }
+]
+
+% ================= TITLE & SUBTITLE =================
+\node[font=\sffamily\bfseries\normalsize, text=mdInk, anchor=west] at (0, 9.55)
+    {Ten (10) Information Hacking Techniques on the Internet (NaCCA B9.3.3.1.2)};
+\node[font=\sffamily\footnotesize, text=mdMuted, anchor=west] at (0, 9.15)
+    {2 $\times$ 5 taxonomy showing each attack number (1--10), exploitation mechanism and primary defence countermeasure};
+
+% Card grid: 5 columns x 2 rows
+% Column widths: 3.18 cm, gap 0.225 cm ->
+% C1: 0.00..3.18, C2: 3.405..6.585, C3: 6.81..9.99, C4: 10.215..13.395, C5: 13.62..16.80
+% Row 1: y = 5.30 .. 8.75 (height 3.45)
+% Row 2: y = 1.60 .. 5.05 (height 3.45)
+
+% ==================== ROW 1 (Techniques 1 to 5) ====================
+
+% --- 1. PHISHING ---
+\draw[hcard, draw=mdRed, fill=mdRed!4] (0.00, 5.30) rectangle (3.18, 8.75);
+\draw[fill=mdRed, draw=mdRed] (0.00, 8.18) rectangle (3.18, 8.75);
+\node[numbadge, text=mdRed] at (0.28, 8.465) {1};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (0.52, 8.465) {Phishing};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (0.14, 8.06) {
+    \textbf{Mechanism:} Fake emails, SMS (\textit{smishing}) or spoofed websites pose as banks, MoMo or schools to steal logins, PINs \& card data.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Inspect URLs (\texttt{https://}), never click suspect links, enable \textbf{2FA}.
+};
+
+% --- 2. MALWARE ---
+\draw[hcard, draw=mdRed!85!black, fill=mdRed!4] (3.405, 5.30) rectangle (6.585, 8.75);
+\draw[fill=mdRed!85!black, draw=mdRed!85!black] (3.405, 8.18) rectangle (6.585, 8.75);
+\node[numbadge, text=mdRed!85!black] at (3.685, 8.465) {2};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (3.925, 8.465) {Malware};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (3.545, 8.06) {
+    \textbf{Mechanism:} Hostile code (\textbf{Virus, Worm, Trojan, Ransomware, Spyware}) planted via attachments or pirated apps to damage or steal data.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Updated antivirus, official downloads, regular offline backups.
+};
+
+% --- 3. KEYLOGGING ---
+\draw[hcard, draw=mdAmber, fill=mdAmber!6] (6.81, 5.30) rectangle (9.99, 8.75);
+\draw[fill=mdAmber, draw=mdAmber] (6.81, 8.18) rectangle (9.99, 8.75);
+\node[numbadge, text=mdAmber!90!black] at (7.09, 8.465) {3};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (7.33, 8.465) {Keylogging};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (6.95, 8.06) {
+    \textbf{Mechanism:} Hidden spyware or a USB hardware plug secretly records every key pressed on a keyboard to capture passwords and PINs.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Anti-malware scans, inspect public PC ports, use \textbf{2FA / OTP}.
+};
+
+% --- 4. DoS / DDoS ---
+\draw[hcard, draw=mdAmber!85!black, fill=mdAmber!6] (10.215, 5.30) rectangle (13.395, 8.75);
+\draw[fill=mdAmber!85!black, draw=mdAmber!85!black] (10.215, 8.18) rectangle (13.395, 8.75);
+\node[numbadge, text=mdAmber!85!black] at (10.495, 8.465) {4};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (10.735, 8.465) {DoS / DDoS Attack};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (10.355, 8.06) {
+    \textbf{Mechanism:} Overwhelms a website or server with massive fake traffic (often via a \textit{botnet}) so real users are denied service (availability hit).\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Firewalls, traffic filtering, rate-limiting \& DDoS mitigation.
+};
+
+% --- 5. EAVESDROPPING / PACKET SNIFFING ---
+\draw[hcard, draw=mdAccent, fill=mdFill] (13.62, 5.30) rectangle (16.80, 8.75);
+\draw[fill=mdAccent, draw=mdAccent] (13.62, 8.18) rectangle (16.80, 8.75);
+\node[numbadge, text=mdAccent] at (13.90, 8.465) {5};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (14.12, 8.465) {Eavesdropping};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (13.76, 8.06) {
+    \textbf{Mechanism:} \textbf{Packet sniffing} passively listens to unencrypted network traffic (e.g.\ open Wi-Fi) to read emails, messages and logins.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Encrypt traffic (\texttt{HTTPS}, WPA3 Wi-Fi, VPN); avoid open hotspots.
+};
+
+% ==================== ROW 2 (Techniques 6 to 10) ====================
+
+% --- 6. MAN-IN-THE-MIDDLE (MitM) ---
+\draw[hcard, draw=mdAccent!85!black, fill=mdFill] (0.00, 1.60) rectangle (3.18, 5.05);
+\draw[fill=mdAccent!85!black, draw=mdAccent!85!black] (0.00, 4.48) rectangle (3.18, 5.05);
+\node[numbadge, text=mdAccent!85!black] at (0.28, 4.765) {6};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (0.50, 4.765) {Man-in-the-Middle};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (0.14, 4.36) {
+    \textbf{Mechanism:} Attacker secretly inserts themselves between sender and server to \textbf{intercept} or \textbf{modify} messages in real time.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} End-to-end encryption (\texttt{HTTPS/TLS}), verify security certificates.
+};
+
+% --- 7. SQL INJECTION ---
+\draw[hcard, draw=mdGreen!85!black, fill=mdGreen!5] (3.405, 1.60) rectangle (6.585, 5.05);
+\draw[fill=mdGreen!85!black, draw=mdGreen!85!black] (3.405, 4.48) rectangle (6.585, 5.05);
+\node[numbadge, text=mdGreen!85!black] at (3.685, 4.765) {7};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (3.925, 4.765) {SQL Injection};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (3.545, 4.36) {
+    \textbf{Mechanism:} Types malicious database code (e.g.\ \texttt{OR 1=1}) into poorly validated web login or search boxes to dump or alter tables.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Strict input validation \& parameterised SQL queries.
+};
+
+% --- 8. PASSWORD CRACKING ---
+\draw[hcard, draw=mdGreen, fill=mdGreen!5] (6.81, 1.60) rectangle (9.99, 5.05);
+\draw[fill=mdGreen, draw=mdGreen] (6.81, 4.48) rectangle (9.99, 5.05);
+\node[numbadge, text=mdGreen] at (7.09, 4.765) {8};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (7.31, 4.765) {Password Cracking};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (6.95, 4.36) {
+    \textbf{Mechanism:} Automated \textbf{Brute-Force} (trying every combo) or \textbf{Dictionary} attacks (common words) break weak passwords like \texttt{123456}.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Complex 12+ char passwords, login lockouts \& \textbf{2FA}.
+};
+
+% --- 9. BAIT & SWITCH / EVIL TWIN ---
+\draw[hcard, draw=mdAccent, fill=mdFill] (10.215, 1.60) rectangle (13.395, 5.05);
+\draw[fill=mdAccent, draw=mdAccent] (10.215, 4.48) rectangle (13.395, 5.05);
+\node[numbadge, text=mdAccent] at (10.495, 4.765) {9};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (10.715, 4.765) {Bait \& Evil Twin};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (10.355, 4.36) {
+    \textbf{Mechanism:} Legitimate-looking ads swapped for malware (\textbf{Bait \& Switch}) or fake public Wi-Fi hotspots (\textbf{Evil Twin}) trapping devices.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Verify official Wi-Fi SSIDs, turn off auto-join, block rogue ads.
+};
+
+% --- 10. COOKIE THEFT / CLICKJACKING ---
+\draw[hcard, draw=mdRed, fill=mdRed!4] (13.62, 1.60) rectangle (16.80, 5.05);
+\draw[fill=mdRed, draw=mdRed] (13.62, 4.48) rectangle (16.80, 5.05);
+\node[numbadge, text=mdRed] at (13.90, 4.765) {10};
+\node[font=\sffamily\tiny\bfseries, text=white, anchor=west] at (14.11, 4.765) {Cookie / Clickjack};
+\node[font=\sffamily\tiny, align=left, text width=2.88cm, text=mdInk, anchor=north west] at (13.76, 4.36) {
+    \textbf{Mechanism:} \textbf{Cookie Theft} steals browser session tokens to hijack accounts; \textbf{Clickjacking} hides invisible traps over genuine web buttons.\\[3pt]
+    \textbf{\color{mdGreen!85!black}Defence:} Log out on shared PCs, clear cookies, updated secure browsers.
+};
+
+% ==================== FOOTER BAR: ETHICAL HACKING HATS ====================
+\draw[rounded corners=3pt, draw=mdAccent, fill=mdAccentSoft!55, line width=0.85pt] (0.00, 0.22) rectangle (16.80, 1.32);
+\node[font=\sffamily\scriptsize\bfseries, text=mdAccent, anchor=west] at (0.20, 1.07)
+    {Three Categories of Hackers (Intent \& Authorisation):};
+\node[font=\sffamily\tiny, text=mdInk, align=left, text width=16.35cm, anchor=north west] at (0.20, 0.90) {
+    \textbf{\color{mdGreen!85!black}White Hat (Ethical Hacker):} Authorised specialist hired to test and strengthen defences. \quad $\bullet$ \quad
+    \textbf{\color{mdRed}Black Hat (Malicious Hacker):} Criminal breaking into systems illegally for theft or harm.\\[2pt]
+    \textbf{\color{mdMuted}Grey Hat:} Probes systems without prior permission, then discloses flaws without criminal theft (still unlawful without authorisation).
+};
+
+\end{tikzpicture}
+\end{document}
