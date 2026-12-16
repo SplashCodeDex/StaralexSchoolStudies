@@ -41,7 +41,7 @@ In Lessons 27 and 28 (`B9.2.1.3.7` and `B9.2.1.3.8`), you learnt how to create a
 ### A. Dance Drama, One-Act Plays and NaCCA Socio-Cultural Performance Themes
 
 Q1. What three disciplines form the core of the **performing arts**?
-Ans. The concept of the performing arts is hinged on **music, dance and drama**.
+Ans. The concept of the performing arts is hinged on **music, dance and drama** *(visual crafts or personal services such as sculpture, weaving or coiffure/hairdressing are not performing arts)*.
 
 Q2. Differentiate clearly between a **dance drama** and a **one-act play**.
 Ans.
@@ -69,7 +69,7 @@ Ans. The most effective way to convey an educational message in a skit is to **u
 Q5. Explain **why drumming, dancing and folklore** remain essential in Ghanaian drama performances (tested in BECE 2026).
 Ans.
 - **Drumming and dancing:** add vibrant **energy, rhythm, emotional atmosphere and deeper cultural meaning** to Ghanaian drama while bridging scene transitions cleanly.
-- **Folklore and traditional stories:** preserve Ghanaian oral heritage, share moral values and cultural wisdom, teach good behaviour, and unite the community through familiar proverbs and everyday-life themes.
+- **Folklore and traditional stories:** preserve Ghanaian oral heritage, share moral values and cultural wisdom, teach good behaviour, and unite the community through familiar proverbs and everyday-life themes. *(Ghanaian drama built on indigenous folktales and legends is known as **traditional oral drama**, and **everyday life** — family life, moral choices and community challenges — is the most popular recurring theme in Ghanaian drama.)*
 
 Q6. State **four** roles of traditional Ghanaian drama and dance drama in promoting national identity and community life (tested in BECE 2024 & 2026).
 Ans.
@@ -413,10 +413,10 @@ Read the short one-act play excerpt below and answer the questions that follow:
     (b) **motivation**; `(2 marks)`
     (c) **setting**. `(2 marks)`
 
-23. *(bank, Official BECE 2024 Paper 2 Section C)*
-    (a) Explain the role of **any two** of the following production materials in dance and drama:
-        (i) **Props**; (ii) **Costume**; (iii) **Lighting**. `(6 marks)`
-    (b) Identify **four** roles of dance and drama in Ghanaian culture. `(4 marks)`
+23. (a) Explain the specific role of each of the following two stage production materials from Theory Q8, giving **one** authentic Ghanaian example for each:
+        (i) **Scenery / Backdrop**; `(3 marks)`
+        (ii) **Musical Accompaniment**. `(3 marks)`
+    (b) State **two** practical rules the **Props Master** and cast must follow on the wing Prop Table before and during live performance, and **two** Dress Rehearsal signs proving the class is ready for a live audience. `(4 marks)`
 
 24. (a) List **six** production team roles involved in staging a Grade 9 socio-cultural one-act play and state **one** main duty of each. `(6 marks)`
     (b) *(bank, Official BECE 2024 Q6(b))* Explain **two** reasons why **event planning and management** are important in dance and drama production. `(4 marks)`
@@ -443,7 +443,7 @@ Read the short one-act play excerpt below and answer the questions that follow:
 | **Sanitation** | Clean gutters and handwashing prevent disease | ……… | ……… |
 | **Energy Conservation** | ……… | *"Switch Off, Save More"* | ……… |
 
-29. *(bank, Official BECE 2026 Q6(b)) [Review — Ghanaian Traditional Dance Categories]*
+29. *(bank, Official BECE 2026 Q6(b)) [Review — Grade 8 & 9 Dance-Drama L27]*
     (a) Copy and group the following four Ghanaian traditional dances (**Bɔbɔɔbɔ, Asafo, Takai, Klama**) under the appropriate headings: **Royal, Ritual, War, Recreational**. `(4 marks)`
     (b) State **one** way a traditional Ghanaian dance interlude strengthens a modern socio-cultural one-act play. `(1 mark)`
 
@@ -511,9 +511,9 @@ Read the short one-act play excerpt below and answer the questions that follow:
     (a) Define each of the three drama terms: **theme**, **plot**, and **protagonist**. `(3 marks)`
     (b) In an original one-act play about a young dressmaker who persuades hesitant market guild members to enrol in the **SSNIT Pension Scheme**, identify who the **protagonist** is and explain why. `(2 marks)`
 
-40. *[Review — Grade 9 Music Lesson 21 & Visual Arts Lesson 15]* Your school organises a joint Creative Arts Showcase combining your live socio-cultural one-act play with original African topical songs and visual awareness posters.
-    (a) State **two** ways performing live **African topical music** (Lesson 21) enhances the staging and emotional impact of your socio-cultural drama. `(2 marks)`
-    (b) State **two** venue or publicity planning tasks shared between staging a live drama production and organising a full Visual Arts exhibition (Lesson 15). `(2 marks)`
+40. *[Review — Grade 7 Dance-Drama L27 & Grade 9 Dance-Drama L28]* During live rehearsal of your school's socio-cultural one-act play in a large assembly hall, two actors begin shouting harshly from their throats and freeze awkwardly whenever a partner adds an unplanned line.
+    (a) Differentiate between **voice projection** and **shouting**, and state **two** pre-performance vocal warm-up steps that help actors reach the back row clearly without vocal strain. `(4 marks)`
+    (b) State **two** core rules of group **improvisation** (from Lesson 28) that help performers recover smoothly when an unexpected slip happens live on stage. `(2 marks)`
 
 ---
 
@@ -578,12 +578,10 @@ Read the short one-act play excerpt below and answer the questions that follow:
     - **(b) Motivation:** the inner drive, purpose or reason behind a character's actions, speech, decisions and stage movements.
     - **(c) Setting:** the specific time, place and physical/social environment in which the events of a play or drama take place.
 
-23. *(Official BECE 2024 Marking Guide)*
-    **(a)** Any **two** elements clearly explained (`3 marks each = 6 marks`):
-    - **(i) Props:** movable hand or set objects handled or placed on stage to make the environment believable, establish setting/occupation and motivate purposeful actor movement.
-    - **(ii) Costume:** attire and accessories worn by performers to communicate character identity, status, age and cultural background visually while permitting comfortable movement.
-    - **(iii) Lighting:** stage illumination used to ensure clear visibility of faces and gestures, focus audience attention on key stage areas and establish dramatic mood or time of day.
-    **(b)** Any **four** roles (`1 mark each = 4 marks`): education on social/moral issues; preserving Ghanaian history and cultural heritage; community entertainment at festivals/durbars; fostering social bonding and national unity *(also accepted: economic livelihood, emotional expression)*.
+23. **(a)** Two production materials explained + Ghanaian example (`2 marks role + 1 mark example × 2 = 6 marks`):
+    - **(i) Scenery / Backdrop:** establishes the play's **setting** (time, place and physical environment) behind the actors so viewers immediately picture the story world — e.g. a painted cloth or cardboard backdrop showing a Ghanaian market square, compound house or SSNIT community office.
+    - **(ii) Musical Accompaniment:** sets emotional mood, paces dance energy, signals smooth scene transitions and reinforces cultural authenticity — e.g. live *gankogui*, *axatse*, *djembe*, *atumpan* or *atenteben* flute played in the Musician Wing.
+    **(b)** Any **two** Prop Table rules (`1 mark each = 2 marks`): label every prop spot with masking tape so items are found easily in the dark; never touch another actor's personal prop unless scripted; test breakable/moving props during Blocking and Dress Rehearsals. Any **two** Dress Rehearsal readiness signs (`1 mark each = 2 marks`): every actor is completely off-book without scripts; transitions between dialogue, drumming and props flow cleanly without dead pauses; back-row viewers hear every word clearly and see all faces without masking. `(4 marks)`
 
 24. **(a)** Any **six** valid production roles + one duty each (`1 mark each = 6 marks`):
     - **Playwright:** writes and refines the script and dialogue.
@@ -691,10 +689,6 @@ Read the short one-act play excerpt below and answer the questions that follow:
     - **Protagonist:** the main central character whose goal and struggle drive the story forward.
     **(b)** The **young dressmaker** is the protagonist `(1 mark)` because her determination to persuade the hesitant market guild drives the play's central conflict and carries the socio-cultural SSNIT message to resolution `(1 mark)`. `(2 marks)`
 
-40. *(`[Review — Grade 9 Music Lesson 21 & Visual Arts Lesson 15]`)*
-    **(a)** Any **two** ways (`1 mark each = 2 marks`):
-    - Catchy topical call-and-response songs reinforce the play's socio-cultural message emotionally so the audience leaves singing the slogan.
-    - Live traditional drumming and songs energise entrances, heighten dramatic climax and cover scenery or prop transitions smoothly.
-    **(b)** Any **two** shared venue/publicity tasks (`1 mark each = 2 marks`):
-    - Securing and inspecting the hall venue (seating, lighting, safety pathways and acoustics).
-    - Publicity and audience outreach (creating eye-catching posters, invitations and clear programme schedules so community members attend on time).
+40. *(`[Review — Grade 7 Dance-Drama L27 & Grade 9 Dance-Drama L28]`)*
+    **(a)** **Difference (`2 marks`):** **Voice projection** uses steady diaphragmatic breath support, open resonance and crisp diction to carry clear sound safely to the back row, whereas **shouting** forces air harshly through a tense throat, producing strained, distorted sound and hoarseness. **Two vocal warm-up steps (`1 mark each = 2 marks`):** upright aligned posture; diaphragmatic breathing (*4-count inhale, 8-count hiss*); gentle humming/lip trills; open-vowel resonance (*Ma–Me–Mi–Mo–Mu*); crisp articulation tongue twisters. `(4 marks)`
+    **(b)** Any **two** improvisation rules (`1 mark each = 2 marks`): listen and watch partners actively; accept offers using **"Yes, and…"** instead of contradicting or freezing; stay fully committed in character without breaking character.

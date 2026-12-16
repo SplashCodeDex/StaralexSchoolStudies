@@ -109,7 +109,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **19** | Singing the Diatonic Major Scale (Solfège, John Curwen's Hand Signs & Treble Staff Letter Names A–G) | Media and Techniques | B7.2.1.2.5 | `CAD/Music/Grade7/Lesson-19-Major-Scale-Singing/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
+| **19** | Singing the Diatonic Major Scale (Solfège, John Curwen's Hand Signs & Treble Staff Letter Names A–G) | Media and Techniques | B7.2.1.2.5 | `CAD/Music/Grade7/Lesson-19-Major-Scale-Singing/` | [x] Delivered — PDF + 4 PNGs + 40 exercises + solutions |
 | **20** | Note Durational Values — Symbols and Performing Values Against the Semibreve by Clapping | Media and Techniques | B7.2.1.2.6 | `CAD/Music/Grade7/Lesson-20-Note-Values/` | [ ] Pending |
 | **21** | Conducting Songs in Simple Duple, Triple and Quadruple Time | Media and Techniques | B7.2.1.2.7 | `CAD/Music/Grade7/Lesson-21-Conducting-Simple-Time/` | [ ] Pending |
 | **22** | Creating and Producing Own Musical Works Reflecting Community History and Culture | Creative and Aesthetic Expression | B7.2.2.2.4 | `CAD/Music/Grade7/Lesson-22-Create-Community-Music/` | [ ] Pending |
@@ -122,7 +122,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **27** | Ghanaian Dance and Body Movements, Positions and Voice Projection Patterns | Media and Techniques | B7.2.1.3.8 | `CAD/Dance-Drama/Grade7/Lesson-27-Dance-Movements-Voice/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
+| **27** | Ghanaian Dance and Body Movements, Positions and Voice Projection Patterns | Media and Techniques | B7.2.1.3.8 | `CAD/Dance-Drama/Grade7/Lesson-27-Dance-Movements-Voice/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
 | **28** | Techniques of Dance, Body Movement and Voice Projection in the Performance Space | Media and Techniques | B7.2.1.3.9 | `CAD/Dance-Drama/Grade7/Lesson-28-Performance-Space/` | [ ] Pending |
 | **29** | Designing and Producing Own Dance Piece and Drama Skit Reflecting Community Culture | Creative and Aesthetic Expression | B7.2.2.3.7 | `CAD/Dance-Drama/Grade7/Lesson-29-Dance-Piece-Skit/` | [ ] Pending |
 | **30** | Planning a Performance — Venue Selection, Publicity, Rehearsal and Recording | Creative and Aesthetic Expression | B7.2.2.3.8 | `CAD/Dance-Drama/Grade7/Lesson-30-Performance-Planning/` | [ ] Pending |
@@ -183,7 +183,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **27** | Identifying Ghanaian Dance Types and Their Context of Performance — Religious, War and Socio-Cultural Categories | Media and Techniques | B8.2.1.3.8 | `CAD/Dance-Drama/Grade8/Lesson-27-Ghanaian-Dance-Types/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
+| **27** | Identifying Ghanaian Dance Types and Their Context of Performance — Religious, War and Socio-Cultural Categories | Media and Techniques | B8.2.1.3.8 | `CAD/Dance-Drama/Grade8/Lesson-27-Ghanaian-Dance-Types/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
 | **28** | Rhythm (Beat, Tempo, Intensity) and Dynamics (Fast, Slow, Smooth, Flow) in Dance and Drama Choreography | Media and Techniques | B8.2.1.3.9 | `CAD/Dance-Drama/Grade8/Lesson-28-Rhythm-and-Dynamics/` | [ ] Pending |
 | **29** | Designing and Producing Own Dance and Drama Reflecting Different Times and Cultures | Creative and Aesthetic Expression | B8.2.2.3.7 | `CAD/Dance-Drama/Grade8/Lesson-29-Dance-Drama-Production/` | [ ] Pending |
 | **30** | Planning and Displaying Own and Others' Dance and Drama Pieces — Venue Preparation and Performance | Creative and Aesthetic Expression | B8.2.2.3.8 | `CAD/Dance-Drama/Grade8/Lesson-30-Venue-Preparation-Performance/` | [ ] Pending |
@@ -231,12 +231,12 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **19** | Singing Triads on All Seven Degrees of the Scale (Horizontally as Arpeggios and Vertically in Harmony) | Media and Techniques | B9.2.1.2.5 | `CAD/Music/Grade9/Lesson-19-Triads-Arpeggios-Harmony/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
-| **20** | Creating and Improvising a Melody Over the I, VI, IV and V Ostinato Bass Line | Media and Techniques | B9.2.1.2.6 | `CAD/Music/Grade9/Lesson-20-Melody-Ostinato-Bass/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
-| **21** | Designing and Producing Own Musical Work on Emerging Topical Issues Across Africa | Creative and Aesthetic Expression | B9.2.2.2.4 | `CAD/Music/Grade9/Lesson-21-African-Topical-Music/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
+| **19** | Singing Triads on All Seven Degrees of the Scale (Horizontally as Arpeggios and Vertically in Harmony) | Media and Techniques | B9.2.1.2.5 | `CAD/Music/Grade9/Lesson-19-Triads-Arpeggios-Harmony/` | [x] Delivered — PDF + 4 PNGs + 40 exercises + solutions |
+| **20** | Creating and Improvising a Melody Over the I, VI, IV and V Ostinato Bass Line | Media and Techniques | B9.2.1.2.6 | `CAD/Music/Grade9/Lesson-20-Melody-Ostinato-Bass/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
+| **21** | Designing and Producing Own Musical Work on Emerging Topical Issues Across Africa | Creative and Aesthetic Expression | B9.2.2.2.4 | `CAD/Music/Grade9/Lesson-21-African-Topical-Music/` | [x] Delivered — PDF + 4 PNGs + 40 exercises + solutions |
 | **22** | Planning and Displaying Musical Works — Concert on Topical Issues (Climate Change, Sanitation, Pension) | Creative and Aesthetic Expression | B9.2.2.2.5 | `CAD/Music/Grade9/Lesson-22-Topical-Concert-Display/` | [ ] Pending |
 | **23** | Appreciation and Appraisal of Own and Others' Musical Works Across Africa | Creative and Aesthetic Expression | B9.2.2.2.6 | `CAD/Music/Grade9/Lesson-23-African-Music-Appraisal/` | [ ] Pending |
-| **24** | Distinguishing How Musical Works of African Art Composers Reflect History and Culture (Akin Euba & J. H. K. Nketia) | Connections in Local and Global Cultures | B9.2.3.2.3 | `CAD/Music/Grade9/Lesson-24-African-Art-Composers/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
+| **24** | Distinguishing How Musical Works of African Art Composers Reflect History and Culture (Akin Euba & J. H. K. Nketia) | Connections in Local and Global Cultures | B9.2.3.2.3 | `CAD/Music/Grade9/Lesson-24-African-Art-Composers/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
 | **25** | Appreciating and Appraising Three African Indigenous Dance Genres and Three Popular Musical Genres | Connections in Local and Global Cultures | B9.2.3.2.4 *(Part 1)* | `CAD/Music/Grade9/Lesson-25-African-Genres-Appraisal/` | [ ] Pending |
 | **26** | Writing an Appreciation Report on an African Movie (Acting, Drama, Music and Dance Scenes) | Connections in Local and Global Cultures | B9.2.3.2.4 *(Part 2)* | `CAD/Music/Grade9/Lesson-26-African-Movie-Report/` | [ ] Pending |
 
@@ -244,7 +244,7 @@ Paced at **4 periods × 50 minutes/week** (Design: 1 period/week; Visual Arts: 2
 
 | # | Lesson Title | Sub-strand | Indicators | Target Package Path | Status |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| **27** | Creating a Simple Dance Drama and/or One-Act Play on a Topical Issue | Media and Techniques | B9.2.1.3.7 | `CAD/Dance-Drama/Grade9/Lesson-27-Dance-Drama-Topical-Play/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
+| **27** | Creating a Simple Dance Drama and/or One-Act Play on a Topical Issue | Media and Techniques | B9.2.1.3.7 | `CAD/Dance-Drama/Grade9/Lesson-27-Dance-Drama-Topical-Play/` | [x] Delivered — PDF + 3 PNGs + 40 exercises + solutions |
 | **28** | Approaches to Improvisation, Harmony/Balance and Blocking in the Performance Space | Media and Techniques | B9.2.1.3.8 | `CAD/Dance-Drama/Grade9/Lesson-28-Improvisation-Blocking-Space/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |
 | **29** | Practising Improvisation and Blocking — Stage Movements (DR, UL, DC) and Stage Positions (Profiles & Positions 1st–4th) | Media and Techniques | B9.2.1.3.9 | `CAD/Dance-Drama/Grade9/Lesson-29-Stage-Movements-Positions/` | [ ] Pending |
 | **30** | Performing an Original Dance Drama and/or One-Act Play on Socio-Cultural Issues (Sanitation, Energy, Pension) | Creative and Aesthetic Expression | B9.2.2.3.7 | `CAD/Dance-Drama/Grade9/Lesson-30-Perform-Socio-Cultural-Drama/` | [x] Delivered — PDF + 2 PNGs + 40 exercises + solutions |

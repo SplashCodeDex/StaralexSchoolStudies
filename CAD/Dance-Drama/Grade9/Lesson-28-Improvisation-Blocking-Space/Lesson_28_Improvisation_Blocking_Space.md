@@ -143,6 +143,8 @@ Ans. Stage props (*properties*) are movable physical items handled or placed on 
 - **Motivate natural movement and blocking:** give actors genuine physical reasons to cross the stage, pick up items, turn or pause instead of standing awkwardly with empty hands.
 - **Anchor stage balance safely:** help balance visual weight across Stage Left and Stage Right when placed cleanly out of main actor pathways.
 
+*(Alongside **props**, two closely related stage-design elements work with blocking to shape the performance space — tested in BECE 2024: **Costume** [clothes, footwear and accessories worn by performers to communicate character role, age, social status and culture clearly] and **Lighting** [stage illumination that keeps performers' faces and gestures clearly visible, establishes time of day, directs audience focus and builds emotional mood].)*
+
 Q13. Differentiate between **alignment** and **balance** as essential dance-movement principles (BECE 2024 core).
 Ans.
 
@@ -228,6 +230,12 @@ Ans.
 | Blocking is mainly **circular and flexible**, allowing dancers to face every side of the surrounding crowd. | Blocking is **carefully planned and front-facing** (using `DR/CS/UL`, cheating out and avoiding masking) so every move faces the auditorium clearly. |
 
 The difference is that community-performed dances happen in open, participatory circular spaces surrounded by the crowd, whereas stage-performed dances use planned front-facing blocking on a defined stage separated from seated viewers.
+
+Q23. How are **drummers, singers and dancers** arranged on stage during a live performance of *Kpanlogo* to maintain clear sightlines and stage balance (BECE 2024 core)?
+Ans.
+- **Drummers:** sit or stand at the rear of the stage in a neat line or semi-circle with the **master drummer positioned in the centre** to guide tempo cues cleanly.
+- **Singers and clappers:** stand beside or slightly behind the drummers, reinforcing the rhythm with choral vocals and clapping without obstructing the playing area.
+- **Dancers:** perform in front of the drummers across the open centre and downstage zones facing the audience so every footwork pattern and facial expression stays unmasked and visually balanced across Stage Left and Stage Right.
 
 ---
 
@@ -316,11 +324,11 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
 
 ### Section 2 — Paper 1: Performance Space, Functions, Body Parts and Props *(5 × 1 = 5 marks)*
 
-6. *(bank, Official BECE 2025)* During a performance, an actor needs to enter the stage without being seen before their scene begins. Which part of the performance space should he use?
-   A. Sound booth        B. Wings        C. Audience area        D. Lighting grid
+6. *(bank, CAD Stagecraft Mock 2025)* Which front extension of the stage projects beyond the proscenium arch towards the audience and is often used for narration and asides?
+   A. Wings        B. Backstage        C. Apron        D. Orchestra pit
 
-7. *(bank, Official BECE 2025)* A school's drama club is preparing for a play. Which of the following performance spaces should the actors wait and get ready in before stepping onto the stage?
-   A. Audience area        B. Backstage        C. Sound booth        D. Lighting grid
+7. *(bank, CAD Stagecraft Mock 2025)* In a proscenium theatre, live musicians or drummers accompany a stage play from a lowered space between the apron and the audience called the
+   A. green room.        B. orchestra pit.        C. lighting grid.        D. wing corridor.
 
 8. *(bank, PalmCedar Mock Apr 2026)* Stage **props** are used to
    A. decorate and support acting.        B. sing solo melodies.        C. paint backdrops.        D. carve wooden statues.
@@ -362,9 +370,9 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
         (ii) closest to the audience in the middle; `(1 mark)`
         (iii) at the strongest focal centre of the main stage. `(1 mark)`
 
-17. *(bank, Official BECE 2025 Q6(b))* Refer to **Figure 1**. The National Theatre of Ghana and the Accra International Conference Centre are important venues where performances take place. These venues have different sections that help make performances successful.
-    (a) State any **three** parts of the performance space shown in Figure 1. `(3 marks)`
-    (b) Provide **one** function of each of the three parts stated in (a) above. `(3 marks)`
+17. Refer to **Figure 1**. Your district is hosting a live Youth Cultural Theatre Festival in a proscenium hall where performers must change costumes quietly, live drummers need a lowered playing space, and technicians must operate stage lights and sound from the rear.
+    (a) Identify the **three** specific sections of the performance space shown in Figure 1 needed for these three tasks. `(3 marks)`
+    (b) State **one** spatial position or additional function for each of the three sections you identified in (a). `(3 marks)`
 
 18. Study **Figure 2** showing blocking patterns, sightlines, stage balance and the aside.
     (a) Name the two blocking patterns illustrated in **Panel 1** and **Panel 2**, and state **one** Ghanaian traditional dance suited to each pattern. `(4 marks)`
@@ -380,12 +388,11 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
 
 ### Section 5 — Paper 2: Structured Theory — Definitions and Enumerated Lists *(5 Questions)*
 
-21. *(bank, Mock Jan 2024 Mock 3)*
-    (a) Explain each of the following terms as used in stage direction, choreography and theatrical design:
-        (i) **Masking**; `(2 marks)`
-        (ii) **Apron**; `(2 marks)`
-        (iii) **Aside**. `(2 marks)`
-    (b) State **one** reason why an actor commonly steps downstage or onto the apron when delivering an aside. `(2 marks)`
+21. (a) Explain each of the following three stagecraft concepts clearly:
+        (i) **Upstaging**; `(2 marks)`
+        (ii) **Cheating out (opening up)**; `(2 marks)`
+        (iii) **Stage harmony and balance**. `(2 marks)`
+    (b) State **one** reason why an actor commonly steps downstage or onto the apron when delivering an **aside**. `(2 marks)`
 
 22. *(bank, Mock 1 2025 Stage Glossary)* Define each of the following four performance-space parts clearly:
     (a) **Proscenium arch**; `(2 marks)`
@@ -441,12 +448,15 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
 
 ### Section 7 — Paper 2: Procedural Steps, Abbreviations, Sightline Fixes and Practical Craft *(5 Questions)*
 
-31. *(bank, Mock Jan 2024 Mock 3)*
-    (a) Write the full meaning of each of the following abbreviations as used in stage performance:
-        (i) **DR**; `(2 marks)`
-        (ii) **UL**; `(2 marks)`
-        (iii) **DC**. `(2 marks)`
-    (b) Write the full meaning of **UR**, **CS** and **SL** as labelled in **Figure 1**. `(3 marks)`
+31. Refer to the nine-zone stage grid in **Figure 1**.
+    (a) Write the full stage meaning of each of the following six abbreviations:
+        (i) **UR**; `(1 mark)`
+        (ii) **UC**; `(1 mark)`
+        (iii) **SR / CR**; `(1 mark)`
+        (iv) **CS**; `(1 mark)`
+        (v) **SL / CL**; `(1 mark)`
+        (vi) **DL**. `(1 mark)`
+    (b) Trace in plain spatial words (from the actor's perspective facing the audience) the exact pathway of a performer whose blocking note reads: **`Enter SL wing → UL → CS → DR`**. `(3 marks)`
 
 32. Write **six** clear sequential steps for blocking a short improvised or scripted topical scene in a Grade 9 class. `(6 marks)`
 
@@ -464,7 +474,7 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
 
 ### Section 8 — Paper 2: Real-World BECE Case-Study Scenarios and Spiral Review *(5 Questions)*
 
-36. *(bank, Official BECE 2024 Q6(b))* In the performance of African music and dance, the stage is well used by all performers so that the audience can enjoy the performance.
+36. *(bank, Official BECE 2024 Q6(b)) [Review — Grade 8 Dance-Drama L27]* In the performance of African music and dance, the stage is well used by all performers so that the audience can enjoy the performance.
     (a) Describe how **drummers**, **singers** and **dancers** are arranged on a stage during the performance of *"Kpanlogo"*. `(3 marks)`
     (b) Explain **two** ways this stage arrangement achieves both **clear sightlines (no masking)** and **stage harmony/balance**. `(4 marks)`
 
@@ -504,8 +514,8 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
 3. **B** — The primary purpose of blocking is to plan and arrange performers' positions and stage movements strategically for visibility, balance and storytelling.
 4. **A** — Adjusting stage positioning during rehearsal to stay visible to the audience and maintain balance with a partner is called blocking.
 5. **A** — Mime is a dramatic performance technique that communicates stories and emotions purely through body movement, gesture and facial expression without spoken words.
-6. **B** — The wings are the concealed offstage corridors on each side of the stage from which actors enter unseen right when their cue arrives.
-7. **B** — Backstage is the hidden preparation zone behind the stage where actors wait, change costumes and get ready before stepping onto the stage.
+6. **C** — The **apron (forestage)** projects forward beyond the proscenium arch towards the audience, making it ideal for intimate narration and direct asides.
+7. **B** — The **orchestra pit** is the lowered space located between the apron and the audience seating where live musicians or drummers play.
 8. **A** — Stage props are movable objects placed or handled on stage to decorate the setting and support believable acting.
 9. **B** — Expressive hand, arm and body gestures communicate emotions visually and strengthen the storyline non-verbally.
 10. **B** — Harmony and balance make a performance visually effective through coordinated movements and balanced (symmetrical or asymmetrical) stage arrangement.
@@ -523,17 +533,14 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
     **(b)** Because stage directions are always named from the **actor's perspective when standing on stage facing the audience** `(1 mark)`: looking down towards the auditorium in Figure 1, the actor's right hand points to the left side of the printed page `(1 mark)`. `(2 marks)`
     **(c)** (i) **`UL`** *(Upstage Left)* `(1 mark)`; (ii) **`DC`** *(Downstage Centre)* `(1 mark)`; (iii) **`CS`** *(Centre Stage)* `(1 mark)`. `(3 marks)`
 
-17. **(a)** Any **three** parts shown in Figure 1 (`1 mark each = 3 marks`): Main stage, Backstage, Wings, Proscenium arch, Apron (forestage), Orchestra pit, Auditorium (house), Dressing rooms, Green room, Control booth.
-    **(b)** One accurate function for each part stated in (a) (`1 mark each = 3 marks`):
-    - **Main stage:** central visible area where live acting and dancing happen.
-    - **Backstage:** hidden rear area for scenery storage, set changes and preparation.
-    - **Wings:** concealed side corridors where actors wait unseen before entering and store hand props.
-    - **Proscenium arch:** structural frame separating stage from auditorium and holding the main curtain.
-    - **Apron:** front extension projecting towards the audience for close narration and asides.
-    - **Orchestra pit:** lowered front space housing live musicians/drummers.
-    - **Auditorium:** seating area where viewers watch the performance.
-    - **Dressing rooms / Green room:** changing into costume/make-up / waiting lounge for performers.
-    - **Control booth:** rear technical station for operating stage lights and sound.
+17. **(a)** Three matching sections from Figure 1 (`1 mark each = 3 marks`):
+    - **Dressing rooms** (changing costumes and applying make-up);
+    - **Orchestra pit** (lowered space for live drummers/musicians);
+    - **Control booth** (rear technical booth for lighting and sound cues).
+    **(b)** Spatial position or additional function for each (`1 mark each = 3 marks`):
+    - **Dressing rooms:** located backstage out of audience view alongside the green room so actors prepare undisturbed.
+    - **Orchestra pit:** situated between the apron and auditorium seating so live music supports the performance without obstructing audience sightlines.
+    - **Control booth:** positioned at the rear of the auditorium giving technicians a full view of the stage to synchronise lighting and sound cues accurately.
 
 18. **(a)** **Panel 1:** **Linear blocking pattern** `(1 mark)` — e.g. *Asafo* or *Atsiagbekor* `(1 mark)`; **Panel 2:** **Circular blocking pattern** `(1 mark)` — e.g. *Bɔbɔɔbɔ*, *Kpanlogo* or *Adowa* `(1 mark)`. `(4 marks)`
     **(b)** **Blocking error:** **Masking** — Actor `A` stands directly in front of Actor `B`, blocking the audience's sightline so `B` is hidden `(1 mark)`.
@@ -552,9 +559,9 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
     - **Auditorium** positioned at the bottom facing the stage `(1 mark)`.
 
 21. **(a)** `(2 marks each = 6 marks)`
-    - **(i) Masking:** accidentally blocking another performer or key stage object from the audience's view by standing in front of them *(also: using curtains/wings/flats in theatrical design to conceal backstage equipment from the audience)*.
-    - **(ii) Apron:** the front curved or rectangular section of the stage extending beyond the proscenium arch and main curtain closer to the audience.
-    - **(iii) Aside:** a brief line spoken by a character directly to the audience to reveal true thoughts or secrets while other characters on stage remain unaware.
+    - **(i) Upstaging:** moving further upstage (towards the rear) than the speaking actor, forcing the speaker to turn their back to the audience to address you and stealing focus.
+    - **(ii) Cheating out (opening up):** angling the body and shoulders roughly 45° towards the audience while conversing with a partner so viewers can see both actors' faces clearly.
+    - **(iii) Stage harmony and balance:** the pleasing, coordinated visual distribution of performers, levels and props across Stage Right and Stage Left so no side looks overcrowded or accidentally empty.
     **(b)** Stepping downstage or onto the apron brings the character physically closer to the audience for intimate direct contact and visually separates the aside from the rest of the scene upstage `(2 marks)`.
 
 22. `(2 marks each = 8 marks)`
@@ -604,12 +611,14 @@ A. Audience area        B. Backstage        C. Sound booth        D. Lighting gr
     **(a)** A dance drama communicates its story mainly through choreographed body movement, gesture, mime and music, whereas a one-act play communicates its story mainly through spoken scripted dialogue within a single continuous act `(2 marks)`.
     **(b)** Plot is the orderly sequence of events driving the story from conflict to climax and resolution, whereas setting is the time, place and social environment in which those events take place `(2 marks)`.
 
-31. **(a)** (`2 marks each = 6 marks`)
-    - (i) **DR:** **Downstage Right**
-    - (ii) **UL:** **Upstage Left**
-    - (iii) **DC:** **Downstage Centre**
-    **(b)** (`1 mark each = 3 marks`)
-    - **UR:** **Upstage Right**; **CS:** **Centre Stage**; **SL:** **Stage Left**.
+31. **(a)** Full stage meanings (`1 mark each = 6 marks`):
+    - (i) **UR:** **Upstage Right**
+    - (ii) **UC:** **Upstage Centre**
+    - (iii) **SR / CR:** **Stage Right / Centre Right**
+    - (iv) **CS:** **Centre Stage**
+    - (v) **SL / CL:** **Stage Left / Centre Left**
+    - (vi) **DL:** **Downstage Left**
+    **(b)** Spatial pathway trace (`3 marks`): The actor enters unseen from the concealed corridor on the **actor's left side (`SL wing`)** `(1 mark)`, steps into the **rear left corner furthest from the audience (`UL`)** and crosses to the **exact middle focal centre of the stage (`CS`)** `(1 mark)`, before advancing diagonally to finish at the **front right corner closest to the audience (`DR`)** `(1 mark)`.
 
 32. Six clear sequential blocking steps (`1 mark each = 6 marks`):
     1. Mark out the performance space boundaries, wings, apron and the nine stage areas (`UR`–`DL`).

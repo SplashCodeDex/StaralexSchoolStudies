@@ -28,6 +28,7 @@ In Grade 8 Dance and Drama, you learn to identify authentic Ghanaian traditional
 - **Circular formation** — a ring-shaped group arrangement in Ghanaian dance that symbolises community, equality and togetherness.
 - **Symbolic gesture** — a deliberate movement of the hands, head, arms or knees that communicates a specific feeling, proverb or message without spoken words.
 - **Costume and props** — the traditional attire, cloth, beads and footwear worn by dancers (**costume**) and the handheld objects such as handkerchiefs, rods, flags, swords or horsetail whisks used during performance (**props**).
+- **Stage lighting** — deliberate illumination of the performance area to ensure clear visibility of dancers' faces and gestures, direct audience focus and create emotional mood or time of day.
 
 ---
 
@@ -105,7 +106,7 @@ Ans. Royal (court) dances are dignified state dances performed at chiefs' palace
 Q12. What are socio-cultural (recreational and occupational) dances, and describe eight authentic Ghanaian examples?
 Ans. Socio-cultural dances are inclusive community dances performed for entertainment, festivals, weddings, naming ceremonies, funerals and thanksgiving for daily occupations such as farming and hunting:
 - **Kpanlogo** *(Ga / Ga-Dangme, Greater Accra)*: lively urban youth recreational dance created in Accra in the 1960s, known for energetic and rhythmic footwork and waist/hip movements; performed at *Homowo*, naming ceremonies and social gatherings in colourful cloth, beads and scarves to three *kpanlogo* peg drums, *nono* bell and *fao* rattle.
-- **Borborbor (Bɔbɔɔbɔ)** *(Ewe, Volta Region — especially Central and Northern Ewe)*: joyful circular recreational dance created in the late 1940s/1950s (associated with Francis Nuatro at Kpando) celebrating unity, festivals and social events; dancers wear *kaba* and slit or wrapped cloth, scarves, beaded necklaces and wave two white handkerchiefs to *vuga* (bass drum), *asivui* hand drums, *akaye* rattle and castanets.
+- **Borborbor (Bɔbɔɔbɔ)** *(Ewe, Volta Region — especially Central and Northern Ewe)*: joyful circular recreational dance created in the late 1940s/1950s (associated with Francis Nuatro at Kpando) whose primary cultural importance is **preserving Ewe cultural heritage** and uniting communities in joyful celebration at festivals and social events; dancers wear *kaba* and slit or wrapped cloth, scarves, beaded necklaces and wave two white handkerchiefs to *vuga* (bass drum), *asivui* hand drums, *akaye* rattle and castanets.
 - **Agbadza** *(Ewe, Volta Region)*: the most popular Ewe social and funeral dance (evolved from the *Atrikpui* war dance), marked by vigorous chest and shoulder contractions (*bata*) in a wide arena; performed in wrapped cloth or *kaba* and slit with white handkerchiefs to *sogo*, *kidi*, *kagan*, *gankogui* and *axatse*.
 - **Bamaya (Bamaaya)** *(Dagbamba / Dagomba, Northern Region)*: vigorous circular dance meaning *"the valley is wet"* (historically a rain-thanksgiving ritual, now performed widely at harvests and festivals); male dancers wear pleated skirts (*mokuru*), headdresses and ankle jingles (*chagla*), twisting their waists rapidly to *lunna*, *gungon* and *kaligu* flute.
 - **Bawa** *(Dagaaba / Lobi, Upper West Region)*: energetic **occupational and harvest thanksgiving dance** celebrating farmers after a good harvest at festivals such as *Kobine* and *Kakube*; dancers wear smocks, calf rattles and carry flywhisks, performing wide circular leaps to the *gyil* (wooden xylophone), *kuor* (gourd drum) and *dalari* clappers.
@@ -172,7 +173,7 @@ Ans.
 
 *Figure 2: (A) Regional ethnic belts and signature Ghanaian dances from north to south; (B) Classic stage arrangement for Kpanlogo and circular festival dances; (C) Small Space versus Large Space dance classification.*
 
-Q17. Classify traditional musical instruments used in Ghanaian dances into their three main instrument families.
+Q17. Classify traditional musical instruments used in Ghanaian dances into their three main instrument families (see **Figure 3A**).
 Ans.
 
 | Instrument Family | How Sound Is Produced | Authentic Ghanaian Examples |
@@ -196,12 +197,17 @@ The difference is that small space dances use compact, subtle gestures suitable 
 
 ### D. Symbolic Gestures, Stage Arrangement, Dance Techniques and Field Observation
 
-Q19. What does the **circular formation** represent in Ghanaian traditional dance, and what do four common symbolic gestures communicate?
+Q19. What does the **circular formation** represent in Ghanaian traditional dance, and what do five common symbolic gestures communicate (see **Figure 3B**)?
 Ans. The circular formation represents **togetherness, unity and community** (every dancer is equally connected in the ring). Common symbolic gestures include:
 - **Kneeling, squatting or bowing before a chief:** communicates **respect, humility and submission**.
 - **Clasping the hands behind the back** *(in Adowa and Kete)*: communicates **loneliness, bereavement or helplessness**.
 - **Placing both hands on top of the head:** communicates **deep sorrow, shock or mourning**.
 - **Waving a white handkerchief or lifting open arms upward:** communicates **joy, victory, purity or gratitude to God**.
+- **Outstretched open arms with a warm smile (or hand-to-chest greeting):** communicates **love, warmth and communal welcome** towards guests and fellow dancers.
+
+![Ghanaian Traditional Dance Instrument Families and Symbolic Gestures](diagrams/figure_03_dance_instruments_and_symbolic_gestures.png)
+
+*Figure 3: (A) The three traditional dance instrument families (Membranophones, Idiophones and Aerophones) with authentic Ghanaian examples; (B) Five symbolic Ghanaian dance gestures and their cultural meanings.*
 
 Q20. Describe how **drummers**, **singers** and **dancers** are arranged on stage during a *Kpanlogo* performance (see **Figure 2B**).
 Ans.
@@ -223,6 +229,24 @@ Ans.
 - **Alignment:** the correct stacking and positioning of the head, neck, torso, hips and legs in a proper line so the dancer moves gracefully without straining muscles or joints.
 - **Balance:** the dancer's ability to keep the body steady and controlled while standing, turning, leaping or landing without stumbling or falling.
 - **Choreographer:** the professional dance specialist who designs, arranges and teaches dance movements and stage formations to performers.
+
+Q23. Explain the roles of **props**, **costume**, and **stage lighting** in Ghanaian dance and drama performances (official BECE 2024 core).
+Ans.
+- **Props:** handheld objects (*white handkerchiefs, wooden swords, Takai rods, Asafo flags, flywhisks*) that make the dance realistic, motivate movement and visually communicate cultural symbols.
+- **Costume:** traditional attire (*Kente, kuntunkuni, fugu smocks, white calico, waist beads*) that immediately identifies the ethnic group, dancer's social status and occasion mood while permitting free movement.
+- **Stage lighting:** ensures dancers' faces, costumes and symbolic hand gestures remain clearly visible to the audience, focuses attention on key performers and builds the right emotional atmosphere (solemn vs festive).
+
+Q24. State four safety and cultural-etiquette precautions a school dance troupe must observe when using props and floor space during rehearsals.
+Ans.
+- Inspect wooden swords, *Takai* rods and sticks for sharp edges or splinters and keep safe arm's-length spacing during rapid spins.
+- Clear the performance floor of stones, loose cables, puddles or debris to prevent slips during vigorous leaps.
+- Tie ankle jingles, waist cloths and pleated skirts securely so dancers never trip mid-routine.
+- Warm up muscles gently before energetic footwork and handle sacred or cultural attire respectfully without mockery.
+
+Q25. Explain **two** ways modern Ghanaian youth dances (*Azonto, Alkayida, Akwaaba*) help preserve and promote Ghanaian culture (official BECE 2025 core).
+Ans.
+- **Keeping indigenous steps alive for youth:** modern Ghanaian dances borrow rhythmic footwork, hand motifs and waist movements directly from traditional dances like *Kpanlogo* and *Adowa*, connecting young generations proudly to Ghanaian heritage.
+- **Global cultural visibility:** energetic modern dances carry Ghanaian music, drum grooves and local languages (*Twi, Ga, Ewe*) worldwide across festivals, concerts and social media, strengthening national identity and attracting cultural tourism.
 
 ---
 
@@ -292,8 +316,8 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
 2. *(bank, BECE 2024)* The Atsiagbeko dance of the Ewe people of Ghana is said to be a
    A. recreational dance.        B. religious dance.        C. spontaneous dance.        D. war dance.
 
-3. *(bank, BECE 2025)* Which of the following Northern traditional dances is a war dance?
-   A. Bamaaya        B. Nagali        C. Takai        D. Damba
+3. *(bank, CAD Dance Mock 2026)* Which of the following authentic Ghanaian traditional dances is performed by Akan priests and priestesses during shrine worship, healing and divination?
+   A. Kpanlogo        B. Akom        C. Bɔbɔɔbɔ        D. Bawa
 
 4. *(bank, BestBrain Mock 2026)* Which traditional Ghanaian dance is mainly performed during funerals?
    A. Adowa        B. Kete        C. Bamaya        D. Kpanlogo
@@ -347,9 +371,9 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
     (a) Name the four major categories of Ghanaian traditional dances shown in Figure 1. `(4 marks)`
     (b) Select **one** authentic dance from each of the four categories in Figure 1 and state the ethnic group associated with it. `(4 marks)`
 
-17. Study **Panel A** of **Figure 2** showing Ghana's four regional ethnic dance belts.
-    (a) Name **two** traditional dances from the **Northern Savannah Belt** and **one** traditional instrument used to accompany them. `(3 marks)`
-    (b) Name **two** traditional dances from the **Eastern / Volta Belt** and **two** Ewe percussion instruments listed in Panel A. `(4 marks)`
+17. Study **Panel A** of **Figure 2** and **Figure 3A**.
+    (a) Name **two** traditional dances from the **Northern Savannah Belt** and **one** traditional instrument used to accompany them, stating its instrument family from **Figure 3A**. `(3 marks)`
+    (b) Name **two** traditional dances from the **Eastern / Volta Belt** and **two** Ewe percussion instruments listed in Panel A, identifying whether each is a **membranophone** or an **idiophone**. `(4 marks)`
 
 18. *(bank, BECE 2024 Q6(a)–(b))* Refer to **Panel B** of **Figure 2**.
     (a) Adzo and Komla are about to perform the *Bɔbɔɔbɔ* dance. List three costume items they would use. `(3 marks)`
@@ -395,7 +419,7 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
     (a) **religious (ritual) dances** and **socio-cultural (recreational) dances**; `(2 marks)`
     (b) **war dances** and **royal (court) dances**. `(2 marks)`
 
-27. *(bank, BECE 2026 Q6(b))* Ghanaian traditional dances are performed for different purposes, including recreational, war, ritual and royal ceremonies. Copy and complete the table below by grouping the listed dances (**Bɔbɔɔbɔ, Asafo, Takai, Klama**) under the appropriate headings and stating the ethnic group for each dance. `(8 marks)`
+27. *(bank, BECE 2026 Q6(b) adapted)* Ghanaian traditional dances are performed for different purposes, including recreational, war, ritual and royal ceremonies. Copy and complete the table below by grouping these four dances (**Fontomfrom, Akom, Atsiagbekor, Kpanlogo**) under the appropriate headings and stating the ethnic group for each dance. `(8 marks)`
 
 | Category | Traditional Dance | Ethnic Group |
 | :--- | :--- | :--- |
@@ -404,11 +428,11 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
 | War | ……… | ……… |
 | Recreational | ……… | ……… |
 
-28. *(bank, BECE 2024 Q7(a))* Copy and complete the table below by grouping the listed traditional dances (**Apatampa, Bamaya, Gahu, Gota, Kete, Nagla and Takai**) under the following ethnic groups. `(7 marks)`
+28. *(bank, BECE 2024 Q7(a) adapted)* Copy and complete the table below by grouping the seven listed traditional dances (**Adowa, Agbadza, Asafo, Bawa, Bɔbɔɔbɔ, Klama, Kpanlogo**) under their correct ethnic groups. `(7 marks)`
 
-| EWE | AKAN | MOLE-DAGBANI |
-| :--- | :--- | :--- |
-| ……… | ……… | ……… |
+| AKAN | EWE | GA-DANGME | DAGAABA (NORTHERN) |
+| :--- | :--- | :--- | :--- |
+| ……… | ……… | ……… | ……… |
 
 29. *(bank, Mock Jan 2024 & Mock Dec 2023)* Copy and complete the table below by supplying the **ethnic group**, **one traditional musical instrument**, and **one main occasion or song theme** for each indigenous Ghanaian dance. `(12 marks)`
 
@@ -419,9 +443,9 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
 | Borborbor | ……… | ……… | ……… |
 | Kete | ……… | ……… | ……… |
 
-30. *[Review — Grade 8 Visual Arts: Elements and Principles of Design]* *(bank, Mock Dec 2023)*
-    (a) Distinguish between **elements of design** and **principles of design**. `(2 marks)`
-    (b) Explain how **colour** and **texture** (elements) work with **unity** and **variety** (principles) to make a royal *Fontomfrom* or *Adowa* dance costume visually effective. `(4 marks)`
+30. *[Review — Grade 7 Dance-Drama L27]*
+    (a) Name the **three vertical dance levels** taught in Grade 7 Dance and Drama. `(3 marks)`
+    (b) Match **one** authentic Ghanaian traditional dance studied in this lesson to each of the three dance levels and explain briefly how that level supports its performance context. `(3 marks)`
 
 ---
 
@@ -429,11 +453,11 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
 
 31. Write **six** clear sequential steps a Grade 8 learner should follow to observe, identify and classify an unfamiliar Ghanaian traditional dance performed at a festival. `(6 marks)`
 
-32. *(bank, BECE 2024 Q7(b) & BECE 2024 Paper 1)*
-    (a) Describe each of the following dance movement concepts: (i) **Alignment**; (ii) **Balance**. `(4 marks)`
+32. *(bank, BECE 2024 Paper 1 & Stagecraft)*
+    (a) Differentiate clearly between **Small Space dances** and **Large Space dances** in Ghanaian traditional performance, giving **two** authentic examples of each. `(4 marks)`
     (b) A school employed a professional dancer to train its learners on new dance movements for an upcoming competition. State the technical name for this professional and give **two** duties they perform. `(3 marks)`
 
-33. *(bank, KuulChat Mock 2025 & BECE 2025 concepts)* State the symbolic meaning communicated by each of the following traditional Ghanaian dance gestures or formations:
+33. *(bank, KuulChat Mock 2025 & BECE 2025 concepts)* Refer to **Figure 3B**. State the symbolic meaning communicated by each of the following traditional Ghanaian dance gestures or formations:
     (a) Clasping the hands behind the back in *Adowa* or *Kete*; `(2 marks)`
     (b) Kneeling or bowing before a chief during a royal performance; `(2 marks)`
     (c) Performing in a continuous circular formation during *Bɔbɔɔbɔ* or *Bamaya*; `(2 marks)`
@@ -458,10 +482,9 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
     (b) Explain how **Agbadza** evolved from its ancient origin into its modern context of performance. `(3 marks)`
     (c) Name **one** other Ghanaian traditional dance whose performance context has broadened over time and state the change briefly. `(2 marks)`
 
-38. **Scenario — Producing Authentic Dance Costumes** *[Review — Grade 8 Visual Arts: Weaving and Printmaking]* *(bank, BECE 2024 & Mock Dec 2023)*: Your school's Visual Arts class is weaving *Kente* strips and printing cotton fabrics for the Dance-Drama club's upcoming *Adowa* and *Kpanlogo* showcase.
-    (a) Name the **two** sets of yarns interlaced during weaving, and identify the weaving technique (plain, twill or satin) that creates diagonal patterns across the fabric. `(3 marks)`
-    (b) When weaving a *Kente* stole, to which edge does the weaver beat every new weft yarn inserted into the shed? `(1 mark)`
-    (c) State **two** printmaking methods from Grade 8 Visual Arts suitable for printing matching patterns onto cotton cloth for *Kpanlogo* dancers. `(2 marks)`
+38. **Scenario — Selecting Instruments, Costumes and Lighting for a Two-Region Cultural Exchange:** Your school Dance-Drama club is staging two contrasting traditional dances indoors: royal **Kete** (Akan) and joyful harvest **Bamaya** (Dagbamba).
+    (a) Using **Figure 3A**, classify these three accompaniment instruments — **lunna**, **dawuro**, and **kaligu** — into their exact instrument families (**membranophone**, **idiophone**, or **aerophone**). `(3 marks)`
+    (b) State **one** authentic costume or prop item suited to **Kete** and **one** suited to **Bamaya**, and explain **one** way **stage lighting** can highlight the contrasting mood of both dances. `(3 marks)`
 
 39. **Scenario — Matching Dances to Major Ghanaian Festivals:** A cultural documentary team films four major festivals across Ghana: *Dipo* (Krobo), *Aboakyer* (Winneba/Fante), *Kundum* (Nzema/Ahanta) and *Hogbetsotso* (Anlo-Ewe).
     (a) Match **one** authentic Ghanaian traditional dance taught in this lesson to each of the four festivals. `(4 marks)`
@@ -481,7 +504,7 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
 
 1. **C** — Dance is the rhythmic movement of the human body, usually performed in time to music or drumming.
 2. **D** — *Atsiagbeko* (*Atsiagbekor*) of the Anlo-Ewe people is a traditional Ghanaian war dance reenacting battle bravery and tactics.
-3. **C** — *Takai* is the Northern (Dagomba) traditional dance with warrior origins performed with iron rods/machetes and martial spins.
+3. **B** — **Akom** is the Akan religious (ritual) dance performed by traditional priests and priestesses (*Akomfo*) during shrine worship, healing and divination.
 4. **A** — *Adowa* is the foremost Akan traditional dance performed mainly during funerals to express grief and honour the deceased.
 5. **C** — Among the options given, *Agbadza* evolved directly from the Ewe war dance *Atrikpui* (whereas *Kpanlogo* is recreational, and *Adowa* and *Kete* are royal/funeral dances).
 6. **B** — Hand gestures in Ghanaian dances such as *Adowa* and *Kete* communicate emotions, proverbs and silent messages to the audience.
@@ -502,8 +525,8 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
 16. **(a)** Four categories (`1 mark each = 4 marks`): Religious/Ritual dances, War dances, Royal/Court dances, Socio-Cultural (Recreational & Occupational) dances.
     **(b)** One authentic dance + matching ethnic group per category (`½ mark dance + ½ mark ethnic group × 4 = 4 marks`): e.g. Religious — *Akom* (Akan) or *Yeve* (Ewe) or *Klama* (Krobo); War — *Asafo* (Fante/Akan) or *Atsiagbekor* (Ewe); Royal — *Fontomfrom* / *Kete* / *Adowa* (Akan) or *Takai* (Dagomba); Socio-Cultural — *Kpanlogo* (Ga), *Bɔbɔɔbɔ* / *Agbadza* (Ewe), *Bamaya* (Dagomba), *Bawa* (Dagaaba) or *Kundum* (Nzema/Ahanta).
 
-17. **(a)** Any two Northern Savannah Belt dances (`1 mark each = 2 marks`): *Takai, Bamaya, Damba, Bawa, Nagla*; plus one instrument (`1 mark`): *lunna*, *gungon*, *gyil* xylophone or flute. `(3 marks)`
-    **(b)** Any two Eastern/Volta Belt dances (`1 mark each = 2 marks`): *Atsiagbekor, Agbadza, Borborbor (Bɔbɔɔbɔ), Yeve, Gahu, Gota*; plus any two Ewe percussion instruments (`1 mark each = 2 marks`): *atsimevu, sogo, kidi, kagan, vuga, gankogui, axatse*. `(4 marks)`
+17. **(a)** Any two Northern Savannah Belt dances (`1 mark each = 2 marks`): *Takai, Bamaya, Damba, Bawa, Nagla*; plus one instrument & family (`1 mark`): e.g. *lunna / gungon* (membranophone), *gyil* xylophone (idiophone), or *kaligu / wii* flute (aerophone). `(3 marks)`
+    **(b)** Any two Eastern/Volta Belt dances (`1 mark each = 2 marks`): *Atsiagbekor, Agbadza, Borborbor (Bɔbɔɔbɔ), Yeve, Gahu, Gota*; plus any two Ewe instruments & family (`1 mark each = 2 marks`): e.g. *atsimevu / sogo / kidi / kagan / vuga* (**membranophone**) and *gankogui / axatse* (**idiophone**). `(4 marks)`
 
 18. **(a)** Any three *Bɔbɔɔbɔ* costume items (`1 mark each = 3 marks`): white handkerchiefs, scarves/head wraps, beaded necklaces, traditional cloth (*kaba* and slit or wrapped cloth).
     **(b)** *Kpanlogo* stage arrangement (`1 mark per group = 3 marks`):
@@ -553,15 +576,16 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
     **(b)** War dances use vigorous martial movements, red cloth and battle props to celebrate courage and defence (e.g. *Asafo, Atsiagbekor*), whereas royal (court) dances use dignified, stately movements and regal attire to honour chiefs and state ceremonies (e.g. *Fontomfrom, Kete*). `(2 marks)`
 
 27. Completed table (`1 mark dance + 1 mark ethnic group per row = 8 marks`):
-    - **Royal:** **Takai** — Dagomba (Mole-Dagbani)
-    - **Ritual:** **Klama** — Krobo (Ga-Dangme)
-    - **War:** **Asafo** — Fante / Akan
-    - **Recreational:** **Bɔbɔɔbɔ** — Ewe
+    - **Royal:** **Fontomfrom** — Akan (Asante)
+    - **Ritual:** **Akom** — Akan
+    - **War:** **Atsiagbekor** — Anlo-Ewe
+    - **Recreational:** **Kpanlogo** — Ga (Ga-Dangme)
 
 28. Completed ethnic grouping table (`1 mark per correctly placed dance = 7 marks`):
-    - **EWE:** Gahu, Gota *(2 marks)*
-    - **AKAN:** Apatampa, Kete *(2 marks)*
-    - **MOLE-DAGBANI:** Bamaya, Nagla, Takai *(3 marks)*
+    - **AKAN:** Adowa, Asafo *(2 marks)*
+    - **EWE:** Agbadza, Bɔbɔɔbɔ *(2 marks)*
+    - **GA-DANGME:** Klama, Kpanlogo *(2 marks)*
+    - **DAGAABA (NORTHERN):** Bawa *(1 mark)*
 
 29. Completed table (`1 mark per cell × 12 = 12 marks`):
     - **Adowa:** Akan (Asante/Fante) | *Atumpan / apentemma / adawuraa* | Funerals, mourning, praise of elders/chiefs, durbars
@@ -569,9 +593,12 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
     - **Borborbor:** Ewe | *Vuga / asivui / akaye* / castanets | Unity, freedom, festivals, thanksgiving and social celebration
     - **Kete:** Akan (Asante) | *Kwadum / apentemma / dawuro* | Royal court ceremonies, chiefs' funerals, praise and history
 
-30. `[Review]`
-    **(a)** **Elements of design** are the basic visual building blocks of an artwork (dots, lines, shapes, texture, colour, form, value), whereas **principles of design** are the rules or ways those elements are organised (balance, rhythm, repetition, unity, variety, proportion). `(2 marks)`
-    **(b)** Rich **colours** (gold, green, red, black in *Kente* or *kuntunkuni*) communicate royalty or mourning while woven/beaded **textures** add visual depth `(2 marks)`; repeating matching motifs creates **unity** across the dance troupe while contrasting colour strips and accessories create **variety** that keeps the costume captivating `(2 marks)`. `(4 marks)`
+30. `[Review — Grade 7 Dance-Drama L27]`
+    **(a)** Three vertical dance levels (`1 mark each = 3 marks`): **High level**, **Medium level**, and **Low level**.
+    **(b)** Authentic matching + contextual reason (`1 mark each = 3 marks`):
+    - **High level:** *Bawa* or *Nagla* — athletic upward leaps celebrate abundant harvests and exuberant community joy.
+    - **Medium level:** *Kpanlogo* or *Bɔbɔɔbɔ* — grounded bent-knee rhythmic stepping drives continuous social fellowship.
+    - **Low level:** *Adowa* or *Atsiagbekor* — kneeling low expresses deep royal respect/mourning (*Adowa*), while low martial crouches depict battlefield stealth (*Atsiagbekor*).
 
 31. Six clear sequential steps (`1 mark each = 6 marks`):
     1. Observe the occasion and setting of the performance.
@@ -581,9 +608,7 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
     5. Classify the dance into its performance category (Religious, War, Royal or Socio-Cultural).
     6. Verify and record the dance's name, ethnic origin and cultural meaning clearly.
 
-32. **(a)** `(2 marks each = 4 marks)`
-    - (i) **Alignment:** stacking the head, torso, hips and legs in proper posture for graceful, injury-free movement.
-    - (ii) **Balance:** keeping the body steady and controlled while standing, turning, leaping or landing.
+32. **(a)** **Small Space dances** are performed within a compact spot by soloists or pairs using subtle hand, wrist and facial gestures (e.g. *Adowa, Kete, Kpatse*), whereas **Large Space dances** require a wide open arena for travelling circles, energetic leaps and martial formations (e.g. *Atsiagbekor, Agbadza, Bawa, Nagla, Bɔbɔɔbɔ, Asafo*). `(4 marks — clear difference 2, two valid examples per category 2)`
     **(b)** Technical name: **Choreographer** `(1 mark)`. Any two duties (`1 mark each = 2 marks`): creates/designs dance movements and sequences; plans stage formations and blocking; trains and rehearses dancers to stay in time with the drummers. `(3 marks)`
 
 33. `(2 marks each = 8 marks)`
@@ -612,10 +637,8 @@ A. Bamaaya        B. Nagali        C. Takai        D. Damba
     **(b)** **Agbadza** evolved from the older Anlo-Ewe war dance *Atrikpui* once inter-ethnic warfare ended, keeping its energetic drum language and warrior pride while shifting into a widely performed **socio-cultural, festival and funeral dance**. `(3 marks)`
     **(c)** **Bamaya** *(Dagbamba)* began as a rain-making spiritual ritual dance after drought, and broadened into a popular **harvest and socio-cultural recreational dance** performed at festivals and celebrations. `(2 marks)`
 
-38. `[Review]`
-    **(a)** Two sets of yarns: **warp** (lengthwise) and **weft** (crosswise) `(2 marks)`. Diagonal pattern weave: **twill weave** `(1 mark)`. `(3 marks)`
-    **(b)** The **fell** of the stole (the woven edge where the last weft pick sits). `(1 mark)`
-    **(c)** Any two Grade 8 printmaking methods (`1 mark each = 2 marks`): **block printing**, **stencil printing**, **relief printing** or **direct printing**.
+38. **(a)** Instrument families (`1 mark each = 3 marks`): **lunna** → **membranophone**; **dawuro** → **idiophone**; **kaligu** → **aerophone**.
+    **(b)** Authentic costume/prop items (`1 mark each = 2 marks`): **Kete** — handwoven *Kente* cloth or dark *kuntunkuni* cloth (with gold ornaments/beads); **Bamaya** — pleated skirt (*mokuru*), headdress, ankle jingles (*chagla*) or hand fan. **Stage lighting contrast (`1 mark`):** use a warm, stately golden-amber wash to highlight the dignified royal majesty of *Kete*, then switch to bright, vibrant full-stage illumination to energise the joyful harvest celebration of *Bamaya*. `(3 marks)`
 
 39. **(a)** Authentic dance matches (`1 mark each = 4 marks`):
     - *Dipo* (Krobo) → **Klama**

@@ -1,0 +1,221 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadPurple}{HTML}{6B3FA0}
+\definecolor{cadPurpleSoft}{HTML}{F3EDF9}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth, line cap=round, line join=round]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 11.15)
+    {Ghanaian Traditional Dance Instrument Families and Symbolic Gestures};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 10.75)
+    {NaCCA B8.2.1.3.8: Identifying Accompaniment Families (Membranophones, Idiophones, Aerophones) and Cultural Gesture Meanings};
+
+% ============================================================
+% LEFT PANEL (A): THREE INSTRUMENT FAMILIES (x=0..8.15, y=0.25..10.25)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 0.25) rectangle (8.15, 10.25);
+\fill[cadBlue, rounded corners=3pt] (0, 9.72) rectangle (8.15, 10.25);
+\fill[cadBlue] (0, 9.72) rectangle (8.15, 9.90);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 9.985)
+    {A. Three Traditional Dance Instrument Families};
+
+% ---- CARD 1: MEMBRANOPHONES (y = 6.62 .. 9.52) ----
+\draw[rounded corners=3pt, draw=cadRed!75, fill=white, line width=0.8pt] (0.22, 6.62) rectangle (7.93, 9.52);
+\fill[cadRedSoft, rounded corners=2pt] (0.34, 6.76) rectangle (2.82, 9.38);
+
+% Atumpan goblet drum icon
+\begin{scope}[shift={(1.05, 7.12)}]
+    \draw[fill=cadAmber!35, draw=cadRed!85!black, line width=1.0pt]
+        (-0.34, 1.48) .. controls (-0.42, 0.90) and (-0.28, 0.58) .. (-0.16, 0.42)
+        -- (-0.24, 0.05) -- (0.24, 0.05) -- (0.16, 0.42)
+        .. controls (0.28, 0.58) and (0.42, 0.90) .. (0.34, 1.48) -- cycle;
+    \draw[fill=white, draw=cadRed!85!black, line width=1.0pt] (0, 1.48) ellipse (0.34 and 0.11);
+    % Curved drumstick
+    \draw[line width=1.1pt, cadInk] (-0.42, 1.88) -- (-0.08, 1.72) -- (-0.04, 1.54);
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (0, -0.18) {Atumpan};
+\end{scope}
+
+% Lunna hourglass drum icon
+\begin{scope}[shift={(2.20, 7.18)}]
+    \draw[fill=cadAmber!30, draw=cadRed!85!black, line width=1.0pt]
+        (-0.28, 1.42) .. controls (-0.14, 0.95) and (-0.14, 0.65) .. (-0.28, 0.18)
+        -- (0.28, 0.18) .. controls (0.14, 0.65) and (0.14, 0.95) .. (0.28, 1.42) -- cycle;
+    \draw[fill=white, draw=cadRed!85!black, line width=0.9pt] (0, 1.42) ellipse (0.28 and 0.08);
+    \foreach \tx in {-0.20, -0.10, 0, 0.10, 0.20} {
+        \draw[line width=0.55pt, cadRed!70] (\tx, 1.35) -- (\tx, 0.22);
+    }
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (0, -0.24) {Lunna};
+\end{scope}
+
+\node[anchor=north west, text width=4.80cm, font=\sffamily\scriptsize, text=cadInk, align=left] at (2.98, 9.36) {%
+    {\bfseries\color{cadRed}1. Membranophones (Skin Drums)}\\[3pt]
+    \textbf{Sound Source:} Vibrating stretched animal-skin membrane struck by hands or sticks.\\[3pt]
+    \textbf{Examples:} \textit{Atumpan}, \textit{bommaa} (fontomfrom), \textit{sogo}, \textit{kidi}, \textit{kagan}, \textit{kpanlogo}, \textit{vuga}, \textit{lunna}, \textit{gungon}.%
+};
+
+% ---- CARD 2: IDIOPHONES (y = 3.52 .. 6.42) ----
+\draw[rounded corners=3pt, draw=cadAmber!85, fill=white, line width=0.8pt] (0.22, 3.52) rectangle (7.93, 6.42);
+\fill[cadAmberSoft, rounded corners=2pt] (0.34, 3.66) rectangle (2.82, 6.28);
+
+% Gankogui double bell icon
+\begin{scope}[shift={(0.98, 4.02)}]
+    \draw[fill=cadInk!22, draw=cadInk, line width=0.95pt] (-0.20, 0.22) -- (-0.34, 1.25) -- (0.04, 1.25) -- (-0.06, 0.22) -- cycle;
+    \draw[fill=cadInk!15, draw=cadInk, line width=0.95pt] (0.06, 0.56) -- (0.00, 1.28) -- (0.28, 1.28) -- (0.18, 0.56) -- cycle;
+    \draw[line width=1.6pt, cadInk] (-0.06, 0.22) -- (0.06, 0.56) -- (0.00, 0.05);
+    \node[font=\sffamily\tiny\bfseries, text=cadAmber] at (0, -0.18) {Gankogui};
+\end{scope}
+
+% Axatse rattle + Gyil mini icon
+\begin{scope}[shift={(2.15, 4.02)}]
+    % Axatse gourd rattle
+    \draw[fill=cadAmber!45, draw=cadAmber!90!black, line width=0.95pt] (0, 1.22) ellipse (0.28 and 0.34);
+    \draw[fill=cadAmber!35, draw=cadAmber!90!black, line width=0.9pt] (-0.08, 0.88) rectangle (0.08, 0.42);
+    \foreach \bx/\by in {-0.14/1.34, 0/1.40, 0.14/1.34, -0.16/1.14, 0/1.18, 0.16/1.14, -0.12/0.98, 0.12/0.98} {
+        \fill[cadRed!80] (\bx, \by) circle (0.032);
+    }
+    % Mini Gyil bar strip below
+    \draw[line width=0.8pt, cadInk] (-0.34, 0.24) -- (0.34, 0.24);
+    \foreach \gx in {-0.28, -0.14, 0, 0.14, 0.28} {
+        \draw[fill=cadAmber!60, draw=cadInk, line width=0.6pt] (\gx-0.05, 0.12) rectangle (\gx+0.05, 0.34);
+    }
+    \node[font=\sffamily\tiny\bfseries, text=cadAmber] at (0, -0.18) {Axatse / Gyil};
+\end{scope}
+
+\node[anchor=north west, text width=4.80cm, font=\sffamily\scriptsize, text=cadInk, align=left] at (2.98, 6.26) {%
+    {\bfseries\color{cadAmber}2. Idiophones (Self-Sounding)}\\[3pt]
+    \textbf{Sound Source:} Solid wood, metal or gourd body vibrates directly when struck or shaken.\\[3pt]
+    \textbf{Examples:} \textit{Dawuro}, \textit{gankogui} bell, \textit{nono}, \textit{axatse} / \textit{ntorwa} rattles, \textit{gyil} xylophone, castanets, jingles.%
+};
+
+% ---- CARD 3: AEROPHONES (y = 0.42 .. 3.32) ----
+\draw[rounded corners=3pt, draw=cadTeal!85, fill=white, line width=0.8pt] (0.22, 0.42) rectangle (7.93, 3.32);
+\fill[cadTealSoft, rounded corners=2pt] (0.34, 0.56) rectangle (2.82, 3.18);
+
+% Atenteben bamboo flute icon
+\begin{scope}[shift={(1.58, 1.88)}]
+    \draw[fill=cadAmber!35, draw=cadTeal!90!black, line width=1.0pt, rounded corners=1.5pt]
+        (-0.92, -0.11) rectangle (0.92, 0.11);
+    % Mouthpiece notch + finger holes
+    \draw[line width=1.0pt, cadTeal!90!black] (-0.65, -0.11) -- (-0.65, 0.11);
+    \foreach \hx in {-0.30, -0.06, 0.18, 0.42, 0.66} {
+        \fill[cadInk] (\hx, 0) circle (0.045);
+    }
+    % Air flow arrows
+    \draw[->, line width=0.9pt, cadTeal] (-1.08, 0.36) .. controls (-0.98, 0.20) .. (-0.72, 0.16);
+    \draw[->, line width=0.8pt, cadTeal!80] (0.98, 0.06) -- (1.16, 0.18);
+    \draw[->, line width=0.8pt, cadTeal!80] (0.98, -0.06) -- (1.16, -0.18);
+    \node[font=\sffamily\tiny\bfseries, text=cadTeal] at (0, -0.62) {Atenteben (Bamboo Flute)};
+\end{scope}
+
+\node[anchor=north west, text width=4.80cm, font=\sffamily\scriptsize, text=cadInk, align=left] at (2.98, 3.16) {%
+    {\bfseries\color{cadTeal}3. Aerophones (Wind Instruments)}\\[3pt]
+    \textbf{Sound Source:} Blown air vibrates an enclosed air column inside a bamboo tube or horn.\\[3pt]
+    \textbf{Examples:} \textit{Atenteben} bamboo flute, \textit{kaligu} (Dagomba reed flute), \textit{wii} flute, whistles, animal horns.%
+};
+
+% ============================================================
+% RIGHT PANEL (B): FIVE SYMBOLIC GHANAIAN GESTURES (x=8.45..16.40)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadTeal, fill=cadPanel, line width=0.9pt] (8.45, 0.25) rectangle (16.40, 10.25);
+\fill[cadTeal, rounded corners=3pt] (8.45, 9.72) rectangle (16.40, 10.25);
+\fill[cadTeal] (8.45, 9.72) rectangle (16.40, 9.90);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (8.67, 9.985)
+    {B. Five Symbolic Ghanaian Dance Gestures};
+
+% Macro for gesture row: \gestrow{yTop}{col}{soft}{title}{body}
+\newcommand{\gestrow}[5]{%
+    \draw[rounded corners=3pt, draw=#2!75, fill=white, line width=0.75pt] (8.67, #1-1.66) rectangle (16.18, #1);
+    \fill[#3, rounded corners=2pt] (8.79, #1-1.54) rectangle (10.28, #1-0.12);
+    \node[anchor=north west, text width=5.32cm, inner xsep=2pt, inner ysep=1pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (10.44, #1-0.16) {%
+        \raggedright{\bfseries\color{#2}#4}\\[2pt]#5%
+    };
+}
+
+% Gesture 1: Kneeling / Squatting (yTop = 9.52)
+\gestrow{9.52}{cadBlue}{cadBlueSoft}{1. Kneeling, Squatting or Bowing Low}{%
+    Communicates \textbf{deep respect, humility and submission} before chiefs, elders or royal guests (\textit{Adowa, Kete}).%
+}
+\begin{scope}[shift={(9.54, 8.69)}]
+    \fill[cadBlue] (-0.06, 0.44) circle (0.11);
+    \draw[line width=1.6pt, cadBlue] (-0.06, 0.32) -- (-0.14, -0.06) -- (0.24, -0.32) -- (-0.26, -0.32);
+    \draw[line width=1.4pt, cadBlue] (-0.08, 0.20) -- (0.28, 0.04);
+    \draw[dashed, cadMuted!50] (-0.48, -0.36) -- (0.48, -0.36);
+\end{scope}
+
+% Gesture 2: Hands Clasped Behind Back (yTop = 7.70)
+\gestrow{7.70}{cadPurple}{cadPurpleSoft}{2. Hands Clasped Behind the Back}{%
+    Communicates \textbf{loneliness, bereavement or helplessness} during solemn funerals (\textit{Adowa, Kete}).%
+}
+\begin{scope}[shift={(9.54, 6.87)}]
+    \fill[cadPurple] (0, 0.46) circle (0.11);
+    \draw[line width=1.6pt, cadPurple] (0, 0.34) -- (0, -0.08);
+    \draw[line width=1.5pt, cadPurple] (0, -0.08) -- (-0.15, -0.44);
+    \draw[line width=1.5pt, cadPurple] (0, -0.08) -- (0.15, -0.44);
+    \draw[line width=1.4pt, cadPurple] (0, 0.24) .. controls (-0.32, 0.12) and (-0.24, -0.05) .. (-0.02, -0.04);
+    \draw[line width=1.4pt, cadPurple] (0, 0.24) .. controls (0.32, 0.12) and (0.24, -0.05) .. (0.02, -0.04);
+\end{scope}
+
+% Gesture 3: Both Hands on Top of Head (yTop = 5.88)
+\gestrow{5.88}{cadRed}{cadRedSoft}{3. Both Hands Placed on Top of Head}{%
+    Communicates \textbf{deep sorrow, sudden shock or mourning} over a great loss.%
+}
+\begin{scope}[shift={(9.54, 5.05)}]
+    \fill[cadRed] (0, 0.34) circle (0.11);
+    \draw[line width=1.6pt, cadRed] (0, 0.22) -- (0, -0.14);
+    \draw[line width=1.5pt, cadRed] (0, -0.14) -- (-0.15, -0.46);
+    \draw[line width=1.5pt, cadRed] (0, -0.14) -- (0.15, -0.46);
+    \draw[line width=1.4pt, cadRed] (0, 0.14) -- (-0.30, 0.34) -- (-0.06, 0.48);
+    \draw[line width=1.4pt, cadRed] (0, 0.14) -- (0.30, 0.34) -- (0.06, 0.48);
+\end{scope}
+
+% Gesture 4: Waving White Handkerchief (yTop = 4.06)
+\gestrow{4.06}{cadAmber}{cadAmberSoft}{4. Waving a White Handkerchief}{%
+    Communicates \textbf{joy, victory, purity or gratitude} at durbars and festivals (\textit{Borborbor}, \textit{Adowa}).%
+}
+\begin{scope}[shift={(9.54, 3.23)}]
+    \fill[cadAmber] (-0.06, 0.42) circle (0.11);
+    \draw[line width=1.6pt, cadAmber] (-0.06, 0.30) -- (-0.06, -0.10);
+    \draw[line width=1.5pt, cadAmber] (-0.06, -0.10) -- (-0.22, -0.44);
+    \draw[line width=1.5pt, cadAmber] (-0.06, -0.10) -- (0.12, -0.44);
+    \draw[line width=1.4pt, cadAmber] (-0.06, 0.22) -- (-0.34, 0.04);
+    \draw[line width=1.4pt, cadAmber] (-0.06, 0.22) -- (0.24, 0.42);
+    % White waving handkerchief
+    \draw[fill=white, draw=cadAmber!90!black, line width=0.8pt] (0.24, 0.42) -- (0.56, 0.50) -- (0.50, 0.18) -- (0.22, 0.26) -- cycle;
+\end{scope}
+
+% Gesture 5: Outstretched Open Arms (yTop = 2.24)
+\gestrow{2.24}{cadTeal}{cadTealSoft}{5. Outstretched Open Arms \& Warm Smile}{%
+    Communicates \textbf{love, warmth, unity and communal welcome} towards guests and fellow dancers.%
+}
+\begin{scope}[shift={(9.54, 1.41)}]
+    \fill[cadTeal] (0, 0.44) circle (0.11);
+    \draw[line width=1.6pt, cadTeal] (0, 0.32) -- (0, -0.10);
+    \draw[line width=1.5pt, cadTeal] (0, -0.10) -- (-0.16, -0.44);
+    \draw[line width=1.5pt, cadTeal] (0, -0.10) -- (0.16, -0.44);
+    \draw[line width=1.45pt, cadTeal] (0, 0.22) -- (-0.42, 0.34);
+    \draw[line width=1.45pt, cadTeal] (0, 0.22) -- (0.42, 0.34);
+    % Open welcoming palms
+    \draw[fill=white, draw=cadTeal, line width=0.95pt] (-0.46, 0.36) circle (0.075);
+    \draw[fill=white, draw=cadTeal, line width=0.95pt] (0.46, 0.36) circle (0.075);
+    \draw[line width=0.75pt, cadTeal!70] (-0.52, 0.45) arc[start angle=120, end angle=210, radius=0.14];
+    \draw[line width=0.75pt, cadTeal!70] (0.52, 0.45) arc[start angle=60, end angle=-30, radius=0.14];
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

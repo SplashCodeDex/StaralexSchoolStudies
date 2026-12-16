@@ -409,7 +409,8 @@ Ans. Consulting community custodians and verified cultural sources ensures accur
     (a) Identify **three** ways **Grace Omaboe ("Maame Dokono")** has contributed to Ghanaian storytelling, drama and society. `(3 marks)`
     (b) Explain **two** ways modern Ghanaian dances (*azonto, kupe, pilolo, alkayida, akwaaba*) can be used to preserve and promote Ghanaian culture globally. `(6 marks)`
 
-25. *(bank, Official BECE 2024 Q6(c) & 2026 Q6(a))* State **four** reasons why **folktales and traditional storytelling** should be actively encouraged in modern Ghanaian homes and schools. `(4 marks)`
+25. (a) State **two** core embedded ideas explored by **Ama Ata Aidoo** in *Anowa* or *The Dilemma of a Ghost*, and **two** embedded ideas explored by **Wole Soyinka** in *The Lion and the Jewel*. `(4 marks)`
+    (b) Explain **two** reasons why Grade 9 learners should consult community elders, artistes or verified cultural texts before documenting a reflection report on a creative work from another ethnic group or African country. `(2 marks)`
 
 ---
 
@@ -439,13 +440,11 @@ Ans. Consulting community custodians and verified cultural sources ensures accur
 | **Mohammed ben Abdallah** | Ghana | *The Trial of Mallam Ilya* | ……… | ……… |
 | **Prof. Francis Nii Yartey** | ……… | *Musu* / *Solma* | ……… | Contemporary African dance-drama |
 
-30. *(bank, CAD Paper 2) [Review — Dance Performance Space & Expressive Gestures]*
-    (a) Group the following **six** Ghanaian traditional dances into the table below under **Small Space** or **Large Space**: **Adowa, Bawa, Agbadza, Atsiagbeko, Nagila (Nagali), Kpatsa (Kpatse)**. `(6 marks)`
+30. *(bank, CAD Paper 2) [Review — Grade 8 Dance-Drama L27]*
+    (a) Group the following **six** Ghanaian traditional dances into the table below under **Small Space** or **Large Space**: **Adowa, Bawa, Agbadza, Atsiagbeko, Nagile (Nagla), Kpatse**. `(6 marks)`
 
-| Small Space | Large Space |
+| SMALL SPACE | LARGE SPACE |
 | :--- | :--- |
-| ……… | ……… |
-| ……… | ……… |
 | ……… | ……… |
 
     (b) Explain **two** traditional dance movements or gestures a performer uses to express **respect** and **love / welcome** when dancing. `(4 marks)`
@@ -490,18 +489,18 @@ Ans. Consulting community custodians and verified cultural sources ensures accur
     (e) Identify **two** African theatrical craft devices used in the excerpt (such as Storyteller/Apron, proverb, *Mboguo* chorus or circular formation) and explain how each enriches the performance. `(4 marks)`
     (f) Suggest **one** suitable Ghanaian occasion where this drama could be staged. `(1 mark)`
 
-37. *(bank, Official BECE 2024 Q6(c) expanded)* Write short reflective notes on **any one** of the following African performing-arts icons, covering their **profession**, **landmark work**, **societal contribution**, and **one embedded idea** reflected in their work:
-    (i) **Ama Ata Aidoo**;
-    (ii) **Prof. Francis Nii Yartey**;
-    (iii) **Wole Soyinka** *(or **Mohammed ben Abdallah**)*. `(6 marks)`
+37. *(bank, Official BECE 2024 Q6(c) adapted)* Write short reflective notes on **any one** of the following African performing-arts icons, covering their **profession**, **landmark work**, **societal contribution**, and **one embedded idea** reflected in their work:
+    (i) **Efua Theodora Sutherland**;
+    (ii) **Wole Soyinka**;
+    (iii) **Mohammed ben Abdallah**. `(6 marks)`
 
 38. *[Review — Grade 9 Dance-Drama Lessons 27 & 30]*
     (a) Differentiate clearly between a **dance drama** and a **one-act play** `(2 marks)`.
     (b) Explain how a choreographer combines **Body**, **Space** and **Energy** to reflect grief, courage and renewal when adapting **Ama Ata Aidoo's** *Anowa* into a short dance drama `(3 marks)`.
 
-39. *[Review — Grade 9 Music Lessons 21 & 24]* African art composers such as **Prof. J. H. K. Nketia** (Ghana) and **Prof. Akin Euba** (Nigeria — opera *Chaka*) intertwined music tightly with African drama and oral poetry. State **two** ways live indigenous drumming and choral songs deepen the embedded ideas of an African stage play. `(4 marks)`
+39. *[Review — Grade 8 Dance-Drama L27 & Grade 9 Dance-Drama L30]* Traditional Ghanaian drumming (*atumpan, agbadza, gankogui*) and *Mboguo* choral interludes sit at the heart of *Anansegoro* and *Abibigoro* theatre. State **two** ways live indigenous drumming and choral songs deepen the embedded ideas of an African stage play. `(4 marks)`
 
-40. *[Review — Grade 9 Visual Arts Lessons 14 & 18]* Visual artists such as **Ablade Glover**, **Dorothy Amenuke** and **Saka Aquaye** express African philosophies through colour, textiles and sculpture. Explain **two** ways symbolic costumes, painted backdrops and visual props help an audience decode the embedded historical and cultural ideas in an African drama or dance work. `(4 marks)`
+40. *[Review — Grade 9 Dance-Drama Lessons 27 & 30]* Explain **two** ways symbolic costumes (*Kente*, mourning cloth *kuntunkuni*, Northern *fugu* smock), painted backdrops and hand-crafted stage props help an audience decode the embedded historical and cultural ideas in an African drama or dance work. `(4 marks)`
 
 ---
 
@@ -590,11 +589,12 @@ Ans. Consulting community custodians and verified cultural sources ensures accur
     - **Blending traditional steps and attire with global youth styles:** showcasing Ghanaian *azonto/akwaaba* routines with local fabrics and rhythms on international platforms (such as *Britain's Got Talent*) builds global cultural recognition and pride.
     - **Engaging youth in cultural education and social campaigns:** using energetic modern Ghanaian dance routines at schools, festivals and online campaigns keeps indigenous rhythmic energy alive while spreading positive civic messages.
 
-25. *(Official BECE 2024 & 2026 Marking Guide — any **four** clear reasons, `1 mark each = 4 marks`)*
-    - Preserve Ghanaian cultural heritage, oral traditions and African identity.
-    - Teach moral lessons, good behaviour, wisdom and societal norms.
-    - Develop language fluency, public speaking confidence, imagination and critical problem-solving skills.
-    - Promote community unity, social bonding and wholesome entertainment.
+25. **(a)** Embedded ideas (`2 marks per playwright = 4 marks`):
+    - **Ama Ata Aidoo** (any two): **cultural clash** between Ghanaian family customs and diaspora return (*The Dilemma of a Ghost*); **moral critique of transatlantic slavery**, destructive greed, and **women's courage/independence** (*Anowa*).
+    - **Wole Soyinka** (*The Lion and the Jewel*, any two): **tradition versus shallow Westernisation**; pride in authentic African village heritage; generational and courtship tension; cultural self-respect.
+    **(b)** Consulting community custodians/verified texts (`1 mark each = 2 marks`):
+    - Ensures accurate interpretation of unfamiliar proverbs, sacred gestures, costumes and historical contexts without distortion.
+    - Cultivates genuine cultural humility, respect and deeper appreciation for other ethnic and African communities.
 
 26. **(a)** **Passive entertainment viewing** watches a performance only for surface laughter or music without exploring deeper meanings, whereas **critical reflection and appreciation** actively analyses historical context, cultural symbols, embedded social ideas and artistic craft with evidence. `(2 marks)`
     **(b)** *Anansegoro* (Efua Sutherland) specifically adapts Akan *Ananse* spider-tale storytelling with a Storyteller and *Mboguo* songs into comic moral theatre, whereas *Abibigoro* (Mohammed ben Abdallah) fuses wider Pan-African history, ritual, drumming, mime and political conscience into total African theatre. `(2 marks)`
@@ -616,10 +616,10 @@ Ans. Consulting community custodians and verified cultural sources ensures accur
     - **Mohammed ben Abdallah** — Embedded Idea: **Leadership accountability, justice & Pan-African liberation** `(1 mark)`; Signature Device: *Abibigoro* (total African theatre: drumming, mime, proverbs) `(1 mark)`.
     - **Prof. Francis Nii Yartey** — Country: **Ghana** `(1 mark)`; Embedded Idea: **Translating ancestral history, colonial memory & modern social life into movement** `(1 mark)`.
 
-30. *(`[Review — Dance Space & Expressive Gestures]`)*
-    **(a)** Space classification (`1 mark each = 6 marks`):
-    - **Small Space:** **Adowa**, **Kpatsa (Kpatse)**, **Nagila (Nagali)** *(compact expressive/solo-focused circles)*.
-    - **Large Space:** **Bawa**, **Agbadza**, **Atsiagbeko** *(expansive travelling/ensemble rings and warrior formations)*.
+30. *(`[Review — Grade 8 Dance-Drama L27]`)*
+    **(a)** Space classification (`1 mark each = 6 marks` — consistent with Grade 8 L27):
+    - **SMALL SPACE (`2 marks`):** **Adowa**, **Kpatse** *(compact spot-focused solo/pair dances emphasising subtle hand and wrist gestures)*.
+    - **LARGE SPACE (`4 marks`):** **Bawa**, **Agbadza**, **Atsiagbeko**, **Nagile (Nagla)** *(wide open-arena circular leaps, travelling steps and martial formations)*.
     **(b)** Two gestures (`2 marks each = 4 marks`):
     - **Respect:** **kneeling, bowing gently or lowering the torso with bowed head** before chiefs, elders or honoured guests.
     - **Love / Welcome:** **extending both arms wide with open upturned palms** (or embracing the air gently towards the audience/partner while smiling warmly).
@@ -669,9 +669,9 @@ Ans. Consulting community custodians and verified cultural sources ensures accur
     **(f) Suitable Ghanaian occasion (`1 mark`, any one):** **School Cultural and Drama Festival**, **National Heritage / Independence Day Celebration**, **Community Durbar**, or **World Environment / Sanitation Day**.
 
 37. *(Any ONE chosen icon — `1 mark` profession + `1 mark` landmark work + `2 marks` societal contribution + `2 marks` embedded idea = `6 marks`)*
-    - **(i) Ama Ata Aidoo:** Ghanaian playwright/novelist (`1`); *The Dilemma of a Ghost* or *Anowa* (`1`); enriched African literature and theatre while mentoring young writers and championing African women's voices (`2`); embedded idea: bridges cultural clash across the African diaspora and exposes the moral destruction of slavery and greed (`2`).
-    - **(ii) Prof. Francis Nii Yartey:** Ghanaian choreographer and dance scholar (`1`); *Musu* or *Solma* (`1`); led the Ghana Dance Ensemble and founded Noyam African Dance Institute, elevating Ghanaian contemporary dance globally (`2`); embedded idea: translates ancestral wisdom, colonial memory and modern Ghanaian family life into expressive movement (`2`).
-    - **(iii) Wole Soyinka:** Nigerian playwright and 1986 Nobel Laureate (`1`); *The Lion and the Jewel* (`1`); elevated African drama onto the world literary stage and defended cultural and civic freedom (`2`); embedded idea: satirises shallow blind Westernisation while affirming the vitality of indigenous African customs (`2`). *(Full credit also for **Mohammed ben Abdallah** — Ghanaian playwright, *The Trial of Mallam Ilya*, *Abibigoro*, leadership accountability & Pan-African justice.)*
+    - **(i) Efua Theodora Sutherland:** Ghanaian playwright, director and cultural pioneer (`1`); *The Marriage of Anansewa* or *Edufa* (`1`); invented *Anansegoro*, founded the Ghana Drama Studio and nurtured modern Ghanaian children's and community theatre (`2`); embedded idea: satirises greed and materialism while affirming true love, parental duty and communal wisdom (`2`).
+    - **(ii) Wole Soyinka:** Nigerian playwright, poet and 1986 Nobel Laureate (`1`); *The Lion and the Jewel* (`1`); elevated African drama onto the world literary stage and defended cultural and civic freedom (`2`); embedded idea: satirises shallow blind Westernisation while affirming the vitality of indigenous African village customs (`2`).
+    - **(iii) Mohammed ben Abdallah:** Ghanaian playwright and theatre scholar (`1`); *The Trial of Mallam Ilya* or *The Slaves* (`1`); pioneered *Abibigoro* ("total African theatre") uniting drama, drumming, dance, mime and ritual aesthetics (`2`); embedded idea: champions leadership accountability, historical justice and Pan-African liberation (`2`).
 
 38. *(`[Review — Grade 9 Dance-Drama Lessons 27 & 30]`)*
     **(a)** A **dance drama** tells its complete story primarily through choreographed body movement, gesture, mime and live music, whereas a **one-act play** tells its story primarily through spoken scripted dialogue and acting within a single continuous act `(2 marks)`.
@@ -680,10 +680,10 @@ Ans. Consulting community custodians and verified cultural sources ensures accur
     - **Space:** cramped downstage corners isolate Anowa in loneliness, opening into wide sweeping arcs across `CR–C–CL` to symbolise longing for freedom and renewal.
     - **Energy:** contrasting heavy, weighted dragging steps (oppression and greed) with crisp, buoyant upward lifts (courage and spiritual awakening).
 
-39. *(`[Review — Grade 9 Music Lessons 21 & 24]`)* Any **two** clear ways (`2 marks each = 4 marks`):
-    - **Emotional and rhythmic amplification:** live traditional drumming (*atumpan*, *dùndún*, *agbadza*) and choral art songs intensify dramatic conflict, celebrate triumphs and communicate mood even when no actor is speaking.
-    - **Cultural grounding and memorability:** tonal African songs, proverbs and *Mboguo* refrains anchor the play unmistakably in African identity and leave the audience humming the play's core moral message long after leaving the hall.
+39. *(`[Review — Grade 8 Dance-Drama L27 & Grade 9 Dance-Drama L30]`)* Any **two** clear ways (`2 marks each = 4 marks`):
+    - **Emotional and rhythmic amplification:** live traditional drumming (*atumpan*, *agbadza*, *gankogui*) intensifies dramatic conflict, marks transitions, celebrates triumphs and communicates mood even without spoken words.
+    - **Cultural grounding and memorability:** choral *Mboguo* refrains and indigenous songs anchor the play unmistakably in African oral identity, invite audience participation and leave viewers humming the play's core moral message long after leaving the hall.
 
-40. *(`[Review — Grade 9 Visual Arts Lessons 14 & 18]`)* Any **two** clear ways (`2 marks each = 4 marks`):
+40. *(`[Review — Grade 9 Dance-Drama Lessons 27 & 30]`)* Any **two** clear ways (`2 marks each = 4 marks`):
     - **Instant historical and cultural identification:** symbolic garments (*Kente*, mourning cloth *kuntunkuni*, Northern *fugu* smock, white victory cloth) and painted community backdrops immediately communicate ethnic setting, social status, era and emotional occasion visually.
     - **Visual reinforcement of embedded themes:** sculpted or hand-crafted stage props (talking drums, carved stools, woven baskets, ancestral portraits or environmental placards) act as silent storytelling emblems that deepen every spoken line and dance gesture.

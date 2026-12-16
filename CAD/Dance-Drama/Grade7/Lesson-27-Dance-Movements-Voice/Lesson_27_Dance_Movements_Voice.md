@@ -121,7 +121,7 @@ Ans. Performers use different body profiles on stage primarily **to express thei
 - **Three-Quarter (3/4 Turn):** angled mostly away from the audience — suggests hesitation, secrecy or preparing to depart.
 - **Full Back (Closed):** turning the back completely to the audience — creates mystery, grief, rejection or a dramatic exit.
 
-Q11. Explain how actors and dancers use specific body parts to communicate emotions and tell stories (official BECE 2025 core).
+Q11. Explain how actors and dancers use specific body parts to communicate emotions and tell stories (official BECE 2025 core; see **Figure 3B**).
 Ans.
 - **Feet:** establish pulse and mood — heavy stamping expresses anger or strength, whereas soft gliding steps express calm dignity.
 - **Legs:** supply power, levels and cultural respect — bent knees ground Ghanaian rhythm, high leaps express excitement, and kneeling communicates respect or submission.
@@ -140,7 +140,7 @@ Ans.
 
 ### C. Facial Expressions, Gestures, Body Language and Mime
 
-Q13. What are **facial expressions**, and why are they important in dance and drama?
+Q13. What are **facial expressions**, and why are they important in dance and drama (see **Figure 3A**)?
 Ans. Facial expressions are intentional movements and positions of the facial muscles (eyes, eyebrows, cheeks and mouth) that reveal a character's true emotions and reactions — such as smiling, frowning, widening the eyes, scowling or making eye contact. They are essential in drama and dance to **show emotion and enhance character portrayal** so the audience immediately feels what the performer is experiencing.
 
 Q14. What are **body language**, **gestures** and **mime**, and what emotions do common Ghanaian expressions communicate?
@@ -157,6 +157,10 @@ Ans.
 | Kneeling or bowing low before a chief or elder | Deep respect, humility and submission |
 | Clasping hands behind the back *(Adowa / Kete)* | Loneliness, grief or bereavement |
 | Shoulders slumped, head lowered and slow heavy steps | Exhaustion, sorrow or defeat |
+
+![Facial Expressions, Expressive Body Parts and Ghanaian Non-Verbal Gestures](diagrams/figure_03_facial_expressions_and_body_gestures.png)
+
+*Figure 3: (A) Six core facial expressions used in drama and dance; (B) Expressive body-part map (Head & Neck, Arms, Hands, Torso, Legs, Feet) paired with three iconic Ghanaian non-verbal gestures.*
 
 Q15. Differentiate between **verbal communication** and **non-verbal communication** in Dance and Drama.
 Ans.
@@ -305,8 +309,8 @@ D. Torso, head, leg and arm movement patterns
 9. *(bank, Mock 2026)* The use of facial expressions in drama is to
    A. show emotion and enhance character portrayal.        B. memorise lines.        C. talk with the audience verbally.        D. signal the end of a scene.
 
-10. *(bank, BECE 2026)* Performers use different body profiles on stage to
-    A. engage the audience.        B. express their intentions.        C. avoid looking at the audience.        D. fill empty space on stage.
+10. *(bank, CAD Stagecraft Mock 2026)* Which stage body profile — angled slightly towards a partner while staying open to the audience — is most commonly used for natural stage dialogue?
+    A. Full Back        B. One-Quarter (1/4 Turn)        C. Three-Quarter (3/4 Turn)        D. Profile (1/2 Side)
 
 ---
 
@@ -321,11 +325,11 @@ D. Torso, head, leg and arm movement patterns
 13. *(bank, BestBrain Mock 2026)* Amina is learning the importance of posture in dance. Which of the following is an example of good posture in dance?
     A. Hunched back        B. Relaxed and balanced body        C. Standing on one leg        D. Loose arms and stiff legs
 
-14. *(bank, BECE 2026) [Review — Grade 7 Design]* Mensah is experimenting with lines to suggest movement in a design. What principle is he going to achieve?
-    A. Contrast        B. Balance        C. Rhythm        D. Unity
+14. *(bank, CAD Performing Arts Mock 2026)* Which traditional Ghanaian circle song-and-pebble game develops steady rhythmic pulse, hand coordination and group concentration in Grade 7 Dance and Drama?
+    A. Sansa Kroma        B. Mirror Game        C. Freeze Tableau        D. Pass-the-Clap
 
-15. *(bank, Staralex Mock 2026) [Review — Grade 7 Visual Arts]* Shading an artwork using a series of small dots and speckles is called
-    A. stippling.        B. blending.        C. cross-hatching.        D. hatching.
+15. *(bank, CAD Performing Arts Mock 2026)* Which dome-shaped muscle beneath the lungs serves as the primary power source for steady, healthy voice projection on stage?
+    A. Larynx        B. Palate        C. Diaphragm        D. Chin
 
 ---
 
@@ -335,9 +339,9 @@ D. Torso, head, leg and arm movement patterns
     (a) Name the three dance levels shown in Figure 1A from top to bottom. `(3 marks)`
     (b) For each dance level, state **one** expressive meaning it conveys and **one** authentic Ghanaian dance example. `(6 marks)`
 
-17. Study **Figure 1B** and **Figure 1C**.
-    (a) *(bank, Bank 2023)* Write out the recommended four-part sequence of Ghanaian dance body movement patterns shown in Figure 1B. `(4 marks)`
-    (b) Name any **four** of the five stage body profiles shown in Figure 1C. `(4 marks)`
+17. Study **Figure 1C** and **Figure 3**.
+    (a) Identify any **four** of the six core facial expressions illustrated in **Figure 3A** and state **one** visible facial muscle cue for each. `(4 marks)`
+    (b) Name any **four** of the five stage body profiles shown in **Figure 1C** and state the dramatic meaning conveyed by the **Full Back** profile. `(4 marks)`
 
 18. Study **Figure 2** showing the Voice Projection Pathway.
     (a) Name the four sequential stages of the voice projection pathway from Stage 1 to Stage 4. `(4 marks)`
@@ -362,12 +366,12 @@ D. Torso, head, leg and arm movement patterns
     (a) What is a **facial expression** in Dance and Drama? `(2 marks)`
     (b) Give **four** examples of facial expressions and state the emotion each communicates. `(4 marks)`
 
-22. *(bank, BECE 2025 Q7(b))* How do actors and dancers utilise their **feet, arms, hands, legs, head, neck and torso** to convey emotions, tell stories and enhance their performance? Write clearly on any **three** of these body parts. `(6 marks)`
+22. *(bank, BECE 2025 Q7(b) applied)* Refer to **Figure 3B**. Explain how an actor or dancer uses each of the following **three** body parts to communicate shifting emotions (from sorrow to triumph) on stage without speaking:
+    (i) **Torso**; `(2 marks)`
+    (ii) **Arms**; `(2 marks)`
+    (iii) **Head and neck**. `(2 marks)`
 
-23. *(bank, BECE 2024 Q7(a))* Using appropriate examples, describe how the following three elements of dance are utilised:
-    (i) **Body**; `(2 marks)`
-    (ii) **Space**; `(2 marks)`
-    (iii) **Energy**. `(2 marks)`
+23. *(bank, BECE 2024 Q7(a) applied)* Contrast how a choreographer applies the three elements of dance — **(i) Body**, **(ii) Space**, and **(iii) Energy** — when transitioning from a solemn *Adowa* mourning sequence to a joyful *Kpanlogo* celebration. `(6 marks)`
 
 24. (a) What is a **physical warm-up**, and state **three** reasons why dancers and actors must warm up before rehearsal? `(5 marks)`
     (b) Describe **two** rhythmic or theatre games (*Ampe*, *Sansa Kroma*, *Mirror Game*, *Freeze/Tableau* or *Pass-the-Rhythm*) and state one performance skill each develops. `(4 marks)`
@@ -404,9 +408,9 @@ D. Torso, head, leg and arm movement patterns
 | Clasping hands behind the back | ……… | ……… |
 | Leaping high with arms lifted wide | ……… | ……… |
 
-30. *[Review — Grade 7 Design]* *(bank, BECE 2024 & BestBrain Mock 2026)*
-    (a) What does **balance** refer to in visual artwork, and how does it compare with physical **balance** in dance? `(3 marks)`
-    (b) Name any **two** types of visual balance taught in Grade 7 Design and explain **one** briefly. `(3 marks)`
+30. Differentiate clearly between:
+    (a) **alignment** and **balance** in Ghanaian dance; `(2 marks)`
+    (b) **One-Quarter (`1/4` Turn)** and **Profile (`1/2` Side)** stage body profiles, stating one dramatic situation suited to each. `(4 marks)`
 
 ---
 
@@ -422,9 +426,9 @@ D. Torso, head, leg and arm movement patterns
 
 34. State **four** vocal-health habits a young actor or chorus singer should follow before and during a cultural festival to keep their voice clear and prevent throat strain. `(4 marks)`
 
-35. *[Review — Grade 7 Visual Arts: Still-Life Shading and Clay/Pulp Modelling]* *(bank, Staralex Mock 2026 & FastPrinting Mock)*
-    (a) Name the shading technique that produces a smooth, even tone without visible pencil strokes, and explain how it differs from **cross-hatching**. `(3 marks)`
-    (b) Name **three** clay or paper-pulp modelling techniques from Grade 7 Visual Arts that can be used to craft lightweight drama masks or stage props. `(3 marks)`
+35. Your class has several shy new Grade 7 learners who feel stiff and nervous before their first dance and drama practical.
+    (a) Select **two** classroom rhythmic or theatre games (**Ampe**, **Sansa Kroma**, **Mirror Game**, **Freeze / Tableau** or **Pass-the-Rhythm**) and explain how each game specifically builds confidence and physical readiness. `(4 marks)`
+    (b) State **two** reasons why performers should always finish vigorous dance practice with a **cool-down**. `(2 marks)`
 
 ---
 
@@ -434,8 +438,8 @@ D. Torso, head, leg and arm movement patterns
     (a) Identify **three** vocal or physical mistakes Ama made during her rehearsal. `(3 marks)`
     (b) Recommend **three** specific posture and voice projection improvements Ama should apply so the back row hears every word clearly without straining her voice. `(6 marks)`
 
-37. **Scenario — Coaching a Beginner Dancer** *(bank, Bank 2023 & Staralex Mock 2026)*: Your classmate Kofi feels stiff and loses rhythm whenever the class practises Ghanaian dance movements.
-    (a) State the exact **four-part order** of body movement patterns you should guide Kofi to practise from start to finish. `(2 marks)`
+37. **Scenario — Coaching a Beginner Dancer** *(bank, Bank 2023 & Staralex Mock 2026)*: Your classmate Kofi feels stiff and loses rhythm whenever he tries to practise Ghanaian dance movements starting in the order *"Head → Torso → Arms → Legs"*.
+    (a) Identify what is wrong with Kofi's learning order and explain why starting from grounded **leg** footwork upward improves rhythm and balance. `(2 marks)`
     (b) Recommend **one** rhythmic or theatre game (*Ampe*, *Sansa Kroma*, *Pass-the-Rhythm* or *Mirror Game*) to help Kofi loosen up, and explain how it builds confidence and timing. `(3 marks)`
     (c) Describe **one** low-level gesture Kofi should perform if his character greets a chief respectfully on stage. `(2 marks)`
 
@@ -443,13 +447,11 @@ D. Torso, head, leg and arm movement patterns
     (a) Explain how the performer can use all **three dance levels (Low, Medium, High)** at clear moments in this mime. `(6 marks)`
     (b) State **two** facial expressions and **two** hand or body gestures that will make the silent story clear to the audience. `(4 marks)`
 
-39. *[Review — Grade 7 Design: Elements and Principles of Design]* *(bank, BECE 2024 & Staralex Mock 2026)*
-    (a) Name the **three** elements of design emphasised in Grade 7 Design, and give **one** natural example associated with the element **dot**. `(4 marks)`
-    (b) Define **rhythm** as a principle of design and state **one** similarity between visual rhythm in patterns and rhythmic movement in Ghanaian dance. `(4 marks)`
+39. **Scenario — Vocal Variety in an *Ananse* Folktale:** You are narrating an *Ananse* play on a school stage in which you voice both a calm, dignified village chief and an excited, mischievous spider. Explain how you would adjust each of the **four voice projection patterns** (**Volume**, **Pitch**, **Pace and Pause**, and **Diction and Articulation**) so the audience immediately hears the difference between the two characters. `(8 marks)`
 
-40. *[Review — Grade 7 Visual Arts: Pattern Making and Community Artworks]* Your class is designing patterned cloth sashes and painted props for a Grade 7 dance and drama showcase celebrating local history.
-    (a) State **three** pattern-making techniques taught in Grade 7 Visual Arts. `(3 marks)`
-    (b) Explain **two** ways combining visual arts (costumes, patterned cloth and props) with dance and drama strengthens the storytelling of a community performance. `(4 marks)`
+40. **Scenario — Complete Pre-Show Physical and Vocal Readiness:** Your Grade 7 Dance-Drama troupe is 20 minutes away from performing a Ghanaian cultural dance and storytelling piece before visiting parents in the school courtyard.
+    (a) Outline **two** physical warm-up drills (body) and **two** vocal warm-up drills (voice) the troupe leader should run before stepping on stage. `(4 marks)`
+    (b) Name **two** non-verbal cues from **Figure 3** (one facial expression and one Ghanaian gesture) the performers can use to welcome the visiting parents warmly without speaking. `(3 marks)`
 
 ---
 
@@ -468,12 +470,12 @@ D. Torso, head, leg and arm movement patterns
 7. **A** — Breath control powered by the diaphragm supplies the steady airflow needed for strong, clear vocal projection.
 8. **D** — Expressive body language reinforces spoken dialogue and makes character portrayal believable.
 9. **A** — Facial expressions visually show inner emotions (joy, anger, fear, sorrow) and deepen character portrayal.
-10. **B** — Performers change body profiles (`Full Front`, `1/4`, `Profile`, `3/4`, `Full Back`) on stage to express their character's intentions.
+10. **B** — **One-Quarter (1/4 Turn)** angles the performer slightly toward a scene partner while keeping the face and torso open to the audience for natural dialogue.
 11. **B** — Walking is a locomotor (travelling) movement that displaces the body across space, whereas bouncing, sitting and shaking are non-locomotor.
 12. **A** — *On stage* refers to a general location rather than a specific actor body profile; *full back*, *full front* and *one quarter* are standard body profiles.
 13. **B** — Good dance posture is a relaxed, upright and balanced body (not hunched, stiff or unstable).
-14. **C** — `[Review]` Arranging or repeating lines to suggest visual flow and movement creates the design principle of rhythm.
-15. **A** — `[Review]` Stippling builds light and dark tones in still-life shading by placing closely or loosely spaced small dots.
+14. **A** — **Sansa Kroma** is the authentic Akan circle stone-passing song game that trains steady beat, hand coordination and group focus.
+15. **C** — The **diaphragm** contracts downward during inhalation and rises steadily during exhalation to drive controlled airflow for safe voice projection.
 
 ---
 
@@ -485,8 +487,8 @@ D. Torso, head, leg and arm movement patterns
     - **Medium level:** expresses dignity, everyday dialogue or social celebration — e.g. *Adowa* gliding, *Kpanlogo* footwork or *Bɔbɔɔbɔ* stepping.
     - **Low level:** expresses deep respect, submission, mourning or ambush — e.g. kneeling before a chief in *Adowa/Kete* or low crouches in *Atsiagbekor*.
 
-17. **(a)** Recommended four-step order (`1 mark each = 4 marks`): **1. Legs** → **2. Arms** → **3. Torso** → **4. Head**.
-    **(b)** Any four stage body profiles (`1 mark each = 4 marks`): **Full Front**, **One-Quarter (1/4 Turn)**, **Profile (1/2 Side)**, **Three-Quarter (3/4 Turn)**, **Full Back**.
+17. **(a)** Any **four** facial expressions from Figure 3A + visible cue (`1 mark each = 4 marks`): **Joy/Welcome** (lifted brows, warm smile); **Anger/Resolve** (furrowed V-brows, tense jaw); **Shock/Surprise** (wide eyes, open mouth); **Sorrow/Grief** (drooped outer brows, downcast mouth); **Suspicion/Doubt** (one raised brow, sideways glance); **Reverence/Calm** (soft lowered eyes, serene mouth).
+    **(b)** Any **four** stage body profiles (`½ mark each = 2 marks`): **Full Front**, **One-Quarter (1/4 Turn)**, **Profile (1/2 Side)**, **Three-Quarter (3/4 Turn)**, **Full Back**. Meaning of **Full Back** (`2 marks`): turning completely away from the audience to create mystery, grief, rejection or a dramatic exit. `(4 marks)`
 
 18. **(a)** Four sequential stages (`1 mark each = 4 marks`):
     1. Power Source — Diaphragm and Lungs (breath control);
@@ -506,18 +508,15 @@ D. Torso, head, leg and arm movement patterns
 21. **(a)** A facial expression is the intentional movement and positioning of facial muscles (eyes, eyebrows, cheeks and mouth) to convey a character's emotion and reaction to situations. `(2 marks)`
     **(b)** Any four clear examples + matching emotions (`1 mark each = 4 marks`): smiling (happiness/welcome), frowning/scowling (anger/displeasure), widened eyes/open mouth (surprise/fear), narrowed eyes/eye-rolling (suspicion/annoyance), downcast eyes with quivering mouth (sorrow/grief).
 
-22. Any **three** body parts clearly explained (`2 marks each = 6 marks`):
-    - **Feet:** establish rhythm and emotional tone (stamping conveys anger/firmness; gliding shows calm dignity).
-    - **Legs:** create levels and cultural posture (bent knees ground Ghanaian dance; kneeling shows respect or submission; high leaps express joy).
-    - **Torso:** expresses inner emotion (lifted chest shows pride/confidence; slumped chest shows defeat; shoulder/waist isolations drive traditional rhythms).
-    - **Arms:** extend emotion into space (raised wide arms show victory/welcome; crossed arms show refusal/defence).
-    - **Hands:** convey symbolic detail (clenched fists show anger; open palms show honesty/pleading; hands clasped behind the back show loneliness).
-    - **Head and neck:** express attitude and focus (nodding shows agreement; shaking shows refusal; lowered head shows sorrow or humility).
+22. Three body parts applied to sorrow → triumph transition (`2 marks each = 6 marks`):
+    - **(i) Torso:** collapses/slumps inward with rounded shoulders to convey sorrow or defeat, then lifts tall with an open chest to project triumph and pride.
+    - **(ii) Arms:** hang heavily or fold inward defensively during sorrow, then sweep wide and high overhead to express victory and celebration.
+    - **(iii) Head and neck:** bow downward with lowered gaze during grief, then rise alertly with bright eye contact to signal renewed hope and triumph.
 
-23. `(2 marks each: explanation 1 + performance example 1 = 6 marks)`
-    - **(i) Body:** the dancer's physical instrument used wholly or in isolated parts — *Example:* isolating the shoulders in *Agbadza* or curling the whole body inward to show sorrow.
-    - **(ii) Space:** how the dancer uses levels (high/medium/low), directions and pathways — *Example:* moving along a curved circular pathway before dropping to a low kneeling level at centre stage.
-    - **(iii) Energy:** the force and quality of movement (strong vs gentle, sharp vs smooth) — *Example:* waving a handkerchief softly to express peace versus punching the air sharply to express anger.
+23. Contrasting *Adowa* mourning vs *Kpanlogo* celebration across all three dance elements (`2 marks each = 6 marks`):
+    - **(i) Body:** in solemn *Adowa*, the dancer uses refined isolated wrist turns, bowed head and clasped hands behind the back; in joyful *Kpanlogo*, the dancer engages vigorous whole-body hip/waist swings, bent knees and bright smiling expressions.
+    - **(ii) Space:** *Adowa* uses compact small-space gliding steps and low respectful kneels; *Kpanlogo* opens into wider energetic pathways, medium-to-high bouncy steps and celebratory circular group patterns.
+    - **(iii) Energy:** *Adowa* uses slow, smooth, sustained and controlled force to express reverence and grief; *Kpanlogo* uses sharp, brisk, light and bouncy energy to express youthful joy.
 
 24. **(a)** Definition: a physical warm-up is a brief sequence of gentle exercises performed before movement or acting to raise body temperature, loosen joints and focus the mind `(2 marks)`. Any three reasons (`1 mark each = 3 marks`): prevents muscle pulls and joint injuries; increases flexibility and blood flow; improves coordination, breathing and mental alertness. `(5 marks)`
     **(b)** Any two rhythmic/theatre games described + skill developed (`2 marks each = 4 marks`): e.g. **Ampe** (rhythmic jumping and footwork game — develops timing, agility and focus); **Sansa Kroma** (circle stone-passing song game — builds steady pulse and hand coordination); **Mirror Game** (paired silent copying — builds observation, smooth movement and teamwork); **Freeze / Tableau** (locking into an expressive pose on a drum cue — develops balance, levels and silent storytelling).
@@ -543,9 +542,8 @@ D. Torso, head, leg and arm movement patterns
     - **Clasping hands behind the back:** loneliness, grief or bereavement | *Adowa* or *Kete* funeral performance / mourning scene.
     - **Leaping high with arms lifted wide:** joy, victory or celebration | *Bawa* / *Nagla* harvest festival or celebratory finale.
 
-30. `[Review]`
-    **(a)** In visual artwork, **balance** is the equal distribution of visual weight across a composition `(1½ marks)`. Just like visual balance keeps a drawing from looking lopsided or unstable, physical **balance** in dance distributes body weight evenly so a dancer remains steady and controlled without falling `(1½ marks)`. `(3 marks)`
-    **(b)** Any two visual balance types (`1 mark each = 2 marks`): symmetrical (formal) balance, asymmetrical (informal) balance, radial balance. Clear explanation of one (`1 mark`), e.g. symmetrical balance places matching visual weight evenly on both sides of a central axis. `(3 marks)`
+30. **(a)** **Alignment** is stacking the head, neck, torso, hips and legs neatly along a straight, relaxed vertical line to avoid strain, whereas **balance** is controlling body weight steadily over the centre of gravity while standing, turning, leaping or landing without stumbling `(2 marks)`.
+    **(b)** **One-Quarter (`1/4` Turn)** angles the body slightly toward a partner while remaining open to the audience — ideal for natural stage conversations `(2 marks)`; **Profile (`1/2` Side)** turns the performer completely sideways to the audience — ideal for intense confrontation, argument or tight focus on a partner `(2 marks)`. `(4 marks)`
 
 31. Five sequential physical warm-up steps (`1 mark each = 5 marks`):
     1. Light pulse-raiser (marching or gentle jogging on the spot to warm muscles).
@@ -572,9 +570,8 @@ D. Torso, head, leg and arm movement patterns
     - Project from the diaphragm instead of shouting or screaming from a tight throat.
     - Keep upright, relaxed posture (without hunching or jutting the chin) and rest the voice when tired.
 
-35. `[Review]`
-    **(a)** **Mass shading** (or **smoothing / blending**) produces a smooth, even tone without visible pencil strokes `(1 mark)`. Unlike **cross-hatching**, which builds darker tones using overlapping sets of crisp criss-crossing lines, mass shading blends graphite evenly across the surface `(2 marks)`. `(3 marks)`
-    **(b)** Three Grade 7 clay/paper-pulp modelling techniques (`1 mark each = 3 marks`): **pinch pot (pinching)**, **coiling**, and **slab building**.
+35. **(a)** Any **two** games + specific confidence/readiness benefit (`2 marks each = 4 marks`): e.g. **Mirror Game** removes performance anxiety by letting pairs focus quietly on smooth, slow copying; **Ampe** or **Sansa Kroma** replaces shyness with playful group rhythm and eye contact; **Freeze / Tableau** encourages instant creative poses in a supportive group.
+    **(b)** Two cool-down reasons (`1 mark each = 2 marks`): gradually lowers the raised heart rate back to normal safely; relaxes and lengthens warm muscles through gentle static stretches to prevent stiffness and soreness.
 
 36. **(a)** Three mistakes Ama made (`1 mark each = 3 marks`): hunched posture (restricting lung expansion); looking down at the floor (sending sound downward away from the audience); shouting harshly from her throat instead of breathing from her diaphragm.
     **(b)** Three specific improvements (`2 marks each = 6 marks`):
@@ -582,7 +579,7 @@ D. Torso, head, leg and arm movement patterns
     - **Diaphragmatic breath support and resonance:** inhale deeply into the belly and project steadily with an open mouth and jaw instead of straining her throat.
     - **Crisp articulation, slower pace and clear diction:** pronounce final consonants cleanly and pause briefly between key lines so every listener hears clearly.
 
-37. **(a)** Recommended four-part order (`½ mark each = 2 marks`): **1. Legs → 2. Arms → 3. Torso → 4. Head**.
+37. **(a)** Kofi's sequence is **reversed** — Ghanaian dance movements should be learnt from the ground upward (**Legs → Arms → Torso → Head**) `(1 mark)`. Establishing grounded bent-knee **leg** footwork first locks the dancer onto the beat and stabilises balance before adding arm, torso and head patterns `(1 mark)`. `(2 marks)`
     **(b)** Any valid rhythmic/theatre game (`1 mark`) + clear explanation (`2 marks`) — e.g. **Pass-the-Rhythm** or **Sansa Kroma** or **Ampe** lets Kofi feel a shared beat playfully with peers, lowering stiffness and locking his body naturally to the pulse. `(3 marks)`
     **(c)** **Kneeling or squatting low with a gently bowed head and open hands** before the chief to communicate respect, humility and submission. `(2 marks)`
 
@@ -592,12 +589,11 @@ D. Torso, head, leg and arm movement patterns
     - **High level:** lifting the pot overhead or raising arms high in relief and joy upon arriving safely home.
     **(b)** Two facial expressions (`2 marks` — e.g. sudden wide eyes/shock when slipping; warm joyful smile on reaching home) + two gestures (`2 marks` — e.g. scooping water with cupped hands; spreading arms out sideways to regain balance while steadying the pot). `(4 marks)`
 
-39. `[Review]`
-    **(a)** Three Grade 7 elements of design (`1 mark each = 3 marks`): **dots**, **lines**, and **shapes**. One natural example of **dot** (`1 mark`): sand particles, seeds, raindrops or small pebbles. `(4 marks)`
-    **(b)** **Rhythm** in design is the regular repetition or orderly flow of design elements (such as lines, dots or shapes) that creates a visual sense of movement `(2 marks)`. Both visual rhythm and Ghanaian dance rhythm rely on repeating organised patterns (motifs in cloth; repeated footwork and drum beats in dance) to produce flow, energy and harmony `(2 marks)`. `(4 marks)`
+39. All four voice projection patterns contrasted cleanly (`2 marks each = 8 marks`):
+    - **Volume:** use rich, steady, moderate-loud projection for the commanding village chief versus lively, playful bursts of volume for the excited spider (never shouting harshly).
+    - **Pitch:** adopt a deeper, lower resonant pitch for the elder chief versus a brighter, higher, agile pitch for mischievous Ananse.
+    - **Pace and Pause:** speak at a calm, unhurried pace with dignified pauses for the chief versus a faster, brisk tempo with cheeky sudden stops for Ananse.
+    - **Diction and Articulation:** keep consonants and vowels crisp and clear for *both* characters so even Ananse's fast lines remain completely understandable in the back row.
 
-40. `[Review]`
-    **(a)** Any three Grade 7 pattern-making techniques (`1 mark each = 3 marks`): **dabbing**, **sponging**, **spraying**, **stippling**, **wax-resist / crayon batik**, **marbling**.
-    **(b)** Any two explained (`2 marks each = 4 marks`):
-    - Patterned costumes, headbands and hand-built props visually establish the historical setting, ethnic culture and character roles before a single word is spoken.
-    - Combining colourful visual designs with rhythmic dance and clear vocal delivery captures audience attention, making local history and moral lessons vivid and memorable.
+40. **(a)** Two physical warm-up drills (`2 marks` — e.g. light marching/pulse-raiser, head-to-toe joint rotations, dynamic stretches or grounded posture check) + two vocal warm-up drills (`2 marks` — e.g. 4-in/8-hiss diaphragmatic breathing, humming/lip trills, open-vowel *Ma–Me–Mi–Mo–Mu* projection or crisp tongue twisters). `(4 marks)`
+    **(b)** One welcoming facial expression from Figure 3A (`1½ marks` — **Joy / Welcome**: warm smile with lifted eyebrows and bright eye contact) + one welcoming/respectful Ghanaian gesture from Figure 3B (`1½ marks` — **Lifted Open Arms** for warm celebration/welcome, or **Kneeling Low** to greet honoured elders respectfully). `(3 marks)`

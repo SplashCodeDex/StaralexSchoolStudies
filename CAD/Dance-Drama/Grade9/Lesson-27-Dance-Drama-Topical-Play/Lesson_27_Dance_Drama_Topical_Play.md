@@ -37,7 +37,7 @@ In Grade 9 Dance and Drama, you learn how to select materials and build two clos
 ### A. Understanding Dance Drama, One-Act Plays and Topical Issues
 
 Q1. What is drama?
-Ans. Drama is a performing art in which actors impersonate characters and act out a story through dialogue, gesture and movement on a stage before an audience.
+Ans. Drama is one of the three core **performing arts** (alongside **music** and **dance**; visual or personal crafts such as *coiffure* / hairdressing are not performing arts) in which actors impersonate characters and act out a story through dialogue, gesture and movement on a stage before an audience.
 
 Q2. What is a dance drama?
 Ans. A dance drama is a performance form that tells a complete story using choreographed dance movements and music combined with dramatic elements such as characters, a plot, costumes, scenery and sometimes mime or brief dialogue.
@@ -140,13 +140,15 @@ Ans.
 - **Musical instruments and sound** (traditional drums, *gankogui* bell, *axatse* rattle, choral voices or sound cues)
 - **Performance space, scenery and lighting** (backdrops, benches, spotlights to enhance visibility and build mood)
 
+*Four practical budget and selection factors when choosing school production materials:* (1) **Relevance to theme and character** (items must clearly reflect the Ghanaian topical setting); (2) **Cost and local availability** (use improvised, recycled or locally sourced materials instead of costly rentals); (3) **Safety and durability** (props must be lightweight, safe to swing and sturdy enough for energetic movement); and (4) **Comfort and freedom of movement** (costumes must allow dancers to leap, kneel and gesture freely without tripping).
+
 Q14. Identify the five main parts of a theatre performance space shown in **Figure 2** and state one function of each.
 Ans.
 - **Main stage:** the central acting and dancing area in full view of the audience where the performance takes place.
 - **Backstage:** the hidden area behind the stage used for storing scenery, changing sets and moving out of audience view.
 - **Wings:** the narrow concealed spaces on the left and right sides of the stage where performers wait before making entrances.
 - **Apron (forestage):** the front extension of the stage projecting toward the audience, used for close direct address or narration.
-- **Auditorium (house):** the seating area where the audience sits to watch and respond to the performance.
+- **Auditorium (house / out front):** the seating area beyond the stage where the audience sits to watch and respond to the performance *(note: **out front** belongs to the audience area, not part of the performance stage itself)*.
 
 ![Anatomy of a Topical Dance Drama and One-Act Play](diagrams/figure_02_dance_drama_elements_map.png)
 
@@ -158,7 +160,7 @@ Ans.
 2. **Outline the plot and characters:** map the six plot stages (Figure 1) and create a small cast of relatable characters (protagonist, antagonist, elders/youth or symbolic dancers).
 3. **Write the short script or movement synopsis:** draft clear dialogue and concise stage directions in brackets (for a one-act play) or divide the story into rhythmic movement scenes (for a dance drama).
 4. **Select appropriate materials:** gather low-cost, culturally fitting costumes, props, drums/music and simple scenery that reinforce the setting and mood.
-5. **Cast, block and rehearse:** assign roles, plan entrances/exits from the wings, practise clear diction, facial expressions and synchronised dance movements, and refine transitions.
+5. **Cast, block and rehearse:** assign roles, plan entrances/exits from the wings, practise clear diction, perfect facial expressions and gestures **in front of a mirror with constructive peer and teacher feedback**, synchronise dance movements, and refine transitions.
 6. **Perform and appraise:** present the work cleanly to the class or school audience and gather constructive peer feedback on clarity of message, acting and rhythm.
 
 Q16. Differentiate between **diction** and **stage** in drama.
@@ -184,14 +186,23 @@ Ans.
 | **War dance** | Performed historically to prepare warriors or honour bravery and defence. | **Asafo** *(Fante/Akan)*, **Atsiagbekor** *(Ewe)* |
 | **Recreational (Social) dance** | Performed for community enjoyment, festivals, unity and social gatherings. | **Bɔbɔɔbɔ** *(Ewe)*, **Kpanlogo** *(Ga)*, **Agbadza** *(Ewe)*, **Bamaya** *(Dagomba)* |
 
-Q18. Name three prominent Ghanaian playwrights or theatre figures and one notable work or contribution of each.
+![BECE Section C One-Act Script Anatomy and Ghanaian Dance Categories](diagrams/figure_03_script_anatomy_and_dance_categories.png)
+
+*Figure 3: (A) Annotated anatomy of a BECE Section C topical one-act script showing the strict ≤ 4-word title rule, setting, bracketed stage directions, explicit prop cues and thematic dialogue; (B) Quick-match reference of Ghana's four BECE dance categories.*
+
+*BECE Traditional & Modern Dance Context Notes:*
+- **Kpanlogo stage layout & Bɔbɔɔbɔ attire (BECE 2024):** on stage, *Kpanlogo* **drummers** sit/stand at the rear (line or semi-circle with the master drummer in the centre), **singers** stand behind or beside the drummers, and **dancers** perform in front facing the audience; *Bɔbɔɔbɔ* dancers typically wear *kaba* and slit or wrapped cloth, head wraps/scarves, beaded necklaces and wave **two white handkerchiefs**.
+- **Modern Ghanaian youth dances (BECE 2025):** contemporary styles such as *Azonto*, *Alkayida* and *Akwaaba* keep Ghanaian identity alive among youth by adapting traditional footwork and waist movements into modern routines while promoting Ghanaian music, local languages and cultural tourism globally.
+
+Q18. Name four prominent Ghanaian playwrights or theatre/dance figures and one notable work or contribution of each.
 Ans.
 - **Efua Theodora Sutherland:** Ghana's pioneer modern playwright-director and founder of the Ghana Drama Studio (*The Marriage of Anansewa*, *Edufa*).
-- **Ama Ata Aidoo:** celebrated Ghanaian playwright and author who championed African women's voices (*The Dilemma of a Ghost*, *Anowa*).
-- **Martin Owusu:** Ghanaian playwright and drama lecturer (*The Legend of Aku Sika*, *The Sudden Return*). *(Also prominent: **Uncle Ebo Whyte**, Roverman Productions contemporary Ghanaian playwright; **Grace Omaboe / Maame Dokono**, storytelling pioneer on By the Fireside; **Francis Nii Yartey**, choreographer and founder of the National Dance Company.)*
+- **Ama Ata Aidoo:** celebrated Ghanaian playwright, novelist, poet and former Minister of Education who championed African women's voices and postcolonial identity (*The Dilemma of a Ghost*, *Anowa*, *Changes*).
+- **Martin Owusu:** Ghanaian playwright, drama lecturer and former Director of the School of Performing Arts, University of Ghana, who adapted rich Ghanaian folklore into modern plays (*The Legend of Aku Sika*, *The Sudden Return*, *The Story Ananse Told*).
+- **Francis Nii Yartey:** Ghanaian choreographer, dancer, artistic director and founder of the National Dance Company of Ghana, who preserved traditional dances and pioneered contemporary African choreography internationally (*Musu: Saga of the Slaves*, *Solma*, *CAN 2008 opening and closing ceremonies*). *(Also prominent: **Uncle Ebo Whyte**, Roverman Productions contemporary Ghanaian playwright; **Grace Omaboe / Maame Dokono**, storytelling pioneer on By the Fireside.)*
 
-Q19. State three reasons why folktales should be encouraged as source material for Ghanaian drama (official BECE 2026 Section C).
-Ans.
+Q19. What is **traditional oral drama**, and state three reasons why folktales should be encouraged as source material for Ghanaian drama (official BECE 2026 Section C)?
+Ans. Ghanaian drama based on indigenous folktales, myths and legends is called **traditional oral drama**. Folktales should be encouraged because:
 - They preserve Ghanaian culture, language and traditional wisdom across generations.
 - They teach clear moral lessons about honesty, hard work, unity and good citizenship.
 - They stimulate imagination and provide rich plots, characters and humour for community drama.
@@ -290,8 +301,8 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
 
 ### Section 2 — Paper 1: Functions, Materials and Expressive Techniques *(5 × 1 = 5 marks)*
 
-6. *(bank, BECE 2024)* A group called "Young Stars" of Kromkrom D/A JHS wants to create a skit to educate learners about the importance of proper handwashing. Identify the most effective way to convey their message to learners.
-   A. Use complex scientific terms        B. Use humour and relatable characters        C. Show graphic images of germs and diseases        D. Give a long lecture on handwashing
+6. *(bank, CAD Drama Mock 2026)* In a written one-act play script, short instructions placed in brackets to tell actors how to move, speak or handle props are known as
+   A. themes.        B. stage directions.        C. prologues.        D. soliloquies.
 
 7. *(bank, Mock 2026)* A **script** is primarily used in
    A. weaving.        B. drama.        C. painting.        D. clay modelling.
@@ -333,9 +344,9 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
     (b) Identify which single stage represents the highest emotional turning point of the story. `(1 mark)`
     (c) Explain two reasons why a **one-act play** is well suited for a 20-minute school assembly on sanitation. `(4 marks)`
 
-17. Study **Figure 2** showing the anatomy of a dance drama and the performance space layout.
-    (a) State the five elements of dance represented by the acronym **B.A.S.T.E.** in Figure 2. `(5 marks)`
-    (b) Name any three production resources listed under *Materials and Stage Resources* in Figure 2. `(3 marks)`
+17. Study **Figure 2** and **Figure 3A**.
+    (a) State the five elements of dance represented by the acronym **B.A.S.T.E.** in **Figure 2**. `(5 marks)`
+    (b) Referring to **Figure 3A**, state the strict BECE word-count rule for suggesting a script title and explain **one** reason why candidates must read bracketed stage directions carefully. `(3 marks)`
 
 18. *(bank, BECE 2025)* Refer to the performance space plan in the bottom-right panel of **Figure 2**.
     (a) Name three parts of the performance space shown in the plan. `(3 marks)`
@@ -343,7 +354,7 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
 
 19. Sketch a neat, simple labelled diagram of a rectangular theatre performance space showing the **Backstage**, **Left and Right Wings**, **Main Stage**, **Apron**, and **Auditorium**. `(5 marks)`
 
-20. *(bank, BECE 2024)* In the performance of African music and dance drama, the stage must be organised so the audience enjoys the performance clearly.
+20. *(bank, BECE 2024) [Review — Grade 8 Dance-Drama L27]* In the performance of African music and dance drama, the stage must be organised so the audience enjoys the performance clearly.
     (a) Describe how **drummers**, **dancers** and **singers** are arranged on stage during a *Kpanlogo* performance. `(3 marks)`
     (b) State three costume items Adzo and Komla would wear when performing the *Bɔbɔɔbɔ* dance. `(3 marks)`
 
@@ -367,17 +378,13 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
     (c) **Theme**; `(1½ marks)`
     (d) **Plot**. `(1½ marks)`
 
-24. *(bank, BECE 2024)* At a festival in your hometown, you watched colourfully dressed performers stage an energetic dance drama.
-    (a) Explain what **dance drama** means. `(3 marks)`
+24. *(bank, BECE 2024 adapted)* At a festival in your hometown, you watched performers stage a topical one-act play followed by an energetic dance drama.
+    (a) Explain what a **one-act play** is and state **two** features that distinguish it from a full-length multi-act play. `(3 marks)`
     (b) State three roles that dance drama plays in Ghanaian society. `(3 marks)`
 
-25. *(bank, BECE 2025)*
-    (a) Explain how dancers and actors use each of the following four body parts to communicate meaning without speaking:
-        (i) **Feet**; `(1 mark)`
-        (ii) **Arms**; `(1 mark)`
-        (iii) **Head**; `(1 mark)`
-        (iv) **Legs**. `(1 mark)`
-    (b) State two ways modern Ghanaian dances help preserve and promote Ghanaian culture. `(4 marks)`
+25. *(bank, BECE 2025 adapted)*
+    (a) Explain how a choreographer uses four elements of **B.A.S.T.E.** — **(i) Action**, **(ii) Space**, **(iii) Time**, and **(iv) Energy** — to stage a topical dance-drama scene warning against illegal mining (*galamsey*). `(4 marks)`
+    (b) State two ways modern Ghanaian dances (*Azonto, Alkayida, Akwaaba*) help preserve and promote Ghanaian culture. `(4 marks)`
 
 ---
 
@@ -391,7 +398,7 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
     (a) **diction** and **stage**; `(2 marks)`
     (b) **plot** and **setting**. `(2 marks)`
 
-28. *(bank, BECE 2026)* Copy and complete the table below by classifying each Ghanaian traditional dance (**Bɔbɔɔbɔ, Asafo, Takai, Klama**) under its correct performance category and stating one occasion where it is performed. `(8 marks)`
+28. *(bank, BECE 2026 adapted)* Refer to **Figure 3B**. Copy and complete the table below by classifying each Ghanaian traditional dance (**Fontomfrom, Akom, Atsiagbekor, Kpanlogo**) under its correct performance category and stating one occasion where it is performed. `(8 marks)`
 
 | Category | Traditional Dance | Occasion / Purpose |
 | :--- | :--- | :--- |
@@ -408,9 +415,9 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
 | Illegal mining (*galamsey*) | ……… | ……… |
 | Energy conservation | ……… | ……… |
 
-30. *[Review — Grade 9 Music L19]* Differentiate between:
-    (a) singing a triad **horizontally (arpeggio)** and singing a triad **vertically (harmony)**; `(2 marks)`
-    (b) **melody** and **harmony** in accompanying a dance drama. `(2 marks)`
+30. *[Review — Grade 7 Dance-Drama L27]* Differentiate clearly between:
+    (a) **locomotor movements** and **non-locomotor movements** in a topical dance drama; `(2 marks)`
+    (b) **verbal communication** and **non-verbal communication** on stage. `(2 marks)`
 
 ---
 
@@ -420,11 +427,11 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
 
 32. Explain **four** practical factors a director should consider when selecting materials (costumes, props and music) for a school dance drama on a tight budget. `(4 marks)`
 
-33. *(bank, Bank 2023)* A performing arts class wants to master authentic Ghanaian facial expressions and gestures before staging a dance drama.
+33. *(bank, Bank 2023) [Review — Grade 7 Dance-Drama L27]* A performing arts class wants to master authentic Ghanaian facial expressions and gestures before staging a dance drama.
     (a) Identify the most effective practical rehearsal method learners should use to improve their facial expressions and gestures. `(2 marks)`
     (b) State two reasons why rehearsing with peer and teacher feedback is better than only reading descriptions from a textbook. `(2 marks)`
 
-34. Write a short four-line **dialogue opening** (including one stage direction in brackets) for a one-act play warning learners against littering the school compound. `(4 marks)`
+34. Using **Figure 3A** as a formatting model, write a short four-line **dialogue opening** (including one stage direction in brackets) for a one-act play warning learners against littering the school compound. `(4 marks)`
 
 35. *(bank, Staralex Mock 2026)*
     (a) Suggest a suitable title of **not more than four words** for a topical drama about saving electricity at home and school. `(2 marks)`
@@ -457,13 +464,13 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
 38. *(bank, BECE 2024)* Write short notes on **any one** of the following Ghanaian performing-arts personalities, stating their **profession**, **contribution to society**, and **one example of their works**:
     (i) **Martin Owusu**; *(or)* (ii) **Francis Nii Yartey**; *(or)* (iii) **Ama Ata Aidoo**. `(6 marks)`
 
-39. *[Review — Grade 9 Visual Arts: Design Process & Exhibition]*
-    (a) State three items that must be planned when organising a school art exhibition or stage showcase. `(3 marks)`
-    (b) Explain how **casting** or **found-object construction** from Grade 9 Visual Arts can help a drama troupe make low-cost masks and stage props. `(2 marks)`
+39. *[Review — Grade 8 Dance-Drama L27]*
+    (a) Explain why **Takai** and **Agbadza** appear in more than one Ghanaian dance performance category across history. `(3 marks)`
+    (b) Explain what the **circular formation** symbolises when a community joins hands in the finale of a Ghanaian dance drama. `(2 marks)`
 
-40. *[Review — Grade 9 Music L19]* A dance drama troupe wants live four-part choral accompaniment in C major during the finale of their topical play.
-    (a) Write the tonic solfa members of the three primary triads (**I, IV, V**) the choir can sing. `(3 marks)`
-    (b) Name the four voice parts that make up the choir from highest to lowest. `(2 marks)`
+40. *[Review — Grade 7 Dance-Drama L27]* Your Grade 9 drama troupe is rehearsing its sanitation one-act play and closing dance in a breezy outdoor school courtyard.
+    (a) List the **four sequential stages** of the voice projection pathway that help actors project clearly to the back row without shouting. `(3 marks)`
+    (b) Explain how combining **High, Medium and Low dance levels** strengthens the visual storytelling of the troupe's closing sanitation dance. `(2 marks)`
 
 ---
 
@@ -478,7 +485,7 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
 3. **D** — The protagonist is the leading character around whose goal or struggle the play revolves.
 4. **B** — Dialogue is the spoken conversation exchanged between characters on stage.
 5. **B** — A play is a scripted dramatic narrative acted live by performers portraying characters.
-6. **B** — Humour and relatable characters engage JHS learners and make health habits easy to remember.
+6. **B** — **Stage directions** (placed in brackets or italics) instruct actors on physical actions, facial expressions, posture and prop handling.
 7. **B** — A script is the written text of dialogue and stage directions used to produce a drama.
 8. **A** — Facial expressions visually communicate a character's inner emotions to the audience.
 9. **B** — Stage lighting makes performers clearly visible and establishes the time of day and emotional mood.
@@ -501,7 +508,7 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
     - It needs only a **small cast and one main setting**, making preparation fast and affordable.
 
 17. **(a)** **B**ody, **A**ction, **S**pace, **T**ime, **E**nergy. `(1 mark each = 5 marks)`
-    **(b)** Any three resources (`1 mark each = 3 marks`): script, costume and make-up, props, music and sound, lighting and scenery.
+    **(b)** Strict BECE title rule: the suggested title must contain **not more than four words (`1–4` words maximum)** `(1 mark)`. Why bracketed stage directions matter: they reveal hidden clues for **props, setting, posture, gestures and emotional mood** that are often tested in Paper 2 Section C `(2 marks)`. `(3 marks)`
 
 18. **(a)** Any three parts (`1 mark each = 3 marks`): Main stage, Backstage, Wings (left/right), Apron (forestage), Auditorium.
     **(b)** Matching function for each part named (`1 mark each = 3 marks`):
@@ -529,14 +536,14 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
     **(c) Theme:** the central idea, topical subject or moral lesson of the play. `(1½ marks)`
     **(d) Plot:** the orderly, connected sequence of events from opening to climax and resolution. `(1½ marks)`
 
-24. **(a)** Dance drama is a stage performance that tells a complete story using choreographed dance movements and music together with dramatic elements such as plot, characters and costumes. `(3 marks)`
+24. **(a)** A **one-act play** is a compact, complete scripted play performed in a single continuous act without intermission `(1 mark)`. Any **two** distinguishing features (`1 mark each = 2 marks`): focuses sharply on one main topical conflict; uses a small cast; usually takes place in a single main setting; runs cleanly in roughly 15–30 minutes without scene intervals. `(3 marks)`
     **(b)** Any three roles (`1 mark each = 3 marks`): educates people on morals and topical issues; preserves cultural heritage; entertains during festivals and celebrations; promotes unity and community bonding; communicates important social warnings.
 
-25. **(a)** `(1 mark each = 4 marks)`
-    - (i) **Feet:** set rhythm and mood (stamping shows anger/strength; gliding shows calm).
-    - (ii) **Arms:** extend emotion into space (raised arms show victory; crossed arms show refusal/defence).
-    - (iii) **Head:** shows focus and attitude (nodding shows agreement; lowered head shows sorrow or respect).
-    - (iv) **Legs:** build power and cultural posture (bent knees ground Ghanaian dance; kneeling shows submission/respect; leaps show joy).
+25. **(a)** Four B.A.S.T.E. elements applied to illegal mining (*galamsey*) (`1 mark each = 4 marks`):
+    - (i) **Action:** mimed digging, scooping muddy water with a calabash, stumbling and later planting trees together.
+    - (ii) **Space:** using low levels (kneeling beside the polluted river) and cramped corners during destruction, then opening into wide circular unity rings during restoration.
+    - (iii) **Time:** slow heavy beats depicting dying rivers and community sorrow, shifting to brisk hopeful rhythms as youth mobilise to clean the banks.
+    - (iv) **Energy:** heavy, jagged, forceful thrusts showing destructive excavators versus smooth, buoyant, collaborative gestures showing healing and hope.
     **(b)** Any two explained (`2 marks each = 4 marks`):
     - Keep Ghanaian cultural identity alive among youth by adapting traditional footwork and waist movements into modern social dances.
     - Promote Ghanaian music, local languages and tourism globally through festivals and digital media.
@@ -548,19 +555,19 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
     **(b)** Plot is the organised sequence of events propelling the action forward, whereas setting is the time, place and background context in which those events happen. `(2 marks)`
 
 28. Completed table (`1 mark` correct dance + `1 mark` accurate occasion/purpose per row = `8 marks`):
-    - **Royal:** **Takai** — performed for Dagomba royalty, chiefs and state festivals.
-    - **Ritual:** **Klama** — performed during Krobo *Dipo* puberty and spiritual rites.
-    - **War:** **Asafo** — performed by Fante/Akan warrior groups to show bravery and historical defence.
-    - **Recreational:** **Bɔbɔɔbɔ** — performed by Ewe communities for social joy, festivals and gatherings.
+    - **Royal:** **Fontomfrom** — performed for Akan paramount chiefs during *Akwasidae*, enstoolments and state durbars.
+    - **Ritual:** **Akom** — performed by Akan traditional priests/priestesses during shrine worship, healing and divination.
+    - **War:** **Atsiagbekor** — performed by Anlo-Ewe dancers at *Hogbetsotso*, durbars and heroes' funerals to honour bravery and tactics.
+    - **Recreational:** **Kpanlogo** — performed by Ga youth at *Homowo*, weddings and festive social gatherings.
 
 29. Any logical, culturally grounded pairing (`1 mark` per cell = `6 marks`):
     - **Community sanitation:** Costume — reflective vest / school uniform / apron; Prop — broom, refuse bin, dustpan or placard.
     - **Illegal mining (*galamsey*):** Costume — rubber boots / farmer's cloth / mud-stained work shirt; Prop — calabash of muddy water, shovel or dead seedling.
     - **Energy conservation:** Costume — everyday home attire / electrician's overalls; Prop — electric bulb/torch, mock meter bill or cardboard wall switch.
 
-30. `[Review]`
-    **(a)** Singing a triad horizontally sounds its three notes sequentially one after another as an arpeggio, whereas singing vertically sounds all notes simultaneously in harmony. `(2 marks)`
-    **(b)** Melody is the main tune heard one note at a time, whereas harmony is the vertical blend of supporting pitches sounded together beneath or around the tune. `(2 marks)`
+30. `[Review — Grade 7 Dance-Drama L27]`
+    **(a)** **Locomotor movements** carry the whole body across space from one spot to another (e.g. walking, running, leaping, gliding), whereas **non-locomotor movements** occur on the spot without changing location (e.g. bending, twisting, kneeling, waving). `(2 marks)`
+    **(b)** **Verbal communication** conveys meaning through spoken or sung words (dialogue, narration, chants), whereas **non-verbal communication** conveys meaning silently through facial expressions, gestures, posture and mime. `(2 marks)`
 
 31. Five clear sequential steps (`1 mark each = 5 marks`):
     1. Choose one urgent topical issue and define the central theme/message.
@@ -606,10 +613,10 @@ A. Use complex scientific terms        B. Use humour and relatable characters   
     - **Francis Nii Yartey:** Ghanaian choreographer, dancer, artistic director and founder of the National Dance Company of Ghana. Preserved traditional dances, pioneered contemporary African choreography and staged Ghana's dance heritage internationally. *Works:* CAN 2008 opening/closing ceremonies, *Musu: Saga of the Slaves*.
     - **Ama Ata Aidoo:** Ghanaian playwright, novelist, poet and former Minister of Education. Pioneered African feminist drama and illuminated the realities of African women and postcolonial identity. *Works:* *The Dilemma of a Ghost*, *Anowa*, *Changes*.
 
-39. `[Review]`
-    **(a)** Any three exhibition/showcase planning elements (`1 mark each = 3 marks`): target audience, venue selection and layout, finance/budgeting, publicity/invitations, security and programme schedule.
-    **(b)** Casting (using paper pulp or clay moulds) and found-object construction (gluing, stitching and stapling cardboard, bottles and fabric scraps) allow troupes to build lightweight, expressive masks and durable props cheaply from recycled materials. `(2 marks)`
+39. `[Review — Grade 8 Dance-Drama L27]`
+    **(a)** **Takai** originated historically as a Dagomba **warriors' dance** performed with iron rods/machetes and is performed today by Dagomba princes at royal state festivals such as *Damba* (**Royal** category) `(1½ marks)`; **Agbadza** evolved from the ancient Anlo-Ewe war dance *Atrikpui* into a beloved **socio-cultural, festival and funeral dance** once inter-ethnic warfare ended `(1½ marks)`. `(3 marks)`
+    **(b)** The **circular formation** symbolises **community unity, equality and togetherness**, showing every member equally connected in solving the shared topical challenge `(2 marks)`.
 
-40. `[Review]`
-    **(a)** Chord **I**: `d – m – s` `(1 mark)`; Chord **IV**: `f – l – d'` `(1 mark)`; Chord **V**: `s – t – r'` `(1 mark)`. `(3 marks)`
-    **(b)** Soprano, Alto, Tenor, Bass. `(½ mark each = 2 marks)`
+40. `[Review — Grade 7 Dance-Drama L27]`
+    **(a)** Four sequential stages (`3 marks` — all 4 in order `3`, 3 correct `2`, 2 correct `1`): **1. Power Source (Diaphragm & Lungs)** → **2. Sound Source (Vocal Folds / Larynx)** → **3. Amplification (Resonance Chambers)** → **4. Clarity & Delivery (Articulators & Diction)**.
+    **(b)** Varying levels builds clear visual storytelling (`2 marks`): **Low level** (crouching/kneeling to pick plastic waste from a choked gutter), **Medium level** (steady sweeping across the compound), and **High level** (leaping or raising brooms overhead to celebrate a spotless, healthy town).
