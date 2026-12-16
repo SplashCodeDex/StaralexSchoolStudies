@@ -33,8 +33,8 @@ In Grade 7 you learnt the seven degrees of the diatonic major scale (`d r m f s 
 
 ### A. Scales, Degrees and the Structure of a Triad
 
-Q1. What is a scale in music?
-Ans. A scale is a sequence of musical notes arranged in ascending or descending order of pitch following a fixed pattern of tones and semitones from a starting note (the tonic) to its octave.
+Q1. What is a scale in music, and what are its three general pitch levels?
+Ans. A scale is a sequence of musical notes arranged in ascending or descending order of pitch following a fixed pattern of tones and semitones from a starting note (the tonic) to its octave; as a scale rises, it moves through **low pitch**, **medium (middle) pitch**, and **high pitch**.
 
 Q2. How many distinct degrees make up a diatonic major scale before the octave repeats?
 Ans. A diatonic major scale has seven distinct degrees, numbered `1st` to `7th` (Roman numerals `I` to `VII`), before the `8th` note repeats the tonic one octave higher.
@@ -170,8 +170,8 @@ Ans.
 
 *Figure 3: Official BECE staff-notation reference showing both accepted positions for the C root triad (`C – E – G`) on the treble staff and the G root triad (`G – B – D`) on the bass staff.*
 
-Q24. What rule governs the direction of note stems on a five-line musical staff?
-Ans. Notes placed **below** the 3rd (middle) line have stems pointing **upward on the right** of the notehead, whereas notes placed **on or above** the 3rd line (such as the 4th line) have stems pointing **downward on the left** of the notehead.
+Q24. What rule governs the direction of note stems on a five-line musical staff (for stemmed notes such as minims and crotchets/quarter notes)?
+Ans. Open **semibreves (whole notes)** have no stems, while stemmed notes — hollow **minims (half notes)** and solid black **crotchets (quarter notes)** — follow the middle-line rule: notes placed **below** the 3rd (middle) line have stems pointing **upward on the right** of the notehead, whereas notes placed **on or above** the 3rd line (such as the 4th line) have stems pointing **downward on the left** of the notehead.
 
 Q25. List the quick-reference key signatures and ascending scales of the three core BECE major keys (`C`, `F` and `G` major).
 Ans.
@@ -181,6 +181,10 @@ Ans.
 | **C major** | No sharps, no flats | `C – D – E – F – G – A – B – C` | `I: C–E–G`, `IV: F–A–C`, `V: G–B–D` |
 | **G major** | 1 sharp (`F-sharp` on top line of treble / 4th line of bass) | `G – A – B – C – D – E – F-sharp – G` | `I: G–B–D`, `IV: C–E–G`, `V: D–F-sharp–A` |
 | **F major** | 1 flat (`B-flat` on 3rd line of treble / 2nd line of bass) | `F – G – A – B-flat – C – D – E – F` | `I: F–A–C`, `IV: B-flat–D–F`, `V: C–E–G` |
+
+![BECE Staff-Notation Companions: F Major Ascending, G Major Descending, Minim Stems and Semibreve Pitches](diagrams/figure_04_f_g_scales_and_minim_stems.png)
+
+*Figure 4: (A) Ascending F major scale on the treble staff showing inline `B-flat` (without key signature) vs. key-signature placement; (B) Descending G major scale on the bass staff with `F-sharp` key signature on Line 4; (C) BECE 2024 worked minim stem-direction notation (`E–C–G`, `B–A–D`, `A–G–F`); (D) BECE 2025 worked semibreve pitch placements (`F5`, `C5`, `C3`).*
 
 ---
 
@@ -260,11 +264,11 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
 6. *(bank, BECE 2026)* Singers use different pitches in their singing to make
    A. it easy to pause the song.        B. the room sound louder.        C. their singing interesting.        D. all instruments play faster.
 
-7. *(bank, BECE 2024)* In composing a piece of music, Emma decides to use chord I due to the *soh* in it. Select another chord that she can use apart from chord I.
-   A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
+7. In composing a piece of music, Kofi selects Chord `IV` (`f – l – d'`) because his melody lands on *lah*. Select another diatonic triad below that also contains *lah*.
+   A. Chord I        B. Chord III        C. Chord VI        D. Chord V
 
-8. *(bank, Mock 2026)* A duet involves how many performers?
-   A. One        B. Two        C. Three        D. Four
+8. How many distinct notes stacked in thirds make up a root-position triad?
+   A. Two        B. Three        C. Four        D. Seven
 
 9. Which voice part in a standard four-part choir provides the deepest pitch and normally sings the root of each triad?
    A. Soprano        B. Alto        C. Tenor        D. Bass
@@ -288,17 +292,17 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
 14. *(bank, BECE 2024)* A quarter note (crotchet) is placed on the 4th line of the staff. Its stem will be drawn
     A. upward and on the right of the note.        B. upward and on the left of the note.        C. downward and on the left of the note.        D. downward and on the right of the note.
 
-15. *(bank, BECE 2025) [Review]* Your school anthem is in `3/4` time. Which of the following conducting patterns would the conductor use?
-    A. A square-shaped pattern        B. A triangular pattern        C. A straight-line pattern        D. A circular pattern
+15. *(bank, BECE 2025) [Review — Grade 8 Music L19: Tempo]* A composer is writing a song for the school choir. Which tempo marking should be used to mark portions to be performed in a lively and fast pace?
+    A. Largo        B. Andante        C. Allegro        D. Moderato
 
 ---
 
 ### Section 4 — Paper 2: Visual, Staff-Notation and Diagram Identification *(5 Questions)*
 
-16. *(bank, BECE 2026)* Chords help to harmonise a melody, making the music sound fuller and more pleasant. Refer to **Figure 3** to guide your notation.
+16. *(BECE 2026 style — fresh roots)* Chords help to harmonise a melody, making the music sound fuller and more pleasant. Refer to **Figure 1** and **Figure 3** to guide your notation.
     (a) Define a triad in music. `(2 marks)`
-    (b) On a treble staff, construct the root-position triad with **C** as the root using semibreves (whole notes). `(3 marks)`
-    (c) On a bass staff, construct the root-position triad with **G** as the root using semibreves (whole notes). `(3 marks)`
+    (b) On a treble staff, construct the root-position triad with **F** (`Chord IV`) as the root using semibreves (whole notes). `(3 marks)`
+    (c) On a bass staff, construct the root-position triad with **D** (`Chord ii`) as the root using semibreves (whole notes). `(3 marks)`
 
 17. Study **Figure 1** showing all seven diatonic triads of the C major scale on the treble staff.
     (a) Identify the three **primary triads** shaded in Figure 1 by Roman numeral and letter names. `(3 marks)`
@@ -330,20 +334,15 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
     (a) Define a scale in music. `(2 marks)`
     (b) State three pitch levels (or regions) heard in a scale in music. `(3 marks)`
 
-22. *(bank, BECE 2024)*
-    (a) Using tonic solfa notation, write the members of:
-        (i) Chord I; `(1 mark)`
-        (ii) Chord IV; `(1 mark)`
-        (iii) Chord V. `(1 mark)`
-    (b) State the tonic solfa members of the three minor triads (`ii`, `iii` and `vi`). `(3 marks)`
+22. (a) Using tonic solfa notation, write the members of all four **secondary triads** (`ii`, `iii`, `vi` and `vii°`). `(4 marks)`
+    (b) State which **three** scale degrees produce the **primary triads** of a major key, and explain why they are called primary triads. `(2 marks)`
 
-23. *(bank, BECE 2024)* At a choral music concert in your school, you enjoy the words and the harmonious voices as the performance unfolds.
-    (a) Name the four voice parts of a standard mixed choir from highest to lowest. `(2 marks)`
-    (b) Describe any three of those voice parts and state the musical role of each. `(6 marks)`
+23. At a four-part choral music concert in your school, four balanced voice groups sustain diatonic triads vertically across all seven degrees.
+    (a) Name the four voice parts of a standard mixed choir (`SATB`) from highest pitch to lowest pitch. `(2 marks)`
+    (b) Using **Figure 2(B)**, state which chord tone (root, 3rd, 5th or upper octave) each of the four voice groups normally sings on Chord `I` (`d – m – s – d'`). `(4 marks)`
 
-24. *(bank, BECE 2026)*
-    (a) Explain the term **music appreciation**. `(3 marks)`
-    (b) State two reasons why singing in harmony and appreciating choral music are important to learners. `(4 marks)`
+24. (a) Explain why diatonic triad Roman numerals are written in **uppercase** (`I, IV, V`), **lowercase** (`ii, iii, vi`), and **lowercase with a degree circle** (`vii°`). `(3 marks)`
+    (b) State **two** musical benefits of singing triads vertically in four-part harmony during choir rehearsals. `(4 marks)`
 
 25. *(bank, Mock 2026)*
     (a) State how many lines and how many spaces make up a standard music staff. `(2 marks)`
@@ -385,13 +384,14 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
     (a) **melody** and **harmony**; `(2 marks)`
     (b) a **scale** and an **arpeggio**. `(2 marks)`
 
-30. *[Review]* Copy and complete the table below comparing note durational values in `4/4` time. `(4 marks)`
+30. *[Review — Grade 8 Music L19: Tempo]* Copy and complete the table below comparing four core Italian tempo markings. `(4 marks)`
 
-| British Name | American Name | Beats in `4/4` Time | Equivalent Quavers |
-| :--- | :--- | :---: | :---: |
-| Semibreve | Whole note | ……… | 8 |
-| Minim | ……… | 2 | ……… |
-| Crotchet | Quarter note | 1 | ……… |
+| Italian Tempo Term | English Meaning | Approximate BPM Range |
+| :--- | :--- | :---: |
+| **Largo** | ……… | `40–60 BPM` |
+| **Andante** | At a steady walking pace | ……… |
+| **Allegro** | ……… | `116–160 BPM` |
+| **Presto** | Very fast and hurried | ……… |
 
 ---
 
@@ -409,13 +409,13 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
 
 34. Write four clear sequential steps to organise a class of 24 learners to sing all seven scale-degree triads **vertically in four-part harmony**. `(4 marks)`
 
-35. *(bank, BECE 2025) [Review]*
-    (a) State the meaning of the following Italian musical terms:
-        (i) `Crescendo`; `(1 mark)`
-        (ii) `Diminuendo`; `(1 mark)`
-        (iii) `Forte`; `(1 mark)`
-        (iv) `Piano`. `(1 mark)`
-    (b) *(bank, BECE 2025)* Your music teacher wants a song to start loudly and then gradually become softer. Name the single dynamic marking that instructs singers to do this. `(1 mark)`
+35. *[Review — Grade 8 Music L19: Tempo Changes]*
+    (a) State the musical meaning of each of the following Italian tempo-change terms:
+        (i) `Accelerando`; `(1 mark)`
+        (ii) `Ritardando`; `(1 mark)`
+        (iii) `Poco a poco`; `(1 mark)`
+        (iv) `A tempo`. `(1 mark)`
+    (b) *(bank, BECE 2026)* Name the Italian term that instructs performers to return immediately to the original speed after slowing down. `(1 mark)`
 
 ---
 
@@ -427,18 +427,18 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
     (c) Explain two ways singing the triads horizontally as warm-up arpeggios before singing them vertically improves the choir's performance. `(4 marks)`
     (d) Explain what the conductor's fermata mark over the final tonic chord tells the choir to do. `(2 marks)`
 
-37. *(bank, BECE 2026 Section B)* Your school singing group is preparing to perform a hymn in `3/4` time.
-    (a) State two features of **art music** (such as choral hymns and anthems). `(4 marks)`
-    (b) Give two different combinations of notes that add up to exactly one bar of `3/4` time. `(2 marks)`
-    (c) Describe the suitable conducting pattern for `3/4` time. `(2 marks)`
+37. Your school choir wants to transpose its primary-triad warm-up from C major into **G major** (`1 sharp: F-sharp`, see **Figure 4(B)**).
+    (a) Write the eight ascending letter names of the **G major scale**. `(2 marks)`
+    (b) Write the letter names of the three primary triads **I**, **IV** and **V** in the key of **G major**. `(3 marks)`
+    (c) Identify which primary triad in G major contains `F-sharp`, and state which scale degree (`1st` to `7th`) `F-sharp` occupies in G major. `(3 marks)`
 
-38. *(bank, Mock 2024) [Review — Grade 9 Design & Visual Arts]*
-    (a) Mention four **digital tools** used for drawing, shading and colouring in Grade 9 Design. `(4 marks)`
-    (b) State the difference between **creativity** and **innovation**. `(2 marks)`
+38. *[Review — Grade 7 Music L19: Major Scale Intervals & Staff]*
+    (a) State the fixed tone–semitone formula of every ascending diatonic major scale, and name the two pairs of adjacent notes in C major separated by a semitone. `(3 marks)`
+    (b) State why a **ledger line** is required for Middle C on the treble staff. `(2 marks)`
 
-39. *[Review — Grade 9 Visual Arts: Form & Value]*
-    (a) Differentiate between **shape** and **form** in design. `(2 marks)`
-    (b) State the three main **value areas** a designer observes on a lit three-dimensional form. `(3 marks)`
+39. *[Review — Grade 8 Music L19: Tempo & Ghanaian Occasions]*
+    (a) Recommend one suitable Italian tempo marking (with approximate BPM) for a solemn *Adowa* funeral dirge and one for a lively *Kpanlogo* festival dance. `(4 marks)`
+    (b) Explain briefly how a **metronome** helps a four-part choir maintain steady tempo during arpeggio warm-ups. `(2 marks)`
 
 40. *[Review — Grade 7 Music Foundations]*
     (a) Name the British music educator who developed hand signs for singing the solfège syllables of the major scale. `(1 mark)`
@@ -458,23 +458,23 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
 4. **B** — Vertical singing means different voices hold the notes of a triad at the exact same time as a chord.
 5. **B** — Horizontal (arpeggio) singing presents the notes of each triad sequentially one after another.
 6. **C** — Varying pitch creates melody and expression, making singing interesting rather than monotonous.
-7. **B** — Chord III (`m – s – t`) contains *soh* (`s`), just like Chord I (`d – m – s`). *(Correction note: Chord VI is `l – d' – m'` and contains no `soh`.)*
-8. **B** — A duet is a musical piece performed by exactly two singers or instrumentalists.
+7. **C** — Chord `VI` (`l – d' – m'`) contains *lah* (`l`), just like Chord `IV` (`f – l – d'`); Chords `I` (`d–m–s`), `III` (`m–s–t`) and `V` (`s–t–r'`) do not contain `lah`.
+8. **B** — A root-position triad is made up of exactly **three** notes stacked in thirds: the root (1st), 3rd and 5th.
 9. **D** — Bass is the lowest voice part in a four-part choir and normally grounds each chord on its root.
 10. **B** — A fermata (pause) tells singers to sustain the note longer than its ordinary beat value.
 11. **C** — A standard four-part mixed choir uses Soprano, Alto, Tenor and Bass (SATB); baritone is an intermediate solo male voice.
 12. **D** — The F major scale is `F – G – A – B-flat – C – D – E – F`, so its 7th degree is `E`.
 13. **B** — From bottom to top, the five treble-staff lines spell `E, G, B, D, F` (*Every Good Boy Deserves Fruit*).
 14. **C** — Any note on or above the 3rd (middle) line has its stem drawn downward on the left side of the notehead.
-15. **B** — `[Review]` Simple triple (`3/4`) time is conducted with a three-beat triangular pattern (down – out – up).
+15. **C** — `[Review]` **Allegro** (`116–160 BPM`) directs a choir to perform at a lively, fast and bright pace.
 
 ---
 
 ### Paper 2 — Theory Marking Scheme (Sections 4–8)
 
 16. **(a)** A triad is the simplest chord, made up of three notes stacked in thirds: a root, a 3rd above it, and a 5th above it. `(2 marks — 3 notes 1, root/3rd/5th structure 1)`
-    **(b)** Treble clef clearly drawn `(1 mark)`; three whole notes stacked vertically on `C – E – G` (either Middle C ledger line + line 1 E + line 2 G, OR space 3 C + space 4 E + space above line 5 G) `(2 marks)`. `(3 marks)`
-    **(c)** Bass clef clearly drawn with dots straddling line 4 `(1 mark)`; three whole notes stacked vertically on `G – B – D` (either line 1 G + line 2 B + line 3 D, OR space 4 G + space above line 5 B + D above Middle C ledger line) `(2 marks)`. `(3 marks)`
+    **(b)** Treble clef clearly drawn `(1 mark)`; three whole notes stacked vertically on **`F – A – C`** cleanly inside **Space 1 (`F4`), Space 2 (`A4`) and Space 3 (`C5`)** `(2 marks)`. `(3 marks)`
+    **(c)** Bass clef clearly drawn with dots straddling Line 4 `(1 mark)`; three whole notes stacked vertically on **`D – F – A`** cleanly on **Line 3 (`D3`), Line 4 (`F3`) and Line 5 (`A3`)** `(2 marks)`. `(3 marks)`
 
 17. **(a)** Primary triads: **I** (`C – E – G`), **IV** (`F – A – C`) and **V** (`G – B – D`). `(1 mark each = 3 marks)`
     **(b)** Roman numeral: **`vii°`** `(1 mark)`; degree name: **Leading note (7th degree)** `(1 mark)`; tonic solfa: **`t – r' – f'`** `(1 mark)`. `(3 marks)`
@@ -485,12 +485,12 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
     (ii) Degree V (Bass to Soprano): `s – t – r' – s'` `(2 marks — all four notes in correct order)`.
     **(c)** Because `t` is the **leading note** and must never be doubled in four-part harmony; doubling the 3rd (`r'`) avoids harsh parallel octaves when `t` resolves to `d'`. `(2 marks — leading note rule 1, reason/doubling the 3rd 1)`
 
-19. Draw a treble clef at the start of the staff and place hollow noteheads with stems (minims):
+19. *(Verify visually against **Figure 4(C)**)* Draw a treble clef at the start of the staff and place hollow noteheads with stems (minims):
     **(a)** `E` (line 1, stem up-right), `C` (space 3, stem down-left), `G` (line 2, stem up-right). `(2 marks)`
     **(b)** `B` (line 3, stem down-left), `A` (space 2, stem up-right), `D` (line 4, stem down-left). `(2 marks)`
     **(c)** `A` (space 2, stem up-right), `G` (line 2, stem up-right), `F` (space 1, stem up-right — or line 5, stem down-left). `(2 marks)`
 
-20. *(Hollow open noteheads with no stems, preceded by the named clef)*
+20. *(Hollow open noteheads with no stems, preceded by the named clef — verify visually against **Figure 4(D)**)*
     **(a)** Treble clef + semibreve on the **5th (top) line** (`F5`). `(2 marks — clef 1, line 5 position 1)`
     **(b)** Treble clef + semibreve in the **3rd space** from the bottom (`C5`). `(2 marks — clef 1, 3rd space 1)`
     **(c)** Bass clef + semibreve in the **2nd space** from the bottom (`C3`). `(2 marks — clef 1, 2nd space 1)`
@@ -498,21 +498,25 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
 21. **(a)** A scale is a sequence of musical notes arranged in ascending or descending order of pitch following a fixed pattern of tones and semitones. `(2 marks)`
     **(b)** Three pitch levels in a scale: **low pitch**, **medium (middle) pitch**, and **high pitch**. `(1 mark each = 3 marks)`
 
-22. **(a)** (i) Chord I: `d – m – s` `(1 mark)`; (ii) Chord IV: `f – l – d'` `(1 mark)`; (iii) Chord V: `s – t – r'` `(1 mark)`. `(3 marks)`
-    **(b)** Chord `ii`: `r – f – l` `(1 mark)`; Chord `iii`: `m – s – t` `(1 mark)`; Chord `vi`: `l – d' – m'` `(1 mark)`. `(3 marks)`
+22. **(a)** Four secondary triads in tonic solfa (`1 mark each = 4 marks`):
+    - Chord `ii`: **`r – f – l`**
+    - Chord `iii`: **`m – s – t`**
+    - Chord `vi`: **`l – d' – m'`**
+    - Chord `vii°`: **`t – r' – f'`**
+    **(b)** Primary triads are built on degrees **`I`, `IV` and `V`** `(1 mark)`; they are called primary triads because they are the three major triads of the key that together contain every note of the scale and form the main harmonic framework `(1 mark)`. `(2 marks)`
 
-23. **(a)** Soprano, Alto, Tenor, Bass. `(½ mark each = 2 marks)`
-    **(b)** Any three described accurately (`1 mark` name + `1 mark` accurate pitch range/role = `2 marks × 3 = 6 marks`):
-    - **Soprano:** highest female/boy voice; carries the melody or highest chord tone.
-    - **Alto:** lower female voice below soprano; fills inner harmony.
-    - **Tenor:** higher male voice between alto and bass; supplies middle harmonic blend.
-    - **Bass:** lowest male voice; sings roots and anchors the harmony and rhythm.
+23. **(a)** Soprano, Alto, Tenor, Bass (`½ mark each = 2 marks`).
+    **(b)** Chord-tone roles on Chord `I` from Figure 2(B) (`1 mark each = 4 marks`):
+    - **Soprano (Group 1):** upper octave (`d'`)
+    - **Alto (Group 2):** 5th of the triad (`s`)
+    - **Tenor (Group 3):** 3rd of the triad (`m`)
+    - **Bass (Group 4):** root of the triad (`d`)
 
-24. **(a)** Music appreciation is the act of listening attentively to, understanding and judging the qualities, elements and cultural worth of a piece of music. `(3 marks — attentive listening 1, understanding elements 1, informed judgement/value 1)`
+24. **(a)** Uppercase numerals (`I, IV, V`) indicate **major** triads `(1 mark)`; lowercase numerals (`ii, iii, vi`) indicate **minor** triads `(1 mark)`; lowercase with a degree circle (`vii°`) indicates a **diminished** triad `(1 mark)`. `(3 marks)`
     **(b)** Any two explained (`2 marks each = 4 marks`):
-    - Develops careful listening skills, pitch control and deeper enjoyment of music.
-    - Builds knowledge of musical elements such as melody, harmony, rhythm and dynamics.
-    - Promotes teamwork, cultural awareness and fair evaluation of performances.
+    - Trains singers to hold independent harmonic pitches cleanly against other voice parts.
+    - Builds vocal blend, volume balance and rich, expressive choral texture.
+    - Develops strong ear training for major, minor and diminished chord qualities.
 
 25. **(a)** Five (5) horizontal lines `(1 mark)` and four (4) spaces `(1 mark)`. `(2 marks)`
     **(b)** (i) G-clef `(1 mark)`; (ii) F-clef `(1 mark)`. `(2 marks)`
@@ -539,11 +543,13 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
     **(b)** A scale moves stepwise through every adjacent degree (`d r m f s l t d'`), whereas an arpeggio skips notes to sing only the chord tones of a triad (`d m s d'`). `(2 marks)`
 
 30. `[Review]` Completed missing cells (`1 mark each = 4 marks`):
-    - Semibreve beats in `4/4`: **`4`**
-    - Minim American name: **`Half note`**; Minim equivalent quavers: **`4`**
-    - Crotchet equivalent quavers: **`2`**
+    - **Largo** meaning: **Very slow, broad and solemn**
+    - **Andante** BPM range: **`74–98 BPM`**
+    - **Allegro** meaning: **Fast, lively and bright**
+    - **Presto** BPM range: **`160–200 BPM`**
 
-31. **(a)** Ascending F major scale (no key signature — place a flat sign directly in front of `B`): `F – G – A – B-flat – C – D – E – F` on treble staff from space 1 (`F4`) up to line 5 (`F5`). `(4 marks — clef/order 2, B-flat accidental 1, correct pitch span F4–F5 1)`
+31. *(Verify visually against **Figure 4(A)** and **Figure 4(B)**)*
+    **(a)** Ascending F major scale (no key signature — place a flat sign directly in front of `B`): `F – G – A – B-flat – C – D – E – F` on treble staff from space 1 (`F4`) up to line 5 (`F5`). `(4 marks — clef/order 2, B-flat accidental 1, correct pitch span F4–F5 1)`
     **(b)** Descending G major scale (with key signature): place one sharp (`F-sharp`) on the **4th line** (`F3`) immediately after the bass clef `(1 mark)`, then write descending notes `G – F-sharp – E – D – C – B – A – G` from space 4 (`G3`) down to line 1 (`G2`) `(3 marks)`. `(4 marks)`
 
 32. **(a)** Draw the treble clef `(1 mark)`; place one flat (`B-flat`) on the 3rd line immediately after the clef as the key signature `(1 mark)`; draw eight hollow semibreves rising stepwise from `F` (space 1) through `G, A, B, C, D, E` to `F` (line 5) `(2 marks)`. `(4 marks)`
@@ -562,8 +568,8 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
     4. Ensure Group 1 sings `r'` instead of `t'` on degree `vii°`, then resolve together onto Chord `I` and sustain the final note.
 
 35. `[Review]`
-    **(a)** (i) `Crescendo`: gradually getting louder `(1 mark)`; (ii) `Diminuendo`: gradually getting softer `(1 mark)`; (iii) `Forte`: loud `(1 mark)`; (iv) `Piano`: soft `(1 mark)`. `(4 marks)`
-    **(b)** **Diminuendo** (or *decrescendo*). `(1 mark)`
+    **(a)** (i) `Accelerando`: gradually getting faster `(1 mark)`; (ii) `Ritardando`: gradually getting slower `(1 mark)`; (iii) `Poco a poco`: little by little / gradually `(1 mark)`; (iv) `A tempo`: return immediately to the original speed `(1 mark)`. `(4 marks)`
+    **(b)** **`A tempo`**. `(1 mark)`
 
 36. **(a)** Primary triads in C major (`1 mark` letters + `1 mark` solfa per chord = `6 marks`):
     - Chord **I**: `C – E – G` / `d – m – s` `(2 marks)`
@@ -576,19 +582,20 @@ A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
     - Helps singers recognise chord qualities (major, minor, diminished) cleanly.
     **(d)** It instructs all four voice groups to **hold (sustain) the final tonic chord longer** than its written beat value while watching the conductor for the release cue. `(2 marks)`
 
-37. **(a)** Any two features explained (`2 marks each = 4 marks`):
-    - Composed and written down in staff notation by a known composer so it can be performed accurately from a score.
-    - Uses structured Western/choral harmony, form and trained vocal or orchestral ensembles in formal concert settings.
-    **(b)** Any two valid `3/4` bar combinations totalling 3 crotchet beats (`1 mark each = 2 marks`): e.g. one dotted minim (`3`); one minim + one crotchet (`2 + 1`); three crotchets (`1 + 1 + 1`); six quavers (`½ × 6 = 3`).
-    **(c)** Use a **three-beat triangular conducting pattern**: move the hand **down** on beat 1, **out to the right (sideways)** on beat 2, and **up** back to the top on beat 3. `(2 marks)`
+37. **(a)** Ascending G major scale: **`G – A – B – C – D – E – F-sharp – G`** `(2 marks — exact 8-note order 1, F-sharp marked 1)`.
+    **(b)** Primary triads in G major (`1 mark each = 3 marks`):
+    - **I:** `G – B – D`
+    - **IV:** `C – E – G`
+    - **V:** `D – F-sharp – A`
+    **(c)** Chord **`V` (`D – F-sharp – A`)** contains `F-sharp` `(1 mark)`. `F-sharp` is the **7th degree (leading note)** of G major `(1 mark)`, sitting a semitone below tonic `G` so it pulls strongly upward to resolve onto `G` `(1 mark)`. `(3 marks)`
 
 38. `[Review]`
-    **(a)** Any four digital drawing tools (`1 mark each = 4 marks`): computer/laptop, graphics tablet and stylus, Adobe Photoshop, CorelDRAW, Illustrator, SketchUp, Blender, AutoCAD, scanner.
-    **(b)** Creativity is the ability to generate original, imaginative ideas, whereas innovation is turning those creative ideas into practical, improved products or solutions that solve real problems. `(2 marks)`
+    **(a)** Major-scale interval pattern: **`T – T – S – T – T – T – S`** `(1 mark)`. Semitone pairs in C major: **`E – F`** (3rd–4th degrees) `(1 mark)` and **`B – C'`** (7th–8th degrees) `(1 mark)`. `(3 marks)`
+    **(b)** Middle C (`C4`) sits lower than Line 1 (`E4`) of the treble staff, so a short horizontal **ledger line** extends the staff downward to fix its exact pitch position. `(2 marks)`
 
 39. `[Review]`
-    **(a)** A shape is flat and two-dimensional (length and breadth only, e.g. square or circle), whereas a form is solid and three-dimensional (length, breadth and height, e.g. cube or sphere). `(2 marks)`
-    **(b)** Highlight, midtone, and shadow (core shade). `(1 mark each = 3 marks)`
+    **(a)** Solemn *Adowa* funeral dirge: **`Largo` (`40–60 BPM`)** or **`Adagio` (`60–74 BPM`)** `(2 marks)`. Lively *Kpanlogo* festival dance: **`Allegro` (`116–160 BPM`)** or **`Presto` (`160–200 BPM`)** `(2 marks)`. `(4 marks)`
+    **(b)** A metronome supplies steady, objective clicks at a set BPM so all four voice groups step evenly from triad to triad without rushing or dragging. `(2 marks)`
 
 40. `[Review]`
     **(a)** **Rev. John Curwen**. `(1 mark)`

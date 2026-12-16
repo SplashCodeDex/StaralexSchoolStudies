@@ -1,0 +1,176 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth]
+
+\newcommand{\wholenote}[3][cadInk]{%
+    \fill[white] (#2, #3) ellipse (0.145 and 0.095);
+    \draw[line width=1.2pt, #1] (#2, #3) ellipse (0.145 and 0.095);
+}
+\newcommand{\drawTreble}[2]{%
+    \begin{scope}[shift={(#1, #2+0.28)}, scale=0.76]
+        \draw[line width=1.35pt, cadInk, line cap=round, line join=round]
+            (0.05, -0.02)
+            .. controls (0.24, 0.02) and (0.28, 0.25) .. (0.04, 0.34)
+            .. controls (-0.24, 0.42) and (-0.36, 0.14) .. (-0.28, -0.10)
+            .. controls (-0.18, -0.34) and (0.24, -0.36) .. (0.34, -0.08)
+            .. controls (0.44, 0.24) and (0.14, 0.62) .. (-0.06, 0.92)
+            .. controls (-0.20, 1.14) and (-0.14, 1.42) .. (0.02, 1.46)
+            .. controls (0.16, 1.48) and (0.20, 1.18) .. (0.04, 0.88)
+            -- (-0.06, -0.64)
+            .. controls (-0.09, -0.78) and (-0.24, -0.82) .. (-0.28, -0.70);
+        \fill[cadInk] (-0.27, -0.68) circle (0.072);
+    \end{scope}
+}
+\newcommand{\drawBass}[2]{%
+    \begin{scope}[shift={(#1, #2)}]
+        \fill[cadInk] (0.16, 0.84) circle (0.09);
+        \draw[line width=1.55pt, cadInk, line cap=round]
+            (0.16, 0.84)
+            .. controls (0.16, 1.12) and (0.64, 1.16) .. (0.72, 0.84)
+            .. controls (0.80, 0.56) and (0.52, 0.20) .. (0.08, 0.04);
+        \fill[cadInk] (0.90, 0.98) circle (0.048);
+        \fill[cadInk] (0.90, 0.70) circle (0.048);
+    \end{scope}
+}
+
+% Title Banner
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 8.20)
+    {Official BECE Staff-Notation Reference: F Major \& G Major Ascending Scales and Semibreve Pitches};
+
+% =================== PANEL A (TOP-LEFT): F MAJOR ASCENDING WITH KEY SIG (BECE 2026) ===================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 3.85) rectangle (8.10, 7.80);
+\fill[cadBlue, rounded corners=3pt] (0, 7.26) rectangle (8.10, 7.80);
+\fill[cadBlue] (0, 7.26) rectangle (8.10, 7.42);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.20, 7.53)
+    {(A) F Major Ascending --- Treble, Key Sig (BECE 2026)};
+
+\begin{scope}[shift={(0.32, 5.10)}]
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (7.46, \k*0.28);}
+    \draw[line width=0.8pt, cadInk] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt, cadInk] (7.34, 0) -- (7.34, 1.12);
+    \draw[line width=1.9pt, cadInk] (7.46, 0) -- (7.46, 1.12);
+
+    \drawTreble{0.46}{0}
+    % B-flat key signature on Line 3 (y = 0.56)
+    \node[font=\rmfamily\bfseries\Large, text=cadRed] at (1.12, 0.64) {$\flat$};
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (1.12, 1.48) {Key sig: B$\flat$};
+    \node[font=\sffamily\tiny, text=cadRed] at (1.12, 1.28) {(Line 3)};
+
+    % 8 ascending notes F4 (0.14) to F5 (1.12)
+    \foreach \i/\y/\lbl in {0/0.14/F, 1/0.28/G, 2/0.42/A, 3/0.56/B$\flat$, 4/0.70/C, 5/0.84/D, 6/0.98/E, 7/1.12/F'} {
+        \pgfmathsetmacro{\nx}{1.85 + \i*0.74}
+        \wholenote[cadBlue]{\nx}{\y}
+        \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (\nx, -0.35) {\lbl};
+    }
+    % Semitone highlights (3-4 A-Bb and 7-8 E-F')
+    \draw[cadRed, line width=0.9pt] (3.33, -0.58) -- (3.33, -0.68) -- (4.07, -0.68) -- (4.07, -0.58);
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (3.70, -0.84) {S (3--4)};
+    \draw[cadRed, line width=0.9pt] (6.29, -0.58) -- (6.29, -0.68) -- (7.03, -0.68) -- (7.03, -0.58);
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (6.66, -0.84) {S (7--8)};
+\end{scope}
+
+\node[font=\sffamily\tiny, text=cadMuted, anchor=west] at (0.22, 4.04)
+    {\textit{Without key sig (WAEC 2024):} omit key-sig $\flat$ and place $\flat$ directly before B (Line 3).};
+
+% =================== PANEL B (TOP-RIGHT): G MAJOR ASCENDING WITH KEY SIG ===================
+\draw[rounded corners=4pt, draw=cadTeal, fill=cadPanel, line width=0.9pt] (8.45, 3.85) rectangle (16.60, 7.80);
+\fill[cadTeal, rounded corners=3pt] (8.45, 7.26) rectangle (16.60, 7.80);
+\fill[cadTeal] (8.45, 7.26) rectangle (16.60, 7.42);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (8.65, 7.53)
+    {(B) G Major Ascending --- Treble, Key Signature};
+
+\begin{scope}[shift={(8.77, 5.10)}]
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (7.46, \k*0.28);}
+    \draw[line width=0.8pt, cadInk] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt, cadInk] (7.34, 0) -- (7.34, 1.12);
+    \draw[line width=1.9pt, cadInk] (7.46, 0) -- (7.46, 1.12);
+
+    \drawTreble{0.46}{0}
+    % F-sharp key signature drawn directly as crisp vector centered squarely on Line 5 (y = 1.12)
+    \begin{scope}[shift={(1.12, 1.12)}]
+        \draw[line width=0.95pt, cadRed] (-0.075, -0.22) -- (-0.075, 0.22);
+        \draw[line width=0.95pt, cadRed] (0.075, -0.20) -- (0.075, 0.24);
+        \draw[line width=1.45pt, cadRed] (-0.15, 0.04) -- (0.15, 0.11);
+        \draw[line width=1.45pt, cadRed] (-0.15, -0.11) -- (0.15, -0.04);
+    \end{scope}
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (1.28, 1.78) {Key sig: F$\sharp$};
+    \node[font=\sffamily\tiny, text=cadRed] at (1.28, 1.58) {(Line 5)};
+
+    % 8 ascending notes G4 (0.28) to G5 (1.26)
+    \foreach \i/\y/\lbl in {0/0.28/G, 1/0.42/A, 2/0.56/B, 3/0.70/C, 4/0.84/D, 5/0.98/E, 6/1.12/F$\sharp$, 7/1.26/G'} {
+        \pgfmathsetmacro{\nx}{1.85 + \i*0.74}
+        \wholenote[cadTeal]{\nx}{\y}
+        \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (\nx, -0.35) {\lbl};
+    }
+    % Semitone highlights (3-4 B-C and 7-8 F#-G')
+    \draw[cadRed, line width=0.9pt] (3.33, -0.58) -- (3.33, -0.68) -- (4.07, -0.68) -- (4.07, -0.58);
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (3.70, -0.84) {S (3--4)};
+    \draw[cadRed, line width=0.9pt] (6.29, -0.58) -- (6.29, -0.68) -- (7.03, -0.68) -- (7.03, -0.58);
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (6.66, -0.84) {S (7--8)};
+\end{scope}
+
+\node[font=\sffamily\tiny, text=cadMuted, anchor=west] at (8.70, 4.08)
+    {Pattern: \textbf{T--T--S--T--T--T--S}. Raising F to F$\sharp$ keeps the 7th--8th step a true semitone (F$\sharp$--G').};
+
+% =================== PANEL C (BOTTOM): BECE 2025 SEMIBREVE PITCH PLACEMENTS ===================
+\draw[rounded corners=4pt, draw=cadInk!55, fill=cadPanel, line width=0.9pt] (0, 0) rectangle (16.60, 3.50);
+\fill[cadInk!88, rounded corners=3pt] (0, 2.96) rectangle (16.60, 3.50);
+\fill[cadInk!88] (0, 2.96) rectangle (16.60, 3.12);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 3.23)
+    {(C) Official BECE 2025 Semibreve Pitch Placements (Worked Visual for Exemplar 3 \& Exercise Q18)};
+
+% Mini Staff (i): F on Line 5 (Treble)
+\begin{scope}[shift={(0.45, 1.05)}]
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue, anchor=west] at (0, 1.56) {(i) F on a line (Treble Clef)};
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (4.70, \k*0.28);}
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt] (4.58, 0) -- (4.58, 1.12);
+    \draw[line width=1.9pt] (4.70, 0) -- (4.70, 1.12);
+    \drawTreble{0.52}{0}
+    \wholenote[cadRed]{2.70}{1.12}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadRed] at (2.70, -0.45) {F5 --- Line 5 (Top Line)};
+    \node[font=\sffamily\tiny, text=cadMuted] at (2.70, -0.74) {(E--G--B--D--\textbf{F})};
+\end{scope}
+
+% Mini Staff (ii): C in Space 3 (Treble)
+\begin{scope}[shift={(5.95, 1.05)}]
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue, anchor=west] at (0, 1.56) {(ii) C on a space (Treble Clef)};
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (4.70, \k*0.28);}
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt] (4.58, 0) -- (4.58, 1.12);
+    \draw[line width=1.9pt] (4.70, 0) -- (4.70, 1.12);
+    \drawTreble{0.52}{0}
+    \wholenote[cadBlue]{2.70}{0.70}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (2.70, -0.45) {C5 --- Space 3};
+    \node[font=\sffamily\tiny, text=cadMuted] at (2.70, -0.74) {(F--A--\textbf{C}--E)};
+\end{scope}
+
+% Mini Staff (iii): C in Space 2 (Bass)
+\begin{scope}[shift={(11.45, 1.05)}]
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal, anchor=west] at (0, 1.56) {(iii) C on a space (Bass Clef)};
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (4.70, \k*0.28);}
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt] (4.58, 0) -- (4.58, 1.12);
+    \draw[line width=1.9pt] (4.70, 0) -- (4.70, 1.12);
+    \drawBass{0.18}{0}
+    \wholenote[cadTeal]{2.70}{0.42}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (2.70, -0.45) {C3 --- Space 2};
+    \node[font=\sffamily\tiny, text=cadMuted] at (2.70, -0.74) {(A--\textbf{C}--E--G)};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

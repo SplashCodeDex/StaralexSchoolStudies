@@ -1,0 +1,130 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth]
+
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 8.85)
+    {Indigenous African Instruments in Art Music (Hornbostel--Sachs) and Ghana/Nigeria Music Traditions};
+
+% =================== PANEL A (TOP): 4 INSTRUMENT FAMILIES FOR Q6 & Q29 ===================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 4.35) rectangle (16.40, 8.45);
+\fill[cadBlue, rounded corners=3pt] (0, 7.90) rectangle (16.40, 8.45);
+\fill[cadBlue] (0, 7.90) rectangle (16.40, 8.06);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 8.18)
+    {(A) Six Key Indigenous Instruments in African Art Music (BECE Hornbostel--Sachs Classification, Q6 \& Q29)};
+
+% 4 family cards across top (width 3.80, gap 0.25)
+% 1. Aerophones: Atenteben + Mmensuon
+\draw[rounded corners=4pt, fill=cadTealSoft, draw=cadTeal, line width=0.85pt] (0.22, 4.58) rectangle (4.02, 7.72);
+\node[font=\sffamily\footnotesize\bfseries, text=cadTeal] at (2.12, 7.45) {AEROPHONES};
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (2.12, 7.22) {Vibrating air column};
+\begin{scope}[shift={(2.12, 6.64)}]
+    \draw[line width=1.15pt, cadTeal, fill=white, rotate around={18:(0,0)}] (-0.68, -0.065) rectangle (0.68, 0.065);
+    \foreach \hx in {-0.32, -0.14, 0.04, 0.22, 0.40} {\fill[cadTeal, rotate around={18:(0,0)}] (\hx, 0) circle (0.035);}
+\end{scope}
+\node[font=\sffamily\scriptsize, text=cadInk, align=left, text width=3.50cm] at (2.12, 5.42) {%
+    $\bullet$ \textbf{\textit{Atenteben}}: bamboo flute (refined by Amu; used by Nketia).\\[2pt]
+    $\bullet$ \textbf{\textit{Mmensuon}}: 7 Akan side-blown ivory horns (hocket).
+};
+
+% 2. Chordophones: Seperewa
+\draw[rounded corners=4pt, fill=cadAmberSoft, draw=cadAmber, line width=0.85pt] (4.27, 4.58) rectangle (8.07, 7.72);
+\node[font=\sffamily\footnotesize\bfseries, text=cadAmber] at (6.17, 7.45) {CHORDOPHONES};
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (6.17, 7.22) {Plucked vibrating strings};
+\begin{scope}[shift={(6.17, 6.45)}]
+    \draw[line width=1.15pt, cadAmber, fill=white] (-0.24, -0.14) circle (0.28);
+    \draw[line width=1.5pt, cadAmber] (-0.12, 0.12) -- (0.40, 0.52);
+    \draw[line width=0.7pt, cadInk] (-0.10, -0.14) -- (0.34, 0.46);
+    \draw[line width=0.7pt, cadInk] (-0.18, -0.08) -- (0.24, 0.38);
+    \draw[line width=0.7pt, cadInk] (-0.26, 0.00) -- (0.12, 0.30);
+\end{scope}
+\node[font=\sffamily\scriptsize, text=cadInk, align=left, text width=3.50cm] at (6.17, 5.42) {%
+    $\bullet$ \textbf{\textit{Seperewa}}: indigenous Akan royal harp-lute with resonator.\\[2pt]
+    $\bullet$ Inspires melodic motifs in Nketia's chamber works.
+};
+
+% 3. Membranophones: Atumpan + Dundun/Donno
+\draw[rounded corners=4pt, fill=cadRedSoft, draw=cadRed, line width=0.85pt] (8.32, 4.58) rectangle (12.12, 7.72);
+\node[font=\sffamily\footnotesize\bfseries, text=cadRed] at (10.22, 7.45) {MEMBRANOPHONES};
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (10.22, 7.22) {Stretched animal skin};
+% Stylized hourglass talking drum (Dundun/Donno)
+\begin{scope}[shift={(10.22, 6.48)}]
+    \draw[line width=1.15pt, cadRed, fill=white]
+        (-0.34, 0.38) .. controls (-0.12, 0.08) and (-0.12, -0.08) .. (-0.34, -0.38)
+        -- (0.34, -0.38) .. controls (0.12, -0.08) and (0.12, 0.08) .. (0.34, 0.38) -- cycle;
+    \draw[line width=1.0pt, cadRed, fill=cadAmberSoft] (0, 0.38) ellipse (0.34 and 0.09);
+    \foreach \tx in {-0.26, -0.14, 0.0, 0.14, 0.26} {\draw[line width=0.55pt, cadInk!70] (\tx, 0.31) -- (\tx, -0.36);}
+\end{scope}
+\node[font=\sffamily\scriptsize, text=cadInk, align=left, text width=3.50cm] at (10.22, 5.42) {%
+    $\bullet$ \textbf{\textit{Atumpan}}: Akan paired speech drums (Nketia).\\[2pt]
+    $\bullet$ \textbf{\textit{D\`und\'un / Donno}}: hourglass tension talking drums (Euba).
+};
+
+% 4. Idiophones: Gankogui + Mbira
+\draw[rounded corners=4pt, fill=cadBlueSoft, draw=cadBlue, line width=0.85pt] (12.37, 4.58) rectangle (16.17, 7.72);
+\node[font=\sffamily\footnotesize\bfseries, text=cadBlue] at (14.27, 7.45) {IDIOPHONES};
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (14.27, 7.22) {Self-vibrating solid body};
+% Stylized Mbira thumb piano icon
+\begin{scope}[shift={(14.27, 6.48)}]
+    \draw[rounded corners=4pt, line width=1.15pt, cadBlue, fill=white] (-0.42, -0.36) rectangle (0.42, 0.42);
+    \draw[line width=1.2pt, cadInk] (-0.34, 0.18) -- (0.34, 0.18);
+    \foreach \kx/\kl in {-0.26/0.16, -0.13/0.24, 0.00/0.30, 0.13/0.24, 0.26/0.16} {
+        \draw[line width=1.3pt, cadBlue] (\kx, 0.24) -- (\kx, 0.18-\kl);
+    }
+    \draw[line width=0.7pt, cadBlue] (0, -0.22) circle (0.09);
+\end{scope}
+\node[font=\sffamily\scriptsize, text=cadInk, align=left, text width=3.50cm] at (14.27, 5.42) {%
+    $\bullet$ \textbf{\textit{Gankogui}}: double iron bell keeping timeline pulses.\\[2pt]
+    $\bullet$ \textbf{\textit{Mbira}}: African thumb piano (metal lamellae on wood).
+};
+
+% =================== PANEL B (BOTTOM): 3 MUSICAL TRADITIONS & BECE COMPOSER CLASSIFICATION ===================
+\draw[rounded corners=4pt, draw=cadInk!55, fill=cadPanel, line width=0.9pt] (0, -0.18) rectangle (16.40, 4.02);
+\fill[cadInk!88, rounded corners=3pt] (0, 3.48) rectangle (16.40, 4.02);
+\fill[cadInk!88] (0, 3.48) rectangle (16.40, 3.64);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 3.75)
+    {(B) Classifying African Musicians Across the Three Musical Traditions (BECE 2024 Q4d \& 2025 Q5a, Exercise Q27)};
+
+% 3 columns: width 5.15, gap 0.25 -> x = 0.22, 5.62, 11.02
+\draw[rounded corners=4pt, fill=cadBlueSoft, draw=cadBlue, line width=0.85pt] (0.22, 0.04) rectangle (5.38, 3.30);
+\node[font=\sffamily\footnotesize\bfseries, text=cadBlue] at (2.80, 3.04) {1. ART MUSIC (Written Scores)};
+\draw[cadBlue!40, line width=0.5pt] (0.42, 2.86) -- (5.18, 2.86);
+\node[font=\sffamily\scriptsize, text=cadInk, anchor=north west, align=left, text width=4.78cm] at (0.38, 2.78) {%
+    \textbf{Trait:} Formally composed \& written in staff/solfa notation for concerts/choirs.\\[3pt]
+    \textbf{African:} Nketia, Euba, E.\ Amu, Sowande, Bankole, Kafui, \textbf{James V.\ Armaah}, \textbf{Newlove Annan}.\\[3pt]
+    \textbf{Western:} G.\ F.\ Handel (\textit{Hallelujah Chorus}).
+};
+
+\draw[rounded corners=4pt, fill=cadTealSoft, draw=cadTeal, line width=0.85pt] (5.62, 0.04) rectangle (10.78, 3.30);
+\node[font=\sffamily\footnotesize\bfseries, text=cadTeal] at (8.20, 3.04) {2. TRADITIONAL / INDIGENOUS};
+\draw[cadTeal!40, line width=0.5pt] (5.82, 2.86) -- (10.58, 2.86);
+\node[font=\sffamily\scriptsize, text=cadInk, anchor=north west, align=left, text width=4.78cm] at (5.78, 2.78) {%
+    \textbf{Trait:} Community-owned folk heritage passed orally from generation to generation on acoustic indigenous instruments.\\[3pt]
+    \textbf{Key Figures:} \textbf{Agya Koo Nimo} (palm-wine folk), \textbf{Afua Abasa} (\textit{Nnwonkoro}), \textbf{Dela Botri} (\textit{atenteben} neo-traditional).
+};
+
+\draw[rounded corners=4pt, fill=cadAmberSoft, draw=cadAmber, line width=0.85pt] (11.02, 0.04) rectangle (16.18, 3.30);
+\node[font=\sffamily\footnotesize\bfseries, text=cadAmber] at (13.60, 3.04) {3. POPULAR (POP) MUSIC};
+\draw[cadAmber!40, line width=0.5pt] (11.22, 2.86) -- (15.98, 2.86);
+\node[font=\sffamily\scriptsize, text=cadInk, anchor=north west, align=left, text width=4.78cm] at (11.18, 2.78) {%
+    \textbf{Trait:} Commercial urban styles spread via radio, recordings \& streaming (Highlife, Hiplife, Afrobeat, Reggae).\\[3pt]
+    \textbf{Key Figures:} \textbf{E.\ T.\ Mensah} (Highlife), \textbf{K.\ K.\ Kabobo}, \textbf{Okyeame Kwame}, \textbf{Kofi Kinaata}, Fela Kuti, Lucky Dube, Rocky Dawuni.
+};
+
+\end{tikzpicture}
+\end{document}

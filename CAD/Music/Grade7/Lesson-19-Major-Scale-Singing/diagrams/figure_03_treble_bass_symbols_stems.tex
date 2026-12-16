@@ -1,0 +1,234 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth]
+
+% Reusable musical note macros (staff step dy = 0.28, half-step = 0.14)
+\newcommand{\wholenote}[3][cadInk]{%
+    \fill[white] (#2, #3) ellipse (0.145 and 0.095);
+    \draw[line width=1.2pt, #1] (#2, #3) ellipse (0.145 and 0.095);
+}
+\newcommand{\minimUp}[3][cadInk]{%
+    \fill[white, rotate around={20:(#2,#3)}] (#2,#3) ellipse (0.14 and 0.092);
+    \draw[line width=1.15pt, #1, rotate around={20:(#2,#3)}] (#2,#3) ellipse (0.14 and 0.092);
+    \draw[line width=1.0pt, #1] (#2+0.125, #3+0.02) -- (#2+0.125, #3+0.88);
+}
+\newcommand{\minimDown}[3][cadInk]{%
+    \fill[white, rotate around={20:(#2,#3)}] (#2,#3) ellipse (0.14 and 0.092);
+    \draw[line width=1.15pt, #1, rotate around={20:(#2,#3)}] (#2,#3) ellipse (0.14 and 0.092);
+    \draw[line width=1.0pt, #1] (#2-0.125, #3-0.02) -- (#2-0.125, #3-0.88);
+}
+\newcommand{\drawTreble}[2]{% x, y (y = line 1)
+    \begin{scope}[shift={(#1, #2+0.28)}, scale=0.76]
+        \draw[line width=1.35pt, cadInk, line cap=round, line join=round]
+            (0.05, -0.02)
+            .. controls (0.24, 0.02) and (0.28, 0.25) .. (0.04, 0.34)
+            .. controls (-0.24, 0.42) and (-0.36, 0.14) .. (-0.28, -0.10)
+            .. controls (-0.18, -0.34) and (0.24, -0.36) .. (0.34, -0.08)
+            .. controls (0.44, 0.24) and (0.14, 0.62) .. (-0.06, 0.92)
+            .. controls (-0.20, 1.14) and (-0.14, 1.42) .. (0.02, 1.46)
+            .. controls (0.16, 1.48) and (0.20, 1.18) .. (0.04, 0.88)
+            -- (-0.06, -0.64)
+            .. controls (-0.09, -0.78) and (-0.24, -0.82) .. (-0.28, -0.70);
+        \fill[cadInk] (-0.27, -0.68) circle (0.072);
+    \end{scope}
+}
+\newcommand{\drawBass}[2]{% x, y (y = line 1)
+    \begin{scope}[shift={(#1, #2)}]
+        \fill[cadInk] (0.16, 0.84) circle (0.09);
+        \draw[line width=1.55pt, cadInk, line cap=round]
+            (0.16, 0.84)
+            .. controls (0.16, 1.12) and (0.64, 1.16) .. (0.72, 0.84)
+            .. controls (0.80, 0.56) and (0.52, 0.20) .. (0.08, 0.04);
+        \fill[cadInk] (0.90, 0.98) circle (0.048);
+        \fill[cadInk] (0.90, 0.70) circle (0.048);
+    \end{scope}
+}
+
+% Main Banner
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 8.85)
+    {Bass Clef (F-Clef) Reference, Essential Notation Symbols and Minim Stem-Direction Rule};
+
+% =================== PANEL A (TOP-LEFT): BASS CLEF REFERENCE ===================
+\draw[rounded corners=4pt, draw=cadTeal, fill=cadPanel, line width=0.9pt] (0, 4.45) rectangle (8.10, 8.45);
+\fill[cadTeal, rounded corners=3pt] (0, 7.90) rectangle (8.10, 8.45);
+\fill[cadTeal] (0, 7.90) rectangle (8.10, 8.08);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 8.18)
+    {(A) Bass Clef (F-Clef) Staff --- Five Lines \& Four Spaces};
+
+\begin{scope}[shift={(0.35, 5.75)}]
+    \foreach \k in {0,1,2,3,4} {
+        \draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (7.40, \k*0.28);
+    }
+    \draw[line width=0.8pt, cadInk] (0, 0) -- (0, 1.12);
+    \draw[line width=0.8pt, cadInk] (4.30, 0) -- (4.30, 1.12);
+    \draw[line width=0.7pt, cadInk] (7.28, 0) -- (7.28, 1.12);
+    \draw[line width=1.9pt, cadInk] (7.40, 0) -- (7.40, 1.12);
+
+    \drawBass{0.16}{0}
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (0.65, 1.48) {Dots straddle};
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (0.65, 1.28) {Line 4 (F)};
+
+    % Five lines G B D F A
+    \foreach \x/\y/\lbl in {1.65/0.00/G, 2.20/0.28/B, 2.75/0.56/D, 3.30/0.84/F, 3.85/1.12/A} {
+        \wholenote[cadTeal]{\x}{\y}
+        \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (\x, -0.34) {\lbl};
+    }
+    \node[font=\sffamily\tiny\bfseries, text=cadTeal] at (2.75, 1.46) {FIVE LINES (Bottom to Top)};
+
+    % Four spaces A C E G
+    \foreach \x/\y/\lbl in {4.80/0.14/A, 5.45/0.42/C, 6.10/0.70/E, 6.75/0.98/G} {
+        \wholenote[cadBlue]{\x}{\y}
+        \node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (\x, -0.34) {\lbl};
+    }
+    \node[font=\sffamily\tiny\bfseries, text=cadBlue] at (5.78, 1.46) {FOUR SPACES (Bottom to Top)};
+\end{scope}
+
+\node[font=\sffamily\scriptsize, text=cadInk, anchor=west] at (0.25, 4.98)
+    {\textbf{Lines:} \textbf{G}ood \textbf{B}oys \textbf{D}eserve \textbf{F}ruit \textbf{A}lways};
+\node[font=\sffamily\scriptsize, text=cadInk, anchor=west] at (0.25, 4.68)
+    {\textbf{Spaces:} \textbf{A}ll \textbf{C}ows \textbf{E}at \textbf{G}rass \;|\; Low pitches (Bass, Tenor)};
+
+% =================== PANEL B (TOP-RIGHT): ESSENTIAL NOTATION SYMBOLS ===================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (8.45, 4.45) rectangle (16.60, 8.45);
+\fill[cadBlue, rounded corners=3pt] (8.45, 7.90) rectangle (16.60, 8.45);
+\fill[cadBlue] (8.45, 7.90) rectangle (16.60, 8.08);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (8.67, 8.18)
+    {(B) Essential Staff Notation Symbols \& Accidentals};
+
+% 2 rows x 4 clean symbol boxes inside Panel B
+\newcommand{\symbox}[4]{% x, y, title, sub
+    \draw[rounded corners=3pt, fill=white, draw=cadInk!22, line width=0.6pt] (#1, #2) rectangle (#1+1.84, #2+1.52);
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (#1+0.92, #2+0.42) {#3};
+    \node[font=\sffamily\tiny, text=cadMuted, align=center] at (#1+0.92, #2+0.17) {#4};
+}
+
+% Row 1 (y = 6.22)
+\symbox{8.65}{6.22}{Sharp}{Raises 1 semitone}
+\node[font=\rmfamily\bfseries\LARGE, text=cadInk] at (9.57, 7.22) {$\sharp$};
+
+\symbox{10.62}{6.22}{Flat}{Lowers 1 semitone}
+\node[font=\rmfamily\bfseries\LARGE, text=cadInk] at (11.54, 7.22) {$\flat$};
+
+\symbox{12.59}{6.22}{Natural}{Cancels $\sharp$ or $\flat$}
+\node[font=\rmfamily\bfseries\LARGE, text=cadInk] at (13.51, 7.22) {$\natural$};
+
+\symbox{14.56}{6.22}{Double Bar}{Ends scale / piece}
+\foreach \k in {0,1,2,3,4} {\draw[line width=0.45pt, cadInk!65] (14.96, 6.86+\k*0.14) -- (15.96, 6.86+\k*0.14);}
+\draw[line width=0.75pt, cadInk] (15.80, 6.86) -- (15.80, 7.42);
+\draw[line width=2.1pt, cadInk] (15.94, 6.86) -- (15.94, 7.42);
+
+% Row 2 (y = 4.60)
+\symbox{8.65}{4.60}{Semibreve}{Whole note (4 beats)}
+\fill[white] (9.57, 5.56) ellipse (0.20 and 0.13);
+\draw[line width=1.45pt, cadInk] (9.57, 5.56) ellipse (0.20 and 0.13);
+
+\symbox{10.62}{4.60}{Minim}{Half note (2 beats)}
+\fill[white, rotate around={20:(11.46,5.32)}] (11.46, 5.32) ellipse (0.16 and 0.105);
+\draw[line width=1.3pt, cadInk, rotate around={20:(11.46,5.32)}] (11.46, 5.32) ellipse (0.16 and 0.105);
+\draw[line width=1.1pt, cadInk] (11.60, 5.34) -- (11.60, 6.00);
+
+\symbox{12.59}{4.60}{Bar Line}{Divides into bars}
+\foreach \k in {0,1,2,3,4} {\draw[line width=0.45pt, cadInk!65] (12.96, 5.24+\k*0.14) -- (14.04, 5.24+\k*0.14);}
+\draw[line width=1.25pt, cadRed] (13.50, 5.24) -- (13.50, 5.80);
+
+\symbox{14.56}{4.60}{Ledger Line}{Extends staff (C4)}
+\foreach \k in {0,1,2} {\draw[line width=0.45pt, cadInk!55] (14.96, 5.46+\k*0.16) -- (16.00, 5.46+\k*0.16);}
+\draw[line width=1.05pt, cadRed] (15.20, 5.24) -- (15.76, 5.24);
+\fill[white] (15.48, 5.24) ellipse (0.15 and 0.095);
+\draw[line width=1.2pt, cadInk] (15.48, 5.24) ellipse (0.15 and 0.095);
+
+% =================== PANEL C (BOTTOM): MINIM STEM-DIRECTION RULE & BECE 2024 ECG/BAD/AGF ===================
+\draw[rounded corners=4pt, draw=cadInk!55, fill=cadPanel, line width=0.9pt] (0, 0) rectangle (16.60, 4.10);
+\fill[cadInk!88, rounded corners=3pt] (0, 3.56) rectangle (16.60, 4.10);
+\fill[cadInk!88] (0, 3.56) rectangle (16.60, 3.72);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 3.83)
+    {(C) Note Stem-Direction Rule (Middle-Line Pivot) \& BECE 2024 Worked Minim Notation (E--C--G, B--A--D, A--G--F)};
+
+% Left mini rule box (x = 0.22..4.65)
+\draw[rounded corners=3pt, fill=cadBlueSoft, draw=cadBlue!60, line width=0.7pt] (0.24, 0.34) rectangle (4.55, 3.30);
+\node[font=\sffamily\scriptsize\bfseries, text=cadBlue, anchor=west] at (0.42, 3.02) {Middle-Line Stem Rule:};
+\node[font=\sffamily\scriptsize, text=cadInk, anchor=north west, align=left, text width=3.95cm] at (0.42, 2.82) {%
+    \textbf{1. Below Line 3 (B4):}\\
+    Stem points \textbf{\color{cadTeal}UP on the RIGHT}.\\[5pt]
+    \textbf{2. On or Above Line 3 (B4):}\\
+    Stem points \textbf{\color{cadRed}DOWN on the LEFT}.\\[5pt]
+    \textit{Tip:} Line 3 (B) is the turning point --- its stem already goes \textbf{down-left}.
+};
+
+% Right worked treble staff showing E-C-G | B-A-D | A-G-F in minims
+\begin{scope}[shift={(4.95, 1.38)}]
+    % Highlight Line 3 (y = 0.56) subtly
+    \foreach \k in {0,1,3,4} {
+        \draw[line width=0.6pt, cadInk!85] (0, \k*0.28) -- (11.35, \k*0.28);
+    }
+    \draw[line width=0.95pt, cadAmber!85, densely dashed] (0, 0.56) -- (11.35, 0.56);
+    \node[font=\sffamily\tiny\bfseries, text=cadAmber, anchor=east] at (-0.06, 0.56) {L3};
+
+    % Barlines
+    \draw[line width=0.85pt, cadInk] (0, 0) -- (0, 1.12);
+    \draw[line width=0.8pt, cadInk] (4.70, 0) -- (4.70, 1.12);
+    \draw[line width=0.8pt, cadInk] (8.05, 0) -- (8.05, 1.12);
+    \draw[line width=0.7pt, cadInk] (11.23, 0) -- (11.23, 1.12);
+    \draw[line width=2.0pt, cadInk] (11.35, 0) -- (11.35, 1.12);
+
+    \drawTreble{0.52}{0}
+
+    % Bar 1: (a) E - C - G
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (2.95, 1.62) {(a) E -- C -- G};
+    \minimUp[cadTeal]{1.85}{0.00}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (1.85, -0.52) {E};
+    \node[font=\sffamily\tiny, text=cadMuted] at (1.85, -0.82) {L1 up-R};
+
+    \minimDown[cadRed]{2.95}{0.70}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadRed] at (2.95, -0.52) {C};
+    \node[font=\sffamily\tiny, text=cadMuted] at (2.95, -0.82) {Sp3 dn-L};
+
+    \minimUp[cadTeal]{4.05}{0.28}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (4.05, -0.52) {G};
+    \node[font=\sffamily\tiny, text=cadMuted] at (4.05, -0.82) {L2 up-R};
+
+    % Bar 2: (b) B - A - D
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (6.38, 1.62) {(b) B -- A -- D};
+    \minimDown[cadRed]{5.32}{0.56}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadRed] at (5.32, -0.52) {B};
+    \node[font=\sffamily\tiny, text=cadMuted] at (5.32, -0.82) {L3 dn-L};
+
+    \minimUp[cadTeal]{6.38}{0.42}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (6.38, -0.52) {A};
+    \node[font=\sffamily\tiny, text=cadMuted] at (6.38, -0.82) {Sp2 up-R};
+
+    \minimDown[cadRed]{7.44}{0.84}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadRed] at (7.44, -0.52) {D};
+    \node[font=\sffamily\tiny, text=cadMuted] at (7.44, -0.82) {L4 dn-L};
+
+    % Bar 3: (c) A - G - F
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (9.68, 1.62) {(c) A -- G -- F};
+    \minimUp[cadTeal]{8.64}{0.42}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (8.64, -0.52) {A};
+    \node[font=\sffamily\tiny, text=cadMuted] at (8.64, -0.82) {Sp2 up-R};
+
+    \minimUp[cadTeal]{9.68}{0.28}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (9.68, -0.52) {G};
+    \node[font=\sffamily\tiny, text=cadMuted] at (9.68, -0.82) {L2 up-R};
+
+    \minimUp[cadTeal]{10.68}{0.14}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (10.68, -0.52) {F};
+    \node[font=\sffamily\tiny, text=cadMuted] at (10.68, -0.82) {Sp1 up-R};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

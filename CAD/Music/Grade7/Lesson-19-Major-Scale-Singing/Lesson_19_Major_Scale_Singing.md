@@ -162,7 +162,12 @@ Ans.
 | **Double bar line** | Thin vertical line beside a thick vertical line at the right end | Marks the official **end** of a musical scale or piece |
 | **Semibreve (whole note)** | Hollow oval notehead with **no stem** | Worth 4 beats; commonly used in BECE scale and pitch notation |
 | **Minim (half note)** | Hollow oval notehead **with a stem** | Worth 2 beats; stem direction follows the middle-line rule |
+| **Crotchet (quarter note)** | Solid black oval notehead **with a stem** | Worth 1 beat; stem direction follows the same middle-line rule |
 | **Stem-direction rule** | Below Line 3 vs on/above Line 3 | Notes **below Line 3** have stems **up on the right**; notes **on or above Line 3** have stems **down on the left** |
+
+![Bass Clef Reference, Essential Staff Notation Symbols and Minim Stem-Direction Rule](diagrams/figure_03_treble_bass_symbols_stems.png)
+
+*Figure 3: (A) Bass clef (F-clef) five-line (`G–B–D–F–A`) and four-space (`A–C–E–G`) staff reference; (B) Essential staff notation symbols and accidentals (`♯`, `♭`, `♮`, semibreve, minim, ledger line, bar line, double bar line); (C) Middle-line note stem-direction rule illustrated with BECE 2024 treble-staff minim notation (`E–C–G`, `B–A–D`, `A–G–F`).*
 
 Q20. State the procedural steps to construct an ascending major scale on the treble staff (as tested in BECE Paper 2 Section B).
 Ans.
@@ -242,7 +247,7 @@ Ans.
 
 **Model Marking-Scheme Answer:**
 - **(a)** A **scale** is an orderly sequence of musical notes arranged in ascending or descending order of pitch according to a fixed pattern of tones and semitones, serving as the foundation for melody and harmony in music. *(3 marks — sequence of musical notes 1, ascending/descending pitch order 1, fixed pattern of tones/semitones or foundation for melody/harmony 1)*
-- **(b)** Constructing **F major ascending with key signature** on the treble staff:
+- **(b)** Constructing **F major ascending with key signature** on the treble staff *(see Figure 4(A))*:
   1. Draw a neat **treble clef (G-clef)** curling on Line 2 *(1 mark)*.
   2. Place **one flat (`B-flat`)** on **Line 3** immediately after the treble clef as the key signature *(1 mark)*.
   3. Draw eight open **semibreves (whole notes)** rising stepwise in exact order: `F` (Space 1) – `G` (Line 2) – `A` (Space 2) – `B` (Line 3, flattened by key signature) – `C` (Space 3) – `D` (Line 4) – `E` (Space 4) – `F` (Line 5), ending with a double bar line *(3 marks — ascending order 1, exact staff positions F4 to F5 2)*. Total = `5 marks`.
@@ -266,10 +271,14 @@ On the staff provided, notate the following pitches using semibreves or whole no
 (ii) `C` on a space using the treble clef; `[2 marks]`
 (iii) `C` on a space using the bass clef. `[2 marks]`
 
-**Model Marking-Scheme Answer:**
+**Model Marking-Scheme Answer *(see Figure 4(C))*:**
 - **(i)** Draw the **treble clef** curling on Line 2 *(1 mark)* and draw a hollow **semibreve** directly on **Line 5 (the very top line)** (`E – G – B – D – F`) *(1 mark)*. Total = `2 marks`.
 - **(ii)** Draw the **treble clef** *(1 mark)* and draw a hollow **semibreve** cleanly inside **Space 3** from the bottom (`F – A – C – E`) *(1 mark)*. Total = `2 marks`.
 - **(iii)** Draw the **bass clef (F-clef)** with its two dots straddling Line 4 *(1 mark)* and draw a hollow **semibreve** cleanly inside **Space 2** from the bottom (`A – C – E – G`) *(1 mark)*. Total = `2 marks`.
+
+![Official BECE F Major and G Major Ascending Scales and Semibreve Pitch Placements](diagrams/figure_04_f_major_g_major_and_semibreves.png)
+
+*Figure 4: (A) Official BECE 2026 ascending F major scale (`F4`–`F5`) with `B-flat` key signature on Line 3; (B) Ascending G major scale (`G4`–`G5`) with `F-sharp` key signature on Line 5; (C) Worked semibreve pitch placements for BECE 2025 Exemplar 3 (`F` on treble Line 5, `C` in treble Space 3, `C` in bass Space 2).*
 
 ---
 
@@ -307,7 +316,7 @@ On the staff provided, notate the following pitches using semibreves or whole no
 8. *(bank, Mock 2026)* In music, we have bass clef and treble clef. The bass clef is also known as
    A. A-clef.        B. F-clef.        C. G-clef.        D. D-clef.
 
-9. *(bank, BECE 2024)* In reference to John Curwen's hand signs, what is the solfège name for **Sign X** shown in **Figure 2(B)**?
+9. In reference to John Curwen's hand signs, what is the solfège name for **Sign Y** shown in **Figure 2(B)**?
    A. Do        B. Re        C. Mi        D. Fa
 
 10. *(bank, Mock 2026)* What does the ascending set of hand postures shown in **Figure 2(A)** represent?
@@ -315,7 +324,7 @@ On the staff provided, notate the following pitches using semibreves or whole no
 
 ---
 
-### Section 3 — Paper 1: Classification, Staff Rules, Scale Degrees and Spiral Review *(5 × 1 = 5 marks)*
+### Section 3 — Paper 1: Classification, Staff Rules and Scale Degrees *(5 × 1 = 5 marks)*
 
 11. *(bank, Mock 2025)* Which of the following are the notes on the lines of the treble clef staff from bottom to top?
     A. `F, A, C, E`        B. `A, C, E, G`        C. `E, G, B, D, F`        D. `G, B, D, F, A`
@@ -330,11 +339,11 @@ On the staff provided, notate the following pitches using semibreves or whole no
 13. *(bank, BECE 2026)* The 7th degree of the F major scale is
     A. B.        B. C.        C. D.        D. E.
 
-14. *(bank, BECE 2024)* Which of the following notes is the fourth degree of a piece of music being performed in the key of A-flat major?
-    A. C-flat        B. D-flat        C. D natural        D. E natural
+14. In the ascending **G major scale** shown in **Figure 4(B)**, which note must be raised by a sharp so that the 7th–8th step remains a semitone?
+    A. `C`        B. `F`        C. `B`        D. `G`
 
-15. *(bank, BECE 2026) [Review]* Mensah is experimenting with lines to suggest movement in a design. What principle is he going to achieve?
-    A. Contrast        B. Balance        C. Rhythm        D. Unity
+15. Which of the following notes sits in a **SPACE** rather than on a **LINE** of the treble clef staff?
+    A. `E` (bottom line)        B. `G` (2nd line)        C. `A` (2nd space)        D. `D` (4th line)
 
 ---
 
@@ -356,12 +365,12 @@ On the staff provided, notate the following pitches using semibreves or whole no
     (b) Explain why **Sign Y** points its thumb downward while **Sign Z** points its index finger upward. `(2 marks)`
     (c) State the body height level at which a singer holds low `doh` and the body height level at which the singer holds upper `doh'`. `(2 marks)`
 
-18. *(bank, BECE 2025)* On a five-line musical staff, notate the following pitches using **semibreves (whole notes)** (refer to **Figure 1(B)** to guide your treble positions):
-    (a) `F` on a line using the treble clef; `(2 marks)`
-    (b) `C` on a space using the treble clef; `(2 marks)`
-    (c) `C` on a space using the bass clef. `(2 marks)`
+18. *(BECE 2025 style — fresh pitches)* On a five-line musical staff, notate the following pitches using **semibreves (whole notes)** (refer to **Figure 1(B)** and **Figure 3(A)** to verify treble and bass positions):
+    (a) `G` on a line using the treble clef; `(2 marks)`
+    (b) `E` on a space using the treble clef; `(2 marks)`
+    (c) `F` on a line using the bass clef. `(2 marks)`
 
-19. *(bank, BECE 2024)* On a five-line treble staff, notate the following letter combinations using **minims (half notes)**, paying careful attention to stem direction:
+19. *(bank, BECE 2024)* On a five-line treble staff, notate the following letter combinations using **minims (half notes)**, paying careful attention to the stem-direction rule shown in **Figure 3(C)**:
     (a) `E – C – G`; `(2 marks)`
     (b) `B – A – D`; `(2 marks)`
     (c) `A – G – F`. `(2 marks)`
@@ -393,12 +402,11 @@ On the staff provided, notate the following pitches using semibreves or whole no
         (ii) the bass clef. `(1 mark)`
     (c) Mention **three** voices or musical instruments that commonly read notes on the treble staff. `(3 marks)`
 
-25. *(bank, BECE 2026)*
-    (a) Explain the term **scale** in music. `(3 marks)`
-    (b) Define each of the following musical terms:
-        (i) **tone (whole step)**; `(1 mark)`
-        (ii) **semitone (half step)**; `(1 mark)`
+25. (a) Explain each of the following terms in scale singing:
+        (i) **tonic**; `(1 mark)`
+        (ii) **scale degree**; `(1 mark)`
         (iii) **octave**. `(1 mark)`
+    (b) Define **tone (whole step)** and **semitone (half step)**, and name the two scale-degree pairs where semitones always occur in an ascending major scale. `(3 marks)`
 
 ---
 
@@ -434,9 +442,8 @@ On the staff provided, notate the following pitches using semibreves or whole no
     (a) a **sharp (`#`)** and a **flat (`b`)** on a musical staff; `(2 marks)`
     (b) a **ledger line** and a **bar line** on a musical staff. `(2 marks)`
 
-30. *(bank, Mock 2023) [Review — Grade 7 Design]*
-    (a) Distinguish between **elements of design** and **principles of design**. `(2 marks)`
-    (b) Classify the following six Grade 7 Design terms into **Elements of Design** and **Principles of Design**: *dot, balance, line, rhythm, shape, repetition*. `(3 marks)`
+30. (a) Differentiate between the **G major** key signature and the **F major** key signature on the treble staff (refer to **Figure 4(A)** and **Figure 4(B)**). `(2 marks)`
+    (b) Classify the following six treble-staff pitches into **Line Notes** and **Space Notes**: `E (Line 1)`, `F (Space 1)`, `B (Line 3)`, `C (Space 3)`, `D (Line 4)`, `A (Space 2)`. `(3 marks)`
 
 ---
 
@@ -446,9 +453,9 @@ On the staff provided, notate the following pitches using semibreves or whole no
     (a) Describe clearly how to construct the ascending scale of **F major** on the treble staff using semibreves **without a key signature**, listing all eight notes and their exact staff positions. `(6 marks)`
     (b) Using the `T – T – S – T – T – T – S` formula, explain why the 4th note of F major must be `B-flat` rather than `B natural`. `(2 marks)`
 
-32. *(bank, BECE 2026)*
-    (a) Write clear step-by-step instructions to construct the ascending **F major scale** using whole notes (semibreves) on the treble staff **with a key signature**. `(5 marks)`
-    (b) State which line of the treble staff carries the single sharp (`F-sharp`) in the **G major** key signature, and write out the eight ascending notes of G major. `(3 marks)`
+32. *(refer to Figure 4(A) and Figure 4(B))*
+    (a) Write clear step-by-step instructions to construct the ascending **G major scale** using semibreves (whole notes) on the treble staff **with a key signature**. `(5 marks)`
+    (b) State which line of the treble staff carries the single flat (`B-flat`) in the **F major** key signature, and write out the eight **descending** notes of F major. `(3 marks)`
 
 33. Write **five** clear sequential steps a Grade 7 learner should follow to sing the diatonic major scale ascending and descending in pitch using solfège and John Curwen's hand signs. `(5 marks)`
 
@@ -460,13 +467,12 @@ On the staff provided, notate the following pitches using semibreves or whole no
         (iii) natural sign. `(1 mark)`
     (c) State the **note-stem direction rule** on a five-line staff, and say which way the stem points for a crotchet (quarter note) placed on the **4th line**. `(2 marks)`
 
-35. *[Review — Grade 7 Design Process]*
-    (a) List the first **four** stages of the eight-stage **design process** in exact sequential order. `(4 marks)`
-    (b) Explain briefly why testing a **prototype** is an important stage before making the final artefact. `(2 marks)`
+35. (a) List **four** clear sequential steps to construct the ascending **C major scale** on the treble staff using semibreves (whole notes), starting on Middle C. `(4 marks)`
+    (b) Explain briefly why a singer should check pitch on a keyboard or *atenteben* before descending from upper `doh'` back to low `doh`. `(2 marks)`
 
 ---
 
-### Section 8 — Paper 2: Real-World NaCCA Scenarios and Spiral Review *(5 Questions)*
+### Section 8 — Paper 2: Real-World NaCCA Music Scenarios and Practical Application *(5 Questions)*
 
 36. **BECE Section B Full-Schema Practice (15 marks):** Your Grade 7 music group has been invited to demonstrate the C major scale with solfège and John Curwen's hand signs during your school's Open Day.
     (a) Write the eight ascending letter names of the C major scale paired with their solfège syllables, and clearly state the two pairs of notes that are only a **semitone** apart. `(5 marks)`
@@ -481,18 +487,22 @@ On the staff provided, notate the following pitches using semibreves or whole no
     (b) Write the matching solfège syllables in the key of C major. `(2 marks)`
     (c) Explain briefly why JHS choir melodies are usually written on the treble staff rather than the bass staff. `(2 marks)`
 
-38. *(bank, BECE 2025 & BECE 2024) [Review — Grade 7 Design: Principles of Design]*
-    (a) In a composition, objects of the same kind and weight placed on either side of a central line form what type of balance? `(2 marks)`
-    (b) Mention **two** other types of balance used in design besides your answer in (a). `(2 marks)`
-    (c) Explain briefly how **repetition** creates **rhythm** in a visual pattern or a musical scale warm-up. `(2 marks)`
+38. During a Grade 7 Curwen Hand Sign Game, Kwesi shows a **relaxed drooping hand** for `soh`, a **flat horizontal palm-down hand** for `ray`, and an **open vertical hand facing his chest** for `lah`.
+    (a) Identify the correct solfège syllable that each of Kwesi's three hand shapes actually represents. `(3 marks)`
+    (b) Describe the correct hand shape Kwesi should have used for **`ray`**, **`soh`** and **`lah`**. `(3 marks)`
 
-39. *[Review — Grade 7 Visual Arts: Still-Life Drawing and Tools]*
-    (a) Mention **four** shading techniques used in Grade 7 still-life drawing. `(4 marks)`
-    (b) State **two** proper care or storage habits for drawing pencils, erasers and drawing boards after studio work. `(2 marks)`
+39. A visiting adult male choir sings the same welcome hymn on the **bass clef (F-clef)** staff shown in **Figure 3(A)**.
+    (a) State which staff line the two dots of the bass clef straddle, and write the mnemonic for the five bass-staff lines from bottom to top. `(2 marks)`
+    (b) Give the exact letter name of a semibreve sitting on:
+        (i) Line 1 of the bass staff; `(1 mark)`
+        (ii) Space 2 of the bass staff; `(1 mark)`
+        (iii) Line 4 of the bass staff; `(1 mark)`
+        (iv) Space 4 of the bass staff. `(1 mark)`
 
-40. *[Review — Grade 7 Design in Nature and the Manmade Environment]*
-    (a) Explain briefly how designers learn from nature (biomimicry), and give **one** classic Grade 7 example of a manmade object inspired by nature. `(3 marks)`
-    (b) Mention **three** basic geometric shapes formed when lines enclose a flat space. `(3 marks)`
+40. Study the essential notation symbols shown in **Figure 3(B)**. Your school music teacher hands you a four-bar sight-singing sheet containing a `#` sign before `F`, a natural sign before the next `F`, a single vertical line between bars, and a thin-plus-thick vertical line at the very end.
+    (a) Explain what the **`#` sign** and the **natural sign** instruct the choir to do on those two `F` notes. `(2 marks)`
+    (b) State the exact name and function of the single vertical line and the thin-plus-thick vertical line. `(2 marks)`
+    (c) Explain briefly why a **semibreve** has no stem whereas a **minim** and a **crotchet** follow the middle-line stem rule. `(2 marks)`
 
 ---
 
@@ -510,13 +520,13 @@ On the staff provided, notate the following pitches using semibreves or whole no
 6. **B** — Proper breath control regulates airflow so a singer maintains a steady, clear voice in pitch.
 7. **C** — The treble clef is also called the G-clef because its inner curl circles the second line (`G`).
 8. **B** — The bass clef is also called the F-clef because its two dots sit on either side of the fourth line (`F`).
-9. **C** — **Sign X** in Figure 2(B) shows a flat horizontal hand with palm facing down, which represents **`Mi` (`me`)**.
+9. **D** — **Sign Y** in Figure 2(B) shows a closed fist with the thumb pointing sharply downward, which represents **`Fa` (`fah`)**.
 10. **B** — Figure 2(A) illustrates John Curwen's hand symbols climbing in pitch from low `doh` to upper `doh'`.
 11. **C** — Counted from bottom to top, the five lines of the treble staff are **`E, G, B, D, F`** (*Every Good Boy Deserves Fruit*).
 12. **D** — The treble clef signifies **high-pitched notes** (II) and **line notes `E, G, B, D, F`** (IV); statement III is false because `A, C, E, G` are bass-staff spaces, whereas treble spaces spell `F, A, C, E`.
 13. **D** — The ascending F major scale is `F – G – A – B-flat – C – D – E – F`, making **`E`** the 7th degree.
-14. **B** — Applying `T – T – S` from `A-flat` gives `A-flat` (1st) → `B-flat` (2nd) → `C` (3rd) → **`D-flat`** (4th degree).
-15. **C** — `[Review]` Repeating or arranging lines to guide the viewer's eye and suggest visual movement achieves the principle of **rhythm**.
+14. **B** — In G major (`Figure 4(B)`), **`F`** must be raised to **`F-sharp`** so that the step from the 7th degree (`F-sharp`) to the 8th degree (`G`) is a semitone.
+15. **C** — On the treble staff, **`A`** sits in **Space 2** (`F–A–C–E`), whereas `E` (Line 1), `G` (Line 2) and `D` (Line 4) all sit on lines.
 
 ---
 
@@ -533,12 +543,12 @@ On the staff provided, notate the following pitches using semibreves or whole no
     **(b)** **Sign Y (`fah`)** points its thumb downward because it sits a semitone above `me` and pulls naturally downward to `me` `(1 mark)`, whereas **Sign Z (`te`)** points its index finger upward because it is the leading note sitting a semitone below `doh'` and pulls strongly upward to resolve onto `doh'` `(1 mark)`. `(2 marks)`
     **(c)** Low `doh` is held at **waist (belly) level** `(1 mark)`; upper `doh'` is held at **forehead level** `(1 mark)`. `(2 marks)`
 
-18. *(Open hollow oval noteheads with no stems, preceded by the named clef)*
-    **(a)** Treble clef drawn `(1 mark)` + semibreve on **Line 5 (top line)** (`F`) `(1 mark)`. `(2 marks)`
-    **(b)** Treble clef drawn `(1 mark)` + semibreve in **Space 3** from the bottom (`C`) `(1 mark)`. `(2 marks)`
-    **(c)** Bass clef drawn with dots straddling Line 4 `(1 mark)` + semibreve in **Space 2** from the bottom (`C`) `(1 mark)`. `(2 marks)`
+18. *(Open hollow oval noteheads with no stems, preceded by the named clef — check against Figure 1(B) & Figure 3(A))*
+    **(a)** Treble clef drawn `(1 mark)` + semibreve on **Line 2** (`G`) `(1 mark)`. `(2 marks)`
+    **(b)** Treble clef drawn `(1 mark)` + semibreve cleanly inside **Space 4** from the bottom (`E`) `(1 mark)`. `(2 marks)`
+    **(c)** Bass clef drawn with dots straddling Line 4 `(1 mark)` + semibreve on **Line 4** (`F`) `(1 mark)`. `(2 marks)`
 
-19. *(Treble clef at start of staff; hollow noteheads with stems — minims)*
+19. *(Treble clef at start of staff; hollow noteheads with stems — minims; verify visually against **Figure 3(C)**)*
     **(a)** `E` (Line 1, stem up on right), `C` (Space 3, stem down on left), `G` (Line 2, stem up on right). `(2 marks)`
     **(b)** `B` (Line 3, stem down on left), `A` (Space 2, stem up on right), `D` (Line 4, stem down on left). `(2 marks)`
     **(c)** `A` (Space 2, stem up on right), `G` (Line 2, stem up on right), `F` (Space 1, stem up on right — or Line 5, stem down on left). `(2 marks)`
@@ -569,11 +579,11 @@ On the staff provided, notate the following pitches using semibreves or whole no
     **(b)** (i) Treble clef = **G-clef** `(1 mark)`; (ii) Bass clef = **F-clef** `(1 mark)`. `(2 marks)`
     **(c)** Any three treble-staff voices or instruments (`1 mark each = 3 marks`): soprano voice, alto voice, children's choir, *atenteben*, recorder, flute, violin, trumpet, clarinet, right hand of keyboard/piano.
 
-25. **(a)** A scale is an orderly sequence of musical notes arranged in ascending or descending order of pitch following a fixed pattern of tones and semitones, forming the basis for melody and harmony. `(3 marks — sequence of notes 1, ascending/descending order 1, fixed tone/semitone pattern or foundation for melody/harmony 1)`
-    **(b)**
-    - (i) **Tone (whole step):** a full pitch step equal to two semitones (e.g. `C` to `D`). `(1 mark)`
-    - (ii) **Semitone (half step):** the smallest pitch step between two adjacent notes (e.g. `E` to `F` or `B` to `C`). `(1 mark)`
-    - (iii) **Octave:** the pitch interval between a starting note (`1st` degree) and the next note of the same letter name (`8th` degree) higher or lower. `(1 mark)`
+25. **(a)**
+    - (i) **Tonic:** the first (1st) and home note of a scale (`doh`), which gives the scale its key name `(1 mark)`.
+    - (ii) **Scale degree:** the numbered step (`1st` to `7th`) of each pitch inside a scale `(1 mark)`.
+    - (iii) **Octave:** the pitch interval between a starting note (`1st` degree) and the next note sharing the same letter name (`8th` degree) higher or lower `(1 mark)`. `(3 marks)`
+    **(b)** A **tone (whole step)** is a full pitch step equal to two semitones `(1 mark)`; a **semitone (half step)** is the smallest pitch step between two adjacent notes `(1 mark)`. In every ascending major scale, semitones occur between the **3rd–4th degrees** and **7th–8th degrees** `(1 mark)`. `(3 marks)`
 
 26. **(a)** An ascending scale moves upward step by step from low pitch (`doh`) to high pitch (`doh'`), whereas a descending scale moves downward step by step from high pitch (`doh'`) back to low pitch (`doh`). `(2 marks)`
     **(b)** A tone (whole step) is a full pitch distance equal to two semitones (five occur in a major scale), whereas a semitone (half step) is the smallest distance between two adjacent notes (two occur in a major scale, between degrees 3–4 and 7–8). `(2 marks)`
@@ -596,23 +606,22 @@ On the staff provided, notate the following pitches using semibreves or whole no
 29. **(a)** A **sharp (`#`)** raises a note's pitch by one semitone, whereas a **flat (`b`)** lowers a note's pitch by one semitone. `(2 marks)`
     **(b)** A **ledger line** is a short horizontal line added above or below the staff to hold notes outside the five lines, whereas a **bar line** is a vertical line drawn across the staff to divide music into equal bars (measures). `(2 marks)`
 
-30. `[Review]`
-    **(a)** **Elements of design** are the basic visual building blocks used to create a work (dots, lines, shapes, texture, colour, form, value), whereas **principles of design** are the rules or ways those elements are organised to make a pleasing composition (balance, rhythm, repetition, unity, variety, contrast, proportion). `(2 marks)`
+30. **(a)** The **G major** key signature has **one sharp (`F-sharp`)** placed on **Line 5 (top line)** of the treble staff (`Figure 4(B)`), whereas the **F major** key signature has **one flat (`B-flat`)** placed on **Line 3 (middle line)** (`Figure 4(A)`). `(2 marks)`
     **(b)** Classification (`½ mark each × 6 = 3 marks`):
-    - **Elements of Design:** *dot, line, shape*
-    - **Principles of Design:** *balance, rhythm, repetition*
+    - **Line Notes:** `E (Line 1)`, `B (Line 3)`, `D (Line 4)`
+    - **Space Notes:** `F (Space 1)`, `A (Space 2)`, `C (Space 3)`
 
-31. **(a)** Constructing **F major ascending without a key signature** on the treble staff `(6 marks)`:
+31. **(a)** Constructing **F major ascending without a key signature** on the treble staff *(compare with Figure 4(A))* `(6 marks)`:
     - Draw a neat **treble clef (G-clef)** curling on Line 2 `(1 mark)`.
     - Place **no flat** in the key signature; instead place a **flat accidental directly in front of `B` on Line 3** `(1 mark)`.
     - Draw eight ascending **semibreves (whole notes)** in exact order and staff positions: `F` (Space 1), `G` (Line 2), `A` (Space 2), **`B-flat`** (Line 3), `C` (Space 3), `D` (Line 4), `E` (Space 4), `F` (Line 5), ending with a double bar line `(4 marks — correct eight notes in order 2, exact staff placements F4–F5 2)`.
     **(b)** In every major scale, the step between the **3rd and 4th degrees** must be a **semitone (`S`)**; between `A` (3rd) and `B natural` is a full tone, so `B` must be lowered by a semitone to **`B-flat`** to create the required semitone `A – B-flat` (and a whole tone `B-flat – C` from 4th to 5th). `(2 marks)`
 
-32. **(a)** Step-by-step construction of **F major ascending with key signature** `(5 marks)`:
-    1. Draw a clear **treble clef (G-clef)** at the beginning of the five-line staff `(1 mark)`.
-    2. Write **one flat (`B-flat`)** on **Line 3** immediately after the treble clef as the key signature `(1 mark)`.
-    3. Place eight hollow **semibreves (whole notes)** ascending stepwise from `F` (Space 1) through `G` (Line 2), `A` (Space 2), `B` (Line 3), `C` (Space 3), `D` (Line 4), `E` (Space 4) up to `F` (Line 5), closing with a double bar line `(3 marks — ascending order 1, correct staff positions 2)`.
-    **(b)** In G major, **`F-sharp`** sits on **Line 5 (top line)** of the treble staff `(1 mark)`. Ascending G major scale: **`G – A – B – C – D – E – F-sharp – G`** `(2 marks)`. `(3 marks)`
+32. **(a)** Step-by-step construction of **G major ascending with key signature** *(verify against **Figure 4(B)**)* `(5 marks)`:
+    1. Draw a clear **treble clef (G-clef)** curling around Line 2 at the beginning of the five-line staff `(1 mark)`.
+    2. Write **one sharp (`F-sharp`)** on **Line 5 (top line)** immediately after the treble clef as the key signature `(1 mark)`.
+    3. Place eight hollow **semibreves (whole notes)** ascending stepwise from `G` (Line 2) through `A` (Space 2), `B` (Line 3), `C` (Space 3), `D` (Line 4), `E` (Space 4), `F` (Line 5, sharpened by key signature) up to `G'` (space above Line 5), closing with a double bar line `(3 marks — ascending order 1, correct staff positions 2)`.
+    **(b)** In F major (`Figure 4(A)`), **`B-flat`** sits on **Line 3 (middle line)** of the treble staff `(1 mark)`. Descending F major scale: **`F – E – D – C – B-flat – A – G – F`** `(2 marks)`. `(3 marks)`
 
 33. Five sequential steps (`1 mark each = 5 marks`):
     1. Stand tall with relaxed shoulders and take a calm, deep breath for steady breath control.
@@ -628,13 +637,12 @@ On the staff provided, notate the following pitches using semibreves or whole no
     - (iii) **Natural sign** — cancels an earlier sharp or flat and restores the note to its natural pitch `(1 mark)`. `(3 marks)`
     **(c)** Rule: notes **below Line 3** have stems pointing **upward on the right**, whereas notes **on or above Line 3** have stems pointing **downward on the left** `(1 mark)`. Therefore, a crotchet on the **4th line** has its stem drawn **downward and on the left** of the notehead `(1 mark)`. `(2 marks)`
 
-35. `[Review]`
-    **(a)** First four stages of the Grade 7 design process in order (`1 mark each = 4 marks`):
-    1. **Define** (identify the problem)
-    2. **Brief** (write the design brief)
-    3. **Research** (investigate and gather information)
-    4. **Ideation** (generate and sketch possible ideas)
-    **(b)** Testing a prototype allows the designer to check whether the solution actually works safely and effectively, spot flaws early, and refine the design before spending time and materials on final production. `(2 marks)`
+35. **(a)** Four sequential steps to construct **C major ascending** on the treble staff (`1 mark each = 4 marks`):
+    1. Draw a neat **treble clef (G-clef)** curling around Line 2 (with no sharps or flats in the key signature).
+    2. Draw a short **ledger line below Line 1** and place Middle **`C`** as a hollow semibreve centred on it.
+    3. Step alternately space–line upward through `D` (below Line 1), `E` (Line 1), `F` (Space 1), `G` (Line 2), `A` (Space 2), `B` (Line 3) to upper **`C'`** (Space 3).
+    4. Verify the semitone pairs (`E–F` and `B–C'`) and close the staff with a **double bar line**.
+    **(b)** Checking upper `doh'` against a keyboard or *atenteben* confirms the choir has not slipped sharp or flat while climbing, so the descending scale returns accurately onto the exact starting tonic (`doh`). `(2 marks)`
 
 36. **(a)** Eight ascending notes of C major with solfège (`3 marks` for all 8 pairs correctly matched): `C (doh) – D (ray) – E (me) – F (fah) – G (soh) – A (lah) – B (te) – C' (doh')`. Two semitone pairs: **`E – F` (`me – fah`, degrees 3–4)** `(1 mark)` and **`B – C'` (`te – doh'`, degrees 7–8)** `(1 mark)`. `(5 marks)`
     **(b)** Hand shape and body level (`1 mark` shape + `1 mark` level per note = `6 marks`):
@@ -650,17 +658,22 @@ On the staff provided, notate the following pitches using semibreves or whole no
     **(b)** Matching solfège in C major: **`me (m) – fah (f) – soh (s) – doh' (d')`** (`½ mark each = 2 marks`).
     **(c)** Because the treble staff (G-clef) is designed for **higher-pitched voices** (children's, soprano and alto voices), which match the comfortable singing range of most JHS learners, whereas the bass staff is for deep adult male voices. `(2 marks)`
 
-38. `[Review]`
-    **(a)** **Formal balance** (or *symmetrical balance*). `(2 marks)`
-    **(b)** Any two other types of balance (`1 mark each = 2 marks`): **informal (asymmetrical) balance** and **radial balance**.
-    **(c)** Repeating lines, shapes or colours at regular intervals leads the eye smoothly across an artwork to create visual rhythm, just as repeating steady beats and rising steps creates rhythmic flow in a musical scale exercise. `(2 marks)`
+38. **(a)** Actual syllables represented by Kwesi's three shapes (`1 mark each = 3 marks`):
+    - Relaxed drooping hand = **`lah (l)`**
+    - Flat horizontal palm-down hand = **`me (m)`**
+    - Open vertical hand facing chest = **`soh (s)`**
+    **(b)** Correct hand shapes Kwesi should have shown (`1 mark each = 3 marks`):
+    - **`ray`:** flat hand angled **upward at `45°`**
+    - **`soh`:** open flat hand held **vertically** with palm facing the chest and thumb up
+    - **`lah`:** relaxed **drooping hand** with wrist arched and fingers hanging softly down.
 
-39. `[Review]`
-    **(a)** Any four shading techniques (`1 mark each = 4 marks`): **hatching**, **cross-hatching**, **smoothing (blending/smudging)**, **mass shading**, **stippling (pointillism)**.
-    **(b)** Any two care/storage practices (`1 mark each = 2 marks`):
-    - Sharpen pencils safely away from the body and store them in a pencil case or box to protect the lead tips from breaking.
-    - Wipe erasers and drawing boards clean after use and store boards flat in a dry cabinet away from moisture and direct heat.
+39. **(a)** The two dots straddle **Line 4 (`F`)** from the bottom `(1 mark)`. Mnemonic for bass lines (`G – B – D – F – A`): **Good Boys Deserve Fruit Always** `(1 mark)`. `(2 marks)`
+    **(b)** Bass-staff pitch letters (`1 mark each = 4 marks`):
+    - (i) Line 1 = **`G`**
+    - (ii) Space 2 = **`C`**
+    - (iii) Line 4 = **`F`**
+    - (iv) Space 4 = **`G`**
 
-40. `[Review]`
-    **(a)** Designers observe how plants, animals and natural structures solve problems efficiently and adapt those principles into manmade inventions `(1 mark)`. Any one classic Grade 7 example explained `(2 marks)`: e.g. the **kingfisher's streamlined beak** inspired the nose of the **Shinkansen Bullet Train** in Japan to reduce air resistance and noise; OR the **termite mound (anthill)** inspired the passive cooling vents of the **Eastgate Building in Zimbabwe**. `(3 marks)`
-    **(b)** Any three basic shapes (`1 mark each = 3 marks`): **circle**, **triangle**, **square**, **rectangle**, **oval**, **pentagon**, **hexagon**.
+40. **(a)** The **`#` (sharp) sign** instructs the choir to **raise `F` by one semitone (`F-sharp`)** `(1 mark)`, while the **natural sign (`♮`)** cancels the sharp and restores the next `F` to its **natural pitch** `(1 mark)`. `(2 marks)`
+    **(b)** Single vertical line = **Bar line** (divides music into equal bars/measures) `(1 mark)`; thin-plus-thick vertical line = **Double bar line** (marks the official end of the scale or piece) `(1 mark)`. `(2 marks)`
+    **(c)** A **semibreve (whole note)** is written simply as a hollow oval notehead with no stem (`4` beats), whereas **minims** and **crotchets** carry vertical stems that must turn up-right below Line 3 and down-left on or above Line 3 so stems stay neatly inside the staff (`Figure 3(C)`). `(2 marks)`

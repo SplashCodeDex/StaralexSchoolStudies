@@ -1,0 +1,161 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth]
+
+\newcommand{\wholenote}[3][cadInk]{%
+    \fill[white] (#2, #3) ellipse (0.155 and 0.10);
+    \draw[line width=1.25pt, #1] (#2, #3) ellipse (0.155 and 0.10);
+}
+\newcommand{\drawTreble}[2]{%
+    \begin{scope}[shift={(#1, #2+0.28)}, scale=0.78]
+        \draw[line width=1.4pt, cadInk, line cap=round, line join=round]
+            (0.05, -0.02)
+            .. controls (0.24, 0.02) and (0.28, 0.25) .. (0.04, 0.34)
+            .. controls (-0.24, 0.42) and (-0.36, 0.14) .. (-0.28, -0.10)
+            .. controls (-0.18, -0.34) and (0.24, -0.36) .. (0.34, -0.08)
+            .. controls (0.44, 0.24) and (0.14, 0.62) .. (-0.06, 0.92)
+            .. controls (-0.20, 1.14) and (-0.14, 1.42) .. (0.02, 1.46)
+            .. controls (0.16, 1.48) and (0.20, 1.18) .. (0.04, 0.88)
+            -- (-0.06, -0.64)
+            .. controls (-0.09, -0.78) and (-0.24, -0.82) .. (-0.28, -0.70);
+        \fill[cadInk] (-0.27, -0.68) circle (0.072);
+    \end{scope}
+}
+
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 8.75)
+    {C Major Primary Triads (I, IV, V) and the Four Hornbostel--Sachs African Instrument Families};
+
+% =================== PANEL A (TOP): STACKED PRIMARY TRIADS I, IV, V ON TREBLE STAFF ===================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 4.95) rectangle (16.40, 8.35);
+\fill[cadBlue, rounded corners=3pt] (0, 7.82) rectangle (16.40, 8.35);
+\fill[cadBlue] (0, 7.82) rectangle (16.40, 7.98);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 8.08)
+    {(A) Root-Position Primary Triads Accompanying ``Save Our Rivers'' (C Major --- Treble Staff, Exercise Q20)};
+
+\begin{scope}[shift={(0.55, 6.08)}]
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.6pt, cadInk!85] (0, \k*0.28) -- (15.30, \k*0.28);}
+    \draw[line width=0.85pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.8pt] (5.55, 0) -- (5.55, 1.12);
+    \draw[line width=0.8pt] (10.45, 0) -- (10.45, 1.12);
+    \draw[line width=0.7pt] (15.18, 0) -- (15.18, 1.12);
+    \draw[line width=2.0pt] (15.30, 0) -- (15.30, 1.12);
+    \drawTreble{0.55}{0}
+
+    % Chord I: C4-E4-G4
+    \draw[line width=0.8pt, cadInk] (3.00, -0.28) -- (3.60, -0.28);
+    \wholenote[cadBlue]{3.30}{-0.28}
+    \wholenote[cadBlue]{3.30}{0.00}
+    \wholenote[cadBlue]{3.30}{0.28}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (3.30, 1.44) {Chord I (Tonic --- C Major)};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (3.30, -0.62) {C -- E -- G \quad (\textit{d -- m -- s})};
+    \node[font=\sffamily\tiny, text=cadMuted] at (3.30, -0.88) {Ledger C4 + Line 1 + Line 2 (line--line--line)};
+
+    % Chord IV: F4-A4-C5
+    \wholenote[cadTeal]{8.00}{0.14}
+    \wholenote[cadTeal]{8.00}{0.42}
+    \wholenote[cadTeal]{8.00}{0.70}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (8.00, 1.44) {Chord IV (Subdominant --- F Major)};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (8.00, -0.62) {F -- A -- C \quad (\textit{f -- l -- d'})};
+    \node[font=\sffamily\tiny, text=cadMuted] at (8.00, -0.88) {Space 1 + Space 2 + Space 3 (space--space--space)};
+
+    % Chord V: G4-B4-D5
+    \wholenote[cadRed]{12.85}{0.28}
+    \wholenote[cadRed]{12.85}{0.56}
+    \wholenote[cadRed]{12.85}{0.84}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadRed] at (12.85, 1.44) {Chord V (Dominant --- G Major)};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (12.85, -0.62) {G -- B -- D \quad (\textit{s -- t -- r'})};
+    \node[font=\sffamily\tiny, text=cadMuted] at (12.85, -0.88) {Line 2 + Line 3 + Line 4 (line--line--line)};
+\end{scope}
+
+% =================== PANEL B (BOTTOM): 4 HORNBOSTEL-SACHS AFRICAN INSTRUMENT FAMILIES ===================
+\draw[rounded corners=4pt, draw=cadInk!55, fill=cadPanel, line width=0.9pt] (0, 0) rectangle (16.40, 4.62);
+\fill[cadInk!88, rounded corners=3pt] (0, 4.08) rectangle (16.40, 4.62);
+\fill[cadInk!88] (0, 4.08) rectangle (16.40, 4.24);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 4.35)
+    {(B) Four Hornbostel--Sachs Instrument Families Used in Topical African Music (How Sound Is Produced)};
+
+% 4 cards: width 3.80, gap 0.25 -> x = 0.22, 4.27, 8.32, 12.37
+% Card 1: Idiophones
+\draw[rounded corners=4pt, fill=cadBlueSoft, draw=cadBlue, line width=0.85pt] (0.22, 0.24) rectangle (4.02, 3.88);
+\node[font=\sffamily\footnotesize\bfseries, text=cadBlue] at (2.12, 3.60) {1. IDIOPHONES};
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (2.12, 3.36) {Solid body vibrates (struck/shaken)};
+% Stylized Gankogui double iron bell icon
+\begin{scope}[shift={(2.12, 2.52)}]
+    \draw[line width=1.2pt, cadBlue, fill=white] (-0.52, -0.24) -- (-0.34, 0.36) -- (-0.16, 0.36) -- (-0.04, -0.24) -- cycle;
+    \draw[line width=1.2pt, cadBlue, fill=white] (0.04, -0.14) -- (0.16, 0.32) -- (0.30, 0.32) -- (0.42, -0.14) -- cycle;
+    \draw[line width=1.4pt, cadBlue] (-0.25, 0.36) -- (-0.25, 0.56) -- (0.23, 0.56) -- (0.23, 0.32);
+    \draw[line width=1.4pt, cadAmber] (-0.82, -0.02) -- (0.52, 0.14);
+\end{scope}
+\node[font=\sffamily\scriptsize, text=cadInk, align=center, text width=3.55cm] at (2.12, 1.38) {%
+    \textbf{Examples:} \textit{Gankogui} bell, \textit{Axatse} rattle, \textit{Firikiwa}, \textit{Gyil} xylophone, \textit{Mbira}.\\[3pt]
+    \textbf{Role:} Locks the unchanging bell timeline \& groove.
+};
+
+% Card 2: Membranophones
+\draw[rounded corners=4pt, fill=cadRedSoft, draw=cadRed, line width=0.85pt] (4.27, 0.24) rectangle (8.07, 3.88);
+\node[font=\sffamily\footnotesize\bfseries, text=cadRed] at (6.17, 3.60) {2. MEMBRANOPHONES};
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (6.17, 3.36) {Stretched animal skin vibrates};
+% Stylized Atumpan / Kpanlogo drum icon
+\begin{scope}[shift={(6.17, 2.52)}]
+    \draw[line width=1.2pt, cadRed, fill=white] (-0.38, 0.38) .. controls (-0.48, 0.05) and (-0.26, -0.12) .. (-0.22, -0.36) -- (0.22, -0.36) .. controls (0.26, -0.12) and (0.48, 0.05) .. (0.38, 0.38) -- cycle;
+    \draw[line width=1.1pt, cadRed, fill=cadAmberSoft] (0, 0.38) ellipse (0.38 and 0.12);
+    \draw[line width=0.8pt, cadRed] (-0.34, 0.30) -- (-0.26, 0.06) (-0.14, 0.26) -- (-0.12, 0.04) (0.14, 0.26) -- (0.12, 0.04) (0.34, 0.30) -- (0.26, 0.06);
+\end{scope}
+\node[font=\sffamily\scriptsize, text=cadInk, align=center, text width=3.55cm] at (6.17, 1.38) {%
+    \textbf{Examples:} \textit{Atumpan}, \textit{Kpanlogo}, \textit{Donno} (hourglass), \textit{D\`und\'un}.\\[3pt]
+    \textbf{Role:} Drives dance rhythms, cues breaks \& speech tones.
+};
+
+% Card 3: Chordophones
+\draw[rounded corners=4pt, fill=cadAmberSoft, draw=cadAmber, line width=0.85pt] (8.32, 0.24) rectangle (12.12, 3.88);
+\node[font=\sffamily\footnotesize\bfseries, text=cadAmber] at (10.22, 3.60) {3. CHORDOPHONES};
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (10.22, 3.36) {Plucked or bowed strings vibrate};
+% Stylized Seperewa harp-lute icon
+\begin{scope}[shift={(10.22, 2.52)}]
+    \draw[line width=1.2pt, cadAmber, fill=white] (-0.24, -0.12) circle (0.30);
+    \draw[line width=1.6pt, cadAmber] (-0.14, 0.14) -- (0.42, 0.56);
+    \draw[line width=0.75pt, cadInk] (-0.10, -0.12) -- (0.36, 0.50);
+    \draw[line width=0.75pt, cadInk] (-0.18, -0.06) -- (0.26, 0.42);
+    \draw[line width=0.75pt, cadInk] (-0.26, 0.02) -- (0.14, 0.34);
+    \draw[line width=0.75pt, cadInk] (-0.32, 0.08) -- (0.04, 0.26);
+\end{scope}
+\node[font=\sffamily\scriptsize, text=cadInk, align=center, text width=3.55cm] at (10.22, 1.38) {%
+    \textbf{Examples:} \textit{Seperewa} harp-lute, \textit{Kora}, acoustic/bass guitar.\\[3pt]
+    \textbf{Role:} Carries chord ostinatos (\textit{I--vi--IV--V}) \& arpeggios.
+};
+
+% Card 4: Aerophones
+\draw[rounded corners=4pt, fill=cadTealSoft, draw=cadTeal, line width=0.85pt] (12.37, 0.24) rectangle (16.17, 3.88);
+\node[font=\sffamily\footnotesize\bfseries, text=cadTeal] at (14.27, 3.60) {4. AEROPHONES};
+\node[font=\sffamily\tiny\bfseries, text=cadMuted] at (14.27, 3.36) {Vibrating air column inside tube};
+% Stylized Atenteben bamboo flute icon
+\begin{scope}[shift={(14.27, 2.52)}]
+    \draw[line width=1.2pt, cadTeal, fill=white, rotate around={28:(0,0.08)}] (-0.85, 0.00) rectangle (0.85, 0.16);
+    \foreach \hx in {-0.40, -0.18, 0.04, 0.26, 0.48} {
+        \fill[cadTeal, rotate around={28:(0,0.08)}] (\hx, 0.08) circle (0.042);
+    }
+    \draw[->, cadTeal, line width=0.8pt] (-1.05, -0.25) -- (-0.82, -0.15);
+\end{scope}
+\node[font=\sffamily\scriptsize, text=cadInk, align=center, text width=3.55cm] at (14.27, 1.38) {%
+    \textbf{Examples:} \textit{Atenteben} bamboo flute, \textit{Mmensuon} horns, recorder.\\[3pt]
+    \textbf{Role:} Plays expressive melodies, intros \& vocal counter-lines.
+};
+
+\end{tikzpicture}
+\end{document}

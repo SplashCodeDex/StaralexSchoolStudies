@@ -44,10 +44,10 @@ Ans.
 
 | Tempo | Beat (Pulse) | Dynamics |
 | :--- | :--- | :--- |
-| Refers to **how fast or slow** the beats move (`Largo`, `Andante`, `Allegro`, `Presto`). | Refers to the **regular underlying throb** itself, regardless of speed. | Refers to **how soft or loud** the music sounds (`piano`, `forte`, `crescendo`, `diminuendo`). |
-| Measured in **Beats Per Minute (BPM)**. | Organised into bars by time signatures (`2/4`, `3/4`, `4/4`). | Shown by volume markings (`p`, `mp`, `mf`, `f`). |
+| Refers to **how fast or slow** the beats move (`Largo`, `Andante`, `Allegro`, `Presto`). | Refers to the **regular underlying throb** itself, regardless of speed. | Refers to **how soft or loud** the music sounds: **`piano` (`p`) = soft/quiet**, **`forte` (`f`) = loud**, **`crescendo` = gradually louder**, **`diminuendo` = gradually softer**. |
+| Measured in **Beats Per Minute (BPM)**. | Organised into bars by time signatures (`2/4`, `3/4`, `4/4`). | Shown by volume markings (`p`, `mp`, `mf`, `f`, `cresc.`, `dim.`). |
 
-The difference is that **tempo** governs the speed of the steady beat, whereas **dynamics** governs the loudness or softness of the sound.
+The difference is that **tempo** governs the speed of the steady beat, whereas **dynamics** governs the loudness or softness of the sound (so take care in BECE never to confuse **`piano` = soft** with a slow tempo!).
 
 Q3. Why are tempo markings in sheet music written mainly in Italian?
 Ans. During the Renaissance and Baroque periods (1600s–1700s), Italian composers led the development of modern staff notation and printed scores, so Italian terms became the shared international language understood by musicians in Ghana and around the world.
@@ -129,10 +129,10 @@ Ans.
 
 The difference is that *Allegro* is fast and lively whereas *Largo* is very slow and broad, and *Allegretto* is slightly slower and lighter than *Allegro*.
 
-Q14. State the procedural steps for a school choir or ensemble to execute gradual tempo changes smoothly during rehearsal.
+Q14. State the procedural steps and live cues a school choir conductor or master drummer uses to execute gradual tempo changes smoothly during rehearsal.
 Ans.
-1. Establish the opening pulse clearly using a metronome or the conductor's silent count-in (for example, `Andante` at `84 BPM`).
-2. Keep eyes fixed on the conductor's baton or the master drummer's cue as you approach a marked change (`poco a poco accel.` or `rit.`).
+1. Establish the opening pulse clearly using a metronome or the conductor's silent/vocal count-in (for example, `Andante` at `84 BPM`).
+2. Keep eyes fixed on the conductor's changing hand/baton speed, eye contact and body posture — or listen to the master drummer (*atumpan* / lead drum) altering the rhythmic cue — as you approach a marked change (`poco a poco accel.` or `rit.`).
 3. Adjust the spacing of each beat smoothly bit by bit rather than jumping abruptly to a new speed.
 4. Watch for the conductor's decisive downbeat at **`a tempo`** so every singer and instrumentalist snaps back together onto the exact original speed.
 
@@ -260,8 +260,8 @@ State the meaning of the following Italian terms:
 
 ### Section 2 — Paper 1: Functions, Occasions and Ghanaian Cultural Contexts *(5 × 1 = 5 marks)*
 
-6. *(bank, BECE 2025)* A composer is writing a song for the school choir. Which tempo marking should be used to mark portions to be performed in a lively and fast pace?
-   A. Largo        B. Andante        C. Allegro        D. Moderato
+6. Which Italian tempo marking is most appropriate for a solemn, dignified royal funeral dirge performed at around `50 BPM`?
+   A. Allegro        B. Presto        C. Largo        D. Moderato
 
 7. *(bank, Mock 2026)* Akos is to create a song with a fast tempo. Which tempo marking should she use?
    A. Largo        B. Allegro        C. Adagio        D. Moderato
@@ -291,8 +291,8 @@ State the meaning of the following Italian terms:
 14. *(bank, BECE 2026) [Review — Grade 7 Music]* The 7th degree of the F major scale is
     A. B.        B. C.        C. D.        D. E.
 
-15. *(bank, Mock 2024) [Review — Grade 8 Visual Arts]* Which weaving technique creates diagonal patterns by passing the weft thread over and under multiple warp threads?
-    A. Twill weave        B. Plain weave        C. Satin weave        D. Brocade weaving
+15. *[Review — Grade 7 Music]* Which of the following are the four space notes of the treble clef staff counted from bottom to top?
+    A. `E, G, B, D`        B. `F, A, C, E`        C. `A, C, E, G`        D. `G, B, D, F`
 
 ---
 
@@ -331,19 +331,19 @@ State the meaning of the following Italian terms:
 
 ### Section 5 — Paper 2: Structured Theory — Definitions and Enumerated Lists *(5 Questions)*
 
-21. *(bank, BECE 2025)* State the meaning of each of the following five Italian musical terms:
-    (i) **Presto**; `(2 marks)`
-    (ii) **Allegretto**; `(2 marks)`
-    (iii) **Andante**; `(2 marks)`
-    (iv) **Mezzo**; `(2 marks)`
-    (v) **A cappella**. `(2 marks)`
+21. State the exact musical meaning (and approximate BPM where applicable) of each of the following five Italian tempo terms:
+    (i) **Grave**; `(2 marks)`
+    (ii) **Largo**; `(2 marks)`
+    (iii) **Adagio**; `(2 marks)`
+    (iv) **Moderato**; `(2 marks)`
+    (v) **A tempo**. `(2 marks)`
 
-22. *(bank, BECE 2024 WAEC)*
-    (a) State the meaning of the following Italian musical terms:
-        (i) **Presto**; `(1 mark)`
-        (ii) **Allegro**; `(1 mark)`
-        (iii) **Piano**. `(1 mark)`
-    (b) Identify which two terms in (a) describe **tempo** and which one describes **dynamics**. `(2 marks)`
+22. (a) State the musical meaning of each of the following four Italian terms:
+        (i) **Accelerando**; `(1 mark)`
+        (ii) **Ritardando**; `(1 mark)`
+        (iii) **Forte**; `(1 mark)`
+        (iv) **Piano**. `(1 mark)`
+    (b) Classify the four terms in (a) into **Tempo-Change Markings** and **Dynamic Markings**. `(2 marks)`
 
 23. (a) Define **tempo** in music. `(2 marks)`
     (b) State **two** reasons why musicians around the world use Italian words for tempo markings. `(2 marks)`
@@ -384,9 +384,9 @@ State the meaning of the following Italian terms:
 | ……… | `Andante / Moderato` | Dignified, steady, orderly | ……… |
 | Fast | ……… | ……… | *Kpanlogo* dance at a wedding or festival |
 
-30. *(bank, Mock 2024) [Review — Grade 8 Design: Texture and Colour]*
-    (a) Differentiate between **actual (tactile) texture** and **visual (simulated) texture** in design. `(2 marks)`
-    (b) Explain briefly how **texture** and **colour** interact with each other to convey visual and tactile quality in an artwork. `(3 marks)`
+30. *[Review — Grade 7 Music: Scales and Clefs]*
+    (a) Differentiate between the **treble clef (G-clef)** and the **bass clef (F-clef)**. `(2 marks)`
+    (b) Differentiate between an **ascending scale** and a **descending scale**. `(2 marks)`
 
 ---
 
@@ -409,9 +409,9 @@ State the meaning of the following Italian terms:
     (a) State the letter names of the five lines and four spaces of the **treble clef (G-clef)** staff from bottom to top. `(2 marks)`
     (b) Name the educator who invented hand signs for singing the major scale, and describe the exact hand shapes for **`fah`** and **`te`**. `(3 marks)`
 
-35. *(bank, Mock 2024) [Review — Grade 8 Visual Arts: Observation Drawing and Printmaking]*
-    (a) State **three** reasons why **direct observation drawing** is important for a Visual Arts learner. `(3 marks)`
-    (b) Mention **three** printmaking techniques studied in Grade 8 Visual Arts. `(3 marks)`
+35. *[Review — Grade 7 Music: Major Scale Formula & Staff]*
+    (a) State the fixed tone–semitone formula of every ascending diatonic major scale, and write out the eight ascending notes of **F major** (marking its single flat accurately). `(4 marks)`
+    (b) Explain briefly why **Middle C** requires a short horizontal ledger line on the treble staff. `(2 marks)`
 
 ---
 
@@ -426,14 +426,14 @@ State the meaning of the following Italian terms:
     (a) Explain **two** reasons why `175 BPM` (*Presto*) is unsuitable for performing the National Anthem. `(4 marks)`
     (b) Suggest a suitable Italian tempo marking and approximate BPM range for the National Anthem, and explain how Kwame can use a metronome before assembly to practise at the right pace. `(4 marks)`
 
-38. *(bank, BECE 2024) [Review — Grade 8 Visual Arts: Weaving]*
-    (a) In weaving a graduation stole with warp and weft yarns, what is the name of the woven edge toward which each newly inserted weft yarn is beaten? `(1 mark)`
-    (b) Differentiate between **warp** yarns and **weft** yarns on a loom. `(2 marks)`
-    (c) Mention **two** natural materials used for weaving in Ghana besides cotton yarn. `(2 marks)`
+38. Contrast the tempo and cultural performance style of solemn Ghanaian *Adowa* and lively *Kpanlogo* under the following headings:
+    (a) Typical tempo range and suitable Italian tempo marking; `(2 marks)`
+    (b) Characteristic body movement style; `(2 marks)`
+    (c) One traditional or community occasion where each is performed. `(2 marks)`
 
-39. *[Review — Grade 8 Design: Unity and Variety]*
-    (a) Differentiate between **unity** and **variety** as principles of design. `(2 marks)`
-    (b) State **two** ways a designer can create unity when laying out a school cultural-festival poster. `(2 marks)`
+39. *[Review — Grade 7 Music: Solfège & Curwen Hand Signs]*
+    (a) List the eight ascending solfège syllables of the major scale (`d` to `d'`) in exact order. `(2 marks)`
+    (b) Describe Rev. John Curwen's exact hand shape for **`doh`** and **`me`**. `(2 marks)`
 
 40. *[Review — Grade 7 Music: Major Scale]*
     (a) Write out the eight ascending letter names of the **C major scale** together with their matching solfège syllables. `(4 marks)`
@@ -452,7 +452,7 @@ State the meaning of the following Italian terms:
 3. **B** — **`Poco a poco`** literally means **"little by little"** (gradually), used to modify tempo or dynamic changes.
 4. **B** — **`A tempo`** instructs performers to return immediately to the **original speed** after a tempo change.
 5. **B** — **BPM** stands for **Beats Per Minute**, counting how many steady beats happen in 60 seconds.
-6. **C** — **Allegro** directs a choir to perform in a lively, bright and fast pace.
+6. **C** — **Largo** (`40–60 BPM`) is very slow, broad and solemn, making it the fitting tempo marking for a dignified royal funeral dirge at `50 BPM`.
 7. **B** — **Allegro** is the standard Italian marking for a fast tempo (*Largo* and *Adagio* are slow; *Moderato* is medium).
 8. **C** — Fast-paced music excites listeners and matches energetic movement such as **dancing at a party**.
 9. **C** — **Adowa** (an Akan royal and funeral dance) features graceful hand gestures and slow, dignified movements suited to solemn occasions.
@@ -461,7 +461,7 @@ State the meaning of the following Italian terms:
 12. **B** — From slowest to fastest, the correct order is **`Largo` (40–60) → `Andante` (74–98) → `Allegro` (116–160) → `Presto` (160–200)**.
 13. **C** — **`Piano`** is a **dynamic** marking meaning *soft*, not a tempo marking.
 14. **D** — `[Review]` The ascending F major scale is `F – G – A – B-flat – C – D – E – F`, so the 7th degree is **`E`**.
-15. **A** — `[Review]` **Twill weave** shifts the over-and-under interlacing by one thread each row to create unmistakable diagonal ribs.
+15. **B** — `[Review]` Counted from bottom to top, the four spaces of the treble clef staff spell **`F, A, C, E`**.
 
 ---
 
@@ -491,15 +491,19 @@ State the meaning of the following Italian terms:
     **(b) `Ritardando`:** Dots clearly packed close together on the left and progressively spreading further apart toward the right with a forward arrow `(2 marks)`.
     **(c) `A tempo`:** A curved return arrow leading back to evenly spaced baseline dots labelled "original speed" `(2 marks)`.
 
-21. Official BECE 2025 marking points (`2 marks each = 10 marks`):
-    - (i) **Presto:** Very fast / extremely quick (faster than *Allegro*). `(2 marks)`
-    - (ii) **Allegretto:** Moderately fast / lightly quick (slightly slower and more relaxed than *Allegro*). `(2 marks)`
-    - (iii) **Andante:** At a walking pace (moderate, flowing speed, neither slow nor fast). `(2 marks)`
-    - (iv) **Mezzo:** Medium or moderately (qualifier used before other terms such as *mezzo-forte* or *mezzo-piano*). `(2 marks)`
-    - (v) **A cappella:** In the chapel style — vocal music sung without any instrumental accompaniment. `(2 marks)`
+21. Italian tempo terms (`2 marks each = 10 marks`):
+    - (i) **Grave:** Extremely slow and solemn (`20–40 BPM`). `(2 marks)`
+    - (ii) **Largo:** Very slow, broad and solemn (`40–60 BPM`). `(2 marks)`
+    - (iii) **Adagio:** Slow, stately and expressive (`60–74 BPM`). `(2 marks)`
+    - (iv) **Moderato:** At a moderate, medium speed (`98–116 BPM`). `(2 marks)`
+    - (v) **A tempo:** Return immediately to the original speed after an earlier tempo change. `(2 marks)`
 
-22. **(a)** (i) **Presto:** very fast `(1 mark)`; (ii) **Allegro:** fast, lively and bright `(1 mark)`; (iii) **Piano:** soft / quiet `(1 mark)`. `(3 marks)`
-    **(b)** Tempo terms: **Presto** and **Allegro** `(1 mark)`; Dynamic term: **Piano** `(1 mark)`. `(2 marks)`
+22. **(a)** (`1 mark each = 4 marks`)
+    - (i) **Accelerando:** gradually getting faster;
+    - (ii) **Ritardando:** gradually getting slower;
+    - (iii) **Forte:** loud;
+    - (iv) **Piano:** soft / quiet.
+    **(b)** Tempo-change markings: **Accelerando** and **Ritardando** `(1 mark)`; Dynamic markings: **Forte** and **Piano** `(1 mark)`. `(2 marks)`
 
 23. **(a)** Tempo is the speed (how fast or slow) at which the beat of a piece of music is performed. `(2 marks)`
     **(b)** Any two reasons (`1 mark each = 2 marks`):
@@ -534,8 +538,8 @@ State the meaning of the following Italian terms:
     - Fast mood: **Joyful, lively, exciting, energetic, celebratory**
 
 30. `[Review]`
-    **(a)** **Actual (tactile) texture** is the real physical roughness or smoothness of a surface that you can feel with your fingers, whereas **visual (simulated) texture** is an illusion of roughness or smoothness created on a flat surface through drawing, shading or painting techniques. `(2 marks)`
-    **(b)** Texture affects how light reflects off or gets trapped in a surface, changing how bright, dull, warm or deep a colour appears; together, contrasting colours and varied surface textures make a flat artwork look and feel lifelike and expressive. `(3 marks — light/surface effect on colour 1, combined visual/tactile realism 2)`
+    **(a)** The **treble clef (G-clef)** fixes **high pitches** by anchoring `G` on Line 2 (`E–G–B–D–F` lines; `F–A–C–E` spaces), whereas the **bass clef (F-clef)** fixes **low pitches** by anchoring `F` on Line 4 (`G–B–D–F–A` lines; `A–C–E–G` spaces). `(2 marks)`
+    **(b)** An **ascending scale** steps upward from low pitch (`doh`) to high pitch (`doh'`), whereas a **descending scale** steps downward from high pitch (`doh'`) back to low pitch (`doh`). `(2 marks)`
 
 31. Full forms and meanings (`1 mark each = 5 marks`):
     - (i) **`BPM`**: Beats Per Minute — numerical measure of how many beats occur in one minute.
@@ -565,8 +569,8 @@ State the meaning of the following Italian terms:
     **(b)** Educator: **Rev. John Curwen** `(1 mark)`. Hand shapes: **`fah`** = closed fist with **thumb pointing downward** `(1 mark)`; **`te`** = closed fist with **index finger pointing upward** `(1 mark)`. `(3 marks)`
 
 35. `[Review]`
-    **(a)** Any three benefits of direct observation drawing (`1 mark each = 3 marks`): trains careful visual perception and hand–eye coordination, teaches accurate proportion/light/shadow/texture from real objects, builds honest craftsmanship and confidence for still-life exams.
-    **(b)** Any three Grade 8 printmaking techniques (`1 mark each = 3 marks`): **relief printing**, **direct printing**, **stencil printing**, **block printing**.
+    **(a)** Ascending major-scale formula: **`T – T – S – T – T – T – S`** `(2 marks)`. Ascending F major scale: **`F – G – A – B-flat – C – D – E – F`** `(2 marks — 8 notes in order 1, B-flat marked 1)`. `(4 marks)`
+    **(b)** Middle C sits below the lowest line (`E`, Line 1) of the treble staff, so a short horizontal **ledger line** extends the staff downward to fix its exact pitch position. `(2 marks)`
 
 36. **(a)** Two recommendations with BPM and clear reasons (`3 marks each = 6 marks`):
     - **Friday Memorial Assembly:** **`Largo` (`40–60 BPM`)** or **`Adagio` (`60–74 BPM`)** `(1 mark term + BPM)` — creates a solemn, respectful, reflective mood honouring the late headteacher `(2 marks)`.
@@ -581,14 +585,13 @@ State the meaning of the following Italian terms:
     - Learners cannot breathe comfortably or pronounce the words clearly together at such an extreme speed.
     **(b)** Suitable marking: **`Andante` (`74–98 BPM`)** or **`Moderato` (`98–108 BPM`)** `(2 marks)`. Using a metronome: Kwame sets the metronome to around `88–96 BPM`, listens to its steady clicks before starting, and practises playing the melody strictly in time with each click until his fingers lock onto that dignified tempo `(2 marks)`. `(4 marks)`
 
-38. `[Review]`
-    **(a)** The **fell** of the cloth/stole. `(1 mark)`
-    **(b)** **Warp** yarns are the strong lengthwise threads stretched tightly on the loom, whereas **weft** yarns are the crosswise threads woven over and under the warp from side to side. `(2 marks)`
-    **(c)** Any two natural weaving materials (`1 mark each = 2 marks`): **cane**, **raffia**, **reeds**, **palm fronds**, **sisal**, **bamboo strips**.
+38. **(a)** Solemn *Adowa*: **Slow** tempo (`Largo` / `Adagio`, `40–74 BPM`) `(1 mark)`; *Kpanlogo*: **Fast** tempo (`Allegro` / `Presto`, `116–200 BPM`) `(1 mark)`. `(2 marks)`
+    **(b)** Solemn *Adowa*: slow, unhurried, graceful **hand gestures** `(1 mark)`; *Kpanlogo*: brisk, **energetic rhythmic footwork** and lively body movements `(1 mark)`. `(2 marks)`
+    **(c)** Solemn *Adowa*: **funerals** or solemn royal gatherings `(1 mark)`; *Kpanlogo*: **festivals, weddings, naming ceremonies** or joyful youth celebrations `(1 mark)`. `(2 marks)`
 
 39. `[Review]`
-    **(a)** **Unity** is the feeling of harmony and wholeness where all elements of a design belong together, whereas **variety** is the deliberate introduction of differences (in colour, size, shape or texture) to add visual interest and prevent boredom. `(2 marks)`
-    **(b)** Any two ways to achieve unity (`1 mark each = 2 marks`): repeating a consistent colour scheme, using the same font/style throughout, aligning headings neatly on a grid, repeating a cultural border motif.
+    **(a)** Ascending solfège syllables: **`doh (d) – ray (r) – me (m) – fah (f) – soh (s) – lah (l) – te (t) – doh' (d')`** `(2 marks)`.
+    **(b)** **`doh`:** closed firm fist with palm facing down (waist level) `(1 mark)`; **`me`:** flat horizontal hand with fingers together and palm facing straight down (mid chest) `(1 mark)`. `(2 marks)`
 
 40. `[Review]`
     **(a)** Ascending C major scale with solfège (`½ mark each × 8 = 4 marks`): `C (doh) – D (ray) – E (me) – F (fah) – G (soh) – A (lah) – B (te) – C' (doh')`.

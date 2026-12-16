@@ -114,7 +114,7 @@ The difference is that a verse keeps the same melody with different storytelling
 - **Binary form (`AB`):** a musical work built out of **two distinct contrasting sections** (`A` and `B`), with each section normally repeated (`AA BB`).
 - **Ternary form (`ABA`):** a three-part sandwich structure in which an opening section (`A`) moves to a contrasting middle section (`B`) and then returns to repeat `A`.
 - **Verse–Chorus form:** a popular song layout alternating storytelling verses (same tune, new words) with a recurring hook chorus (same tune, same words), sometimes adding a contrasting **bridge** (`C`).
-- **Ballad:** a popular or narrative musical work that tells a dramatic story from beginning to end using emotive, expressive lyrics.
+- **Ballad:** a popular or narrative musical work that tells a dramatic story from beginning to end using emotive, expressive lyrics *(contrast with **through-composed** music, which moves continuously through new music without repeating sections, or **free fantasia**, which follows an open improvisational structure)*.
 
 ---
 
@@ -145,8 +145,15 @@ The difference is that a verse keeps the same melody with different storytelling
 | **Time Signatures** | `2/4` · `3/4` · `4/4` | Top figure = beats per bar (`2`, `3` or `4` beats); bottom `4` = each beat equals **one crotchet (quarter note)**. |
 | **Note Values (`4/4`)** | Semibreve (`4`), Minim (`2`), Crotchet (`1`), Quaver (`½`) | Crotchet = `1 beat`; Minim = `2 beats`; Semibreve = `4 beats`; two beamed Quavers = `1 beat`. |
 | **Tempo Markings** | `Largo` · `Adagio` · `Moderato` · `Allegro` | `Largo` = very slow/solemn; `Adagio` = slow; `Moderato` = moderate speed; `Allegro` = fast, lively and bright. |
-| **Dynamic Markings** | `Piano (p)` · `Forte (f)` · `Crescendo` · `Diminuendo` | `p` = soft (e.g. gentle reflection or soft clapping); `f` = loud; `cresc.` = gradually louder; `dim.` = gradually softer. |
-| **African Instruments** | **Idiophones:** *Gankogui*, *Axatse*, *Firikiwa*, *Gyil*; **Membranophones:** *Atumpan*, *Kpanlogo*, *Donno*; **Chordophones / Aerophones:** Guitar, *Seperewa*, *Atenteben* | Idiophones supply timeline bells/rattles; membranophones drive dance grooves and talking-drum cues; guitar/flute carry chord ostinatos and lyrical counter-melodies. |
+| **Dynamic Markings** | `Piano (p)` · `Mezzo forte (mf)` · `Forte (f)` · `Crescendo` · `Diminuendo` | `p` = soft (e.g. gentle reflection or soft clapping); `mf` = moderately loud; `f` = loud; `cresc.` = gradually louder; `dim.` = gradually softer. |
+| **Idiophones** *(solid body vibrates)* | *Gankogui* (iron double bell), *Axatse* (rattle), *Firikiwa*, *Gyil* (xylophone), *Mbira* | Sound comes from the **vibrating solid body itself** when struck or shaken; keeps unchanging rhythmic timelines (`bell pattern`) or ostinatos. |
+| **Membranophones** *(stretched skin vibrates)* | *Atumpan* (talking drums), *Kpanlogo* drum, *Donno* (hourglass drum), *Dùndún* | Sound comes from a **stretched animal-skin membrane** struck by hands or sticks; drives dance grooves and cues breaks. |
+| **Chordophones** *(strings vibrate)* | *Seperewa* (harp-lute), *Kora*, acoustic / bass guitar | Sound comes from **plucked or bowed strings**; plays melodic arpeggios and repeating `I–vi–IV–V` chord ostinatos. |
+| **Aerophones** *(air column vibrates)* | *Atenteben* (bamboo flute), *Mmensuon* (ivory horns), recorder | Sound comes from a **vibrating column of air** blown through a tube; supplies lyrical intros and expressive counter-melodies. |
+
+![C Major Primary Triads (I, IV, V) and the Four Hornbostel-Sachs African Instrument Families](diagrams/figure_04_primary_triads_and_african_instruments.png)
+
+*Figure 4: (A) Root-position primary triads of C major (`I: C–E–G`, `IV: F–A–C`, `V: G–B–D`) stacked in semibreves on the treble staff; (B) Visual guide to the four Hornbostel–Sachs instrument families (Idiophones, Membranophones, Chordophones, Aerophones) showing how each produces sound in a topical African ensemble.*
 
 ---
 
@@ -241,16 +248,16 @@ A. Verse        B. Bridge        C. Chorus        D. Solo
 
 ---
 
-### Exemplar 3 *(BECE Paper 2 Time Allocation & Musical Elements Model)* — `[5 marks]`
+### Exemplar 3 *(BECE Paper 2 Musical Elements & Stage-Check Model)* — `[5 marks]`
 
 A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vocal harmony, `15 minutes` drumming rhythm, `15 minutes` choreography, and `10 minutes` costume and stage cue run-through. The topical highlife song is written in `2/4` time, marked **Allegro**, and opens **Piano** (`p`).
 
 **(a)** State how many crotchet beats are in each measure of `2/4` time, and explain what **Allegro** and **Piano (`p`)** tell performers at the opening. `[3 marks]`  
-**(b)** Express the combined time spent on **singing and drumming** as a fraction (in simplest form) of the total rehearsal time. `[2 marks]`
+**(b)** State **two** practical safety or acoustic checks the stage manager must complete during the final `10-minute` stage cue run-through (refer to **Figure 3**). `[2 marks]`
 
 **Model Marking-Scheme Answer:**
 - **(a)** A `2/4` time signature has **`2` crotchet beats per measure** `[1 mark]`. **Allegro** instructs performers to sing and play at a **fast, lively tempo** `[1 mark]`, while **Piano (`p`)** instructs them to open **softly** `[1 mark]`. `[3 marks]`
-- **(b)** Combined singing + drumming time = `20 + 15 = 35 minutes` `[1 mark]`. Fraction of total rehearsal = `35 / 60 = 7 / 12` `[1 mark]`. `[2 marks]`
+- **(b)** Any **two** practical checks `[1 mark each = 2 marks]`: confirm `PA-L`/`PA-R` speakers point outward toward the auditorium to prevent microphone feedback; tape loose cables flat along the wings so dancers do not trip; verify props sit in appearance order on the backstage table.
 
 ---
 
@@ -258,7 +265,7 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
 
 ### Section 1 — Paper 1: Core Definitions, Song Forms and Topical Concepts *(5 × 1 = 5 marks)*
 
-1. *(bank `Q_874e844f70bd`)* Which of the following has the same melody but different lyrics?
+1. Which section of a popular topical song repeats **both** the same melody and the same core lyrics after each verse to reinforce the main message?
    A. Verse
    B. Bridge
    C. Chorus
@@ -381,7 +388,7 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
 
 19. Make a neat, labelled **sketch** of a simple four-zone rectangular concert stage plan for a school topical song performance showing **Backstage**, **Drumming Zone (Upstage)**, **Dancers & Lead Vocalist Zone (Downstage)** and **Conductor / Audience Front**, including arrows showing speaker direction. `[5 marks]`
 
-20. *[Review — Grade 9 Music L19: Triads & Scales]* On a clean five-line **treble staff**, draw a clear G-clef and notate using **semibreves (whole notes)** the three root-position primary triads of C major that accompany *"Save Our Rivers"*:
+20. *[Review — Grade 9 Music L19: Triads & Scales]* On a clean five-line **treble staff**, draw a clear G-clef and notate using **semibreves (whole notes)** the three root-position primary triads of C major that accompany *"Save Our Rivers"* (verify visually against **Figure 4(A)**):
     (a) **Chord I** (`C – E – G`); `[2 marks]`
     (b) **Chord IV** (`F – A – C`); `[2 marks]`
     (c) **Chord V** (`G – B – D`). `[2 marks]`
@@ -403,7 +410,7 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
 24. (a) Explain the African musical technique known as **call-and-response**. `[2 marks]`
     (b) State **three** reasons why topical African composers prefer call-and-response structures when sensitising communities. `[3 marks]`
 
-25. Name **one** traditional or school-ensemble instrument from each of the four instrument families below and state the specific musical role each plays in a topical performance:
+25. Refer to **Figure 4(B)**. Name **one** traditional or school-ensemble instrument from each of the four Hornbostel–Sachs families below, state **how it produces sound**, and state its musical role in a topical performance:
     (a) **Idiophone**; `[2 marks]`
     (b) **Membranophone**; `[2 marks]`
     (c) **Chordophone**; `[2 marks]`
@@ -456,30 +463,22 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
 
 ---
 
-### Section 7 — Paper 2: Procedures and Time Allocation Math for Rehearsal Schedules *(5 Questions)*
+### Section 7 — Paper 2: Procedures, Arrangement Steps and Rehearsal Troubleshooting *(5 Questions)*
 
 31. Write **six** clear sequential steps following the NaCCA `B9.2.2.2.4` design process to create and prepare an original topical African musical work up to dress-rehearsal stage. `[6 marks]`
 
-32. A Grade 9 cultural troupe schedules a `120-minute` Saturday rehearsal divided in the ratio **`3 : 2 : 2 : 1`** among **Singing**, **Drumming**, **Dancing & Choreography**, and **Costume/Props & Stage Setup**.
-    (a) Calculate the exact number of **minutes** allocated to each of the four aspects. `[4 marks]`
-    (b) Express each aspect's allocation as a **percentage** of the total `120 minutes`. `[4 marks]`
+32. A Grade 9 cultural troupe has only `60 minutes` to prepare an anti-*galamsey* topical showcase, yet at their last practice they spent `50 minutes` singing alone and neglected drumming, choreography, props and PA setup.
+    (a) State **three** practical concert problems caused by an unbalanced rehearsal without a written plan. `[3 marks]`
+    (b) Draft a balanced **4-block `60-minute` rehearsal plan** covering **Singing**, **Drumming**, **Choreography**, and **Costume/Props & PA Setup**, showing exact time allocation and **one** clear target outcome for each block. `[5 marks]`
 
-33. Your school music club holds a `90-minute` rehearsal starting promptly at **`2:15 p.m.`**:
-    - `25 minutes` — vocal harmony and diction
-    - `20 minutes` — drumming and ostinato precision
-    - `20 minutes` — dancing and choreography blocking
-    - `15 minutes` — costume, props and stage cue check
-    - `10 minutes` — full uninterrupted run-through
-    (a) At what exact clock times does the **dancing and choreography** block begin and end? `[2 marks]`
-    (b) What fraction (in lowest terms) of the `90-minute` rehearsal is dedicated to **singing and drumming combined**? `[2 marks]`
-    (c) The club spends `GH₵ 120.00` hiring transport for traditional drums, `GH₵ 85.50` for matching costume ribbons, and `GH₵ 44.50` printing lyric sheets. Calculate the **total production cost** and the **equal contribution per learner** if `25` club members share the bill equally. `[4 marks]`
+33. (a) Outline **four** sequential musical-arrangement steps for setting a newly written four-line topical call-and-response lyric into a complete performance piece (key, harmony, rhythm and dynamics). `[4 marks]`
+    (b) State **four** essential qualities of effective topical song lyrics that persuade a Ghanaian community audience to take positive action. `[4 marks]`
 
 34. State **five** sequential procedural checks a stage manager and sound technician must carry out inside the assembly hall during technical setup before the audience arrives. `[5 marks]`
 
-35. A class is arranging a `16-bar` topical sensitisation chorus in `4/4` time at a steady tempo of **`120` crotchet beats per minute**.
-    (a) Calculate the total number of crotchet beats in the `16-bar` chorus. `[2 marks]`
-    (b) Calculate the exact duration of the chorus in **seconds** (`duration = total beats ÷ 120 × 60`). `[2 marks]`
-    (c) Name **two** dynamic changes the conductor can add across those `16` bars to heighten emotional impact. `[2 marks]`
+35. During dress rehearsal of *"Save Our Rivers"* (**Figure 2** and **Figure 3**), the drums drown out the solo vocalist during the Lead Call (`Bars 1–2`) and the lead microphone produces sharp acoustic feedback near the left PA speaker (`PA-L`).
+    (a) Explain how the conductor should use dynamic markings (**`p` / `mf`**, **`cresc.`** and **`f`**) across Bars 1–4 so every sung word stays clear while preserving a strong climax. `[2 marks]`
+    (b) State **two** stage-layout or speaker-placement fixes shown in **Figure 3** that stop microphone feedback and prevent drums from overpowering voices. `[4 marks]`
 
 ---
 
@@ -496,13 +495,13 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
     (b) Explain how your arrangement can blend **one indigenous African**, **one African art-music**, and **one African popular-music** feature inside a single unified song. `[6 marks]`
     (c) State **two** essential checks the conductor and stage manager must confirm immediately after the final dress rehearsal. `[2 marks]`
 
-38. *[Review — Grade 9 Visual Arts L02 & L03: Form, Value, Variety & Proportion]* Your music group needs a concert awareness poster and sculpted stage prop (*Earth globe* or *refuse bin*) for its topical showcase.
-    (a) Differentiate between **shape** and **form**, and name the **three value areas** (`highlight`, `midtone`, `shadow`) that make a painted 3-D globe look solid under stage lights. `[4 marks]`
-    (b) Explain how applying **variety** and **proportion** helps designers balance the headline title, performer illustrations and venue details on the concert poster. `[2 marks]`
+38. *[Review — Grade 9 Music L20: Ostinato Bass & Melody Creation]* Your music group decides to accompany its anti-*galamsey* chorus with the four-bar **`I – vi – IV – V`** ostinato bass line in C major (`4/4` time).
+    (a) Write the four bass root letters and tonic solfa syllables (`I – vi – IV – V`) in exact order. `[4 marks]`
+    (b) Differentiate between a **chord tone** and a **passing note** when improvising a topical melody over this ostinato loop. `[2 marks]`
 
-39. *[Review — Grade 9 Visual Arts L08 & L15: Design Process & Full Exhibition Planning]*
-    (a) Compare the **testing and refining** stages of the Visual Arts design process with the **rehearsal and post-concert appraisal** stages of topical music production. `[2 marks]`
-    (b) State the **four core planning factors** (`audience`, `venue`, `finance`, `publicity`) taught in Grade 9 Exhibition Planning and explain how each applies when organising a topical school concert. `[4 marks]`
+39. *[Review — Grade 8 Music L19: Tempo & Occasion Suitability]*
+    (a) Recommend **one** suitable Italian tempo marking (with approximate BPM) for a mournful topical lament about destroyed rivers, and **one** for an upbeat tree-planting celebration song, justifying each choice. `[4 marks]`
+    (b) State what **`poco a poco ritardando`** instructs a topical choir to do at the close of the final verse. `[2 marks]`
 
 40. *[Review — Grade 9 Music L19: Major Scales, Arpeggios & Four-Part Harmony]* Before rehearsing a topical song written in **G major**, your four-part choir warms up by singing the scale and primary triads.
     (a) Write the **eight ascending letter notes** of the **G major scale** (marking the single sharp accidental correctly). `[2 marks]`
@@ -515,10 +514,10 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
 
 ### Paper 1 — Objective Solutions (Questions 1–15)
 
-#### Question 1 *(bank `Q_874e844f70bd`)*
+#### Question 1
 1. Identify what the question tests: song sections in verse–chorus form.
-2. Compare the options: a **verse** keeps the exact same melody across stanzas while introducing new storytelling words; a **chorus** repeats both melody and lyrics; a **bridge** introduces both new melody and new lyrics; a **solo** refers to one performer.
-**Correct Answer: A (Verse)**
+2. Compare the options: a **chorus** repeats **both** the same melody and the same core lyrics after each verse as the memorable hook (whereas a **verse** keeps the melody with different storytelling words, a **bridge** introduces new melody and words, and a **solo** refers to one performer).
+**Correct Answer: C (Chorus)**
 
 #### Question 2 *(bank `Q_46388398e0dd`)*
 1. Identify the structural definition: two contrasting musical sections (`A` and `B`), each repeated (`AA BB`).
@@ -650,11 +649,11 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
   - Connects modern topical messages naturally to familiar indigenous Ghanaian culture.
 
 #### Question 25 `[8 marks]`
-- `1 mark` naming an authentic instrument + `1 mark` stating its role per family `[2 marks × 4 = 8 marks]`:
-  - **(a) Idiophone:** *Gankogui* (double iron bell) or *Axatse* (gourd rattle) or *Gyil* (xylophone) — keeps the unchanging rhythmic timeline (`bell pattern`) or harmonic ostinato steady for the whole ensemble.
-  - **(b) Membranophone:** *Atumpan*, *Kpanlogo* or *Donno* — drives the dance pulse, marks section transitions and signals dramatic cues to dancers.
-  - **(c) Chordophone:** Acoustic guitar, *Seperewa* or *Kora* — plays melodic arpeggios or repeating `I–vi–IV–V` chord patterns supporting the vocal line.
-  - **(d) Aerophone:** *Atenteben* (Ghanaian bamboo flute) — adds lyrical counter-melodies, opening introductions and expressive interludes between verses.
+- *(Verify against **Figure 4(B)**)* Naming an authentic instrument + how it produces sound + its musical role `[2 marks × 4 = 8 marks]`:
+  - **(a) Idiophone:** *Gankogui* (double iron bell), *Axatse* (gourd rattle) or *Gyil* — **solid body vibrates when struck/shaken**; keeps the unchanging rhythmic timeline (`bell pattern`) or ostinato steady.
+  - **(b) Membranophone:** *Atumpan*, *Kpanlogo* or *Donno* — **stretched animal-skin membrane vibrates**; drives the dance pulse, marks section transitions and cues dancers.
+  - **(c) Chordophone:** Acoustic guitar, *Seperewa* or *Kora* — **plucked/bowed strings vibrate**; plays melodic arpeggios or repeating `I–vi–IV–V` chord patterns supporting vocals.
+  - **(d) Aerophone:** *Atenteben* (Ghanaian bamboo flute) or *Mmensuon* — **column of air vibrates inside tube**; adds lyrical introductions, melodies and expressive interludes.
 
 #### Question 26 `[8 marks]`
 - Completed table cells `[2 marks per row / 1 mark per blank cell × 8 blanks = 8 marks]`:
@@ -701,23 +700,27 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
   6. Conduct structured sectional and full dress rehearsals with technical checks before the live show.
 
 #### Question 32 `[8 marks]`
-- **(a)** Total ratio parts = `3 + 2 + 2 + 1 = 8` parts `[1 mark]`. One part = `120 ÷ 8 = 15 minutes` `[1 mark]`:
-  - **Singing:** `3 × 15 = 45 minutes` `[½ mark]`
-  - **Drumming:** `2 × 15 = 30 minutes` `[½ mark]`
-  - **Dancing & Choreography:** `2 × 15 = 30 minutes` `[½ mark]`
-  - **Costume/Props & Stage Setup:** `1 × 15 = 15 minutes` `[½ mark]`
-  *(Check: `45 + 30 + 30 + 15 = 120 minutes`.)* `[4 marks]`
-- **(b)** Percentages of `120 minutes` `[1 mark each = 4 marks]`:
-  - **Singing:** `(45 ÷ 120) × 100% = 37.5%`
-  - **Drumming:** `(30 ÷ 120) × 100% = 25%`
-  - **Dancing & Choreography:** `(30 ÷ 120) × 100% = 25%`
-  - **Costume/Props & Stage Setup:** `(15 ÷ 120) × 100% = 12.5%`
-  *(Check: `37.5% + 25% + 25% + 12.5% = 100%`.)*
+- **(a)** Any **three** valid concert problems `[1 mark each = 3 marks]`:
+  - Drummers and singers fall out of sync on tempo and section cues.
+  - Unrehearsed choreography causes stage crowding, awkward exits or tripping hazards.
+  - Unchecked microphones/PA speakers cause screeching feedback or missing props delay the show.
+- **(b)** Balanced 4-block `60-minute` schedule `[1 mark per complete block + 1 mark times summing to 60 min = 5 marks]`:
+  - **Singing (`20 min`):** clean pitch on `I–IV–V` harmony and clear anti-*galamsey* diction.
+  - **Drumming (`15 min`):** steady *gankogui* timeline locked to vocal cues without overpowering voices.
+  - **Choreography (`15 min`):** synchronised gestures and clean `2 m` Downstage Centre (`DC`) spacing.
+  - **Costume/Props & PA Setup (`10 min`):** rapid wing prop hand-offs, taped cables and feedback-free mic check.
 
 #### Question 33 `[8 marks]`
-- **(a)** Vocal harmony runs `2:15 p.m.` to `2:40 p.m.` (`+25 min`); Drumming runs `2:40 p.m.` to `3:00 p.m.` (`+20 min`). Therefore, **dancing and choreography begins at `3:00 p.m.`** `[1 mark]` and **ends at `3:20 p.m.`** (`+20 min`) `[1 mark]`. `[2 marks]`
-- **(b)** Singing + Drumming = `25 + 20 = 45 minutes` `[1 mark]`. Fraction = `45 / 90 = 1 / 2` `[1 mark]`. `[2 marks]`
-- **(c)** Total cost = `GH₵ 120.00 + GH₵ 85.50 + GH₵ 44.50 = GH₵ 250.00` `[2 marks — addition setup 1, exact sum 1]`. Contribution per learner = `GH₵ 250.00 ÷ 25 = GH₵ 10.00` `[2 marks]`. `[4 marks]`
+- **(a)** Four sequential arrangement steps `[1 mark each = 4 marks]`:
+  1. Choose a comfortable singing key (e.g. C, F or G major) and shape a singable call-and-response melody matching natural word stress.
+  2. Harmonise the tune using primary triads (`I, IV, V`) or a repeating `I–vi–IV–V` ostinato bass line.
+  3. Set an appropriate metre (`2/4`, `3/4` or `4/4`), assign African bell/drum patterns (*gankogui*, *kpanlogo*) and choose a fitting tempo (*Moderato* / *Allegro*).
+  4. Mark dynamic shading (`mf`, `cresc.`, `f`, `p`) and a final fermata to heighten emotional impact.
+- **(b)** Four qualities of effective topical lyrics `[1 mark each = 4 marks]`:
+  - **Clarity and accuracy:** plain, truthful community facts everyone understands.
+  - **Short, memorable hook:** brief chorus listeners can echo after hearing twice.
+  - **Constructive call to action:** practical positive habits rather than hopeless complaints.
+  - **Cultural respect and good diction:** respectful language whose syllables sit cleanly on the musical beat.
 
 #### Question 34 `[5 marks]`
 - Any **five** sequential technical venue checks `[1 mark each = 5 marks]`:
@@ -728,9 +731,10 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
   5. Arrange props in performance order on the Backstage table and position the auditorium recording camera.
 
 #### Question 35 `[6 marks]`
-- **(a)** Total crotchet beats = `16 bars × 4 beats per bar = 64 beats` `[2 marks]`.
-- **(b)** Duration = `(64 ÷ 120) × 60 seconds = 32 seconds` `[2 marks]`.
-- **(c)** Any **two** purposeful dynamic shifts `[1 mark each = 2 marks]`: e.g. start verses softly (**`p`**) to reflect polluted water, then apply **`crescendo`** into a loud (**`f`**) full-chorus call to action; or use **`diminuendo`** on the closing plea.
+- **(a)** Dynamic control across Bars 1–4 `[2 marks]`: signal drummers to play softly (**`p`**) beneath the soloist's **`mf`** Lead Call in Bars 1–2 so lyrics stay clear `[1 mark]`, then swell cleanly through **`cresc.`** in Bar 3 into a bold **`f`** full-ensemble climax in Bar 4 `[1 mark]`.
+- **(b)** Two stage/PA fixes from Figure 3 `[2 marks each = 4 marks]`:
+  - Point front speakers **`PA-L` and `PA-R` outward toward the auditorium** (away from stage microphones) to eliminate acoustic feedback howling.
+  - Position **drummers at Upstage Centre (`UC`)** behind the chorus risers (`UL`/`UR`) rather than beside the lead vocalist at `DC`, keeping percussion acoustically balanced beneath voices.
 
 #### Question 36 `[15 marks]`
 - **(a)** Topical issue: **urban sanitation and plastic-waste flooding** `[1 mark]`. Reasons: highlife's joyful danceable groove attracts community listeners instead of sounding like a lecture `[1 mark]`, while call-and-response lets neighbours join the chorus immediately and remember the anti-littering message `[1 mark]`. `[3 marks]`
@@ -760,16 +764,18 @@ A Grade 9 ensemble schedules a `60-minute` rehearsal as follows: `20 minutes` vo
 - **(c)** Any **two** post-rehearsal confirmation checks `[1 mark each = 2 marks]`: verify all props/instruments are packed safely backstage for quick access, confirm final tempo/cue agreements with technicians, and verify the video camera memory/battery is ready for live recording.
 
 #### Question 38 `[Review — 6 marks]`
-- **(a)** A **shape** is flat and two-dimensional (length and width only, e.g. circle or square), whereas a **form** is solid and three-dimensional (length, breadth and height, e.g. sphere or cube) `[2 marks]`. The three value areas are **highlight**, **midtone**, and **shadow (core shade)** `[2 marks — any 2 for 1, all 3 for 2]`. `[4 marks]`
-- **(b)** **Variety** prevents boredom by mixing font sizes, colours and instrument icons, while **proportion** sizes the headline largest, performer artwork prominent and venue details neatly scaled underneath so the poster reads clearly `[2 marks]`.
+- **(a)** Four-bar `I – vi – IV – V` bass roots in C major (`½ mark` letter + `½ mark` solfa per bar = `4 marks`):
+  - Bar 1 (`I`): **`C`** — **`d`**
+  - Bar 2 (`vi`): **`A`** — **`l₁`**
+  - Bar 3 (`IV`): **`F`** — **`f₁`**
+  - Bar 4 (`V`): **`G`** — **`s₁`**
+- **(b)** A **chord tone** belongs to the active triad in that bar and anchors strong beats (`1` and `3`), whereas a **passing note** lies outside the active triad and bridges two chord tones smoothly by step on weak beats (`2` and `4`) `[2 marks]`.
 
 #### Question 39 `[Review — 6 marks]`
-- **(a)** In Visual Arts, **testing** tries out a prototype with users to spot faults and **refining** modifies the design before final release `[1 mark]`; similarly, in Music, **rehearsals and post-concert appraisal** test lyrics, volume balance and stage cues before an audience so weak parts are refined for the next performance `[1 mark]`. `[2 marks]`
-- **(b)** Four exhibition factors `[1 mark each = 4 marks]`:
-  1. **Audience:** identify who is invited (parents, chiefs, learners) so song language and timing fit them.
-  2. **Venue:** book a spacious, well-lit, acoustically safe hall with clear seating and stage exits.
-  3. **Finance:** budget realistically in `GH₵` for hired drums, costumes, printing and PA gear.
-  4. **Publicity:** advertise early via posters, school assembly announcements and invitations.
+- **(a)** Two matched tempo recommendations `[2 marks each = 4 marks]`:
+  - **Mournful river-pollution lament:** **`Largo` (`40–60 BPM`)** or **`Adagio` (`60–74 BPM`)** — creates solemn, reflective emotion matching grief over polluted rivers.
+  - **Upbeat tree-planting celebration song:** **`Allegro` (`116–160 BPM`)** — generates joyful energy and invites communal clapping and dancing.
+- **(b)** **`Poco a poco ritardando`** instructs the choir to **slow down little by little (gradually)** so the closing phrase ends smoothly and peacefully `[2 marks]`.
 
 #### Question 40 `[Review — 8 marks]`
 - **(a)** Ascending G major scale: **`G – A – B – C – D – E – F♯ – G`** `[2 marks — all 8 in exact order 1, F-sharp marked 1]`.

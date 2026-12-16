@@ -208,19 +208,23 @@ Ans.
 | **Stem rule** | Below 3rd line → up-right; on/above 3rd line → down-left | Required for accurate staff-notation marks in BECE |
 | **`d – l₁ – f₁ – s₁`** | Lower-octave solfa bass roots of `I – vi – IV – V` | Lets any choir sing the bass ostinato in any major key |
 
+![Ostinato Cadence Triads (C Major I and G Major V) and Treble-Staff Note Stem-Direction Rule](diagrams/figure_03_c_g_triads_and_stem_rule.png)
+
+*Figure 3: (A) Treble-staff root-position C major triad (`I: C–E–G`, both accepted BECE positions); (B) Bass-staff root-position G major triad (`V: G–B–D`, both accepted BECE positions); (C) Treble-staff note stem-direction rule illustrated across `E4`, `A4`, `B4`, `C5` and `D5` around the Line 3 pivot.*
+
 ---
 
 ## Worked Exam Exemplars
 
 *Study how BECE Paper 1 and Paper 2 Section B (Music — 15 marks) word questions and award marks before attempting the exercises.*
 
-### Exemplar 1 *(Official BECE 2024, Paper 1 Objective)* — `[1 mark]`
+### Exemplar 1 *(BECE Paper 1 Ostinato Chord-Tone Application Model)* — `[1 mark]`
 
-In composing a piece of music, Emma decides to use chord I due to the *soh* in it. Select another chord that she can use apart from chord I.
-A. Chord II        B. Chord III        C. Chord VI        D. Chord VII
+During Bar 2 (**Chord `vi`** — A minor) of a `I – vi – IV – V` ostinato loop in C major, Kwame wants Beat 1 of his improvised melody to lock cleanly with the bass without clashing. Which of the following notes is **NOT** a chord tone of Chord `vi`?
+A. `A`        B. `C`        C. `E`        D. `G`
 
-**Model Answer:** **B — Chord III** `[1 mark]`.
-*Why:* When harmonising a melody note (`soh` / `s`), a composer must pick a chord that actually contains `soh`. Checking each option's solfa members: Chord `I` = `d – m – s` *(has `s`)*; Chord `ii` = `r – f – l` *(no `s`)*; **Chord `iii` = `m – s – t`** *(contains `s`!)*; Chord `vi` = `l – d' – m'` *(no `s`)*; Chord `vii°` = `t – r' – f'` *(no `s`)*. *(Note: although some unofficial pamphlets print C by mistake, Chord `vi` contains `l – d' – m'` and does not contain `soh`; Chord `III` is the musically correct option.)*
+**Model Answer:** **D — `G`** `[1 mark]`.
+*Why:* In C major, Chord `vi` (A minor) consists strictly of **`A – C – E`** (`l – d' – m'`). Landing on `A`, `C` or `E` locks smoothly with the bass root `A`, whereas holding `G` heavily on Beat 1 sits outside the triad (and should only appear briefly as a passing note or inside Chords `I` and `V`).
 
 ---
 
@@ -230,7 +234,7 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
 **(i)** On the staff provided, construct the triad with `C` as the root using the treble clef. `[3 marks]`
 **(ii)** On the staff provided, construct the triad with `G` as the root using the bass clef. `[3 marks]`
 
-**Model Marking-Scheme Answer:**
+**Model Marking-Scheme Answer *(see Figure 3(A) and Figure 3(B))*:**
 - **(i) Triad on `C` (Treble Staff — Chord `I`):** Draw a clear **treble clef (G-clef)** curling around line 2 *(1 mark)*. Stack three semibreves vertically on `C – E – G` — either Middle C ledger line below line 1, line 1 (`E`) and line 2 (`G`), **or** space 3 (`C`), space 4 (`E`) and the space above line 5 (`G`) *(2 marks)*. Total = `3 marks`.
 - **(ii) Triad on `G` (Bass Staff — Chord `V`):** Draw a clear **bass clef (F-clef)** with its two dots straddling line 4 *(1 mark)*. Stack three semibreves vertically on `G – B – D` — either line 1 (`G`), line 2 (`B`) and line 3 (`D`), **or** space 4 (`G`), space above line 5 (`B`) and `D` above the Middle C ledger line *(2 marks)*. Total = `3 marks`.
 
@@ -270,8 +274,8 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
 3. *(bank, Mock Apr 2026)* A composer is someone who ........ music.
    A. listens to        B. writes        C. sells        D. deletes
 
-4. *(bank, Mock 2025)* ........ refers to a composition that is free in form and often improvisational in nature.
-   A. Free fantasia        B. Binary        C. Ternary        D. Rondo
+4. Inventing and performing an original melody spontaneously on the spot over a repeating ostinato bass line without reading a fixed score is called
+   A. improvisation.        B. conducting.        C. transcription.        D. tempo marking.
 
 5. A short rhythmic, melodic or harmonic pattern that repeats continuously throughout a musical passage is known as
    A. a cadence.        B. an ostinato.        C. a fermata.        D. a dynamic mark.
@@ -280,7 +284,7 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
 
 ### Section 2 — Paper 1: Functions, Roles and Musical Application *(5 × 1 = 5 marks)*
 
-6. *(bank, Mock Dec 2025)* In a performance by a school choir during the school anniversary, the lowest pitch voice you hear is the
+6. *(bank, Mock Dec 2025) [Review — Grade 9 Music L19]* In a performance by a school choir during the school anniversary, the lowest pitch voice you hear is the
    A. tenor.        B. bass.        C. alto.        D. treble.
 
 7. *(bank, Mock Apr 2026)* Vertical lines drawn on a staff to show beats in every measure are called
@@ -289,8 +293,8 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
 8. *(bank, Mock Apr 2026)* A rest in music indicates
    A. singing.        B. silence.        C. dancing.        D. shouting.
 
-9. *(bank, BECE 2024)* Afua Abasa is to Nnwonkoro as E. T. Mensah is to
-   A. Hip life.        B. Kete.        C. Highlife.        D. Adowa.
+9. Which celebrated Ghanaian musician — widely honoured as the *"King of Highlife"* — pioneered dance-band Highlife blending African rhythmic timelines with repeating harmonic chord progressions?
+   A. E. T. Mensah        B. Rev. John Curwen        C. Johann Maelzel        D. Franz Schubert
 
 10. When improvising a melody over the `I – vi – IV – V` ostinato bass line in C major, why should strong beats (Beats 1 and 3) normally land on chord tones?
     A. To make the bass singer stop singing        B. To keep the melody consonant and locked smoothly with the active chord        C. To change the time signature from `4/4` to `3/4`        D. To prevent the use of any rests in the phrase
@@ -302,17 +306,17 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
 11. *(bank, BECE 2024)* A quarter note (crotchet) is placed on the 4th line of the staff. Its stem will be drawn
     A. upward and on the right of the note.        B. upward and on the left of the note.        C. downward and on the left of the note.        D. downward and on the right of the note.
 
-12. *(bank, BECE 2025)* Many songs address topical issues in the Ghanaian community. Which of the following is **NOT** a step in transcribing such songs?
-    A. Choosing a song        B. Listening carefully        C. Writing down the lyrics        D. Composing a new melody
+12. Which of the following is **NOT** one of the three main types of ostinato used in music?
+    A. Rhythmic ostinato        B. Melodic ostinato        C. Harmonic / bass ostinato        D. Tempo ostinato
 
-13. *(bank, BECE 2026)* The song structure where several sections have the same melody but different lyrics is
-    A. chorus.        B. verse.        C. bridge.        D. coda.
+13. Which of the following instruments or voices is **LEAST** suitable for performing a low-pitched ostinato bass line?
+    A. Bass guitar        B. Piano left hand        C. *Atenteben* bamboo flute        D. Bass voices in a choir
 
-14. In the key of C major, which of the following notes is **NOT** a chord tone of Chord `vi` (A minor) in Bar 2 of the `I – vi – IV – V` progression?
-    A. `A`        B. `C`        C. `E`        D. `G`
+14. In the key of C major, which of the following notes is **NOT** a chord tone of Chord `IV` (F major) in Bar 3 of the `I – vi – IV – V` progression?
+    A. `F`        B. `A`        C. `C`        D. `B`
 
-15. *(bank, BECE 2026) [Review — Grade 9 Visual Arts]* An artist arranges five circles of various sizes and colours in a design. It suggests that the artist is using the principle of
-    A. variety.        B. proportion.        C. emphasis.        D. dominance.
+15. *(bank, Mock 2024) [Review — Grade 8 Music L19: Tempo]* Which Italian term instructs musicians performing an ostinato loop to speed up gradually?
+    A. Ritardando        B. Accelerando        C. Largo        D. A tempo
 
 ---
 
@@ -328,10 +332,10 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
     (b) State which bars form **Phrase 1 (Musical Question)** and which bars form **Phrase 2 (Musical Answer)**. `(2 marks)`
     (c) Explain why the melody resolves onto `C` (`d'`) over Chord `I` in the final bar with a fermata above it. `(2 marks)`
 
-18. *(bank, BECE 2026)* Chords help to harmonise a melody, making the music sound fuller and more pleasant. The simplest type of chord is a triad, which is made up of three notes played together.
-    (a) On a treble staff, construct the root-position triad with **`C`** (Chord `I`) as the root using semibreves (whole notes). `(3 marks)`
-    (b) On a bass staff, construct the root-position triad with **`G`** (Chord `V`) as the root using semibreves (whole notes). `(3 marks)`
-    (c) State how the root notes of these two triads function in the `I – vi – IV – V` ostinato bass line. `(2 marks)`
+18. *(BECE 2026 style — fresh ostinato chords; refer to **Figure 3(A)–(B)** as your model)* Chords help to harmonise a melody over the `I – vi – IV – V` ostinato bass line.
+    (a) On a treble staff, construct the root-position triad with **`F`** (Chord `IV`) as the root using semibreves (whole notes). `(3 marks)`
+    (b) On a bass staff, construct the root-position triad with **`A`** (Chord `vi`) as the root using semibreves (whole notes). `(3 marks)`
+    (c) State how the root notes of Chord `vi` (`A`) and Chord `IV` (`F`) link Bars 2 and 3 smoothly inside the `I – vi – IV – V` ostinato loop. `(2 marks)`
 
 19. Study **Figure 1(B)** showing the harmonic cycle `I → vi → IV → V → I`.
     (a) State the two **common tones** shared between Chord `I` (`C–E–G`) and Chord `vi` (`A–C–E`). `(2 marks)`
@@ -357,7 +361,7 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
         (ii) Chord `IV`; `(1 mark)`
         (iii) Chord `V`. `(1 mark)`
     (b) Write the tonic solfa members and C-major letter names of Chord **`vi`**, which completes the `I – vi – IV – V` progression. `(2 marks)`
-    (c) *(bank, BECE 2024)* At a choral music concert in your school, you enjoy the words and the harmonious voices as the performance unfolds. Identify and describe any **three voice parts** in a standard four-part choir. `(6 marks)`
+    (c) *(bank, BECE 2024) [Review — Grade 9 Music L19]* At a choral music concert in your school, you enjoy the words and the harmonious voices as the performance unfolds. Identify and describe any **three voice parts** in a standard four-part choir. `(6 marks)`
 
 23. (a) Explain the term **musical improvisation**. `(2 marks)`
     (b) State **four qualities** of a good, singable melody composed or improvised over a repeating ostinato bass line. `(4 marks)`
@@ -410,7 +414,7 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
 
 32. Write **four clear sequential steps** a class music leader should follow to guide learners to **improvise melodies live** in groups over a repeating `I – vi – IV – V` ostinato bass line. `(4 marks)`
 
-33. State the **stem-direction rule** on a five-line musical staff `(1 mark)`, and state whether each of the following treble-staff melody notes should have its stem drawn **up-right** or **down-left**:
+33. Refer to **Figure 3(C)**. State the **stem-direction rule** on a five-line musical staff `(1 mark)`, and state whether each of the following treble-staff melody notes should have its stem drawn **up-right** or **down-left**:
     (a) `E4` (1st line); `(1 mark)`
     (b) `A4` (2nd space); `(1 mark)`
     (c) `B4` (3rd line); `(1 mark)`
@@ -423,9 +427,9 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
     (c) **Fermata** (pause mark); `(1 mark)`
     (d) **Authentic cadence** (`V → I`). `(2 marks)`
 
-35. *(bank, BECE 2025) [Review — Conducting & Dynamics]*
-    (a) Your school anthem is in `3/4` time. Name and describe the conducting pattern the conductor should use. `(3 marks)`
-    (b) During rehearsal of a melody over an ostinato bass, the teacher wants the melody to start loudly and gradually become softer while the bass sings softly throughout. Name the dynamic marking for "gradually getting softer" and the Italian term for "soft". `(2 marks)`
+35. *[Review — Grade 8 Music L19: Tempo & Metronome]*
+    (a) State what the abbreviation **BPM** stands for, and explain how sliding the counterweight **downward** on a mechanical metronome changes the speed of an ostinato rehearsal. `(3 marks)`
+    (b) Recommend **one** suitable Italian tempo marking (with approximate BPM range) for a lively highlife ostinato praise song. `(2 marks)`
 
 ---
 
@@ -445,13 +449,13 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
     (a) State the four tonic solfa notes sung simultaneously from Group 4 (Bass) up to Group 1 (Soprano) on Chord **`vi`** (`A–C–E`). `(2 marks)`
     (b) State which solfa note Group 1 (Soprano) must sing on degree **`vii°`** instead of `t'`, and explain why. `(3 marks)`
 
-39. *(bank, BECE 2026) [Review — Grade 9 Visual Arts: Tools and Clay Joining]*
-    (a) Name the **digital tool** commonly used like a pencil for freehand drawing on a graphics tablet, and state one advantage of digital design tools over manual tools. `(2 marks)`
-    (b) Name the appropriate liquid clay material used to join two pieces of clay slab permanently, and briefly state how it works. `(2 marks)`
+39. *[Review — Grade 7 Music L19: Treble Staff & C Major Scale]*
+    (a) State the letter names of the five lines and four spaces of the **treble clef (G-clef)** staff from bottom to top. `(2 marks)`
+    (b) Name the two adjacent pairs of notes in the ascending C major scale separated by only a **semitone**. `(2 marks)`
 
-40. *(bank, BECE 2025 & 2026) [Review — Grade 9 Visual Arts: Design Process and 3-D Modelling]*
-    (a) Name the stage of the design process in which a finished article or prototype is tested to determine whether it fulfils its intended purpose. `(1 mark)`
-    (b) Name the technique that involves shaping pliable materials (such as clay or papier-mâché) into three-dimensional forms, and state **two** other 3-D construction or forming techniques studied in Grade 9 Visual Arts. `(3 marks)`
+40. *[Review — Grade 8 Music L19: Tempo Changes in Ensemble Performance]* During a school concert, the conductor marks `poco a poco accelerando` into the climax of a `I – vi – IV – V` highlife chorus and then marks `a tempo` for the closing verse.
+    (a) Explain what **`poco a poco accelerando`** instructs the ensemble to do. `(2 marks)`
+    (b) Explain what **`a tempo`** instructs the ensemble to do at the start of the closing verse. `(2 marks)`
 
 ---
 
@@ -464,18 +468,18 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
 1. **A** — Harmony combines simultaneous pitches vertically to make music sound rich and full.
 2. **B** — Harmony refers to multiple notes sounding together simultaneously to create a pleasing musical blend.
 3. **B** — A composer is a musician who creates and writes original music.
-4. **A** — A free fantasia is a musical composition that is free in structure and strongly improvisational in character.
+4. **A** — **Improvisation** is creating and performing an original melody spontaneously on the spot over a live repeating ostinato without reading a pre-written score.
 5. **B** — An ostinato is a short rhythmic, melodic or harmonic pattern repeated continuously throughout a passage.
-6. **B** — Bass is the lowest-pitched voice part in a standard mixed choir and carries the harmonic roots.
+6. **B** — `[Review]` Bass is the lowest-pitched voice part in a standard mixed choir and carries the harmonic roots.
 7. **B** — Bar lines are vertical lines drawn across the staff to separate music into equal measures (bars) of beats.
 8. **B** — A rest is a notated symbol marking a measured duration of silence in music.
-9. **C** — E. T. Mensah is famously celebrated as the "King of Highlife", just as Afua Abasa is associated with Nnwonkoro.
+9. **A** — **E. T. Mensah** is honoured as the "King of Highlife" for pioneering dance-band Highlife uniting African timelines with repeating chord progressions.
 10. **B** — Placing chord tones on strong beats keeps the improvised melody consonant and locked smoothly with the active chord in the bass.
-11. **C** — Any note placed on or above the 3rd (middle) line of the staff has its stem drawn downward on the left side of the notehead.
-12. **D** — Transcribing an existing song involves choosing it, listening carefully and writing down its lyrics/notes, not composing a brand-new melody.
-13. **B** — In song structure, verses repeat the same basic melody while introducing different lyrics in each section (whereas the chorus repeats both melody and lyrics).
-14. **D** — Chord `vi` in C major is A minor (`A – C – E`), so `G` is not one of its chord tones.
-15. **A** — `[Review]` Arranging five circles of different sizes and colours introduces planned differences, applying the design principle of **variety**.
+11. **C** — Any note placed on or above the 3rd (middle) line of the staff has its stem drawn downward on the left side of the notehead (`Figure 3(C)`).
+12. **D** — The three main types of ostinato are **rhythmic**, **melodic** and **harmonic/bass** ostinato; "tempo ostinato" is not a type.
+13. **C** — The *atenteben* bamboo flute is a high-pitched melodic treble instrument, whereas bass guitar, piano left hand and bass voices all carry low bass lines.
+14. **D** — Chord `IV` in C major is F major (`F – A – C`), so **`B`** is not one of its chord tones.
+15. **B** — `[Review]` **Accelerando (`accel.`)** instructs performers to get gradually faster.
 
 ---
 
@@ -497,9 +501,9 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
     **(b)** Phrase 1 (Musical Question): **Bars 1 and 2** (`I – vi`) `(1 mark)`; Phrase 2 (Musical Answer): **Bars 3 and 4** (`IV – V`) `(1 mark)`. `(2 marks)`
     **(c)** Ending on tonic `C` (`d'`) over Chord `I` resolves the tension of Chord `V` (authentic cadence `V → I`) so the tune feels finished and settled at "home", while the fermata instructs performers to **hold the final note longer** until the conductor cuts off. `(2 marks — tonic/cadence resolution 1, fermata hold 1)`
 
-18. **(a)** Clear **treble clef (G-clef)** drawn `(1 mark)`; three hollow semibreves stacked vertically on **`C – E – G`** (Middle C ledger line + line 1 `E` + line 2 `G`, **or** space 3 `C` + space 4 `E` + space above line 5 `G`) `(2 marks)`. `(3 marks)`
-    **(b)** Clear **bass clef (F-clef)** drawn with dots straddling line 4 `(1 mark)`; three hollow semibreves stacked vertically on **`G – B – D`** (line 1 `G` + line 2 `B` + line 3 `D`, **or** space 4 `G` + space above line 5 `B` + `D` above Middle C ledger line) `(2 marks)`. `(3 marks)`
-    **(c)** **`C`** serves as the opening **Bar 1 tonic bass root (`I`, `d`)** and final home resolution, whereas **`G`** serves as the **Bar 4 dominant bass root (`V`, `s₁`)** that pulls the loop smoothly back to `C`. `(2 marks — 1 mark each)`
+18. **(a)** Clear **treble clef (G-clef)** drawn `(1 mark)`; three hollow semibreves stacked vertically on **`F – A – C`** inside **Space 1 (`F4`), Space 2 (`A4`) and Space 3 (`C5`)** `(2 marks)`. `(3 marks)`
+    **(b)** Clear **bass clef (F-clef)** drawn with dots straddling Line 4 `(1 mark)`; three hollow semibreves stacked vertically on **`A – C – E`** inside **Space 1 (`A2`), Space 2 (`C3`) and Space 3 (`E3`)** `(2 marks)`. `(3 marks)`
+    **(c)** **`A`** (Bar 2, `vi`) and **`F`** (Bar 3, `IV`) share two common tones (`A` and `C`), creating a smooth, natural downward third in the bass (`A → F`) that prepares the upward step from `F` (`IV`) to `G` (`V`). `(2 marks)`
 
 19. **(a)** **`C`** and **`E`** (`d` and `m`). `(1 mark each = 2 marks)`
     **(b)** **`A`** and **`C`** (`l` and `d'`). `(1 mark each = 2 marks)`
@@ -585,8 +589,8 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
     **(d) Authentic cadence (`V → I`):** a closing harmonic progression from Dominant (`V`) to Tonic (`I`) that creates a strong sense of finality and home resolution `(2 marks)`.
 
 35. `[Review]`
-    **(a)** Name: **Three-beat triangular conducting pattern** `(1 mark)`. Description: move the hand **down** on Beat 1, **out to the right (sideways)** on Beat 2, and **up** back to the top on Beat 3 `(2 marks)`. `(3 marks)`
-    **(b)** Gradually getting softer: **Diminuendo** (or *decrescendo*) `(1 mark)`; Soft: **Piano (`p`)** `(1 mark)`. `(2 marks)`
+    **(a)** **BPM** stands for **Beats Per Minute** `(1 mark)`. Sliding a mechanical metronome's counterweight **downward** shortens the pendulum swing and makes the tempo **faster** (higher BPM) `(2 marks)`. `(3 marks)`
+    **(b)** **`Allegro`** (`116–160 BPM` — fast, lively and bright) `(1 mark term + 1 mark BPM range = 2 marks)`.
 
 36. **(a)** Four-bar ostinato bass roots (`½ mark` letter + `½ mark` solfa per bar = `4 marks`):
     - Bar 1 (`I`): **`C`** — **`d`**
@@ -615,9 +619,9 @@ Chords help to harmonise a melody, making the music sound fuller and more pleasa
     **(b)** Group 1 (Soprano) must sing **`r'`** (doubling the 3rd) `(1 mark)` because **`t`** is the **leading note**, which pulls strongly upward to `d'` and must **never be doubled** in four-part harmony to avoid harsh parallel octaves `(2 marks)`. `(3 marks)`
 
 39. `[Review]`
-    **(a)** Digital tool: **Stylus pen** `(1 mark)`. Advantage (any one = `1 mark`): easy undoing/editing of mistakes, rapid layering/colouring, clean storage and digital sharing. `(2 marks)`
-    **(b)** Material: **Slip** (creamy liquid clay mixed with water) `(1 mark)`. How it works: brushed onto scored (scratched) clay edges, it acts as a clay adhesive that fuses the two slabs tightly together as they dry `(1 mark)`. `(2 marks)`
+    **(a)** Five treble-staff lines (bottom to top): **`E – G – B – D – F`** `(1 mark)`; four treble-staff spaces (bottom to top): **`F – A – C – E`** `(1 mark)`. `(2 marks)`
+    **(b)** Semitone pairs in C major: **`E – F`** (degrees 3–4) `(1 mark)` and **`B – C'`** (degrees 7–8) `(1 mark)`. `(2 marks)`
 
 40. `[Review]`
-    **(a)** **Evaluation** (or Testing/Evaluation stage). `(1 mark)`
-    **(b)** Technique: **Modelling** `(1 mark)`. Any two other Grade 9 3-D forming/construction techniques (`1 mark each = 2 marks`): **casting**, **folding/creasing/pleating**, **assemblage / construction with found objects**, carving, slab/coil hand-building. `(3 marks)`
+    **(a)** **`Poco a poco accelerando`** instructs the ensemble to **speed up little by little (gradually)** rather than jumping abruptly to a faster pace `(2 marks)`.
+    **(b)** **`A tempo`** cancels the earlier tempo change and directs every performer to **return cleanly to the original opening speed** `(2 marks)`.

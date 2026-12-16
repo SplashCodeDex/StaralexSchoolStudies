@@ -1,0 +1,199 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth]
+
+\newcommand{\wholenote}[3][cadInk]{%
+    \fill[white] (#2, #3) ellipse (0.145 and 0.095);
+    \draw[line width=1.2pt, #1] (#2, #3) ellipse (0.145 and 0.095);
+}
+\newcommand{\minimUp}[3][cadInk]{%
+    \fill[white, rotate around={20:(#2,#3)}] (#2,#3) ellipse (0.135 and 0.088);
+    \draw[line width=1.15pt, #1, rotate around={20:(#2,#3)}] (#2,#3) ellipse (0.135 and 0.088);
+    \draw[line width=1.0pt, #1] (#2+0.12, #3+0.02) -- (#2+0.12, #3+0.84);
+}
+\newcommand{\minimDown}[3][cadInk]{%
+    \fill[white, rotate around={20:(#2,#3)}] (#2,#3) ellipse (0.135 and 0.088);
+    \draw[line width=1.15pt, #1, rotate around={20:(#2,#3)}] (#2,#3) ellipse (0.135 and 0.088);
+    \draw[line width=1.0pt, #1] (#2-0.12, #3-0.02) -- (#2-0.12, #3-0.84);
+}
+\newcommand{\drawTreble}[2]{%
+    \begin{scope}[shift={(#1, #2+0.28)}, scale=0.76]
+        \draw[line width=1.35pt, cadInk, line cap=round, line join=round]
+            (0.05, -0.02)
+            .. controls (0.24, 0.02) and (0.28, 0.25) .. (0.04, 0.34)
+            .. controls (-0.24, 0.42) and (-0.36, 0.14) .. (-0.28, -0.10)
+            .. controls (-0.18, -0.34) and (0.24, -0.36) .. (0.34, -0.08)
+            .. controls (0.44, 0.24) and (0.14, 0.62) .. (-0.06, 0.92)
+            .. controls (-0.20, 1.14) and (-0.14, 1.42) .. (0.02, 1.46)
+            .. controls (0.16, 1.48) and (0.20, 1.18) .. (0.04, 0.88)
+            -- (-0.06, -0.64)
+            .. controls (-0.09, -0.78) and (-0.24, -0.82) .. (-0.28, -0.70);
+        \fill[cadInk] (-0.27, -0.68) circle (0.072);
+    \end{scope}
+}
+\newcommand{\drawBass}[2]{%
+    \begin{scope}[shift={(#1, #2)}]
+        \fill[cadInk] (0.16, 0.84) circle (0.09);
+        \draw[line width=1.55pt, cadInk, line cap=round]
+            (0.16, 0.84)
+            .. controls (0.16, 1.12) and (0.64, 1.16) .. (0.72, 0.84)
+            .. controls (0.80, 0.56) and (0.52, 0.20) .. (0.08, 0.04);
+        \fill[cadInk] (0.90, 0.98) circle (0.048);
+        \fill[cadInk] (0.90, 0.70) circle (0.048);
+    \end{scope}
+}
+
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 8.35)
+    {BECE Staff-Notation Companions: F Major (Treble), G Major Descending (Bass), Minims \& Semibreves};
+
+% =================== PANEL A (TOP-LEFT): F MAJOR ASCENDING (NO KEY SIG vs WITH KEY SIG) ===================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 4.10) rectangle (8.10, 7.95);
+\fill[cadBlue, rounded corners=3pt] (0, 7.42) rectangle (8.10, 7.95);
+\fill[cadBlue] (0, 7.42) rectangle (8.10, 7.58);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 7.68)
+    {(A) F Major Ascending (Treble) --- Without Key Signature (WAEC 2024)};
+
+\begin{scope}[shift={(0.32, 5.45)}]
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (7.46, \k*0.28);}
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt] (7.34, 0) -- (7.34, 1.12);
+    \draw[line width=1.9pt] (7.46, 0) -- (7.46, 1.12);
+
+    \drawTreble{0.46}{0}
+    % 8 ascending notes F4 (0.14) to F5 (1.12) with inline flat before B4
+    \foreach \i/\y/\lbl in {0/0.14/F, 1/0.28/G, 2/0.42/A, 3/0.56/B$\flat$, 4/0.70/C, 5/0.84/D, 6/0.98/E, 7/1.12/F'} {
+        \pgfmathsetmacro{\nx}{1.52 + \i*0.79}
+        \wholenote[cadBlue]{\nx}{\y}
+        \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (\nx, -0.36) {\lbl};
+    }
+    % Inline flat accidental directly before B4 (i=3 => x = 1.52 + 2.37 = 3.89)
+    \node[font=\rmfamily\bfseries\large, text=cadRed] at (3.62, 0.64) {$\flat$};
+    \draw[->, cadRed, line width=0.75pt] (3.62, 1.44) -- (3.62, 0.88);
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (3.62, 1.58) {Inline $\flat$ on Line 3};
+\end{scope}
+
+\node[font=\sffamily\tiny, text=cadMuted, anchor=west] at (0.22, 4.35)
+    {\textbf{With key sig (BECE 2026):} place $\flat$ on Line 3 after clef; omit inline $\flat$.};
+
+% =================== PANEL B (TOP-RIGHT): G MAJOR DESCENDING (BASS WITH KEY SIG) ===================
+\draw[rounded corners=4pt, draw=cadTeal, fill=cadPanel, line width=0.9pt] (8.45, 4.10) rectangle (16.60, 7.95);
+\fill[cadTeal, rounded corners=3pt] (8.45, 7.42) rectangle (16.60, 7.95);
+\fill[cadTeal] (8.45, 7.42) rectangle (16.60, 7.58);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (8.65, 7.68)
+    {(B) G Major Descending (Bass, Key Sig --- WAEC 2024)};
+
+\begin{scope}[shift={(8.77, 5.45)}]
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (7.46, \k*0.28);}
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt] (7.34, 0) -- (7.34, 1.12);
+    \draw[line width=1.9pt] (7.46, 0) -- (7.46, 1.12);
+
+    \drawBass{0.14}{0}
+    % F-sharp key signature on Line 4 (F3 = 0.84)
+    \node[font=\rmfamily\bfseries\large, text=cadRed] at (1.36, 0.84) {$\sharp$};
+    \node[font=\sffamily\tiny\bfseries, text=cadRed] at (1.36, 1.50) {Key sig: F$\sharp$};
+    \node[font=\sffamily\tiny, text=cadRed] at (1.36, 1.32) {(Bass Line 4)};
+
+    % 8 descending notes G3 (0.98) down to G2 (0.00)
+    \foreach \i/\y/\lbl in {0/0.98/G, 1/0.84/F$\sharp$, 2/0.70/E, 3/0.56/D, 4/0.42/C, 5/0.28/B, 6/0.14/A, 7/0.00/G} {
+        \pgfmathsetmacro{\nx}{2.05 + \i*0.72}
+        \wholenote[cadTeal]{\nx}{\y}
+        \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (\nx, -0.36) {\lbl};
+    }
+\end{scope}
+
+\node[font=\sffamily\tiny, text=cadMuted, anchor=west] at (8.66, 4.35)
+    {Bass lines \textbf{G--B--D--F--A}, spaces \textbf{A--C--E--G}; Space 4 (G3) to Line 1 (G2).};
+
+% =================== PANEL C (BOTTOM-LEFT): MINIMS ECG / BAD / AGF (Q19) ===================
+\draw[rounded corners=4pt, draw=cadInk!55, fill=cadPanel, line width=0.9pt] (0, 0) rectangle (9.65, 3.78);
+\fill[cadInk!88, rounded corners=3pt] (0, 3.24) rectangle (9.65, 3.78);
+\fill[cadInk!88] (0, 3.24) rectangle (9.65, 3.40);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.20, 3.51)
+    {(C) BECE 2024 Minims (Q19): E--C--G, B--A--D, A--G--F};
+
+\begin{scope}[shift={(0.32, 1.25)}]
+    \foreach \k in {0,1,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (9.02, \k*0.28);}
+    \draw[line width=0.9pt, cadAmber!85, densely dashed] (0, 0.56) -- (9.02, 0.56);
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.8pt] (3.80, 0) -- (3.80, 1.12);
+    \draw[line width=0.8pt] (6.42, 0) -- (6.42, 1.12);
+    \draw[line width=0.7pt] (8.90, 0) -- (8.90, 1.12);
+    \draw[line width=1.9pt] (9.02, 0) -- (9.02, 1.12);
+
+    \drawTreble{0.44}{0}
+    % Bar 1: E-C-G
+    \minimUp[cadTeal]{1.55}{0.00}
+    \minimDown[cadRed]{2.38}{0.70}
+    \minimUp[cadTeal]{3.22}{0.28}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (1.55, -0.52) {E};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (2.38, -0.52) {C};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (3.22, -0.52) {G};
+
+    % Bar 2: B-A-D
+    \minimDown[cadRed]{4.32}{0.56}
+    \minimUp[cadTeal]{5.12}{0.42}
+    \minimDown[cadRed]{5.90}{0.84}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (4.32, -0.52) {B};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (5.12, -0.52) {A};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (5.90, -0.52) {D};
+
+    % Bar 3: A-G-F
+    \minimUp[cadTeal]{6.94}{0.42}
+    \minimUp[cadTeal]{7.68}{0.28}
+    \minimUp[cadTeal]{8.42}{0.14}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (6.94, -0.52) {A};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (7.68, -0.52) {G};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (8.42, -0.52) {F};
+\end{scope}
+\node[font=\sffamily\tiny, text=cadMuted, anchor=west] at (0.24, 0.25)
+    {\color{cadTeal}\textbf{Below Line 3}: stem up-right \quad|\quad \color{cadRed}\textbf{On/above Line 3}: stem down-left.};
+
+% =================== PANEL D (BOTTOM-RIGHT): BECE 2025 SEMIBREVES (Q20) ===================
+\draw[rounded corners=4pt, draw=cadInk!55, fill=cadPanel, line width=0.9pt] (9.95, 0) rectangle (16.60, 3.78);
+\fill[cadInk!88, rounded corners=3pt] (9.95, 3.24) rectangle (16.60, 3.78);
+\fill[cadInk!88] (9.95, 3.24) rectangle (16.60, 3.40);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (10.15, 3.51)
+    {(D) BECE 2025 Semibreves: F5, C5 \& C3};
+
+% Treble F5 & C5
+\begin{scope}[shift={(10.22, 1.25)}]
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (3.00, \k*0.28);}
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.8pt] (3.00, 0) -- (3.00, 1.12);
+    \drawTreble{0.42}{0}
+    \wholenote[cadRed]{1.55}{1.12}
+    \wholenote[cadBlue]{2.45}{0.70}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadRed] at (1.55, -0.45) {F (L5)};
+    \node[font=\sffamily\scriptsize\bfseries, text=cadBlue] at (2.45, -0.45) {C (Sp3)};
+    \node[font=\sffamily\tiny\bfseries, text=cadBlue] at (1.50, 1.54) {Treble Clef};
+\end{scope}
+
+% Bass C3
+\begin{scope}[shift={(13.55, 1.25)}]
+    \foreach \k in {0,1,2,3,4} {\draw[line width=0.58pt, cadInk!85] (0, \k*0.28) -- (2.78, \k*0.28);}
+    \draw[line width=0.8pt] (0, 0) -- (0, 1.12);
+    \draw[line width=0.7pt] (2.66, 0) -- (2.66, 1.12);
+    \draw[line width=1.9pt] (2.78, 0) -- (2.78, 1.12);
+    \drawBass{0.12}{0}
+    \wholenote[cadTeal]{1.90}{0.42}
+    \node[font=\sffamily\scriptsize\bfseries, text=cadTeal] at (1.90, -0.45) {C (Sp2)};
+    \node[font=\sffamily\tiny\bfseries, text=cadTeal] at (1.40, 1.54) {Bass Clef};
+\end{scope}
+\node[font=\sffamily\tiny, text=cadMuted, anchor=west] at (10.18, 0.25)
+    {Open hollow oval noteheads with no stems (4 beats each).};
+
+\end{tikzpicture}
+\end{document}

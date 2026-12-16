@@ -65,7 +65,7 @@ Ans.
 | **Creation & Preservation** | Composed by named, trained composers and preserved in **written staff or tonic-solfa notation**. | Community-owned ethnic heritage passed down across generations mainly by **oral tradition** and imitation. | Composed for commercial mass audiences and spread via **radio, recordings, concerts and streaming**. |
 | **Instrumentation** | Choir (`SATB`), piano, organ, strings/orchestra paired with African instruments (*atenteben*, *dùndún*, *atumpan*). | Acoustic local instruments (*atumpan*, *gankogui*, *seperewa*, *mmensuon*, *gyile*, *axatse*, *mbira*). | Electric guitars, bass guitar, keyboards, brass horns, drum kit, digital beats plus local percussion. |
 | **Typical Venues** | Concert halls, university theatres, school choral festivals, churches and national state ceremonies. | Festivals, funerals, naming ceremonies, royal durbars, work gatherings and village squares. | Nightclubs, radio/TV broadcasts, public rallies, stadiums and digital streaming platforms. |
-| **Examples** | Nketia (*Volta Fantasy*), Euba (*Chaka*), Amu (*Yɛn Ara Asaase Ni*, *Asɛm Papa Bi a Mate*), Armaah (*Oye*). | Afua Abasa (*Nnwonkoro*), Agya Koo Nimo (palm-wine folk), Dela Botri (*atenteben*), *Adowa* ensembles. | E. T. Mensah (Highlife), Fela Kuti (Afrobeat), K. K. Kabobo, Okyeame Kwame, Kofi Kinaata, Lucky Dube. |
+| **Examples** | Nketia (*Volta Fantasy*), Euba (*Chaka*), Amu (*Yɛn Ara Asaase Ni*, *Asɛm Papa Bi a Mate*), **James V. Armaah** (*Oye*), **Newlove Annan** *(choral art)*; *(Western art music: G. F. Handel's **Hallelujah Chorus**)*. | Afua Abasa (*Nnwonkoro*), Agya Koo Nimo (palm-wine folk), **Dela Botri** (*atenteben* neo-traditional), *Adowa* ensembles. | E. T. Mensah (Highlife), Fela Kuti (Afrobeat), **K. K. Kabobo**, **Okyeame Kwame**, Kofi Kinaata, Lucky Dube. |
 
 The difference is that African art music is formally notated concert or choral composition uniting African idioms with structured harmony, indigenous music is orally transmitted ethnic heritage performed on local instruments during community occasions, and popular music is commercially driven modern music reaching wide urban and global audiences through mass media.
 
@@ -77,6 +77,10 @@ Ans.
 - **Atumpan** (Akan paired talking drums) — **Membranophone** (sound produced by stretched animal-skin membrane).
 - **Dùndún / Donno** (Yoruba / Ghanaian hourglass tension talking drum) — **Membranophone**.
 - **Gankogui** (double iron bell) and **Mbira** (thumb piano / lamellophone) — **Idiophones** (sound produced by the vibrating body of the instrument itself).
+
+![Indigenous African Instruments in Art Music and the Three African Music Traditions](diagrams/figure_03_african_instruments_and_traditions.png)
+
+*Figure 3: (A) Six key indigenous African instruments incorporated into African art music grouped by Hornbostel–Sachs family (`Aerophones`, `Chordophones`, `Membranophones`, `Idiophones`); (B) Three African musical traditions (`Art`, `Traditional/Indigenous`, `Popular`) with verified BECE composer and artist classifications.*
 
 ---
 
@@ -231,24 +235,18 @@ Ans.
 
 *Study how Official BECE Paper 2 Section B (Music — 15 marks) tests features of art music, Ghanaian/African composer profiles, genre classification and core music notation before attempting the 40 drill questions.*
 
-### Exemplar 1 *(Official BECE 2026, Paper 2 Section B — Question 4, 15 marks)*
+### Exemplar 1 *(Official BECE 2026 Q4(a) & BECE 2025/Mock Art-Music Model — 10 marks)*
 
-**(a)** State and explain **two** features of **art music**. `[4 marks]`
-**(b)** Your school singing group is preparing to perform a song that has **three crotchet beats in each bar**.
-  (i) Apart from a given combination of three crotchets, draw or state a **different** set of musical notes that fit the same time signature in one bar. `[3 marks]`
-  (ii) As the conductor, describe a suitable **conducting pattern** for the time signature in (b)(i). `[2 marks]`
-**(c)** Chords help to harmonise a melody, making the music sound fuller and more pleasant. The simplest type of chord is a **triad**, which is made up of three notes played together.
-  (i) State the three stacked notes required to construct the triad with **C as the root** on the **treble staff**. `[3 marks]`
-  (ii) State the three stacked notes required to construct the triad with **G as the root** on the **bass staff**. `[3 marks]`
+**(a)** *(Official BECE 2026 Q4(a))* State and explain **two** features of **art music**. `[4 marks]`
+**(b)** Contrast **African art music** with **indigenous (traditional) African music** in terms of how each is preserved and where each is typically performed. `[4 marks]`
+**(c)** *(Official BECE 2025 concept)* Explain briefly why **composing a new melody** is strictly **not** a step in transcribing an African topical song. `[2 marks]`
 
-**Model Marking-Scheme Answer *(Official BECE 2026 Guide)*:**
+**Model Marking-Scheme Answer *(Official BECE Guide)*:**
 - **(a)** Any **two** features named and explained (`1 mark stating + 1 mark explaining × 2 = 4 marks`):
   - **Written musical notation:** art music is composed and written down (notated) by a known composer using staff notation or tonic solfa so trained performers can reproduce exact pitch, rhythm and dynamics.
   - **Formal concert structure and harmonic craft:** it uses organised musical forms, structured harmony (`SATB` choirs, piano or orchestra — often fused with traditional African idioms) and is performed in formal concert or ceremonial settings.
-- **(b)(i)** Time signature is **`3/4`** (three crotchet beats per bar). Any correct different combination totalling `3` crotchet beats (`3 marks`): e.g. **one dotted minim** (`3` beats), **one minim + one crotchet** (`2 + 1 = 3` beats), **one crotchet + four quavers** (`1 + 2 = 3` beats), or **six quavers** (`6 × ½ = 3` beats).
-- **(b)(ii)** Use the **three-beat (triangular) conducting pattern** (`1 mark`): hand moves **down** on beat 1, **outward to the right** on beat 2, and **diagonally up back to the starting point** on beat 3 (`1 mark`). `(2 marks)`
-- **(c)(i)** **C major triad on treble staff:** **`C – E – G`** stacked vertically (middle C on first ledger line below staff, E on first line, G on second line; `2 marks` for correct three notes + `1 mark` for correct treble placement = `3 marks`).
-- **(c)(ii)** **G major triad on bass staff:** **`G – B – D`** stacked vertically (G on bottom first line of bass staff, B on second line, D on third line; `2 marks` for correct three notes + `1 mark` for correct bass placement = `3 marks`).
+- **(b)** Preservation: African art music is preserved in **written staff or tonic-solfa scores** by named trained composers, whereas indigenous African music is community heritage preserved mainly through **oral tradition** from generation to generation `(2 marks)`. Venues: art music is typically performed in **concert halls, university theatres, choral festivals and state ceremonies**, whereas indigenous music is performed at **festivals, funerals, naming ceremonies and royal durbars** `(2 marks)`. `(4 marks)`
+- **(c)** Musical transcription records and preserves an **already existing** song faithfully (lyrics, rhythm and pitch), whereas composing invents a brand-new original tune rather than documenting what is heard. `(2 marks)`
 
 ---
 
@@ -332,8 +330,8 @@ Ans.
 8. *(bank, Mock 2024)* Which of the following musical genres did **Ephraim Amu** emphasise as a means of cultural expression?
    A. Rock and roll        B. Jazz        C. Western classical music        D. African choral music and rhythms
 
-9. *(bank, Mock 2024)* Ephraim Amu's well-known composition that emphasises African cultural pride is
-   A. "Amazing Grace"        B. "Twinkle, Twinkle, Little Star"        C. "African Rhapsody"        D. "O Canada"
+9. Which landmark Ghanaian patriotic choral composition by **Dr Ephraim Amu** celebrates national stewardship and African cultural pride in Twi?
+   A. *Yɛn Ara Asaase Ni*        B. *Chaka*        C. *Volta Fantasy*        D. *Water No Get Enemy*
 
 10. *(bank, Official BECE 2024)* The school choir of Kromkrom D/A JHS performed the *"Hallelujah Chorus"* at the end-of-year graduation ceremony. Which category of music can this rendition be associated with?
     A. Western pop music        B. Western folk music        C. Western art music        D. Western church music
@@ -390,8 +388,7 @@ Ans.
         (ii) **African Pianism**. `(2 marks)`
     (b) State **two** ways African art composers preserve African linguistic and rhythmic identity inside written concert scores. `(2 marks)`
 
-22. *(bank, Official BECE 2026 Q4(a))*
-    (a) State and explain **two** features of **art music**. `(4 marks)`
+22. (a) Differentiate between a **composer** and an **ethnomusicologist**, explaining why Prof. J. H. Kwabena Nketia is celebrated as both. `(4 marks)`
     (b) Explain **one** reason why Prof. J. H. Kwabena Nketia's textbook *The Music of Africa* *(1974)* remains vital to learners and researchers across the world. `(2 marks)`
 
 23. (a) Mention **four** iconic compositions by **Prof. J. H. Kwabena Nketia** and briefly note the Ghanaian theme or ensemble of any **two**. `(6 marks)`
@@ -400,7 +397,7 @@ Ans.
 24. (a) Explain **Intercultural Musicology** as pioneered by Akin Euba, citing **one** of his works that demonstrates it. `(3 marks)`
     (b) List **four** emerging African topical issues targeted when transcribing songs under NaCCA `B9.2.3.2.3` Exemplar 2. `(2 marks)`
 
-25. *(bank, Official BECE 2024 Q5(b))* At a school concert performing Ghanaian choral art works by Ephraim Amu and J. H. K. Nketia, identify and describe **any three** voice parts heard in a standard four-part mixed choir (`SATB`). `(6 marks)`
+25. *(bank, Official BECE 2024 Q5(b)) [Review — Grade 9 Music L19: Choral Harmony]* At a school concert performing Ghanaian choral art works by Ephraim Amu and J. H. K. Nketia, identify and describe **any three** voice parts heard in a standard four-part mixed choir (`SATB`). `(6 marks)`
 
 ---
 
@@ -410,7 +407,7 @@ Ans.
     (a) **Prof. J. H. K. Nketia's** primary compositional idiom and **Prof. Akin Euba's** primary compositional idiom; `(2 marks)`
     (b) **transcribing a song** and **composing a song**. `(2 marks)`
 
-27. *(bank, Official BECE 2024 Q4(d) & 2025 Q5(a))* Copy and complete the table below by placing all **nine** listed Ghanaian and Nigerian musicians under the correct category: **J. H. K. Nketia, Akin Euba, James V. Armaah, Newlove Annan, E. T. Mensah, K. K. Kabobo, Okyeame Kwame, Agya Koo Nimo, Dela Botri**. `(9 marks)`
+27. *(bank, Official BECE 2024 Q4(d) & 2025 Q5(a) — verify against **Figure 3(B)**)* Copy and complete the table below by placing all **nine** listed Ghanaian and Nigerian musicians under the correct category: **J. H. K. Nketia, Akin Euba, James V. Armaah, Newlove Annan, E. T. Mensah, K. K. Kabobo, Okyeame Kwame, Agya Koo Nimo, Dela Botri**. `(9 marks)`
 
 | Art Music | Popular Music | Traditional / Indigenous Music |
 | :--- | :--- | :--- |
@@ -430,7 +427,7 @@ Ans.
 | **Two Iconic Works** | *Volta Fantasy*, ……… | *Chaka*, ……… |
 | **Key Institution Directed / Founded** | ……… | ……… |
 
-29. *(bank, Official BECE 2024 Q4(b)) [Review — African Instrument Classification]* Copy and place each of the following **six** African instruments under its correct Hornbostel–Sachs classification in the table below: **Donno, Seperewa, Mbira, Atenteben, Mmensuon, Dùndún**. `(6 marks)`
+29. *(bank, Official BECE 2024 Q4(b) — refer to **Figure 3(A)**)* Copy and place each of the following **six** African instruments under its correct Hornbostel–Sachs classification in the table below: **Donno, Seperewa, Mbira, Atenteben, Mmensuon, Dùndún**. `(6 marks)`
 
 | Chordophone | Idiophone | Membranophone | Aerophone |
 | :--- | :--- | :--- | :--- |
@@ -450,7 +447,7 @@ Ans.
 
 ### Section 7 — Paper 2: Procedural Steps, Acronyms, Transcription and Musical Mechanics *(5 Questions)*
 
-31. Write **five** sequential procedural steps for transcribing an African topical song addressing climate change, war, terrorism, sanitation or social security. `(5 marks)`
+31. Write **four** clear sequential steps a Grade 9 learner should follow to listen to and analyse an unfamiliar art composition by **J. H. K. Nketia** or **Akin Euba** in order to identify how it reflects African history, language, instruments and culture (`B9.2.3.2.3`). `(4 marks)`
 
 32. Write the **full meaning** and explain **one musical or institutional significance** of each abbreviation below:
     (a) **IAS**; `(2 marks)`
@@ -458,14 +455,13 @@ Ans.
     (c) **SATB**; `(2 marks)`
     (d) **SSNIT**. `(2 marks)`
 
-33. *(bank, Official BECE 2024 Q4(a)–(c))* When reading or transcribing an African art composer's sheet music, candidates must decode tempo, dynamic and time-signature markings accurately:
-    (a) State the meaning of the Italian musical terms: (i) **Presto**; (ii) **Allegro**; (iii) **Piano**. `(3 marks)`
-    (b) Explain what the following two numbers in a time signature indicate: (i) the **top number**; (ii) the **bottom number**. `(4 marks)`
-    (c) Indicate the type of beat note in: (i) `4/4` time; (ii) `2/2` time. `(2 marks)`
+33. *(bank, Official BECE 2024 & 2025) [Review — Grade 8 Music L19: Tempo & Expression Terms]* When reading or transcribing an African art composer's sheet music, learners must decode Italian performance terms accurately:
+    (a) State the musical meaning of: (i) **Presto**; (ii) **Allegro**; (iii) **Andante**; (iv) **Piano**; (v) **A cappella**. `(5 marks)`
+    (b) Differentiate briefly between **tempo** and **dynamics** in a notated choral art score. `(2 marks)`
 
-34. *(bank, Official BECE 2024 Q4(c)–(d)) [Review — Time Signatures & Binary Form]*
-    (a) In a transcribed Ghanaian choral piece, bar 1 contains **four quavers**, bar 2 contains **one minim**, and bar 3 contains **two crotchets**. Identify the time signature of the piece and explain your answer briefly. `(2 marks)`
-    (b) Explain why Ephraim Amu's patriotic Ghanaian art song *Yɛn Ara Asaase Ni* is classified in **binary form**. `(2 marks)`
+34. *(bank, Official BECE 2024 Q4(d)) [Review — Grade 9 Music L21: Song Forms]*
+    (a) Differentiate between a **verse** and a **chorus** when transcribing a popular African topical song. `(2 marks)`
+    (b) Explain why Ephraim Amu's patriotic Ghanaian art song *Yɛn Ara Asaase Ni* is classified in **binary form (`AB`)** rather than **ternary form (`ABA`)**. `(2 marks)`
 
 35. State **four** ethical and accuracy checks a Grade 9 learner must follow when transcribing and documenting a topical song by a living African musician. `(4 marks)`
 
@@ -479,19 +475,20 @@ Ans.
     (c) Outline a **five-step transcription procedure** your choir director must apply to capture the selected African topical song accurately before rehearsals start. `(5 marks)`
 
 37. *(bank, Official BECE 2024 Q5(c) & Q4(e) style)*
-    (a) Write short notes on **any one** of the following African art composers, focusing on their **country/hometown**, **musical genre**, **one landmark work**, and **contribution to African society**:
+    (a) Write short notes on **either** of the following African art composers, focusing on their **country/hometown**, **musical genre**, **one landmark work**, and **contribution to African society**:
         (i) **Prof. J. H. Kwabena Nketia**;
-        (ii) **Prof. Olatunji Akin Euba**;
-        (iii) **Dr Ephraim Amu**. `(6 marks)`
+        (ii) **Prof. Olatunji Akin Euba**. `(6 marks)`
     (b) Identify **one** topical song addressing community issues by Ghana's **Kofi Kinaata** and **one** continental topical song by **Fela Anikulapo Kuti** or **Lucky Dube**, stating the social issue each addresses. `(4 marks)`
 
 38. *(bank, Official BECE 2024 Q5(a) & 2026 Q4(c)) [Review — Grade 9 Music Lessons 19 & 20]*
     (a) Using tonic solfa notation, write the triad members of **Chord I**, **Chord IV**, and **Chord V**. `(3 marks)`
     (b) Write the three letter names of the **C major triad** and the **G major triad**, and explain how a composer builds a repeating **`I – vi – IV – V`** ostinato bass line to accompany a choir melody. `(4 marks)`
 
-39. *[Review — Grade 9 Music Lesson 21]* After transcribing a topical African song on climate action, your class drafts a structured rehearsal plan to perform it at the school durbar. List the **five NaCCA rehearsal pillars** (`B9.2.2.2.4`) you must allocate time to, and state **one** reason why drum accompaniment must stay dynamically balanced (*mezzo piano* / *mezzo forte*) beneath the choir's voices. `(6 marks)`
+39. *[Review — Grade 9 Music Lesson 21]* After transcribing a topical African song on climate action, your class drafts a structured rehearsal plan to perform it at the school durbar. List **any five** of the **seven** essential multi-aspect rehearsal areas (`B9.2.2.2.4`) you must allocate time to, and state **one** reason why drum accompaniment must stay dynamically balanced (*piano* / *mezzo forte*) beneath the choir's voices. `(6 marks)`
 
-40. *[Review — Grade 9 Visual Arts Lessons 17 & 18]* Just as African art composers Nketia and Euba weave indigenous drums, flutes and proverbs into formal concert works, African visual artists such as **Ablade Glover**, **El Anatsui**, **Dorothy Amenuke** and **Saka Aquaye** draw deeply on African life and symbolism. State **two** ways African art composers and African visual artists share common cultural purposes or collaborate across the creative arts. `(4 marks)`
+40. *[Review — Grade 7 Music Lesson 19: Treble Staff & Solfège Foundations]* In Stage 4 of **Figure 2**, a transcriber maps a melody onto the treble staff or into tonic solfa.
+    (a) State the letter names of the five lines and four spaces of the **treble clef (G-clef)** staff from bottom to top. `(2 marks)`
+    (b) List the eight ascending solfège syllables (`d` to `d'`) and state which **two** adjacent syllable pairs are separated by a **semitone**. `(2 marks)`
 
 ---
 
@@ -509,7 +506,7 @@ Ans.
 6. **C** — Both **Ephraim Amu** and **J. H. K. Nketia** made monumental contributions to preserving and advancing **Ghana's cultural and musical heritage**.
 7. **B** — African art composers reflect history, culture, environment and topical issues by **incorporating traditional African instruments, indigenous rhythms, languages and proverbs** into formally composed works.
 8. **D** — Ephraim Amu championed **African choral music and rhythms** as authentic vehicles of African cultural pride and expression.
-9. **C** — By elimination of the three non-Ghanaian Western pieces (*"Amazing Grace"*, *"Twinkle, Twinkle, Little Star"*, *"O Canada"*), the intended mock-paper key is **C — "African Rhapsody"**. *(Factual note for learners: while this 2024 mock pamphlet listed "African Rhapsody", Ephraim Amu's authentic landmark Ghanaian pride compositions are **Yɛn Ara Asaase Ni**, **Bonwere Kente Nwene** and **Alegbegbe**.)*
+9. **A** — *Yɛn Ara Asaase Ni* is Dr Ephraim Amu's iconic Ghanaian patriotic choral art composition celebrating cultural pride and civic responsibility (*Chaka* is by Akin Euba; *Volta Fantasy* is by J. H. K. Nketia; *Water No Get Enemy* is by Fela Kuti).
 10. **C** — Handel's *"Hallelujah Chorus"* is a formally notated European classical oratorio chorus classified as **Western art music**.
 11. **D** — **Composing a new melody** is NOT a step in transcribing an existing topical song; transcription chooses the song, listens carefully and writes down its existing lyrics and notation faithfully.
 12. **D** — The Akan *mmensuon* (seven side-blown elephant-tusk horns) produces sound from a vibrating air column and is classified as an **aerophone**.
@@ -564,10 +561,7 @@ Ans.
     - Following natural **speech-melody** contours so tonal African words (Twi, Ewe, Yoruba) retain their true spoken meaning.
     - Layering **indigenous polyrhythms / asymmetric bell timelines** and scoring for traditional instruments (*atenteben*, *dùndún*, *seperewa*, *atumpan*).
 
-22. *(Official BECE 2026 Q4(a) Marking Guide)*
-    **(a)** Any **two** features stated and explained (`1 mark state + 1 mark explain × 2 = 4 marks`):
-    - **Written notation:** composed by a named composer and written in staff notation or tonic solfa with planned tempo and dynamics so performers reproduce it accurately.
-    - **Formal concert design and cultural craft:** built on structured musical forms and harmony (`SATB` choirs, piano or orchestra), designed for attentive concert appreciation and cultural expression.
+22. **(a)** A **composer** creates and writes original musical works (melodies, harmonies, rhythms and scores), whereas an **ethnomusicologist** researches, records and analyses music within its cultural, historical and community setting `(2 marks)`. Prof. J. H. Kwabena Nketia excelled as both because he composed landmark Ghanaian concert scores (*Volta Fantasy*, *Republic Suite*, *Adanse Kronkron*) while directing the Institute of African Studies and conducting foundational fieldwork documenting African music `(2 marks)`. `(4 marks)`
     **(b)** *The Music of Africa* *(1974)* remains vital because it systematically documented Africa's musical instruments, rhythms, scales, social contexts and performance traditions in a globally authoritative textbook used in schools and universities worldwide. `(2 marks)`
 
 23. **(a) Prof. J. H. K. Nketia (`4 marks` for 4 valid titles + `2 marks` for theme/ensemble of any 2 = `6 marks`):**
@@ -616,12 +610,11 @@ Ans.
     - **Ayo Bankole** — Iconic Composition: *Nigerian Suite* *(or Toccata and Fugue / Three Yoruba Songs / Cantata: Jona)* `(1 mark)`.
     - **Kenn Kafui** — Country: **Ghana** `(1 mark)`; Contribution: **Expanded Ghanaian choral and *atenteben*/piano art repertoire celebrating Ewe/Akan heritage and African courage** `(2 marks)`.
 
-31. *(5 sequential steps, `1 mark each = 5 marks`)*
-    1. **Select** a relevant African topical song (climate change, war, terrorism, sanitation or SSNIT pension) and record composer, title and country.
-    2. **Listen actively and repeatedly** in short phrases to identify beat/time signature (`2/4`, `3/4`, `4/4`), tempo, form and instruments.
-    3. **Transcribe the exact lyrics** faithfully in the original language (with English gloss and proverbs noted).
-    4. **Notate pitch, rhythm and solfège** (`d r m f s l t d'` or treble staff, bar lines, note values and bell/drum timeline) without inventing a new tune.
-    5. **Verify against the recording and reflect** on how the song preserves heritage and sensitises the public.
+31. *(4 sequential analysis steps, `1 mark each = 4 marks`)*
+    1. **Identify composer, country and historical context** (e.g. Nketia — Ghana/Akan; Euba — Nigeria/Yoruba) and note the title and occasion or theme of the piece.
+    2. **Listen for indigenous instruments and rhythms** (e.g. *atenteben*, *seperewa*, *dùndún* talking drums, bell timelines, polyrhythms or percussive *African Pianism*).
+    3. **Examine language, proverbs and speech-melody** to trace how vocal contours follow tonal African speech or oral poetry (*oríkì*, Akan proverbs).
+    4. **Connect traditional idioms to formal concert craft** (written notation, `SATB`/piano/orchestral structure) to explain how the work preserves African identity.
 
 32. *(1 mark full meaning + 1 mark significance × 4 = 8 marks)*
     - **(a) IAS — Institute of African Studies (University of Ghana, Legon):** historic research hub where Prof. J. H. K. Nketia served as first African Director, preserving Ghanaian traditional music, dance and scores.
@@ -629,21 +622,18 @@ Ans.
     - **(c) SATB — Soprano, Alto, Tenor, Bass:** standard four-part mixed choir layout used across Ghanaian and African choral art compositions.
     - **(d) SSNIT — Social Security and National Insurance Trust:** Ghana's national statutory pension scheme — a priority social-security topic for transcribed and composed NaCCA Grade 9 sensitisation songs.
 
-33. *(Official BECE 2024 Q4(a)–(c) Marking Guide)*
-    **(a)** Italian terms (`1 mark each = 3 marks`):
+33. *(`[Review — Grade 8 Music L19]`)*
+    **(a)** Italian performance terms (`1 mark each = 5 marks`):
     - (i) **Presto:** very fast tempo.
     - (ii) **Allegro:** lively and fast tempo.
-    - (iii) **Piano:** soft (quiet) volume.
-    **(b)** Time signature numbers (`2 marks each = 4 marks`):
-    - (i) **Top number:** tells **how many beats** occur in each bar (measure).
-    - (ii) **Bottom number:** tells the **type (value) of note** that receives one beat (e.g. `4` = crotchet/quarter note; `2` = minim/half note; `8` = quaver/eighth note).
-    **(c)** Type of beat note (`1 mark each = 2 marks`):
-    - (i) `4/4` time: **crotchet (quarter note)** beats (`4` crotchets per bar).
-    - (ii) `2/2` time: **minim (half note)** beats (`2` minims per bar).
+    - (iii) **Andante:** steady walking pace.
+    - (iv) **Piano:** soft (quiet) volume.
+    - (v) **A cappella:** vocal music sung without instrumental accompaniment.
+    **(b)** **Tempo** governs the **speed** of the beat (fast or slow), whereas **dynamics** governs the **volume/loudness** of the music (soft or loud). `(2 marks)`
 
-34. *(`[Review — Official BECE 2024 Q4(c)–(d)]`)*
-    **(a)** Time signature: **`2/4` (simple duple time)** `(1 mark)`. Explanation: four quavers = `2` crotchet beats, one minim = `2` crotchet beats, and two crotchets = `2` crotchet beats; every bar totals exactly two crotchet beats `(1 mark)`. `(2 marks)`
-    **(b)** *Yɛn Ara Asaase Ni* is in **binary form (`AB`)** because it is structured into **two distinct, contrasting musical sections** (`A` and `B`) with different melodies and lyrics `(2 marks)`.
+34. *(`[Review — Grade 9 Music L21]`)*
+    **(a)** A **verse** repeats the same melody with changing lyrics to advance the topical message, whereas a **chorus** repeats **both** the same melody and the same core lyrics as the memorable hook `(2 marks)`.
+    **(b)** *Yɛn Ara Asaase Ni* is in **binary form (`AB`)** because it is structured into **two distinct, contrasting musical sections** (`A` and `B`) rather than returning to repeat section `A` after `B` (`ABA` ternary form) `(2 marks)`.
 
 35. *(Any four valid ethical & accuracy checks, `1 mark each = 4 marks`)*
     - Credit the original composer, song title and country prominently on the written transcript.
@@ -666,10 +656,9 @@ Ans.
     4. Notate melody in tonic solfa or staff notation with bar lines, note values and bell/drum timeline — without inventing a new tune.
     5. Play back while checking the score to fix errors and brief the choir on the environmental message.
 
-37. **(a)** *(Any ONE chosen composer — `1 mark` country/hometown + `1 mark` genre + `1 mark` landmark work + `3 marks` societal contribution = `6 marks`)*
+37. **(a)** *(Either chosen composer — `1 mark` country/hometown + `1 mark` genre + `1 mark` landmark work + `3 marks` societal contribution = `6 marks`)*
     - **(i) Prof. J. H. Kwabena Nketia:** Ghana — Asante Mampong (`1`); African Art Music (`1`); *Volta Fantasy* / *Yaa Amponsa* / *Republic Suite* / *Adanse Kronkron* (`1`); first African Director of IAS Legon, premier ethnomusicologist, author of *The Music of Africa*, preserved Akan speech-melody and indigenous Ghanaian idioms in choral and chamber concert works and trained generations of African musicians (`3`).
     - **(ii) Prof. Olatunji Akin Euba:** Nigeria — Lagos (`1`); African Art Music (`1`); *Chaka* / *Scenes from Traditional Life* / *Igi Nla So* (`1`); coined *African Pianism* and *Intercultural Musicology*, founded CIMA, fused Yoruba *dùndún* talking drums and *oríkì* poetry with piano and symphony orchestra to project African history onto world stages (`3`).
-    - **(iii) Dr Ephraim Amu:** Ghana — Peki Avetile, Volta Region (`1`); Ghanaian/African Art Music (`1`); *Yɛn Ara Asaase Ni* / *Bonwere Kente Nwene* / *Asɛm Papa Bi a Mate* (`1`); "Father of Ghanaian Art Music", refined the *atenteben* bamboo flute, pioneered vernacular choral music with African rhythms and inspired patriotism and African cultural pride (`3`).
     **(b)** Topical songs (`1 mark` title + `1 mark` issue × 2 = `4 marks`):
     - **Kofi Kinaata (Ghana):** *Things Fall Apart* — critiques social hypocrisy, moral decay and personal accountability *(also accepted: Susuka / Confession)*.
     - **Fela Anikulapo Kuti (Nigeria):** *Water No Get Enemy* — highlights universal necessity of clean water and civic justice *(OR **Lucky Dube (South Africa):** Together as One — promotes peace, unity and ending conflict/apartheid)*.
@@ -682,9 +671,9 @@ Ans.
     **(b)** Letter names: **C major triad = `C – E – G`** `(1 mark)`; **G major triad = `G – B – D`** `(1 mark)`. Ostinato bass explanation: repeating the four root notes `C – A – F – G` (`I – vi – IV – V`) steadily one bar per chord creates a predictable harmonic foundation over which choir melodies align chord tones cleanly on strong beats `(2 marks)`. `(4 marks)`
 
 39. *(`[Review — Grade 9 Music Lesson 21]`)*
-    - Five NaCCA rehearsal pillars (`1 mark each = 5 marks`): **Singing**, **Drumming**, **Dancing**, **Costume**, and **Venue**.
-    - Dynamic balance reason (`1 mark`): keeping drums at a controlled *mezzo piano* / *mezzo forte* ensures every sung climate-action word stays crystal clear so the audience grasps the sensitisation message instead of hearing only loud percussion. `(6 marks)`
+    - Any **five** of the **seven** multi-aspect rehearsal areas (`1 mark each = 5 marks`): **Singing (Vocals & Harmony)**, **Drumming & Instrumentation**, **Dancing & Choreography**, **Costume & Make-up**, **Props & Scenery**, **Lighting & Sound (PA System)**, **Venue Setup & Stage Management**.
+    - Dynamic balance reason (`1 mark`): keeping drums at a controlled *piano* / *mezzo forte* ensures every sung climate-action word stays crystal clear so the audience grasps the sensitisation message instead of hearing only loud percussion. `(6 marks)`
 
-40. *(`[Review — Grade 9 Visual Arts Lessons 17 & 18]`)* Any **two** clear points (`2 marks each = 4 marks`):
-    - **Shared cultural preservation and continental advocacy:** both African art composers (Nketia, Euba) and African visual artists (El Anatsui, Ablade Glover, Dorothy Amenuke, Saka Aquaye) draw upon indigenous African symbols, histories and materials to celebrate African identity and tackle continental issues like environment, governance and heritage.
-    - **Cross-disciplinary collaboration:** composers and visual artists partner on concerts, operas (*Chaka*), album/programme design, theatrical sets, symbolic costumes and cultural exhibitions to create unified multisensory African artistic experiences.
+40. *(`[Review — Grade 7 Music Lesson 19]`)*
+    **(a)** Five treble-staff lines (bottom to top): **`E – G – B – D – F`** `(1 mark)`; four treble-staff spaces (bottom to top): **`F – A – C – E`** `(1 mark)`. `(2 marks)`
+    **(b)** Ascending solfège syllables: **`doh (d) – ray (r) – me (m) – fah (f) – soh (s) – lah (l) – te (t) – doh' (d')`** `(1 mark)`. Two semitone pairs: **`me – fah`** (degrees 3–4) and **`te – doh'`** (degrees 7–8) `(1 mark)`. `(2 marks)`
