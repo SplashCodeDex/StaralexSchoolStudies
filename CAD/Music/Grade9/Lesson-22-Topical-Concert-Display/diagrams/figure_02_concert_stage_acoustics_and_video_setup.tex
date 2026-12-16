@@ -1,0 +1,144 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadPurple}{HTML}{6B3FA0}
+\definecolor{cadPurpleSoft}{HTML}{F3EDF9}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth, line cap=round, line join=round]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 11.45)
+    {Topical Music Concert Stage Layout, Acoustics, SATB Choir and Video Setup};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 11.05)
+    {NaCCA B9.2.2.2.5: Balancing Four-Part Choral Voices, Traditional Drumming, Outward PA Speakers and Steady Video Capture};
+
+% Outer Hall Frame (x = 0 .. 16.40, y = 0.25 .. 10.65)
+\draw[rounded corners=4pt, draw=cadInk!60, fill=cadPanel, line width=0.95pt] (0, 0.25) rectangle (16.40, 10.65);
+
+% ================= BACKSTAGE / INSTRUMENT PREPARATION =================
+\draw[fill=cadBlueSoft!60, draw=cadBlue!70, line width=0.8pt] (0.25, 9.72) rectangle (16.15, 10.42);
+\node[font=\sffamily\bfseries\scriptsize, text=cadBlue] at (8.20, 10.07)
+    {BACKSTAGE \& INSTRUMENT TUNING AREA (Costumes, Spare Drumsticks, Printed Concert Programmes)};
+
+% ================= MAIN CONCERT STAGE (x = 2.65 .. 13.75, y = 4.65 .. 9.55) =================
+% Left & Right Wings
+\draw[fill=cadAmberSoft!70, draw=cadAmber!75, line width=0.75pt] (0.25, 4.65) rectangle (2.50, 9.55);
+\node[font=\sffamily\bfseries\scriptsize, text=cadAmber, align=center] at (1.375, 8.98) {STAGE RIGHT\\WING};
+\node[font=\sffamily\tiny, text=cadInk, align=left, text width=1.95cm] at (1.375, 7.35) {%
+    \raggedright
+    $\bullet$ Next choir group waits quietly\\[3pt]
+    $\bullet$ Stage Manager cue board\\[3pt]
+    $\bullet$ Extra hand percussion%
+};
+
+\draw[fill=cadAmberSoft!70, draw=cadAmber!75, line width=0.75pt] (13.90, 4.65) rectangle (16.15, 9.55);
+\node[font=\sffamily\bfseries\scriptsize, text=cadAmber, align=center] at (15.025, 8.98) {STAGE LEFT\\WING};
+\node[font=\sffamily\tiny, text=cadInk, align=left, text width=1.95cm] at (15.025, 7.35) {%
+    \raggedright
+    $\bullet$ Emcee / Presenter cue point\\[3pt]
+    $\bullet$ Topical placards \& props\\[3pt]
+    $\bullet$ Safe cable routing%
+};
+
+% Main Stage Floor
+\draw[fill=white, draw=cadBlue, line width=1.1pt] (2.65, 4.65) rectangle (13.75, 9.55);
+\node[font=\sffamily\tiny\bfseries, text=cadBlue, anchor=west] at (2.82, 9.38) {MAIN CONCERT STAGE};
+
+% ---- UPSTAGE INSTRUMENTAL / DRUMMING ZONE (y = 8.10 .. 9.18 -> clear below stage title!) ----
+\draw[rounded corners=3pt, fill=cadAmberSoft, draw=cadAmber, line width=0.85pt] (3.45, 8.10) rectangle (12.95, 9.18);
+\node[font=\sffamily\bfseries\scriptsize, text=cadAmber] at (8.20, 8.92)
+    {UPSTAGE DRUMMING \& INSTRUMENT ENSEMBLE (UC)};
+\node[font=\sffamily\tiny, text=cadInk, align=center] at (8.20, 8.42)
+    {Atumpan $\cdot$ Djembe $\cdot$ Kpanlogo $\cdot$ Gankogui $\cdot$ Axatse $\cdot$ Keyboard / Guitar (Balanced Behind Choir)};
+
+% ---- MID-STAGE SATB CHOIR RISERS (y = 6.12 .. 7.92) ----
+\draw[rounded corners=3pt, fill=cadBlueSoft!80, draw=cadBlue, line width=0.85pt] (3.45, 7.06) rectangle (8.10, 7.90);
+\node[font=\sffamily\bfseries\scriptsize, text=cadBlue] at (5.775, 7.60) {TENOR (Rear Left)};
+\node[font=\sffamily\tiny, text=cadMuted] at (5.775, 7.28) {High Male Voices};
+
+\draw[rounded corners=3pt, fill=cadBlueSoft!80, draw=cadBlue, line width=0.85pt] (8.30, 7.06) rectangle (12.95, 7.90);
+\node[font=\sffamily\bfseries\scriptsize, text=cadBlue] at (10.625, 7.60) {BASS (Rear Right)};
+\node[font=\sffamily\tiny, text=cadMuted] at (10.625, 7.28) {Low Male Voices (Ostinato Base)};
+
+\draw[rounded corners=3pt, fill=cadTealSoft!90, draw=cadTeal, line width=0.85pt] (3.45, 6.12) rectangle (8.10, 6.96);
+\node[font=\sffamily\bfseries\scriptsize, text=cadTeal] at (5.775, 6.66) {SOPRANO (Front Left)};
+\node[font=\sffamily\tiny, text=cadMuted] at (5.775, 6.34) {High Female Voices (Lead Melody)};
+
+\draw[rounded corners=3pt, fill=cadTealSoft!90, draw=cadTeal, line width=0.85pt] (8.30, 6.12) rectangle (12.95, 6.96);
+\node[font=\sffamily\bfseries\scriptsize, text=cadTeal] at (10.625, 6.66) {ALTO (Front Right)};
+\node[font=\sffamily\tiny, text=cadMuted] at (10.625, 6.34) {Low Female Voices (Inner Harmony)};
+
+% ---- DOWNSTAGE LEAD VOCALIST & EMCEE MIC (DC) — wide comfortable box ----
+\draw[rounded corners=3pt, fill=cadPurpleSoft, draw=cadPurple, line width=0.85pt] (4.80, 4.96) rectangle (11.60, 5.90);
+\node[font=\sffamily\bfseries\scriptsize, text=cadPurple] at (8.20, 5.62) {LEAD VOCALIST / EMCEE (DC)};
+\node[font=\sffamily\tiny, text=cadInk] at (8.20, 5.22) {Opening Style Presentation \& Call-and-Response Lead};
+
+% ---- PA SPEAKERS ON FRONT STAGE CORNERS ANGLED OUTWARD ----
+\draw[rounded corners=2pt, fill=cadRedSoft, draw=cadRed, line width=0.95pt] (2.82, 4.78) rectangle (4.38, 5.44);
+\node[font=\sffamily\bfseries\scriptsize, text=cadRed] at (3.60, 5.11) {PA-L};
+\draw[->, line width=1.45pt, cadRed] (3.45, 4.74) -- (2.55, 3.62);
+\draw[->, line width=1.25pt, cadRed!75] (3.75, 4.74) -- (3.30, 3.55);
+
+\draw[rounded corners=2pt, fill=cadRedSoft, draw=cadRed, line width=0.95pt] (12.02, 4.78) rectangle (13.58, 5.44);
+\node[font=\sffamily\bfseries\scriptsize, text=cadRed] at (12.80, 5.11) {PA-R};
+\draw[->, line width=1.45pt, cadRed] (12.95, 4.74) -- (13.85, 3.62);
+\draw[->, line width=1.25pt, cadRed!75] (12.65, 4.74) -- (13.10, 3.55);
+
+\node[font=\sffamily\tiny\bfseries, text=cadRed, fill=white, draw=cadRed!50, rounded corners=2pt, inner sep=2pt, align=center]
+    at (1.42, 3.88) {Speakers face OUTWARD\\(Prevents mic feedback!)};
+\node[font=\sffamily\tiny\bfseries, text=cadRed, fill=white, draw=cadRed!50, rounded corners=2pt, inner sep=2pt, align=center]
+    at (14.98, 3.88) {Clear sound spread\\to back rows};
+
+% ================= APRON & CONDUCTOR PODIUM (widened podium card!) =================
+\draw[fill=cadTealSoft!70, draw=cadTeal, line width=0.9pt]
+    (4.75, 4.65) -- (11.65, 4.65)
+    .. controls (11.05, 3.68) and (9.75, 3.52) .. (8.20, 3.52)
+    .. controls (6.65, 3.52) and (5.35, 3.68) .. (4.75, 4.65) -- cycle;
+\draw[rounded corners=2pt, fill=white, draw=cadTeal, line width=0.8pt] (5.75, 3.74) rectangle (10.65, 4.46);
+\node[font=\sffamily\bfseries\scriptsize, text=cadTeal] at (8.20, 4.24) {CONDUCTOR PODIUM (Apron)};
+\node[font=\sffamily\tiny, text=cadInk] at (8.20, 3.94) {Directs entries, tempo \& dynamics ($\uparrow$)};
+
+% ================= AUDITORIUM SEATING =================
+\draw[rounded corners=3pt, fill=white, draw=cadInk!45, line width=0.8pt] (2.65, 1.80) rectangle (13.75, 3.28);
+\node[font=\sffamily\bfseries\footnotesize, text=cadInk] at (8.20, 2.98)
+    {AUDIENCE / AUDITORIUM SEATING (Parents, Staff, Learners \& Community)};
+\foreach \ry in {2.08, 2.38, 2.66} {
+    \draw[cadInk!35, line width=0.85pt] (3.15, \ry) -- (7.65, \ry);
+    \draw[cadInk!35, line width=0.85pt] (8.75, \ry) -- (13.25, \ry);
+}
+\node[font=\sffamily\tiny, text=cadMuted] at (8.20, 2.36) {Centre Aisle};
+
+% ================= REAR TECHNICAL BOOTH & VIDEO CAMERA (3 crisp non-overlapping boxes!) =================
+\draw[rounded corners=3pt, fill=cadTealSoft, draw=cadTeal, line width=0.8pt] (0.25, 0.40) rectangle (4.75, 1.56);
+\node[font=\sffamily\bfseries\scriptsize, text=cadTeal] at (2.50, 1.28) {USHERS \& FEEDBACK DESK};
+\node[font=\sffamily\tiny, text=cadInk, align=center, text width=4.15cm] at (2.50, 0.78)
+    {Distributes printed programmes \& collects audience comments};
+
+\draw[rounded corners=3pt, fill=cadBlueSoft, draw=cadBlue, line width=0.85pt] (5.05, 0.40) rectangle (11.35, 1.56);
+\node[font=\sffamily\bfseries\scriptsize, text=cadBlue] at (8.20, 1.28)
+    {TRIPOD VIDEO CAMERA (Elevated Rear Centre)};
+\node[font=\sffamily\tiny, text=cadInk, align=center, text width=5.85cm] at (8.20, 0.78)
+    {Records full concert + opening presentation steadily\\for Lesson 23 Appraisal (B9.2.2.2.6)};
+\draw[->, dashed, line width=1.0pt, cadBlue] (8.20, 1.56) -- (8.20, 1.94);
+
+\draw[rounded corners=3pt, fill=cadPurpleSoft, draw=cadPurple, line width=0.8pt] (11.65, 0.40) rectangle (16.15, 1.56);
+\node[font=\sffamily\bfseries\scriptsize, text=cadPurple] at (13.90, 1.28) {SOUND \& LIGHTING DESK};
+\node[font=\sffamily\tiny, text=cadInk, align=center, text width=4.15cm] at (13.90, 0.78)
+    {Monitors mixer levels, microphones \& stage lighting cues};
+
+\end{tikzpicture}
+\end{document}

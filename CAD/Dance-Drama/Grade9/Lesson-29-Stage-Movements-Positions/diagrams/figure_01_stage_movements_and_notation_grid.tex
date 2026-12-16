@@ -1,0 +1,201 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadPurple}{HTML}{6B3FA0}
+\definecolor{cadPurpleSoft}{HTML}{F3EDF9}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth, line cap=round, line join=round]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 11.45)
+    {Practical Stage Movements (DR, UL, DC, DL, CC) and Improvised Action Postures};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 11.05)
+    {NaCCA B9.2.1.3.9: Executing Stage Crosses on the Nine-Zone Grid and Improvising Varied Action Levels};
+
+% ============================================================
+% LEFT PANEL (A): NINE-ZONE STAGE MOVEMENT GRID (x=0..8.65, y=0.25..10.55)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 0.25) rectangle (8.65, 10.55);
+\fill[cadBlue, rounded corners=3pt] (0, 10.02) rectangle (8.65, 10.55);
+\fill[cadBlue] (0, 10.02) rectangle (8.65, 10.20);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 10.285)
+    {A. Stage Movement Notation Grid (Actor's Perspective)};
+
+% Wings + Main Stage (shifted slightly up so legend box has generous breathing room)
+\draw[fill=cadAmberSoft, draw=cadAmber!75, line width=0.7pt] (0.22, 4.18) rectangle (1.02, 9.76);
+\node[font=\sffamily\tiny\bfseries, text=cadAmber, rotate=90] at (0.62, 6.97) {SR WING (Right)};
+\draw[fill=cadAmberSoft, draw=cadAmber!75, line width=0.7pt] (7.63, 4.18) rectangle (8.43, 9.76);
+\node[font=\sffamily\tiny\bfseries, text=cadAmber, rotate=90] at (8.03, 6.97) {SL WING (Left)};
+
+% Main 3x3 grid: x = 1.02 .. 7.63 (w=6.61, col=2.203), y = 4.18 .. 9.76 (h=5.58, row=1.86)
+\draw[fill=white, draw=cadBlue, line width=1.0pt] (1.02, 4.18) rectangle (7.63, 9.76);
+\fill[cadBlueSoft!65] (3.223, 6.04) rectangle (5.426, 7.90);
+
+\draw[dashed, cadBlue!50, line width=0.75pt] (3.223, 4.18) -- (3.223, 9.76);
+\draw[dashed, cadBlue!50, line width=0.75pt] (5.426, 4.18) -- (5.426, 9.76);
+\draw[dashed, cadBlue!50, line width=0.75pt] (1.02, 6.04) -- (7.63, 6.04);
+\draw[dashed, cadBlue!50, line width=0.75pt] (1.02, 7.90) -- (7.63, 7.90);
+
+% Zone corner labels
+\tikzset{zcode/.style={font=\sffamily\bfseries\scriptsize, text=cadBlue, anchor=north west, inner sep=2pt}}
+\tikzset{zname/.style={font=\sffamily\tiny, text=cadMuted, anchor=north west, inner sep=1pt}}
+
+\node[zcode] at (1.08, 9.71) {UR}; \node[zname] at (1.58, 9.67) {Up Right};
+\node[zcode] at (3.28, 9.71) {UC}; \node[zname] at (3.78, 9.67) {Up Centre};
+\node[zcode] at (5.49, 9.71) {UL}; \node[zname] at (5.96, 9.67) {Up Left};
+
+\node[zcode] at (1.08, 7.85) {CR}; \node[zname] at (1.58, 7.81) {Stage Right};
+\node[zcode] at (3.28, 7.85) {CC}; \node[zname] at (3.78, 7.81) {Centre Stage};
+\node[zcode] at (5.49, 7.85) {CL}; \node[zname] at (5.96, 7.81) {Stage Left};
+
+\node[zcode] at (1.08, 5.99) {DR}; \node[zname] at (1.58, 5.95) {Down Right};
+\node[zcode] at (3.28, 5.99) {DC}; \node[zname] at (3.78, 5.95) {Down Centre};
+\node[zcode] at (5.49, 5.99) {DL}; \node[zname] at (5.96, 5.95) {Down Left};
+
+% Apron + Audience
+\draw[fill=cadTealSoft, draw=cadTeal, line width=0.8pt]
+    (1.42, 4.18) -- (7.23, 4.18)
+    .. controls (6.85, 3.48) and (5.65, 3.34) .. (4.325, 3.34)
+    .. controls (3.00, 3.34) and (1.80, 3.48) .. (1.42, 4.18) -- cycle;
+\node[font=\sffamily\tiny\bfseries, text=cadTeal] at (4.325, 3.78) {APRON (Forestage)};
+
+\draw[fill=cadInk!10, draw=cadInk!50, line width=0.7pt] (1.02, 2.70) rectangle (7.63, 3.16);
+\node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (4.325, 2.93) {AUDIENCE (Actors Look Down Toward Audience)};
+
+% ---- ROUTE 1 (Red Solid): Strong Diagonal Cross Enter SL -> UL -> CC -> DR ----
+\draw[->, line width=1.65pt, cadRed] (7.80, 8.70) -- (6.72, 8.70);
+\fill[cadRed] (6.52, 8.70) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=white] at (6.52, 8.70) {A};
+\draw[->, line width=1.65pt, cadRed] (6.36, 8.58) -- (4.54, 6.98);
+\fill[cadRed] (4.36, 6.82) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=white] at (4.36, 6.82) {A};
+\draw[->, line width=1.65pt, cadRed] (4.20, 6.66) -- (2.28, 5.04);
+\fill[cadRed] (2.10, 4.88) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=white] at (2.10, 4.88) {A};
+
+% ---- ROUTE 2 (Teal Dashed): Counter-Cross CR -> CL to preserve balance ----
+\fill[cadTeal] (2.10, 6.72) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=white] at (2.10, 6.72) {B};
+\draw[->, dashed, line width=1.45pt, cadTeal] (2.26, 6.86) .. controls (3.55, 7.46) and (5.05, 7.38) .. (6.36, 6.82);
+\fill[cadTeal] (6.54, 6.74) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=white] at (6.54, 6.74) {B};
+
+% ---- ROUTE 3 (Purple Solid): Downstage Lateral Shift DC -> DL ----
+\fill[cadPurple] (4.36, 4.88) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=white] at (4.36, 4.88) {C};
+\draw[->, line width=1.45pt, cadPurple] (4.56, 4.88) -- (6.34, 4.88);
+\fill[cadPurple] (6.54, 4.88) circle (0.16);
+\node[font=\sffamily\tiny\bfseries, text=white] at (6.54, 4.88) {C};
+
+% Legend Box at bottom of Panel A (y = 0.44 .. 2.48 -> generous 2.04cm height!)
+\draw[rounded corners=3pt, draw=cadBlue!60, fill=white, line width=0.75pt] (0.22, 0.44) rectangle (8.43, 2.48);
+\node[anchor=north west, text width=7.90cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (0.36, 2.34) {%
+    \raggedright
+    \textbf{\color{cadRed}Route 1 (A):} \textbf{Enter SL $\to$ UL $\to$ CC $\to$ DR} --- strong diagonal cross.\\[4pt]
+    \textbf{\color{cadTeal}Route 2 (B):} \textbf{Counter-cross CR $\to$ CL} --- balances left--right weight.\\[4pt]
+    \textbf{\color{cadPurple}Route 3 (C):} \textbf{Lateral shift DC $\to$ DL} --- clears DC while staying open.%
+};
+
+% ============================================================
+% RIGHT PANEL (B): IMPROVISED ACTION POSTURES & LEVELS (x=8.90..16.40)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadTeal, fill=cadPanel, line width=0.9pt] (8.90, 0.25) rectangle (16.40, 10.55);
+\fill[cadTeal, rounded corners=3pt] (8.90, 10.02) rectangle (16.40, 10.55);
+\fill[cadTeal] (8.90, 10.02) rectangle (16.40, 10.20);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (9.12, 10.285)
+    {B. Improvised Stage Actions \& Level Postures};
+
+% Action row macro: \actrow{yTop}{col}{soft}{title}{level}{desc}
+\newcommand{\actrow}[6]{%
+    \draw[rounded corners=3pt, draw=#2!75, fill=white, line width=0.75pt] (9.12, #1-1.74) rectangle (16.18, #1);
+    \fill[#3, rounded corners=2pt] (9.24, #1-1.62) rectangle (10.74, #1-0.12);
+    \node[anchor=north west, text width=5.12cm, inner xsep=2pt, inner ysep=1pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (10.90, #1-0.14) {%
+        \raggedright{\bfseries\color{#2}#4} \;{\tiny\bfseries\color{cadMuted}[#5]}\\[2pt]#6%
+    };
+}
+
+% 1. Walking (yTop = 9.82)
+\actrow{9.82}{cadBlue}{cadBlueSoft}{1. Purposeful Walking}{Medium Level}{%
+    Balanced upright torso, steady strides along clear diagonals; establishes everyday confidence or dignified arrival.%
+}
+\begin{scope}[shift={(9.99, 8.95)}]
+    \fill[cadBlue] (0, 0.48) circle (0.11);
+    \draw[line width=1.55pt, cadBlue] (0, 0.36) -- (0, -0.06);
+    \draw[line width=1.45pt, cadBlue] (0, -0.06) -- (-0.22, -0.46);
+    \draw[line width=1.45pt, cadBlue] (0, -0.06) -- (0.24, -0.44);
+    \draw[line width=1.35pt, cadBlue] (0, 0.26) -- (-0.24, 0.02);
+    \draw[line width=1.35pt, cadBlue] (0, 0.26) -- (0.26, 0.08);
+    \draw[dashed, cadMuted!50] (-0.48, -0.48) -- (0.48, -0.48);
+\end{scope}
+
+% 2. Running (yTop = 7.94)
+\actrow{7.94}{cadAmber}{cadAmberSoft}{2. Urgent Running}{Medium--High}{%
+    Forward lean, bent elbows, lifted trailing heel; signals alarm, chase, panic or urgent community warning.%
+}
+\begin{scope}[shift={(9.99, 7.07)}]
+    \fill[cadAmber] (0.14, 0.44) circle (0.11);
+    \draw[line width=1.55pt, cadAmber] (0.10, 0.32) -- (-0.08, -0.04);
+    \draw[line width=1.45pt, cadAmber] (-0.08, -0.04) -- (0.24, -0.22) -- (0.16, -0.46);
+    \draw[line width=1.45pt, cadAmber] (-0.08, -0.04) -- (-0.36, -0.24) -- (-0.48, -0.08);
+    \draw[line width=1.35pt, cadAmber] (0.04, 0.22) -- (0.34, 0.14) -- (0.42, 0.30);
+    \draw[line width=1.35pt, cadAmber] (0.04, 0.22) -- (-0.24, 0.16) -- (-0.32, 0.00);
+    \draw[dashed, cadMuted!50] (-0.48, -0.48) -- (0.48, -0.48);
+\end{scope}
+
+% 3. Crouching (yTop = 6.06)
+\actrow{6.06}{cadPurple}{cadPurpleSoft}{3. Low Crouching}{Low Level}{%
+    Deeply bent knees close to floor, alert head; expresses stealth, ambush, fear, hiding or picking up litter.%
+}
+\begin{scope}[shift={(9.99, 5.19)}]
+    \fill[cadPurple] (0.10, 0.14) circle (0.11);
+    \draw[line width=1.55pt, cadPurple] (0.04, 0.04) -- (-0.22, -0.18);
+    \draw[line width=1.45pt, cadPurple] (-0.22, -0.18) -- (0.08, -0.22) -- (-0.04, -0.46);
+    \draw[line width=1.45pt, cadPurple] (-0.22, -0.18) -- (-0.12, -0.46);
+    \draw[line width=1.35pt, cadPurple] (0.00, -0.02) -- (0.32, -0.12);
+    \draw[dashed, cadMuted!50] (-0.48, -0.48) -- (0.48, -0.48);
+\end{scope}
+
+% 4. Swimming Mime (yTop = 4.18)
+\actrow{4.18}{cadTeal}{cadTealSoft}{4. Swimming (Mime)}{Low--Medium}{%
+    Sweeping alternating arm arcs and rhythmic torso undulation; depicts crossing rivers or flooding without water.%
+}
+\begin{scope}[shift={(9.99, 3.31)}]
+    \fill[cadTeal] (0.28, 0.18) circle (0.10);
+    \draw[line width=1.55pt, cadTeal] (0.16, 0.12) -- (-0.26, 0.02);
+    \draw[line width=1.4pt, cadTeal] (-0.26, 0.02) -- (-0.52, -0.12);
+    \draw[line width=1.4pt, cadTeal] (-0.26, 0.02) -- (-0.48, 0.12);
+    \draw[line width=1.35pt, cadTeal] (0.12, 0.10) .. controls (0.28, 0.34) .. (0.50, 0.24);
+    \draw[line width=1.35pt, cadTeal] (0.12, 0.10) .. controls (-0.04, -0.18) .. (0.22, -0.18);
+    \draw[line width=0.8pt, cadBlue!65] (-0.56, -0.34) sin (-0.34, -0.28) cos (-0.12, -0.34) sin (0.10, -0.28) cos (0.32, -0.34) sin (0.54, -0.28);
+\end{scope}
+
+% 5. Staged Fighting / Martial Guard (yTop = 2.30)
+\actrow{2.30}{cadRed}{cadRedSoft}{5. Martial / Stage Combat}{Grounded Stance}{%
+    Wide 2nd/4th-position base, controlled distance and angled cheat-out so dramatic conflict stays safe and visible.%
+}
+\begin{scope}[shift={(9.99, 1.43)}]
+    \fill[cadRed] (-0.04, 0.44) circle (0.11);
+    \draw[line width=1.55pt, cadRed] (-0.04, 0.32) -- (-0.08, -0.06);
+    \draw[line width=1.45pt, cadRed] (-0.08, -0.06) -- (-0.36, -0.26) -- (-0.38, -0.46);
+    \draw[line width=1.45pt, cadRed] (-0.08, -0.06) -- (0.24, -0.22) -- (0.36, -0.46);
+    \draw[line width=1.35pt, cadRed] (-0.05, 0.22) -- (0.34, 0.32);
+    \draw[line width=1.35pt, cadRed] (-0.05, 0.22) -- (-0.34, 0.12);
+    \draw[dashed, cadMuted!50] (-0.48, -0.48) -- (0.48, -0.48);
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

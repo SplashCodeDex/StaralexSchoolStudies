@@ -1,0 +1,201 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadPurple}{HTML}{6B3FA0}
+\definecolor{cadPurpleSoft}{HTML}{F3EDF9}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth, line cap=round, line join=round]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 10.65)
+    {Live Concert Conducting Patterns (2/4, 3/4, 4/4) and Vocal Expression Guide};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 10.25)
+    {NaCCA B9.2.2.2.5: Leading Choir and Ensemble Entries Cleanly with Accurate Beat Patterns, Breath Control, Dynamics and Tempo};
+
+% ============================================================
+% LEFT PANEL (A): THREE CONDUCTING PATTERNS (x=0..8.85, y=0.25..9.75)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 0.25) rectangle (8.85, 9.75);
+\fill[cadBlue, rounded corners=3pt] (0, 9.22) rectangle (8.85, 9.75);
+\fill[cadBlue] (0, 9.22) rectangle (8.85, 9.40);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 9.485)
+    {A. Standard Simple-Time Conducting Patterns (BECE Core)};
+
+% 3 side-by-side pattern cards: width = 2.70cm, gaps = 0.16cm -> 0.22..2.92, 3.08..5.78, 5.94..8.64
+% Height = 7.30cm (y = 1.72 .. 9.02)
+
+% ---- CARD 1: 2/4 SIMPLE DUPLE ----
+\draw[rounded corners=3pt, draw=cadBlue!80, fill=white, line width=0.8pt] (0.22, 1.72) rectangle (2.92, 9.02);
+\fill[cadBlueSoft, rounded corners=2pt] (0.22, 8.28) rectangle (2.92, 9.02);
+\node[font=\sffamily\bfseries\scriptsize, text=cadBlue, align=center] at (1.57, 8.76) {Simple Duple};
+\node[font=\sffamily\bfseries\small, text=cadInk] at (1.57, 8.46) {2/4 Time};
+
+% 2/4 Down-Up J-curve diagram
+\begin{scope}[shift={(1.57, 5.85)}]
+    % Beat 1 downbeat
+    \draw[->, line width=1.65pt, cadBlue] (-0.25, 1.65) .. controls (-0.30, 0.55) .. (-0.18, -1.20);
+    % Rebound out-right & up to Beat 2
+    \draw[->, line width=1.55pt, cadTeal] (-0.12, -1.26) .. controls (0.72, -1.10) and (0.68, 0.55) .. (-0.10, 1.56);
+    % Beat dots
+    \fill[cadRed] (-0.18, -1.28) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (-0.18, -1.28) {1};
+    \fill[cadBlue] (-0.22, 1.68) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (-0.22, 1.68) {2};
+    \node[font=\sffamily\tiny, text=cadBlue, anchor=east] at (-0.34, 0.25) {Down};
+    \node[font=\sffamily\tiny, text=cadTeal, anchor=west] at (0.50, 0.25) {Up};
+\end{scope}
+
+\node[anchor=north west, text width=2.42cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (0.34, 3.85) {%
+    \raggedright
+    \textbf{Shape:} Down--Up curve (2 beats/bar).\\[3pt]
+    \textbf{Feel:} Strong--Weak (marches, lively calls).%
+};
+
+% ---- CARD 2: 3/4 SIMPLE TRIPLE (TRIANGULAR!) ----
+\draw[rounded corners=3pt, draw=cadRed!85, fill=white, line width=0.95pt] (3.08, 1.72) rectangle (5.78, 9.02);
+\fill[cadRedSoft, rounded corners=2pt] (3.08, 8.28) rectangle (5.78, 9.02);
+\node[font=\sffamily\bfseries\scriptsize, text=cadRed, align=center] at (4.43, 8.76) {Simple Triple};
+\node[font=\sffamily\bfseries\small, text=cadInk] at (4.43, 8.46) {3/4 Time};
+
+% 3/4 Triangle diagram
+\begin{scope}[shift={(4.43, 5.85)}]
+    % Beat 1: Straight Down
+    \draw[->, line width=1.65pt, cadRed] (-0.42, 1.60) -- (-0.42, -1.10);
+    % Beat 2: Out to Right
+    \draw[->, line width=1.55pt, cadAmber] (-0.30, -1.24) .. controls (0.20, -1.00) .. (0.86, -1.18);
+    % Beat 3: Diagonal Up back to top
+    \draw[->, line width=1.55pt, cadTeal] (0.88, -1.04) .. controls (0.35, 0.20) .. (-0.32, 1.54);
+    % Beat dots
+    \fill[cadRed] (-0.42, -1.26) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (-0.42, -1.26) {1};
+    \fill[cadAmber] (0.94, -1.22) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (0.94, -1.22) {2};
+    \fill[cadTeal] (-0.42, 1.66) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (-0.42, 1.66) {3};
+    \node[font=\sffamily\tiny, text=cadRed, anchor=east] at (-0.50, 0.25) {Down};
+    \node[font=\sffamily\tiny, text=cadAmber, anchor=north] at (0.28, -1.32) {Right};
+    \node[font=\sffamily\tiny, text=cadTeal, anchor=west] at (0.32, 0.35) {Up};
+\end{scope}
+
+\node[anchor=north west, text width=2.42cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (3.20, 3.85) {%
+    \raggedright
+    \textbf{Shape:} \textbf{\color{cadRed}Triangular pattern} (3 beats/bar).\\[3pt]
+    \textbf{Feel:} Strong--Weak--Weak (anthems, waltz).%
+};
+
+% ---- CARD 3: 4/4 SIMPLE QUADRUPLE ----
+\draw[rounded corners=3pt, draw=cadTeal!80, fill=white, line width=0.8pt] (5.94, 1.72) rectangle (8.64, 9.02);
+\fill[cadTealSoft, rounded corners=2pt] (5.94, 8.28) rectangle (8.64, 9.02);
+\node[font=\sffamily\bfseries\scriptsize, text=cadTeal, align=center] at (7.29, 8.76) {Simple Quadruple};
+\node[font=\sffamily\bfseries\small, text=cadInk] at (7.29, 8.46) {4/4 Time};
+
+% 4/4 Four-beat cross diagram
+\begin{scope}[shift={(7.29, 5.85)}]
+    % Beat 1: Down
+    \draw[->, line width=1.6pt, cadBlue] (0.00, 1.60) -- (0.00, -1.10);
+    % Beat 2: Left (inward)
+    \draw[->, line width=1.45pt, cadPurple] (-0.10, -1.20) .. controls (-0.45, -0.78) .. (-0.90, -0.45);
+    % Beat 3: Across to Right
+    \draw[->, line width=1.45pt, cadAmber] (-0.82, -0.34) .. controls (0.00, -0.22) .. (0.86, -0.38);
+    % Beat 4: Up to Top
+    \draw[->, line width=1.45pt, cadTeal] (0.90, -0.24) .. controls (0.45, 0.65) .. (0.08, 1.54);
+    % Beat dots
+    \fill[cadRed] (0.00, -1.24) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (0.00, -1.24) {1};
+    \fill[cadPurple] (-0.98, -0.38) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (-0.98, -0.38) {2};
+    \fill[cadAmber] (0.96, -0.38) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (0.96, -0.38) {3};
+    \fill[cadTeal] (0.00, 1.66) circle (0.14);
+    \node[font=\sffamily\tiny\bfseries, text=white] at (0.00, 1.66) {4};
+\end{scope}
+
+\node[anchor=north west, text width=2.42cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (6.06, 3.85) {%
+    \raggedright
+    \textbf{Shape:} Four-beat cross (Down--Left--Right--Up).\\[3pt]
+    \textbf{Feel:} Common time (hymns, topical choruses).%
+};
+
+% Bottom BECE note inside Panel A (y = 0.44 .. 1.48)
+\draw[rounded corners=3pt, draw=cadBlue!65, fill=cadBlueSoft, line width=0.75pt] (0.22, 0.44) rectangle (8.64, 1.48);
+\node[font=\sffamily\scriptsize, text=cadInk, align=left, text width=8.12cm] at (4.43, 0.96) {%
+    \raggedright\textbf{\color{cadBlue}BECE Tip:} Beat \textbf{1} is always a clear downward stroke (\textbf{downbeat}); a song in \textbf{3/4} time uses a \textbf{triangular pattern} (tested in BECE 2025 \& 2026).%
+};
+
+% ============================================================
+% RIGHT PANEL (B): VOCAL PROJECTION, DYNAMICS & TEMPO (x=9.10..16.40)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadTeal, fill=cadPanel, line width=0.9pt] (9.10, 0.25) rectangle (16.40, 9.75);
+\fill[cadTeal, rounded corners=3pt] (9.10, 9.22) rectangle (16.40, 9.75);
+\fill[cadTeal] (9.10, 9.22) rectangle (16.40, 9.40);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (9.32, 9.485)
+    {B. Vocal Projection, Dynamics \& Tempo Cues};
+
+% ---- CARD 1: VOCAL PROJECTION & BREATH CONTROL (y = 6.52 .. 9.02) ----
+\draw[rounded corners=3pt, draw=cadTeal!80, fill=white, line width=0.8pt] (9.32, 6.52) rectangle (16.18, 9.02);
+\fill[cadTealSoft, rounded corners=2pt] (9.32, 8.60) rectangle (16.18, 9.02);
+\node[font=\sffamily\bfseries\scriptsize, text=cadTeal, anchor=west] at (9.48, 8.81)
+    {1. Choir Vocal Projection \& Breath Control};
+\node[anchor=north west, text width=6.55cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (9.46, 8.50) {%
+    \raggedright
+    $\bullet$ \textbf{Diaphragmatic breath control:} primary technique for projecting clearly across a concert hall without throat strain.\\[3pt]
+    $\bullet$ \textbf{Posture \& diction:} stand tall, open vowels and pronounce crisp final consonants so topical lyrics reach the back row.%
+};
+
+% ---- CARD 2: DYNAMICS SCALE & HAIRPINS (y = 3.48 .. 6.32) ----
+\draw[rounded corners=3pt, draw=cadPurple!80, fill=white, line width=0.8pt] (9.32, 3.48) rectangle (16.18, 6.32);
+\fill[cadPurpleSoft, rounded corners=2pt] (9.32, 5.90) rectangle (16.18, 6.32);
+\node[font=\sffamily\bfseries\scriptsize, text=cadPurple, anchor=west] at (9.48, 6.11)
+    {2. Dynamic Levels (Soft vs.\ Loud) \& Gradual Shifts};
+
+% Dynamic scale chips
+\foreach \dx/\sym/\lbl/\col in {10.05/pp/Very soft/cadBlue, 11.40/p/Soft/cadBlue, 12.75/mf/Mod.\ loud/cadPurple, 14.10/f/Loud/cadRed, 15.45/ff/Very loud/cadRed} {
+    \draw[rounded corners=2pt, fill=cadPanel, draw=\col, line width=0.75pt] (\dx-0.56, 5.02) rectangle (\dx+0.56, 5.72);
+    \node[font=\sffamily\bfseries\footnotesize, text=\col] at (\dx, 5.50) {\textit{\sym}};
+    \node[font=\sffamily\tiny, text=cadMuted] at (\dx, 5.18) {\lbl};
+}
+
+% Hairpins: crescendo and diminuendo (generous margins inside Card 2!)
+\draw[line width=1.2pt, cadRed] (9.85, 4.44) -- (12.15, 4.64);
+\draw[line width=1.2pt, cadRed] (9.85, 4.44) -- (12.15, 4.24);
+\node[font=\sffamily\tiny\bfseries, text=cadRed] at (11.00, 3.86) {Crescendo (\textit{cresc.}) --- Louder};
+
+\draw[line width=1.2pt, cadBlue] (13.35, 4.64) -- (15.65, 4.44);
+\draw[line width=1.2pt, cadBlue] (13.35, 4.24) -- (15.65, 4.44);
+\node[font=\sffamily\tiny\bfseries, text=cadBlue] at (14.50, 3.86) {Diminuendo (\textit{dim.}) --- Softer};
+
+% ---- CARD 3: TEMPO SPECTRUM FOR CONCERT MOOD (y = 0.44 .. 3.28) ----
+\draw[rounded corners=3pt, draw=cadAmber!85, fill=white, line width=0.8pt] (9.32, 0.44) rectangle (16.18, 3.28);
+\fill[cadAmberSoft, rounded corners=2pt] (9.32, 2.86) rectangle (16.18, 3.28);
+\node[font=\sffamily\bfseries\scriptsize, text=cadAmber, anchor=west] at (9.48, 3.07)
+    {3. Tempo Markings Matched to Topical Concert Mood};
+
+% Tempo arrow bar
+\draw[->, line width=1.6pt, cadAmber] (9.62, 2.34) -- (15.88, 2.34);
+\foreach \tx/\tname/\tfeel in {10.15/Largo/Very slow, 11.90/Andante/Walking, 13.65/Moderato/Moderate, 15.35/Allegro/Fast \& bright} {
+    \fill[cadAmber] (\tx, 2.34) circle (0.09);
+    \node[font=\sffamily\scriptsize\bfseries, text=cadInk] at (\tx, 2.60) {\textit{\tname}};
+    \node[font=\sffamily\tiny, text=cadMuted] at (\tx, 2.04) {\tfeel};
+}
+
+\node[anchor=north west, text width=6.55cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (9.46, 1.72) {%
+    \raggedright
+    \textbf{Concert Contrast:} Use \textit{Largo / Andante} for solemn appeals (polluted rivers, old-age hardship) and \textit{Moderato / Allegro} for hopeful calls to action (sanitation \& clean energy).%
+};
+
+\end{tikzpicture}
+\end{document}

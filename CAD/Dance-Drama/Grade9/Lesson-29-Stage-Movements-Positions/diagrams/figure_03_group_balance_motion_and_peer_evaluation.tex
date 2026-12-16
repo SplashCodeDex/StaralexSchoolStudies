@@ -1,0 +1,153 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadPurple}{HTML}{6B3FA0}
+\definecolor{cadPurpleSoft}{HTML}{F3EDF9}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth, line cap=round, line join=round]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 10.95)
+    {Group Stage Balance (In Place vs.\ In Motion) and Peer-Evaluation Guide};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 10.55)
+    {NaCCA B9.2.1.3.9 Exemplar 4: Composing Balanced Ensemble Tableaux, Dynamic Transitions and Constructive Feedback};
+
+% ============================================================
+% LEFT PANEL (A): IN PLACE VS IN MOTION (x=0..8.15, y=0.25..10.05)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 0.25) rectangle (8.15, 10.05);
+\fill[cadBlue, rounded corners=3pt] (0, 9.52) rectangle (8.15, 10.05);
+\fill[cadBlue] (0, 9.52) rectangle (8.15, 9.70);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 9.785)
+    {A. Creating Group Stage Balance: In Place vs.\ In Motion};
+
+% ---- TOP SUB-CARD: IN PLACE (STILL TABLEAU) (y = 5.05 .. 9.32) ----
+\draw[rounded corners=3pt, draw=cadBlue!75, fill=white, line width=0.8pt] (0.22, 5.05) rectangle (7.93, 9.32);
+\node[font=\sffamily\bfseries\scriptsize, text=cadBlue, anchor=west] at (0.40, 9.04)
+    {1. Group Artwork ``In Place'' (Frozen Balanced Tableau)};
+
+% Mini stage box (x = 0.45 .. 7.70, y = 5.95 .. 8.76)
+\draw[fill=cadBlueSoft!35, draw=cadBlue!55, line width=0.7pt] (0.45, 5.95) rectangle (7.70, 8.76);
+\draw[dotted, cadMuted!65, line width=0.85pt] (4.075, 5.95) -- (4.075, 8.76);
+\node[font=\sffamily\tiny, text=cadMuted, fill=white, inner sep=1pt] at (4.075, 8.58) {Centre Balance Axis};
+
+% Sightline triangle dashed drawn FIRST (behind performer nodes!)
+\draw[dashed, cadBlue!50, line width=0.65pt] (4.075, 7.98) -- (2.35, 7.22) -- (3.05, 6.32) -- (5.10, 6.32) -- (5.80, 7.22) -- cycle;
+
+% Triangular multi-level tableau: High at UC, Medium at CR & CL, Low at DR & DL
+\fill[cadRed] (4.075, 7.98) circle (0.19);
+\node[font=\sffamily\tiny\bfseries, text=white] at (4.075, 7.98) {H};
+\node[font=\sffamily\tiny, text=cadRed, anchor=west] at (4.34, 7.98) {High (UC Focal)};
+
+\fill[cadBlue] (2.35, 7.22) circle (0.18);
+\node[font=\sffamily\tiny\bfseries, text=white] at (2.35, 7.22) {M};
+\node[font=\sffamily\tiny, text=cadBlue, anchor=east] at (2.08, 7.22) {Medium (CR)};
+
+\fill[cadBlue] (5.80, 7.22) circle (0.18);
+\node[font=\sffamily\tiny\bfseries, text=white] at (5.80, 7.22) {M};
+\node[font=\sffamily\tiny, text=cadBlue, anchor=west] at (6.07, 7.22) {Medium (CL)};
+
+\fill[cadTeal] (3.05, 6.32) circle (0.17);
+\node[font=\sffamily\tiny\bfseries, text=white] at (3.05, 6.32) {L};
+\node[font=\sffamily\tiny, text=cadTeal, anchor=east] at (2.82, 6.32) {Low (Kneel)};
+
+\fill[cadTeal] (5.10, 6.32) circle (0.17);
+\node[font=\sffamily\tiny\bfseries, text=white] at (5.10, 6.32) {L};
+\node[font=\sffamily\tiny, text=cadTeal, anchor=west] at (5.33, 6.32) {Low (Kneel)};
+
+\node[anchor=north west, text width=7.30cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (0.38, 5.84) {%
+    \raggedright\textbf{Result:} Staggered Low--Medium--High levels prevent masking while mirroring weight evenly across SR and SL.%
+};
+
+% ---- BOTTOM SUB-CARD: IN MOTION (DYNAMIC COUNTER-CROSS) (y = 0.44 .. 4.84) ----
+\draw[rounded corners=3pt, draw=cadTeal!75, fill=white, line width=0.8pt] (0.22, 0.44) rectangle (7.93, 4.84);
+\node[font=\sffamily\bfseries\scriptsize, text=cadTeal, anchor=west] at (0.40, 4.56)
+    {2. Group Artwork ``In Motion'' (Continuous Counter-Cross)};
+
+% Mini stage box (x = 0.45 .. 7.70, y = 1.48 .. 4.28)
+\draw[fill=cadTealSoft!35, draw=cadTeal!55, line width=0.7pt] (0.45, 1.48) rectangle (7.70, 4.28);
+\draw[dotted, cadMuted!65, line width=0.85pt] (4.075, 1.48) -- (4.075, 4.28);
+
+% Performer 1 crosses UL -> DR
+\fill[cadRed] (6.15, 3.72) circle (0.17);
+\node[font=\sffamily\tiny\bfseries, text=white] at (6.15, 3.72) {P1};
+\draw[->, line width=1.5pt, cadRed] (5.96, 3.60) -- (2.34, 2.02);
+\fill[cadRed] (2.15, 1.94) circle (0.17);
+\node[font=\sffamily\tiny\bfseries, text=white] at (2.15, 1.94) {P1};
+
+% Performer 2 counter-crosses DR -> CL
+\fill[cadBlue] (2.15, 3.55) circle (0.17);
+\node[font=\sffamily\tiny\bfseries, text=white] at (2.15, 3.55) {P2};
+\draw[->, dashed, line width=1.4pt, cadBlue] (2.34, 3.50) .. controls (4.10, 3.85) .. (5.94, 2.68);
+\fill[cadBlue] (6.14, 2.58) circle (0.17);
+\node[font=\sffamily\tiny\bfseries, text=white] at (6.14, 2.58) {P2};
+
+% Circular chorus flow around CC (opaque white badge cleanly masks dotted axis!)
+\draw[->, line width=1.25pt, cadTeal] (3.42, 2.48) arc[start angle=200, end angle=340, radius=0.68];
+\node[font=\sffamily\tiny\bfseries, text=cadTeal, fill=white, draw=cadTeal!35, rounded corners=1.5pt, inner sep=2pt] at (4.075, 1.82) {Curved chorus flow};
+
+\node[anchor=north west, text width=7.30cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (0.38, 1.38) {%
+    \raggedright\textbf{Result:} As \textbf{P1} crosses left-to-right downstage, \textbf{P2} counter-crosses opposite so neither side empties.%
+};
+
+% ============================================================
+% RIGHT PANEL (B): PEER & SELF-EVALUATION RUBRIC (x=8.45..16.40)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadTeal, fill=cadPanel, line width=0.9pt] (8.45, 0.25) rectangle (16.40, 10.05);
+\fill[cadTeal, rounded corners=3pt] (8.45, 9.52) rectangle (16.40, 10.05);
+\fill[cadTeal] (8.45, 9.52) rectangle (16.40, 9.70);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (8.67, 9.785)
+    {B. Supportive Peer- \& Self-Evaluation Framework};
+
+% 4 Rubric Cards: height = 2.08cm, gaps = 0.16cm (4*2.08 + 3*0.16 = 8.80cm -> y = 0.52..9.32)
+\newcommand{\rubcard}[6]{%
+    \draw[rounded corners=3pt, draw=#2!80, fill=white, line width=0.8pt] (8.67, #1-2.08) rectangle (16.18, #1);
+    \fill[#3, rounded corners=2pt] (8.67, #1-0.40) rectangle (16.18, #1);
+    \node[font=\sffamily\bfseries\scriptsize, text=#2, anchor=west] at (8.83, #1-0.20) {#4};
+    \node[anchor=north west, text width=7.10cm, inner xsep=2pt, inner ysep=1pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (8.81, #1-0.46) {%
+        \raggedright
+        \textbf{Check:} #5\\[2pt]
+        \textbf{Model Phrase:} \textit{#6}%
+    };
+}
+
+\rubcard{9.32}{cadBlue}{cadBlueSoft}{1. Visibility \& Sightlines (Zero Masking)}{%
+    Can back-row viewers see every speaker's face clearly without masking or upstaging?%
+}{%
+    ``Your staggered triangle kept Ama visible; angling $45^\circ$ open at CR will make Kofi clearer too.''%
+}
+
+\rubcard{7.08}{cadTeal}{cadTealSoft}{2. Stage Harmony \& Balance}{%
+    Is visual weight distributed intentionally across SR and SL both in place and in motion?%
+}{%
+    ``Counter-crossing to SL balanced the crowd cleanly when the chief entered at DR.''%
+}
+
+\rubcard{4.84}{cadAmber}{cadAmberSoft}{3. Profiles, Foot Positions \& Action Levels}{%
+    Do body profiles (open/close/full back), 1st--4th stances and levels match character intent?%
+}{%
+    ``Dropping to a low crouch at DL showed urgency; anchoring in 2nd position will steady your turn.''%
+}
+
+\rubcard{2.60}{cadPurple}{cadPurpleSoft}{4. Constructive Feedback Rule (Praise $\to$ Improve $\to$ Next)}{%
+    Always name a concrete strength first, cite one specific stagecraft fix, then suggest the rehearsal step.%
+}{%
+    ``Strong energy! Next run, pause 2 seconds on the apron before delivering your aside.''%
+}
+
+\end{tikzpicture}
+\end{document}

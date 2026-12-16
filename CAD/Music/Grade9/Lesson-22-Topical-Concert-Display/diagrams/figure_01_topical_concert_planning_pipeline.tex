@@ -1,0 +1,115 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadPurple}{HTML}{6B3FA0}
+\definecolor{cadPurpleSoft}{HTML}{F3EDF9}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth, line cap=round, line join=round]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 10.60)
+    {Six-Stage Topical Music Concert Planning and Display Pipeline};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 10.20)
+    {NaCCA B9.2.2.2.5: Planning, Presenting, Performing and Video-Recording an African Topical Music Concert};
+
+% 3 columns x 2 rows of stage cards (width = 5.05cm, height = 3.25cm, hgap = 0.625cm, vgap = 0.72cm)
+% Col x starts: 0.00, 5.675, 11.35 (total width = 16.40)
+% Row 1 yTop = 9.65 (y = 6.40..9.65); Row 2 yTop = 5.68 (y = 2.43..5.68)
+\newcommand{\cstage}[7]{%
+    \draw[rounded corners=4pt, draw=#3, fill=white, line width=0.9pt] (#1, #2-3.25) rectangle (#1+5.05, #2);
+    \fill[#3, rounded corners=3pt] (#1, #2-0.56) rectangle (#1+5.05, #2);
+    \fill[#3] (#1, #2-0.56) rectangle (#1+5.05, #2-0.38);
+    \node[circle, fill=white, draw=#3, line width=0.6pt, font=\sffamily\bfseries\scriptsize, text=#3, inner sep=0pt, minimum size=0.44cm]
+        at (#1+0.34, #2-0.28) {#4};
+    \node[font=\sffamily\bfseries\scriptsize, text=white, anchor=west] at (#1+0.64, #2-0.28) {#5};
+    \fill[#6] (#1+0.12, #2-1.02) rectangle (#1+4.93, #2-0.64);
+    \node[font=\sffamily\tiny\bfseries, text=#3, anchor=west] at (#1+0.20, #2-0.83) {#7};
+}
+
+% Stage 1
+\cstage{0.00}{9.65}{cadBlue}{1}{Curate Topical Repertoire}{cadBlueSoft}{Climate Change | Sanitation | SSNIT Pension}
+\node[anchor=north west, text width=4.68cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (0.16, 8.54) {%
+    \raggedright
+    $\bullet$ Select own + African indigenous, art \& pop songs (from Lesson 21).\\[2pt]
+    $\bullet$ Arrange logical programme order: calm opener $\to$ energetic finale.%
+};
+
+% Stage 2
+\cstage{5.675}{9.65}{cadTeal}{2}{Assign Roles \& Budget}{cadTealSoft}{Director | Conductor | Emcee | Tech Crew}
+\node[anchor=north west, text width=4.68cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (5.835, 8.54) {%
+    \raggedright
+    $\bullet$ Assign choir, drummers, sound/PA, camera operator \& ushers.\\[2pt]
+    $\bullet$ Plan modest budget for costumes, printed programmes \& power.%
+};
+
+% Stage 3
+\cstage{11.35}{9.65}{cadAmber}{3}{Venue, Acoustics \& Publicity}{cadAmberSoft}{Hall Safety | Posters | Audience Invites}
+\node[anchor=north west, text width=4.68cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (11.51, 8.54) {%
+    \raggedright
+    $\bullet$ Inspect venue acoustics, seating, exits and reliable electricity.\\[2pt]
+    $\bullet$ Promote date, time \& topical theme via posters and assembly notices.%
+};
+
+% Stage 4 (Bottom-Left)
+\cstage{0.00}{5.68}{cadPurple}{4}{Rehearse \& Sound-Check}{cadPurpleSoft}{Tempo | Dynamics | Mic Feedback Check}
+\node[anchor=north west, text width=4.68cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (0.16, 4.57) {%
+    \raggedright
+    $\bullet$ Rehearse SATB vocal blend, drum balance and smooth entries.\\[2pt]
+    $\bullet$ Run full dress check with microphones, PA speakers and tripod camera.%
+};
+
+% Stage 5 (Bottom-Middle)
+\cstage{5.675}{5.68}{cadRed}{5}{Present \& Perform Live}{cadRedSoft}{Opening Speech $\to$ Live Recorded Concert}
+\node[anchor=north west, text width=4.68cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (5.835, 4.57) {%
+    \raggedright
+    $\bullet$ Begin with clear oral presentation on style \& topical sensitisation.\\[2pt]
+    $\bullet$ Perform confidently following conductor cues (2/4, 3/4, 4/4).%
+};
+
+% Stage 6 (Bottom-Right)
+\cstage{11.35}{5.68}{cadTeal}{6}{Video Capture for Appraisal}{cadTealSoft}{Bridge to Lesson 23 (B9.2.2.2.6)}
+\node[anchor=north west, text width=4.68cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (11.51, 4.57) {%
+    \raggedright
+    $\bullet$ Record complete concert with steady wide framing \& clear sound.\\[2pt]
+    $\bullet$ Save clip to gather audience feedback and write appraisal report.%
+};
+
+% Connecting Flow Arrows (Row 1: 1->2->3, step down to Row 2: 4->5->6)
+\draw[->, line width=1.6pt, cadBlue] (5.10, 8.02) -- (5.62, 8.02);
+\draw[->, line width=1.6pt, cadTeal] (10.775, 8.02) -- (11.30, 8.02);
+% Clean connector from Stage 3 bottom down to channel, across to Stage 4 top
+\draw[->, line width=1.5pt, cadAmber] (13.875, 6.35) -- (13.875, 6.04) -- (2.525, 6.04) -- (2.525, 5.73);
+\draw[->, line width=1.6pt, cadPurple] (5.10, 4.05) -- (5.62, 4.05);
+\draw[->, line width=1.6pt, cadRed] (10.775, 4.05) -- (11.30, 4.05);
+
+% ================= BOTTOM OPENING PRESENTATION CALLOUT (y = 0.25 .. 2.02) =================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadBlueSoft, line width=0.95pt] (0.00, 0.25) rectangle (16.40, 2.02);
+\node[font=\sffamily\bfseries\footnotesize, text=cadBlue, anchor=west] at (0.24, 1.72)
+    {NaCCA Exemplar 1 Requirement --- Four-Part Opening Presentation Formula (Before Music Begins):};
+
+\tikzset{pstep/.style={rounded corners=2.5pt, fill=white, draw=cadBlue!70, line width=0.7pt, font=\sffamily\scriptsize, text=cadInk, align=center, text width=3.40cm, minimum height=0.94cm, inner sep=3pt}}
+\node[pstep] (p1) at (2.02, 0.92) {\textbf{\color{cadBlue}1. Title \& Origin}\\Song name, composer / region};
+\node[pstep] (p2) at (6.14, 0.92) {\textbf{\color{cadTeal}2. Musical Style}\\Indigenous, art or pop genre};
+\node[pstep] (p3) at (10.26, 0.92) {\textbf{\color{cadAmber}3. Musical Elements}\\Tempo, dynamics, instruments};
+\node[pstep] (p4) at (14.38, 0.92) {\textbf{\color{cadRed}4. Topical Purpose}\\How lyrics sensitise society};
+
+\draw[->, line width=1.1pt, cadBlue] (p1.east) -- (p2.west);
+\draw[->, line width=1.1pt, cadBlue] (p2.east) -- (p3.west);
+\draw[->, line width=1.1pt, cadBlue] (p3.east) -- (p4.west);
+
+\end{tikzpicture}
+\end{document}

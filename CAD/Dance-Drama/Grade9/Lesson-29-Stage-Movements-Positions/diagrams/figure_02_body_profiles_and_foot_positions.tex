@@ -1,0 +1,161 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{cadInk}{HTML}{1A1A1A}
+\definecolor{cadBlue}{HTML}{1F4E79}
+\definecolor{cadBlueSoft}{HTML}{EBF2F8}
+\definecolor{cadTeal}{HTML}{1B6B63}
+\definecolor{cadTealSoft}{HTML}{E6F4F2}
+\definecolor{cadAmber}{HTML}{9A6700}
+\definecolor{cadAmberSoft}{HTML}{FDF6E7}
+\definecolor{cadRed}{HTML}{B33A3A}
+\definecolor{cadRedSoft}{HTML}{FCEEEE}
+\definecolor{cadPurple}{HTML}{6B3FA0}
+\definecolor{cadPurpleSoft}{HTML}{F3EDF9}
+\definecolor{cadMuted}{HTML}{555555}
+\definecolor{cadPanel}{HTML}{F9FAFB}
+
+\begin{document}
+\begin{tikzpicture}[font=\sffamily, >=Stealth, line cap=round, line join=round]
+
+% ================= TITLE BANNER =================
+\node[font=\sffamily\bfseries\normalsize, text=cadInk, anchor=west] at (0, 11.45)
+    {Stage Body Profiles (Open, Close, Full Back, Front) and Foot Positions (1st--4th)};
+\node[font=\sffamily\footnotesize, text=cadMuted, anchor=west] at (0, 11.05)
+    {NaCCA B9.2.1.3.9 Exemplar 3: Controlling Audience Visibility via Body Angles and Grounded Stage Foot Positions};
+
+% ============================================================
+% LEFT PANEL (A): FIVE STAGE BODY PROFILES (x=0..8.15, y=0.25..10.55)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadBlue, fill=cadPanel, line width=0.9pt] (0, 0.25) rectangle (8.15, 10.55);
+\fill[cadBlue, rounded corners=3pt] (0, 10.02) rectangle (8.15, 10.55);
+\fill[cadBlue] (0, 10.02) rectangle (8.15, 10.20);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (0.22, 10.285)
+    {A. Stage Body Profiles (Bird's-Eye View vs.\ Audience)};
+
+% Macro for top-down performer profile icon: \proficon{cx}{cy}{angle}{col}
+% angle = direction performer faces (270 = down toward audience, 90 = up away from audience)
+\newcommand{\proficon}[4]{%
+    \begin{scope}[shift={(#1, #2)}, rotate=#3]
+        % Shoulders bar (perpendicular to facing direction)
+        \draw[line width=2.4pt, #4!75] (0, -0.34) -- (0, 0.34);
+        % Head circle
+        \fill[white] (0, 0) circle (0.20);
+        \draw[line width=1.15pt, #4] (0, 0) circle (0.20);
+        % Gaze / facing arrow along +x after rotation
+        \draw[->, line width=1.35pt, #4] (0.20, 0) -- (0.58, 0);
+    \end{scope}
+}
+
+% Row macro: \profrow{yTop}{col}{soft}{title}{badge}{desc}{angle}
+\newcommand{\profrow}[7]{%
+    \draw[rounded corners=3pt, draw=#2!75, fill=white, line width=0.75pt] (0.22, #1-1.46) rectangle (7.93, #1);
+    \fill[#3, rounded corners=2pt] (0.34, #1-1.36) rectangle (1.76, #1-0.10);
+    \proficon{1.05}{#1-0.73}{#7}{#2}
+    \node[anchor=north west, text width=5.82cm, inner xsep=2pt, inner ysep=1pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (1.90, #1-0.12) {%
+        \raggedright{\bfseries\color{#2}#4} \;{\tiny\bfseries\color{cadMuted}(#5)}\\[1.5pt]#6%
+    };
+}
+
+\profrow{9.84}{cadTeal}{cadTealSoft}{1. Full Front (Front)}{100\% Open}{Faces straight toward the audience; strongest stance for monologues, leadership appeals and direct narration.}{-90}
+\profrow{8.26}{cadBlue}{cadBlueSoft}{2. One-Quarter (1/4 Open)}{75\% Open}{Angled $45^\circ$ open toward audience while conversing with a partner; standard ``cheating out'' dialogue stance.}{-45}
+\profrow{6.68}{cadAmber}{cadAmberSoft}{3. Profile (1/2 Side)}{50\% Side}{Turned sideways to the audience facing a partner directly; highlights intense conflict, confrontation or debate.}{0}
+\profrow{5.10}{cadPurple}{cadPurpleSoft}{4. Three-Quarter (3/4 Close)}{25\% Closed}{Angled mostly upstage away from viewers; conveys secrecy, hesitation or yields focus to an upstage speaker.}{45}
+\profrow{3.52}{cadRed}{cadRedSoft}{5. Full Back (Closed)}{0\% Hidden}{Back turned completely to the audience; builds mystery, deep sorrow, rejection or a dramatic exit.}{90}
+
+% Audience Reference Bar
+\draw[fill=cadInk!12, draw=cadInk!55, line width=0.75pt] (0.22, 1.48) rectangle (7.93, 1.88);
+\node[font=\sffamily\tiny\bfseries, text=cadInk] at (4.075, 1.68) {AUDIENCE / AUDITORIUM (Facing Arrows Above Point Relative to Audience)};
+
+% Open vs Closed summary pill
+\draw[rounded corners=3pt, draw=cadBlue!65, fill=cadBlueSoft, line width=0.75pt] (0.22, 0.44) rectangle (7.93, 1.32);
+\node[font=\sffamily\scriptsize, text=cadInk, align=left, text width=7.38cm] at (4.075, 0.88) {%
+    \raggedright\textbf{\color{cadTeal}Open Profiles} (Front, 1/4) keep face \& torso visible to viewers; \textbf{\color{cadRed}Closed Profiles} (3/4, Full Back) hide face deliberately for dramatic effect.%
+};
+
+% ============================================================
+% RIGHT PANEL (B): FOUR FOOT POSITIONS 1st-4th (x=8.45..16.40)
+% ============================================================
+\draw[rounded corners=4pt, draw=cadTeal, fill=cadPanel, line width=0.9pt] (8.45, 0.25) rectangle (16.40, 10.55);
+\fill[cadTeal, rounded corners=3pt] (8.45, 10.02) rectangle (16.40, 10.55);
+\fill[cadTeal] (8.45, 10.02) rectangle (16.40, 10.20);
+\node[font=\sffamily\bfseries\footnotesize, text=white, anchor=west] at (8.67, 10.285)
+    {B. Fundamental Dance \& Stage Foot Positions (1st--4th)};
+
+% Footprint helper: \shoe{x}{y}{rot}{col}{soft} (heel at origin, toe at +x = 0.72)
+\newcommand{\shoe}[5]{%
+    \begin{scope}[shift={(#1,#2)}, rotate=#3]
+        \draw[fill=#5, draw=#4, line width=1.05pt]
+            (0.08, -0.11) .. controls (-0.06, -0.10) and (-0.06, 0.10) .. (0.08, 0.11)
+            .. controls (0.26, 0.10) and (0.38, 0.17) .. (0.60, 0.15)
+            .. controls (0.76, 0.13) and (0.76, -0.13) .. (0.60, -0.15)
+            .. controls (0.38, -0.17) and (0.26, -0.10) .. (0.08, -0.11) -- cycle;
+        \fill[#4] (0.08, 0) circle (0.035);
+    \end{scope}
+}
+
+% 2x2 Foot Position Cards: width = 3.68cm, height = 4.02cm
+% Col 1: x = 8.67 .. 12.35, Col 2: x = 12.51 .. 16.19
+% Row 1: y = 5.82 .. 9.84,  Row 2: y = 1.62 .. 5.64
+\newcommand{\poscard}[6]{%
+    \draw[rounded corners=3pt, draw=#3!80, fill=white, line width=0.8pt] (#1, #2-4.02) rectangle (#1+3.68, #2);
+    \fill[#4, rounded corners=2pt] (#1, #2-0.46) rectangle (#1+3.68, #2);
+    \node[font=\sffamily\bfseries\scriptsize, text=#3] at (#1+1.84, #2-0.23) {#5};
+    \node[anchor=north west, text width=3.36cm, inner xsep=2pt, font=\sffamily\scriptsize, text=cadInk, align=left] at (#1+0.14, #2-2.46) {\raggedright#6};
+}
+
+% 1st Position (Top-Left)
+\poscard{8.67}{9.84}{cadBlue}{cadBlueSoft}{1st Position (Heels Together)}{%
+    Heels touch neatly; toes turn outward in an open ``V'' line. Builds poised vertical alignment and calm balance.%
+}
+\begin{scope}[shift={(10.51, 8.38)}]
+    \draw[dashed, cadMuted!45] (-1.20, 0) -- (1.20, 0);
+    \shoe{-0.06}{0}{160}{cadBlue}{cadBlueSoft}
+    \shoe{0.06}{0}{20}{cadBlue}{cadBlueSoft}
+    \node[font=\sffamily\tiny, text=cadMuted] at (0, -0.44) {Heels touching at centre};
+\end{scope}
+
+% 2nd Position (Top-Right)
+\poscard{12.51}{9.84}{cadTeal}{cadTealSoft}{2nd Position (Wide Base)}{%
+    Feet apart sideways (shoulder-width), toes turned out. Anchors powerful turns, leaps and grounded Ghanaian stances.%
+}
+\begin{scope}[shift={(14.35, 8.38)}]
+    \draw[dashed, cadMuted!45] (-1.35, 0) -- (1.35, 0);
+    \shoe{-0.52}{0}{160}{cadTeal}{cadTealSoft}
+    \shoe{0.52}{0}{20}{cadTeal}{cadTealSoft}
+    \draw[<->, line width=0.8pt, cadTeal] (-0.42, -0.32) -- (0.42, -0.32);
+    \node[font=\sffamily\tiny, text=cadTeal] at (0, -0.54) {Shoulder-width apart};
+\end{scope}
+
+% 3rd Position (Bottom-Left)
+\poscard{8.67}{5.64}{cadAmber}{cadAmberSoft}{3rd Position (Heel-to-Instep)}{%
+    Front heel rests against the middle arch (instep) of the rear foot. Ready stance for smooth crosses and pivots.%
+}
+\begin{scope}[shift={(10.51, 4.18)}]
+    \draw[dashed, cadMuted!45] (-1.20, 0) -- (1.20, 0);
+    \shoe{-0.48}{0.14}{165}{cadAmber}{cadAmberSoft}
+    \shoe{-0.18}{-0.14}{15}{cadAmber}{cadAmberSoft}
+    \node[font=\sffamily\tiny, text=cadMuted] at (0, -0.54) {Front heel at rear arch};
+\end{scope}
+
+% 4th Position (Bottom-Right)
+\poscard{12.51}{5.64}{cadPurple}{cadPurpleSoft}{4th Position (Stride Stance)}{%
+    One foot placed forward about one foot-length ahead of the other. Drives forward momentum, lunges and dramatic reach.%
+}
+\begin{scope}[shift={(14.35, 4.18)}]
+    \shoe{-0.38}{0.36}{165}{cadPurple}{cadPurpleSoft}
+    \shoe{-0.12}{-0.34}{15}{cadPurple}{cadPurpleSoft}
+    \draw[<->, line width=0.8pt, cadPurple] (0.82, 0.34) -- (0.82, -0.34);
+    \node[font=\sffamily\tiny, text=cadPurple, align=left] at (1.28, 0.00) {1-foot\\stride};
+\end{scope}
+
+% Bottom takeaway strip for Panel B (y = 0.44 .. 1.40)
+\draw[rounded corners=3pt, draw=cadTeal!65, fill=cadTealSoft, line width=0.75pt] (8.67, 0.44) rectangle (16.19, 1.40);
+\node[font=\sffamily\scriptsize, text=cadInk, align=left, text width=7.20cm] at (12.43, 0.92) {%
+    \raggedright\textbf{\color{cadTeal}Stage Link:} Combining stable \textbf{1st--4th foot positions} with \textbf{open profiles} keeps performers aligned, balanced and unmasked during blocking.%
+};
+
+\end{tikzpicture}
+\end{document}
