@@ -1,43 +1,7 @@
 {
-  "scanned": 175,
-  "filled": 138,
+  "scanned": 101,
+  "filled": 93,
   "unreadable": [
-    {
-      "file": "Mathematics_2022_2021-BECE-MATHEMATICS_b2f5e05a.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Mathematics\\pdf\\Mathematics_2022_2021-BECE-MATHEMATICS_b2f5e05a.pdf"
-    },
-    {
-      "file": "Computing_ICT_2022_2021-BECE-ICT_16039b45.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Computing_ICT\\pdf\\Computing_ICT_2022_2021-BECE-ICT_16039b45.pdf"
-    },
-    {
-      "file": "Mathematics_2023_Mathematics-BECE-2022_86d397b4.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Mathematics\\pdf\\Mathematics_2023_Mathematics-BECE-2022_86d397b4.pdf"
-    },
-    {
-      "file": "Computing_ICT_2023_ICT-BECE-2022_6c7dde33.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Computing_ICT\\pdf\\Computing_ICT_2023_ICT-BECE-2022_6c7dde33.pdf"
-    },
-    {
-      "file": "Computing_ICT_ICT-BECE-private-2021_735229ee.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Computing_ICT\\pdf\\Computing_ICT_ICT-BECE-private-2021_735229ee.pdf"
-    },
-    {
-      "file": "Computing_ICT_2025_SUPER-MOCK-B-COMPUTING-MARKING-SCHEME_01ac21ac.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Computing_ICT\\pdf\\Computing_ICT_2025_SUPER-MOCK-B-COMPUTING-MARKING-SCHEME_01ac21ac.pdf"
-    },
-    {
-      "file": "Computing_ICT_uc_13a23797.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Computing_ICT\\pdf\\Computing_ICT_uc_13a23797.pdf"
-    },
-    {
-      "file": "Mathematics_2026-BECE-MATHEMATICS-MARKING-SCHEME_ad2f2014.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Mathematics\\pdf\\Mathematics_2026-BECE-MATHEMATICS-MARKING-SCHEME_ad2f2014.pdf"
-    },
-    {
-      "file": "Computing_ICT_uc_c43e1959.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Computing_ICT\\pdf\\Computing_ICT_uc_c43e1959.pdf"
-    },
     {
       "file": "Computing_ICT_GhLearner_Solve_BECE_Computing_Questions_Answers_-_335037c4.txt",
       "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Computing_ICT\\txt\\Computing_ICT_GhLearner_Solve_BECE_Computing_Questions_Answers_-_335037c4.txt"
@@ -69,31 +33,9 @@
     {
       "file": "Mathematics_GhLearner_Solve_BECE_Mathematics_Questions_Answers_8f684b02.txt",
       "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Mathematics\\txt\\Mathematics_GhLearner_Solve_BECE_Mathematics_Questions_Answers_8f684b02.txt"
-    },
-    {
-      "file": "Computing_ICT_2026-BECE-Computing-1-2_67138d39.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Computing_ICT\\pdf\\Computing_ICT_2026-BECE-Computing-1-2_67138d39.pdf"
-    },
-    {
-      "file": "CDT_CAD_2026-BECE-Creative-Arts-and-Design-1-2_17aaef96.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\CAD\\pdf\\CDT_CAD_2026-BECE-Creative-Arts-and-Design-1-2_17aaef96.pdf"
-    },
-    {
-      "file": "Mathematics_2026-BECE-Core-Mathematics-1-2_6efab06c.pdf",
-      "local_path": "W:\\StaralexSchoolStudies\\BECE_MOCK_PAPERS\\data\\harvested\\Mathematics\\pdf\\Mathematics_2026-BECE-Core-Mathematics-1-2_6efab06c.pdf"
     }
   ],
-  "filename_heading_mismatches": [
-    {
-      "file": "Mathematics_2022_BECE-MATHEMATICS-1990-2013_ee6bb659.pdf",
-      "subject": "Mathematics",
-      "content_year": 2012,
-      "source": "heading_range_max",
-      "evidence": "1990 - 2012",
-      "filename_year": 1990,
-      "kind": "filename_heading_mismatch"
-    }
-  ],
+  "filename_heading_mismatches": [],
   "out_of_window": [
     {
       "file": "Computing_ICT_2022_ICT_2014_Qu_and_Ans_f8c560fb.doc",
@@ -105,65 +47,65 @@
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_Maths-2015_7b0037ff.docx",
+      "file": "Mathematics_2015_WAEC-BECE_Paper1_Questions_7b0037ff.docx",
       "subject": "Mathematics",
       "content_year": 2015,
       "source": "heading_explicit",
-      "evidence": "2015",
+      "evidence": "2015 BECE Mathematics Past Questions Paper One",
       "filename_year": null,
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_Maths-2017_72689baa.docx",
+      "file": "Mathematics_2017_June_WordPub-BECE_Questions_72689baa.docx",
       "subject": "Mathematics",
-      "content_year": 2018,
-      "source": "heading_generic",
-      "evidence": "2018",
+      "content_year": 2017,
+      "source": "heading_explicit",
+      "evidence": "JUNE 2017 WordPub BECE Mathematics (ignoring © 2018)",
       "filename_year": null,
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_Maths-2018_245a275d.docx",
+      "file": "Mathematics_2018_WAEC-BECE_Paper1_Questions_245a275d.docx",
       "subject": "Mathematics",
       "content_year": 2018,
       "source": "heading_explicit",
-      "evidence": "2018",
+      "evidence": "2018 BECE Mathematics Past Questions Paper One",
       "filename_year": null,
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_Maths-2011_3de74a71.docx",
+      "file": "Mathematics_2011_WAEC-BECE_Paper1_Questions_3de74a71.docx",
       "subject": "Mathematics",
       "content_year": 2011,
       "source": "heading_explicit",
-      "evidence": "2011",
+      "evidence": "2011 BECE Mathematics Past Questions Paper One",
       "filename_year": null,
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_Maths-2012_00134e46.docx",
+      "file": "Mathematics_2012_WAEC-BECE_Paper1_Questions_00134e46.docx",
       "subject": "Mathematics",
       "content_year": 2012,
       "source": "heading_explicit",
-      "evidence": "2012",
+      "evidence": "2012 BECE Mathematics Past Questions Paper One",
       "filename_year": null,
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_Maths-2016_176088cd.docx",
+      "file": "Mathematics_2016_WAEC-BECE_Paper1_Questions_176088cd.docx",
       "subject": "Mathematics",
       "content_year": 2016,
       "source": "heading_explicit",
-      "evidence": "2016",
+      "evidence": "2016 BECE Mathematics Past Questions Paper One",
       "filename_year": null,
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_Maths-2010_e43b3934.docx",
+      "file": "Mathematics_2010_WAEC-BECE_Paper2_Questions_e43b3934.docx",
       "subject": "Mathematics",
       "content_year": 2010,
       "source": "heading_explicit",
-      "evidence": "BECE 2010",
+      "evidence": "BECE 2010 Mathematics 2 Essay",
       "filename_year": null,
       "kind": "out_of_window"
     },
@@ -177,20 +119,20 @@
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_BECE-MATHEMATICS-1990-2013_ee6bb659.pdf",
+      "file": "Mathematics_1990-2012_WordPub-BECE_Compilation_ee6bb659.pdf",
       "subject": "Mathematics",
       "content_year": 2012,
       "source": "heading_range_max",
-      "evidence": "1990 - 2012",
+      "evidence": "WordPub BECE Mathematics Past Questions 1990 - 2012 (548 pp)",
       "filename_year": 1990,
       "kind": "out_of_window"
     },
     {
-      "file": "Mathematics_2022_Maths-2013_3dbdf9b1.docx",
+      "file": "Mathematics_2013_WAEC-BECE_Paper1_Questions_3dbdf9b1.docx",
       "subject": "Mathematics",
       "content_year": 2013,
       "source": "heading_explicit",
-      "evidence": "2013",
+      "evidence": "2013 BECE Mathematics Past Questions Paper One",
       "filename_year": null,
       "kind": "out_of_window"
     },
